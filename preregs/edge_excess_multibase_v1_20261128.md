@@ -110,3 +110,15 @@ Deterministic, no flags, seed as locked. Output `results/O103_edge_excess_multib
 
 Appended after the run. This append changes the file's hash; the no-drift check is that `post_compute_sha256`
 below, taken before this section existed, equals the sidecar.
+
+- `run_start_at`: 2026-11-28T21:55:24Z
+- `run_end_at`: 2026-11-28T22:12:57Z
+- `post_compute_sha256`: b94351c8d57c739bfd44795e7fd2d6dd369632cf808d0f19ff3eadcc25478446
+- sidecar `edge_excess_multibase_v1_20261128.sha256`: b94351c8d57c739bfd44795e7fd2d6dd369632cf808d0f19ff3eadcc25478446 — match
+- integrity: `zeros_sha_ok` true, 24 distinct bases, zero-phase total 1837 equals the observed total 1837; `integrity_ok` true
+- primary (all 24 bases, `t = 0.05`): observed 1837; null mean 1668.07, sd 153.62, 5th–95th percentile 1426.95–1922.1; `p` = 0.13686313686313686
+- secondary: `t = 0.02` observed 717, null mean 667.14, `p` = 0.22977022977022976; `t = 0.1` observed 3555, null mean 3333.95, `p` = 0.21178821178821178; mean correlation between bases' null counts 0.0013
+- base 2 alone: observed 130, null mean 72.81, `p` = 0.0659; across the 24 bases the per-base `p` runs from 0.029 to 0.995
+- mechanical output of the decision rule: `consistent_with_chance`
+- output: `results/O103_edge_excess_multibase.json`
+- `verdict`: (Julian's to write)
