@@ -1,0 +1,8 @@
+{
+ "copies_match": {
+  "O103_edge_excess_multibase.json": true,
+  "O103_edge_excess_multibase_power.json": true,
+  "O103_bases_design.json": true
+ },
+ "all_match": true
+}
