@@ -125,4 +125,4 @@ below, taken before this section existed, equals the sidecar.
 - secondary: `t = 0.02` observed 123, null mean 94.85, `p` = 0.18681318681318682; `t = 0.1` observed 616, null mean 481.51, `p` = 0.19480519480519481; per diagonal at `t = 0.05` every `p` between 0.118 and 0.627
 - mechanical output of the decision rule: `consistent_with_chance`
 - output: `results/O102_edge_excess_frozen_phase.json`
-- `verdict`: (Julian's to write)
+- `verdict`: `consistent_with_chance` — unit 0642's edge excess lies inside one table's spread under shared phases (p 0.19); the test could not have confirmed an excess of a third, so the excess is unproven, not excluded. (Julian's word, 2026-11-28: "With scope is good. Approved")

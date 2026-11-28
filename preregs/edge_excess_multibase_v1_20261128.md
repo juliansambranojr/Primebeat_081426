@@ -121,4 +121,4 @@ below, taken before this section existed, equals the sidecar.
 - base 2 alone: observed 130, null mean 72.81, `p` = 0.0659; across the 24 bases the per-base `p` runs from 0.029 to 0.995
 - mechanical output of the decision rule: `consistent_with_chance`
 - output: `results/O103_edge_excess_multibase.json`
-- `verdict`: (Julian's to write)
+- `verdict`: `consistent_with_chance` — no excess near zero common to 24 bases at the size the power study resolves (a third, caught 0.8 of the time); base 2 alone stays high (p 0.066), unproven. (Julian's word, 2026-11-28: "With scope is good. Approved")
