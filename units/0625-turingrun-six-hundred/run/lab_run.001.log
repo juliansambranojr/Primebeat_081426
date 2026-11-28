@@ -1,0 +1,55 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-28T05:24:43Z
+{
+ "build": {
+  "steps": 56,
+  "ok": 56,
+  "failed": [],
+  "exit_line": "EXIT 0",
+  "seconds": 2144,
+  "deps_seconds": 466,
+  "old_run_modules": 27,
+  "new_run_modules": 28,
+  "new_run_seconds": 800,
+  "new_run_max_module_seconds": 35,
+  "sorry_warnings": [
+   "PrimeNumberTheoremAnd/StrongPNT.lean:2860",
+   "PrimeNumberTheoremAnd/StrongPNT.lean:3268",
+   "PrimeNumberTheoremAnd/StrongPNT.lean:3358",
+   "PrimeNumberTheoremAnd/Wiener.lean:323",
+   "PrimeNumberTheoremAnd/Wiener.lean:342"
+  ],
+  "sorry_files": [
+   "PrimeNumberTheoremAnd/StrongPNT.lean",
+   "PrimeNumberTheoremAnd/Wiener.lean"
+  ]
+ },
+ "ax": {
+  "pins": {
+   "TuringRun600.closing": "propext, Classical.choice, Quot.sound",
+   "TuringRun600.rh_up_to_600": "propext, Classical.choice, Quot.sound",
+   "TuringRun600.zeros_on_line_up_to_600": "propext, Classical.choice, Quot.sound",
+   "TuringRun.closing": "propext, Classical.choice, Quot.sound",
+   "TuringRun.rh_up_to": "propext, Classical.choice, Quot.sound",
+   "TuringRun.zeros_on_line_up_to": "propext, Classical.choice, Quot.sound"
+  },
+  "fresh": {
+   "TuringRun600.zeros_on_line_up_to_600": "propext, Classical.choice, Quot.sound",
+   "TuringRun600.rh_up_to_600": "propext, Classical.choice, Quot.sound"
+  },
+  "fresh_match_pins": true,
+  "height_new": 601.605,
+  "height_old": 438.626,
+  "points_below": 342,
+  "points_above": 63
+ },
+ "gen": {
+  "lines_committed": 129,
+  "lines_mac": 129,
+  "lines_differ": 0,
+  "files": 28,
+  "files_tracked": 0,
+  "files_sha256": "c28d2447ab615f9ce8f0d312a41497c2cb41ad6756f52bf8a4760b6ae9c294da"
+ }
+}
+# exit 0 after 0.052s, ended 2026-11-28T05:24:43Z

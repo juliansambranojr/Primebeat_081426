@@ -1,0 +1,3 @@
+'TuringRun600.zeros_on_line_up_to_600' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TuringRun600.rh_up_to_600' depends on axioms: [propext, Classical.choice, Quot.sound]
+lake env lean ../$R/Ax600.lean  2.16s user 3.86s system 23% cpu 26.001 total

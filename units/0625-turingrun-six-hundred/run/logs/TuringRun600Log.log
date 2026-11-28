@@ -1,0 +1,9 @@
+⚠ [8655/8659] Replayed Stage3.SignDataBall
+warning: Stage3/SignDataBall.lean:283:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Stage3/SignDataBall.lean:319:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8659/8659] Built Stage3.TuringRun600Log (4.6s)
+Build completed successfully (8659 jobs).

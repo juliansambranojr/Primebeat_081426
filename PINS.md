@@ -22,6 +22,21 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-27 · TuringRun600, Turing's method from height 438.626 to about 601.6, built in the kernel on the Mac
+
+    DONE        `checks/turingrun600/gen_turingrun600.py --n 342 --write` regenerates
+                `Stage3/TuringRun600Log.lean`, the 26 `TuringRun600Pts*.lean` and
+                `Stage3/TuringRun600.lean`; `lake build Stage3.TuringRun600` exits 0,
+                and its theorems' axioms are printed and read
+    ASSUMED     Julian's "Yeah let's finish it" (2026-11-27) answers the TuringRun600
+                question just asked; the teleport stash stays as it is. "Finish" means
+                build the run the cloud session generated on 2026-11-26 (n = 342), with
+                the same generator and plan, on the Mac.
+    DEPENDS     toolchain v4.32.2, present; the old run `TuringRun` and its
+                dependencies are not built on the Mac and build first
+    OUT         committing the generated files; a unit for the run (offered once it
+                ends); any change to the generator or its plan
+
 ### 2026-11-27 · the capstone on the π list narrowed to rows 26 … 92: `Capstone.only_four_zeros_outside_corner26`
 
     DONE        `lean/Capstone.lean` holds `only_four_zeros_outside_corner26`, taking

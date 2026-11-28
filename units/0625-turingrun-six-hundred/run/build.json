@@ -1,0 +1,23 @@
+{
+ "steps": 56,
+ "ok": 56,
+ "failed": [],
+ "exit_line": "EXIT 0",
+ "seconds": 2144,
+ "deps_seconds": 466,
+ "old_run_modules": 27,
+ "new_run_modules": 28,
+ "new_run_seconds": 800,
+ "new_run_max_module_seconds": 35,
+ "sorry_warnings": [
+  "PrimeNumberTheoremAnd/StrongPNT.lean:2860",
+  "PrimeNumberTheoremAnd/StrongPNT.lean:3268",
+  "PrimeNumberTheoremAnd/StrongPNT.lean:3358",
+  "PrimeNumberTheoremAnd/Wiener.lean:323",
+  "PrimeNumberTheoremAnd/Wiener.lean:342"
+ ],
+ "sorry_files": [
+  "PrimeNumberTheoremAnd/StrongPNT.lean",
+  "PrimeNumberTheoremAnd/Wiener.lean"
+ ]
+}

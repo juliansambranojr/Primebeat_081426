@@ -1,0 +1,813 @@
+ℹ [8678/8710] Replayed PrimeNumberTheoremAnd.MediumPNT
+info: PrimeNumberTheoremAnd/MediumPNT.lean:4282:0: 'MediumPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8679/8710] Replayed PrimeNumberTheoremAnd.StrongPNT
+warning: PrimeNumberTheoremAnd/StrongPNT.lean:2860:8: declaration uses `sorry`
+warning: PrimeNumberTheoremAnd/StrongPNT.lean:3268:6: declaration uses `sorry`
+warning: PrimeNumberTheoremAnd/StrongPNT.lean:3358:6: declaration uses `sorry`
+⚠ [8712/8906] Replayed PrimeNumberTheoremAnd.Wiener
+warning: PrimeNumberTheoremAnd/Wiener.lean:323:8: declaration uses `sorry`
+warning: PrimeNumberTheoremAnd/Wiener.lean:342:8: declaration uses `sorry`
+✔ [8714/8906] Built Stage3.TablePort.Construction (394ms)
+✔ [8717/8906] Built Stage3.HardyZ (13s)
+✔ [8718/8906] Built Stage3.WeilDetect (13s)
+✔ [8719/8906] Built PrimeNumberTheoremAnd.IEANTN.Mertens (21s)
+✔ [8720/8906] Built Stage3.TuringLWHorizLog (26s)
+✔ [8721/8906] Built Stage3.LandauPoleSub (26s)
+✔ [8722/8906] Built Stage3.TablePort.EulerFactorChain (26s)
+✔ [8723/8906] Built Stage3.LandauKernel (26s)
+✔ [8726/8906] Built Stage3.LandauWindow (26s)
+✔ [8727/8906] Built Stage3.FloorSumTele (27s)
+✔ [8728/8906] Built Stage3.WeilWindow (27s)
+✔ [8729/8906] Built Stage3.OperatorCauchy (27s)
+✔ [8730/8906] Built Stage3.LittlewoodSharpLog (27s)
+⚠ [8731/8906] Replayed Stage3.Assembly
+warning: Stage3/Assembly.lean:184:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/Assembly.lean:235:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/Assembly.lean:399:5: Variable name `hx0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/Assembly.lean:418:5: Variable name `hb₁` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/Assembly.lean:418:20: Variable name `hb₂` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/Assembly.lean:418:35: Variable name `hb₃` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/Assembly.lean:421:5: Variable name `hK2` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/Assembly.lean:444:35: Variable name `hb₁` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/Assembly.lean:444:50: Variable name `hb₂` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/Assembly.lean:445:5: Variable name `hb₃` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8732/8906] Built Stage3.TablePort.Zeros (760ms)
+✔ [8734/8906] Built Stage3.LandauTrig (29s)
+✔ [8735/8906] Built Stage3.Littlewood (29s)
+✔ [8736/8906] Built Stage3.LandauRates (29s)
+✔ [8737/8906] Built PrimeNumberTheoremAnd.Consequences (30s)
+✔ [8738/8906] Built Stage3.StirlingLog (9.2s)
+✔ [8739/8906] Built Stage3.LevinsonLine (4.1s)
+✔ [8740/8906] Built Stage3.WeilBridgeLeaf (4.5s)
+✔ [8741/8906] Built Stage3.ApproxFE (18s)
+✔ [8742/8906] Built Stage3.LandauTail (7.6s)
+✔ [8743/8906] Built Stage3.LandauCrude (8.3s)
+✔ [8744/8906] Built Stage3.RowLeaves (8.0s)
+⚠ [8745/8906] Built Stage3.TablePort.Chain (8.8s)
+warning: Stage3/TablePort/Chain.lean:548:15: Variable name `hm` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/TablePort/Chain.lean:548:28: Variable name `hn` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8746/8906] Built Stage3.LandauMellin (8.4s)
+✔ [8747/8906] Built Stage3.StencilWeil (4.9s)
+⚠ [8748/8906] Built Stage3.SignDataBall (9.9s)
+warning: Stage3/SignDataBall.lean:283:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Stage3/SignDataBall.lean:319:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8749/8906] Built Stage3.ZetaEM (9.0s)
+✔ [8750/8906] Built Stage3.WeilTransform (7.4s)
+✔ [8751/8906] Built Stage3.RealSegment (8.2s)
+⚠ [8752/8906] Built Stage3.TablePort.ZerosStencil (8.1s)
+warning: Stage3/TablePort/ZerosStencil.lean:236:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/TablePort/ZerosStencil.lean:243:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/TablePort/ZerosStencil.lean:298:13: This simp argument is unused:
+  Nat.mem_primeFactors_iff_mem_primeFactorsList
+
+Hint: Omit it from the simp argument list.
+  simp only [N̵a̵t̵.̵m̵e̵m̵_̵p̵r̵i̵m̵e̵F̵a̵c̵t̵o̵r̵s̵_̵i̵f̵f̵_̵m̵e̵m̵_̵p̵r̵i̵m̵e̵F̵a̵c̵t̵o̵r̵s̵L̵i̵s̵t̵,̵
+  ̵ ̵ ̵ ̵ ̵← Nat.support_factorization, Finsupp.mem_support_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8753/8906] Built Stage3.MirrorArea (4.1s)
+✔ [8754/8906] Built Stage3.TablePort.Superposition (5.6s)
+✔ [8755/8906] Built Stage3.LandauChebyshev (5.9s)
+✔ [8756/8906] Built Stage3.JensenCount (11s)
+✔ [8757/8906] Built Stage3.LandauMellinG (6.2s)
+✔ [8758/8906] Built Stage3.SignDataLog (6.4s)
+✔ [8759/8906] Built Stage3.StirlingSeriesEM (6.4s)
+✔ [8760/8906] Built Stage3.WeilLobe (5.9s)
+✔ [8761/8906] Built Stage3.TablePort.Nonvanishing (4.8s)
+✔ [8762/8906] Built Stage3.SignDataZeta (6.0s)
+⚠ [8763/8906] Built Stage3.PerronKernel (32s)
+warning: Stage3/PerronKernel.lean:114:30: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.sub_re, Complex.add_re, Complex.ofReal_re, Complex.mul_re,
+  ̵  ̵ ̵ ̵Complex.I_re,
+  ̲  ̲ ̲ ̲Complex.ofReal_im, Complex.I_im, Complex.sub_im, Complex.add_im,
+  ̵  ̵ ̵ ̵Complex.mul_im, mul_zero,
+  ̲ m̵u̵l̵_̵o̵n̵e̵,̵  ̲ ̲zero_mul, sub_zero, zero_sub, zero_add] at hvan
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Stage3/PerronKernel.lean:320:32: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.sub_re, Complex.add_re, Complex.ofReal_re, Complex.mul_re,
+  ̵  ̵ ̵ ̵ ̵ ̵Complex.I_re,
+  ̲  ̲ ̲ ̲ ̲ ̲Complex.ofReal_im, Complex.I_im, Complex.sub_im, Complex.add_im,
+  ̵  ̵ ̵ ̵ ̵ ̵Complex.mul_im, mul_zero,
+  ̲ m̵u̵l̵_̵o̵n̵e̵,̵  ̲ ̲ ̲ ̲zero_mul, sub_zero, zero_sub, zero_add] at hvan
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Stage3/PerronKernel.lean:492:64: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.sub_re, Complex.add_re, Complex.neg_re, Complex.ofReal_re,
+  ̵  ̵ ̵ ̵ ̵ ̵Complex.mul_re,
+  ̲  ̲ ̲ ̲ ̲ ̲Complex.I_re, Complex.ofReal_im, Complex.I_im, Complex.sub_im,
+  ̵  ̵ ̵ ̵ ̵ ̵Complex.add_im, Complex.neg_im,
+  ̲  ̲ ̲ ̲ ̲ ̲Complex.mul_im, mul_zero, m̵u̵l̵_̵o̵n̵e̵,̵ ̵zero_mul,
+  ̵  ̵ ̵ ̵ ̵ ̵sub_zero, zero_sub, zero_add] at hR
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Stage3/PerronKernel.lean:493:16: This simp argument is unused:
+  zero_sub
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.sub_re, Complex.add_re, Complex.neg_re, Complex.ofReal_re,
+  ̵  ̵ ̵ ̵ ̵ ̵Complex.mul_re,
+  ̲  ̲ ̲ ̲ ̲ ̲Complex.I_re, Complex.ofReal_im, Complex.I_im, Complex.sub_im,
+  ̵  ̵ ̵ ̵ ̵ ̵Complex.add_im, Complex.neg_im,
+  ̲  ̲ ̲ ̲ ̲ ̲Complex.mul_im, mul_zero, mul_one, zero_mul,
+  ̵  ̵ ̵ ̵ ̵ ̵sub_zero, zero_s̵u̵b̵,̵ ̵z̵e̵r̵o̵_̵add] at hR
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Stage3/PerronKernel.lean:604:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/PerronKernel.lean:606:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/PerronKernel.lean:613:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/PerronKernel.lean:616:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/PerronKernel.lean:782:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/PerronKernel.lean:1255:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/PerronKernel.lean:1725:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/PerronKernel.lean:1657:56: This simp argument is unused:
+  norm_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [ArithmeticFunction.map_zero, zero_mul,̵ ̵n̵o̵r̵m̵_̵z̵e̵r̵o̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8764/8906] Built Stage3.Stirling (16s)
+✔ [8765/8906] Built Stage3.LandauTaylor (7.4s)
+✔ [8766/8906] Built Stage3.LittlewoodSharpPoint (8.0s)
+✔ [8767/8906] Built Stage3.ReZetaCount (8.7s)
+✔ [8768/8906] Built Stage3.TablePort.MainTerm (8.0s)
+⚠ [8769/8906] Built Stage3.WeilBackground (8.4s)
+warning: Stage3/WeilBackground.lean:144:2: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [8770/8906] Built Stage3.StirlingSeriesLim (8.8s)
+⚠ [8771/8906] Built Stage3.TablePort.RelativeGate (8.3s)
+warning: Stage3/TablePort/RelativeGate.lean:153:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [8772/8906] Built Stage3.TuringSlopePoint (7.9s)
+✔ [8773/8906] Built Stage3.SignDataGamma (10s)
+✔ [8774/8906] Built Stage3.LandauPrimeSide (5.0s)
+⚠ [8775/8906] Built Stage3.ArgIdentity (10s)
+warning: Stage3/ArgIdentity.lean:1281:52: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.add_re, Complex.add_im, Complex.sub_re, Complex.sub_im,
+  ̵  ̵ ̵ ̵Complex.neg_re,
+  ̲  ̲ ̲ ̲Complex.neg_im, Complex.mul_re, Complex.m̵u̵l̵_̵i̵m̵,̵
+  ̵ ̵ ̵ ̵ ̵C̵o̵m̵p̵l̵e̵x̵.̵I_re, Complex.I_im, Complex.log_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Stage3/ArgIdentity.lean:1322:6: Variable name `z` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/ArgIdentity.lean:1408:8: This simp argument is unused:
+  Complex.ofReal_im
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.add_re, Complex.div_re, Complex.neg_re, Complex.ofReal_re,
+          Complex.o̵f̵R̵e̵a̵l̵_̵i̵m̵,̵ ̵C̵o̵m̵p̵l̵e̵x̵.̵normSq_ofNat, Complex.re_ofNat, Complex.im_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Stage3/ArgIdentity.lean:1420:45: This simp argument is unused:
+  Complex.smul_im
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.sub_im, Complex.add_im, C̵o̵m̵p̵l̵e̵x̵.̵s̵m̵u̵l̵_̵i̵m̵,̵ ̵Complex.zero_im, smul_eq_mul, Complex.mul_im,
+  ̲  ̲ ̲ ̲Complex.I_re, Complex.I_im, Complex.mul_re] at him
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Stage3/ArgIdentity.lean:1421:61: This simp argument is unused:
+  Complex.mul_re
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.sub_im, Complex.add_im, Complex.smul_im, Complex.zero_im, smul_eq_mul,
+  ̲  ̲ ̲ ̲Complex.mul_im, Complex.I_re, C̵o̵m̵p̵l̵e̵x̵.̵I̵_̵i̵m̵,̵ ̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵]̵C̲o̲m̲p̲l̲e̲x̲.̲I̲_̲i̲m̲]̲ at him
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8776/8906] Built Stage3.WeilBands (5.2s)
+✔ [8777/8906] Built Stage3.StirlingSeriesBern (5.4s)
+✔ [8778/8906] Built Stage3.TablePort.Expansion (5.9s)
+⚠ [8779/8906] Built Stage3.ContourShift (13s)
+warning: Stage3/ContourShift.lean:110:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/ContourShift.lean:208:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/ContourShift.lean:287:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/ContourShift.lean:301:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/ContourShift.lean:309:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/ContourShift.lean:315:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/ContourShift.lean:617:33: Variable name `hz` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/ContourShift.lean:1259:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/ContourShift.lean:1263:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [8780/8906] Built Stage3.SignDataPt29_2 (14s)
+✔ [8781/8906] Built Stage3.SignDataPt14 (14s)
+✔ [8782/8906] Built Stage3.SignDataPt23 (16s)
+✔ [8783/8906] Built Stage3.SignDataPt18 (16s)
+✔ [8784/8906] Built Stage3.WeilTiles (12s)
+✔ [8785/8906] Built Stage3.ArgLegs (14s)
+✔ [8786/8906] Built Stage3.StirlingSeriesPhase (18s)
+✔ [8787/8906] Built Stage3.SignDataPt71_2 (20s)
+✔ [8788/8906] Built Stage3.SignDataPt63_2 (20s)
+✔ [8789/8906] Built Stage3.SignDataPt55_2 (20s)
+✔ [8790/8906] Built Stage3.TablePort.RelativeLi (9.2s)
+✔ [8791/8906] Built Stage3.LandauPoleLocal (9.7s)
+✔ [8792/8906] Built Stage3.SignDataPt39 (25s)
+✔ [8793/8906] Built Stage3.SignDataPt42 (24s)
+✔ [8794/8906] Built Stage3.ArgCount (9.8s)
+✔ [8795/8906] Built Stage3.WeilSeries (10s)
+✔ [8796/8906] Built Stage3.SignDataPt91_2 (24s)
+✔ [8797/8906] Built Stage3.StirlingSeriesK5 (9.7s)
+✔ [8798/8906] Built Stage3.TablePort.Interpolant (4.0s)
+✔ [8799/8906] Built Stage3.SignDataPt49 (25s)
+✔ [8800/8906] Built Stage3.LandauPoleDisc (4.7s)
+⚠ [8801/8906] Built Stage3.ZetaGrowth (13s)
+warning: Stage3/ZetaGrowth.lean:787:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [8802/8906] Built Stage3.WeilOnLine (3.0s)
+✔ [8803/8906] Built Stage3.TablePort.RouteCell (3.6s)
+⚠ [8804/8906] Built Stage3.LineBound (46s)
+warning: Stage3/LineBound.lean:798:10: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵t̵_̵i̵f̵f̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Stage3/LineBound.lean:820:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: Stage3/LineBound.lean:863:0: 'Slice3.logDerivZeta_crude' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:864:0: 'Slice3.logDerivZeta_sq_at_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:865:0: 'Slice4.zetaE_disk_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:866:0: 'Slice4.logDerivZeta_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:867:0: 'Slice4b.logDerivZeta_norm_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:868:0: 'Slice4b.logDerivZeta_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:869:0: 'Slice8.schoenfeldWeak_of_psiWeak_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:1016:0: @Slice5.norm_logDerivZeta_of_one_lt_re : ∀ {s : ℂ},
+  1 < s.re → ‖deriv riemannZeta s / riemannZeta s‖ ≤ 2 / (s.re - 1) + 4 / (s.re - 1) ^ 2
+info: Stage3/LineBound.lean:1018:0: 'Slice5.norm_logDerivZeta_of_one_lt_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:1019:0: 'Slice5.norm_logDerivZeta_sigma0' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: Stage3/LineBound.lean:1260:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/LineBound.lean:1381:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/LineBound.lean:1705:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/LineBound.lean:1951:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/LineBound.lean:2079:34: Variable name `hT` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/LineBound.lean:2298:38: Variable name `hT` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8805/8906] Built Stage3.LandauZeroSide (5.4s)
+✔ [8806/8906] Built Stage3.TuringLWHorizPoint (46s)
+⚠ [8807/8906] Built Stage3.BoxBounds (4.9s)
+warning: Stage3/BoxBounds.lean:118:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8808/8906] Built Stage3.VonKochScaffold (4.8s)
+warning: Stage3/VonKochScaffold.lean:616:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/VonKochScaffold.lean:631:6: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8809/8906] Built Stage3.EdgeBound (11s)
+warning: Stage3/EdgeBound.lean:410:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/EdgeBound.lean:413:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/EdgeBound.lean:494:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/EdgeBound.lean:636:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8810/8906] Built Stage3.Abscissa (7.7s)
+warning: Stage3/Abscissa.lean:166:5: Variable name `hK` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/Abscissa.lean:279:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [8811/8906] Built Stage3.LandauCriterion (9.0s)
+✔ [8812/8906] Built Stage3.LowCount (5.7s)
+⚠ [8813/8906] Built Stage3.ThetaLine (9.5s)
+warning: Stage3/ThetaLine.lean:188:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/ThetaLine.lean:61:22: Variable name `hθhi` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/ThetaLine.lean:368:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8814/8906] Built Stage3.LowEdge (6.8s)
+warning: Stage3/LowEdge.lean:408:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8815/8906] Built Stage3.ThetaPull (4.3s)
+warning: Stage3/ThetaPull.lean:279:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8816/8906] Built Stage3.ThetaPsi (6.4s)
+warning: Stage3/ThetaPsi.lean:244:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/ThetaPsi.lean:299:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/ThetaPsi.lean:422:36: Variable name `hθhi` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8817/8906] Built Stage3.EdgeNum (11s)
+warning: Stage3/EdgeNum.lean:396:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/EdgeNum.lean:538:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [8818/8906] Built Stage3.ThetaPi (6.2s)
+✔ [8819/8906] Built Stage3.JointWindowDial (2.0s)
+✔ [8820/8906] Built Stage3.JointDialGate (3.2s)
+⚠ [8821/8906] Built Stage3.Glue (34s)
+warning: Stage3/Glue.lean:148:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/Glue.lean:220:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/Glue.lean:317:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/Glue.lean:377:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/Glue.lean:699:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: Stage3/Glue.lean:864:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8822/8906] Built Stage3.AssemblyFloor (5.7s)
+⚠ [8823/8906] Built Stage3.GlueFloor (27s)
+warning: Stage3/GlueFloor.lean:180:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: Stage3/GlueFloor.lean:345:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8824/8906] Built Stage3.JointFloorGate (3.8s)
+✔ [8825/8906] Built Stage3.PiToPsi (4.6s)
+⚠ [8826/8906] Built Stage3.RouteGate (3.4s)
+warning: Stage3/RouteGate.lean:49:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8827/8906] Built Stage3.GlueNum (36s)
+warning: Stage3/GlueNum.lean:229:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/GlueNum.lean:301:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/GlueNum.lean:401:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/GlueNum.lean:462:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/GlueNum.lean:783:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: Stage3/GlueNum.lean:948:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8828/8906] Built Stage3.CellZeros (3.6s)
+⚠ [8829/8906] Built Stage3.RouteNum (4.9s)
+warning: Stage3/RouteNum.lean:251:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [8830/8906] Built Stage3.CellModes (3.0s)
+✔ [8831/8906] Built Stage3.GateEval (3.8s)
+✔ [8832/8906] Built Stage3.AliasClass (3.1s)
+✔ [8833/8906] Built Stage3.TableRoute (2.9s)
+✔ [8834/8906] Built Stage3.LadderFading (3.1s)
+✔ [8835/8906] Built Stage3.LadderMean (3.4s)
+✔ [8836/8906] Built Stage3.CellResidual (5.2s)
+✔ [8837/8906] Built Stage3.FiniteOffLine (5.7s)
+✔ [8838/8906] Built Stage3.ClosedLoopJoin (3.3s)
+✔ [8839/8906] Built Stage3.PiZeros (3.9s)
+⚠ [8840/8906] Built Stage3.SpiralLink (3.2s)
+warning: Stage3/SpiralLink.lean:122:4: The namespace `SpiralLink` is duplicated in the declaration `SpiralLink.SpiralLink`.
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+✔ [8841/8906] Built Stage3.PiRemainder (5.0s)
+✔ [8842/8906] Built Stage3.FiniteOffLinePi (4.9s)
+✔ [8843/8906] Built Stage3.CountModes (4.1s)
+✔ [8844/8906] Built Stage3.LineCount (2.0s)
+✔ [8845/8906] Built Stage3.LevinsonArg (3.6s)
+✔ [8846/8906] Built Stage3.LevinsonTurn (3.4s)
+✔ [8847/8906] Built Stage3.LevinsonSize (3.4s)
+✔ [8848/8906] Built Stage3.LevinsonAvoid (3.9s)
+✔ [8849/8906] Built Stage3.LevinsonEdge (4.4s)
+✔ [8850/8906] Built Stage3.LevinsonCount (4.3s)
+✔ [8851/8906] Built Stage3.LevinsonRight (3.6s)
+✔ [8852/8906] Built Stage3.ApproxShift (12s)
+✔ [8853/8906] Built Stage3.LevinsonMollEdge (7.2s)
+✔ [8854/8906] Built Stage3.ApproxBounds (15s)
+✔ [8855/8906] Built Stage3.LevinsonWindow (18s)
+✔ [8856/8906] Built Stage3.ApproxDeriv (11s)
+✔ [8857/8906] Built Stage3.TwistedMoment (11s)
+✔ [8858/8906] Built Stage3.LevinsonMultiple (17s)
+✔ [8859/8906] Built Stage3.OperatorCY (3.0s)
+✔ [8860/8906] Built Stage3.ApproxDerivAll (7.5s)
+✔ [8861/8906] Built Stage3.FloorConstDeriv (3.8s)
+✔ [8862/8906] Built Stage3.OperatorInt (8.8s)
+✔ [8863/8906] Built Stage3.OffDiagClose (10s)
+✔ [8864/8906] Built Stage3.LevinsonWindowNear (18s)
+✔ [8865/8906] Built Stage3.UnsmoothWin (3.7s)
+✔ [8866/8906] Built Stage3.Diagonal (11s)
+✔ [8867/8906] Built Stage3.DiagMainStmt (2.7s)
+✔ [8868/8906] Built Stage3.DiagonalO (4.5s)
+✔ [8869/8906] Built Stage3.DiagMainMu (6.2s)
+✔ [8870/8906] Built Stage3.DiagMain (3.8s)
+✔ [8871/8906] Built Stage3.SdiagLeadSwap (3.9s)
+✔ [8872/8906] Built Stage3.FloorConstLimit (4.1s)
+✔ [8873/8906] Built Stage3.FloorConst (3.9s)
+✔ [8874/8906] Built Stage3.SdiagLeadSmooth (7.0s)
+✔ [8875/8906] Built Stage3.SwapX (12s)
+✔ [8876/8906] Built Stage3.SdiagLeadCop (3.4s)
+✔ [8877/8906] Built Stage3.SdiagLeadCore (3.8s)
+✔ [8878/8906] Built Stage3.StirlingX (10s)
+⚠ [8879/8906] Built Stage3.SdiagLeadAd (7.6s)
+warning: Stage3/SdiagLeadAd.lean:72:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Stage3/SdiagLeadAd.lean:75:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8880/8906] Built Stage3.SdiagLeadDsum (11s)
+✔ [8881/8906] Built Stage3.SdiagLead (3.3s)
+✔ [8882/8906] Built Stage3.ArithBase (4.4s)
+✔ [8883/8906] Built Stage3.ArithTail (3.8s)
+✔ [8884/8906] Built Stage3.Arith (3.5s)
+✔ [8885/8906] Built Stage3.Lemma3 (2.8s)
+✔ [8886/8906] Built Stage3.Operator (5.8s)
+✔ [8887/8906] Built Stage3.UnsmoothCY (4.5s)
+✔ [8888/8906] Built Stage3.Unsmooth (7.3s)
+✔ [8889/8906] Built Stage3.FloorStepCont (3.7s)
+✔ [8890/8906] Built Stage3.FloorStepSize (4.7s)
+✔ [8891/8906] Built Stage3.FloorStep (8.2s)
+✔ [8892/8906] Built Stage3.FloorSum (3.8s)
+✔ [8893/8906] Built Stage3.Defect (3.1s)
+✔ [8894/8906] Built Stage3.TuringS (3.7s)
+✔ [8895/8906] Built Stage3.TuringRunTheta (4.3s)
+✔ [8896/8906] Built Stage3.TuringLWSplitOsc (4.5s)
+✔ [8897/8906] Built Stage3.TuringAvg (4.5s)
+✔ [8898/8906] Built Stage3.TuringLWHoriz (4.9s)
+✔ [8899/8906] Built Stage3.TuringLWSplit (4.5s)
+✔ [8900/8906] Built Stage3.TuringCert (5.7s)
+✔ [8901/8906] Built Stage3.LittlewoodSharpHoriz (5.5s)
+✔ [8902/8906] Built Stage3.TuringLW (3.3s)
+✔ [8903/8906] Built Stage3.LittlewoodSharp (3.4s)
+✔ [8904/8906] Built Stage3.TuringRunEM (4.0s)
+✔ [8905/8906] Built Stage3.SignData (3.4s)
+✔ [8906/8906] Built Stage3.TuringSlope (5.1s)
+Build completed successfully (8906 jobs).

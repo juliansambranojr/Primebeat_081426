@@ -1,0 +1,19 @@
+{
+ "pins": {
+  "TuringRun600.closing": "propext, Classical.choice, Quot.sound",
+  "TuringRun600.rh_up_to_600": "propext, Classical.choice, Quot.sound",
+  "TuringRun600.zeros_on_line_up_to_600": "propext, Classical.choice, Quot.sound",
+  "TuringRun.closing": "propext, Classical.choice, Quot.sound",
+  "TuringRun.rh_up_to": "propext, Classical.choice, Quot.sound",
+  "TuringRun.zeros_on_line_up_to": "propext, Classical.choice, Quot.sound"
+ },
+ "fresh": {
+  "TuringRun600.zeros_on_line_up_to_600": "propext, Classical.choice, Quot.sound",
+  "TuringRun600.rh_up_to_600": "propext, Classical.choice, Quot.sound"
+ },
+ "fresh_match_pins": true,
+ "height_new": 601.605,
+ "height_old": 438.626,
+ "points_below": 342,
+ "points_above": 63
+}
