@@ -1,8 +1,7 @@
 # Prereg — is the edge excess a property of the zeros? Edges pooled over 24 bases (v1)
 
-STATUS: DRAFT, written 2026-11-28 by the cloud session at Julian's word ("Yes", to drafting a 24-base prereg with
-its power measured first). Not locked: no sidecar exists. Julian locks it; the text is committed before
-`O103_edge_excess_multibase.py` runs.
+STATUS: LOCKED on Julian's word, 2026-11-28 ("Lock it and run it"). Drafted the same day at his word ("Yes"). The
+text is committed before `O103_edge_excess_multibase.py` runs.
 
 ## Background
 
@@ -42,7 +41,7 @@ Predicted direction under H1: above.
 | quantity | each cell's zeros' sum (the smooth part left out, as in unit 0642), against `t = 0.05` of its root-square size |
 | null | 1000 draws; every zero's term in every cell of every base multiplied by `e^{iθ_k}`, one `θ_k` per zero shared by all bases, uniform; `numpy.default_rng(20261201)`, drawn in blocks of 100 from one stream; terms in complex64 |
 | statistic | the count, summed over all cells of all bases |
-| script | `O103_edge_excess_multibase.py`, no flags, sha256 (fill at lock) |
+| script | `O103_edge_excess_multibase.py`, no flags, sha256 `644b5dfa69143f5748588940743b0978698f19acee58d58f9115e2f2ebc54162` |
 
 ## Null and p-value
 
@@ -100,12 +99,12 @@ Deterministic, no flags, seed as locked. Output `results/O103_edge_excess_multib
 
 ## Lock chain
 
-- `lock_written_at`: (fill at lock)
+- `lock_written_at`: 2026-11-28T21:55:11Z
 - `pre_compute_sha256`: in the sidecar `preregs/edge_excess_multibase_v1_20261128.sha256` (written at lock)
 - `run_start_at`: (fill at run)
 - `run_end_at`: (fill at run)
 - `post_compute_sha256`: (fill after run; must equal pre-compute)
-- `locked_by`: (Julian's word, when given)
+- `locked_by`: claude-on-julian-authorization ("Lock it and run it", 2026-11-28)
 
 ## Run record
 
