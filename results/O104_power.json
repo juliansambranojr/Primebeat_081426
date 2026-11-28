@@ -1,0 +1,61 @@
+{
+  "schema_version": "1",
+  "script": "O104_power.py",
+  "generated_utc": "2026-11-28T23:33:08Z",
+  "params": {
+    "sets": 10,
+    "heights": 10000,
+    "draws": 200,
+    "edges": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      12,
+      16,
+      24,
+      32
+    ],
+    "depths": [
+      601,
+      15000
+    ],
+    "window": 300,
+    "windows": 48,
+    "seeds": [
+      7601,
+      "7602+j"
+    ]
+  },
+  "summary": {
+    "rule_rates": {
+      "as is": {
+        "excess_real": 0.0,
+        "consistent_with_chance": 1.0,
+        "ambiguous": 0.0
+      },
+      "raised a third": {
+        "excess_real": 0.0,
+        "consistent_with_chance": 0.5,
+        "ambiguous": 0.5
+      },
+      "raised two thirds": {
+        "excess_real": 0.6,
+        "consistent_with_chance": 0.0,
+        "ambiguous": 0.4
+      },
+      "raised four fifths": {
+        "excess_real": 0.8,
+        "consistent_with_chance": 0.0,
+        "ambiguous": 0.2
+      }
+    },
+    "pooled_sd_over_mean_median": 0.175,
+    "window_sd_over_mean_median": 1.125,
+    "between_window_corr_median": 0.0009
+  },
+  "meta": {
+    "wall_s": 2554.9
+  }
+}

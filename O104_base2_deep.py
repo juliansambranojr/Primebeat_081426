@@ -47,3 +47,43 @@ def shared_phases(K, ndraw, seed):
 def rule(Oc, null):
     null = np.asarray(null); p = float((1 + (null >= Oc).sum()) / (1 + len(null)))
     return ("excess_real" if p <= 0.01 else ("consistent_with_chance" if p >= 0.10 else "ambiguous")), p
+# ---- the locked run ---------------------------------------------------------------------------------------------
+QS = (2, 3, 4, 6, 8, 12, 16, 24, 32); D0, D1, WIN = 601, 15000, 300; K = 10000; NDRAW = 1000; SEED = 20261202
+THR = (0.02, 0.05, 0.1)
+VALIDATION = 'results/O104_validation.json'
+VALIDATION_SHA = '27abda49362420731365d6d3a0bab4b3fc2ae0c7f51aba20c5f95b1dd1c7c78c'
+def main():
+    t0 = time.time()
+    sha = hashlib.sha256(open(ZEROS, 'rb').read()).hexdigest()
+    vsha = hashlib.sha256(open(VALIDATION, 'rb').read()).hexdigest(); val = json.load(open(VALIDATION))
+    h = np.loadtxt(ZEROS, max_rows=K)
+    r, d = edges(QS, D0, D1); wid = ((d - D0) // WIN).astype(int); NW = int(wid.max()) + 1
+    ph = shared_phases(K, NDRAW, SEED)
+    obs, sig, nv = stream(h, r, d, ph)
+    _, _, nv0 = stream(h, r, d, np.ones((K, 1), dtype=np.complex64))
+    own = {str(t): int((np.abs(obs) < t * sig).sum()) for t in THR}
+    null = {str(t): (np.abs(nv) < (t * sig)[:, None]).sum(0) for t in THR}
+    zp = int((np.abs(nv0[:, 0]) < 0.05 * sig).sum())
+    hit = np.abs(nv) < (0.05 * sig)[:, None]; ownhit = np.abs(obs) < 0.05 * sig
+    Wn = np.array([hit[wid == w].sum(0) for w in range(NW)]); Wo = np.array([int(ownhit[wid == w].sum()) for w in range(NW)])
+    cc = np.corrcoef(Wn)
+    integrity = {"zeros_sha_ok": sha == ZEROS_SHA, "validation_sha_ok": vsha == VALIDATION_SHA,
+                 "validation_classification_identical": bool(val["classification_identical_all_bands"]),
+                 "zero_phase_count_005": zp, "observed_005": own["0.05"], "zero_phase_reproduces_observed": abs(zp - own["0.05"]) <= 2}
+    ok = all(v for v in integrity.values() if isinstance(v, bool))
+    label, p = rule(own["0.05"], null["0.05"])
+    if not ok: label = "compromised"
+    q = lambda x: {"mean": round(float(np.mean(x)), 2), "sd": round(float(np.std(x)), 2), "q05": float(np.quantile(x, 0.05)), "q95": float(np.quantile(x, 0.95))}
+    out = {"schema_version": "1", "script": "O104_base2_deep.py", "generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+           "params": {"K": K, "draws": NDRAW, "seed": SEED, "edges": QS, "depths": [D0, D1], "window": WIN, "thresholds": THR, "zeros": ZEROS},
+           "integrity": integrity, "integrity_ok": ok,
+           "summary": {"cells": len(r), "windows": NW, "primary": {"observed": own["0.05"], "null": q(null["0.05"]), "p": p},
+                       "thresholds": {t: {"observed": own[t], "null": q(null[t]), "p": rule(own[t], null[t])[1]} for t in map(str, THR)},
+                       "windows_observed_over_null_mean": [round(float(o / max(m, 1e-9)), 3) for o, m in zip(Wo, Wn.mean(1))],
+                       "between_window_corr_mean": round(float((np.nansum(cc) - NW) / (NW * NW - NW)), 4),
+                       "decision_rule_output": label},
+           "meta": {"wall_s": round(time.time() - t0, 1)}}
+    guarded_write(out, "results/O104_base2_deep.json")
+    print(json.dumps(out["summary"]["primary"]), label)
+if __name__ == "__main__":
+    main()
