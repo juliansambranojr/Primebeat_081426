@@ -1,0 +1,29 @@
+{
+ "cells": 9000,
+ "sets": 12,
+ "draws": 200,
+ "sd_over_mean_median": 0.437,
+ "window_corr_median": 0.02,
+ "rule_rates": {
+  "as is": {
+   "excess_real": 0.0,
+   "consistent_with_chance": 0.8333333333333334,
+   "ambiguous": 0.16666666666666666
+  },
+  "raised a third": {
+   "excess_real": 0.0,
+   "consistent_with_chance": 0.75,
+   "ambiguous": 0.25
+  },
+  "raised two thirds": {
+   "excess_real": 0.16666666666666666,
+   "consistent_with_chance": 0.4166666666666667,
+   "ambiguous": 0.4166666666666667
+  },
+  "raised four fifths": {
+   "excess_real": 0.16666666666666666,
+   "consistent_with_chance": 0.3333333333333333,
+   "ambiguous": 0.5
+  }
+ }
+}
