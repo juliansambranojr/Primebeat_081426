@@ -1259,6 +1259,6 @@ Alpoge's integrality (Theorem C) bounds a covolume from below, and his remainder
 minus sign (`mainAmount ≤ … ≤ mainAmount − (n/dim)·m·rem`), so the lower bound caps `rem`.
 The design target, in that shape: a quantity `Q_r ≥ 0` on the table with two evaluations,
 - through the rows: `Q_r = M_r + λ_r·R_r`, with `λ_r` near `2^(r/2)` lifts;
-- through a second structure: `Q_r ≥ M_r − E_r`, with `E_r` near `r^k·2^(r/2)·λ_r^(1/2)` or smaller;
+- through a second structure: `Q_r ≥ M_r − E_r`, with `E_r ≤ C·λ_r·2^(rθ)`;
 then `R_r ≥ −E_r/λ_r`, which is `StmtRowsLower θ` for every `θ > 1/2`.
 The second evaluation is what Alpoge's field `E` supplies; its table counterpart is the open piece.
