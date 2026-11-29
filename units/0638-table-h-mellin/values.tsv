@@ -1,0 +1,26 @@
+key	value	source
+module_lines	256	wc -l lean_stage3/Stage3/TableHMellin.lean
+theorems_proved	8	grep -c ^theorem lean_stage3/Stage3/TableHMellin.lean
+defs	5	grep -c ^def lean_stage3/Stage3/TableHMellin.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/TableHMellin.lean
+pins	3	PiR_mellin_integrable, H_mellin_integrable, mellin_H
+errors_first	0	first lake build Stage3.TableHMellin, lines error: Stage3/TableHMellin.lean
+roots	0	no error on the first build
+cascade_lines	0	no pin cascade
+builds	1	lake build Stage3.TableHMellin once; the warnings read, the package build and run/build.log replayed it
+scratch_passes	1	one run of the scratchpad file, the LOOP.md section 2 pass
+scratch_examples	32	grep -c ^example on the scratchpad file
+scratch_fails	0	the one pass ran clean
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: the go for this slice, written before the build
+extra_theorems	0	every theorem is on the block Theorems line
+traps_hit	0	no error, so no row hit
+traps_added	0	no new row
+traps_edited	0	no row edited
+jobs_module	8843	run/build.log, lake build Stage3.TableHMellin
+jobs_package	9049	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	27	lean_stage3/LOOP.md version line at HEAD when the loop was read
+design	table_side.md#b727	B7.2.7 the Mellin form of H, step 1
+loop_edits	0	no LOOP.md edit in this unit

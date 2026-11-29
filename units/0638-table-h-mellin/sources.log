@@ -1,0 +1,35 @@
+# check_prose_source.py  2026-11-29T07:39:09Z
+# unit: 0638-table-h-mellin
+# sources searched: 1199
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1541
+  Source: session transcript, 2026-11-28, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28031
+  I think you should run the loop until we are done. 60 sec
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28959
+  Build one Lean module under the repo's module
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a785c3c7b814ee83d.jsonl:3
+  loop: block B7.2.7 of lean_stage3/design/table_side.md, module
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a785c3c7b814ee83d.jsonl:1229
+  theorem PiR_mellin_integrable {s : ℂ} (hs : 1 < s.re) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a785c3c7b814ee83d.jsonl:1230
+  IntegrableOn (fun y : ℝ => (TablePiR.PiR y : ℂ) * (y : ℂ) ^ (-s - 1)) (Set.Ioi 1) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a785c3c7b814ee83d.jsonl:1284
+  theorem H_mellin_integrable {C θ X : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) {s : ℂ} (hs : 1 < s.re) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a785c3c7b814ee83d.jsonl:1285
+  IntegrableOn (fun y : ℝ => (H C θ y : ℂ) * (y : ℂ) ^ (-s - 1)) (Set.Ioi X) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a785c3c7b814ee83d.jsonl:1299
+  theorem mellin_H {C θ X : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) {s : ℂ} (hs : 1 < s.re) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a785c3c7b814ee83d.jsonl:1301
+  = LSeries (fun n => (TablePiR.lz n : ℂ)) s - TableLiMellin.J s + R C θ X s := by
+
+# 10 found, 0 missing

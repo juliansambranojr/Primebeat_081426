@@ -567,7 +567,7 @@ then is B7.3.
                Li_mul_cpow_tendsto, mellin_Li.
     Open.      none. No dependency outside committed modules. Next: B7.2.7, H's Mellin form.
 
-### B7.2.7 The Mellin form of H, step 1 — SKETCH
+### B7.2.7 The Mellin form of H, step 1 — PROVED (unit 0638: `TableHMellin.PiR_mellin_integrable`, `H_mellin_integrable`, `mellin_H`, with `PiR_nonneg`, `PiR_le`, `PiR_measurable`, `rpow_mellin`, `H_nonneg`; the last step closes by `linear_combination` against `s * s⁻¹ = 1`, and the block's `integral_mul_left` is `integral_const_mul`)
 
     Objects.   `TablePiR.PiR`, `TablePiR.lz` (B7.2.2), `Stage3.Li`, `TableLiMellin.J` (B7.2.4),
                `TableLiPart.mellin_Li` (B7.2.6). The table's bound enters as the hypothesis
