@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0657-depth-six-from-chain",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "7a547baeb44746a0ee268681edd8064ece833db1",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "32855686e7672c107f6e01c3fd83a1b728556896a016fbbf3bac96f7cfaf3682",
+    "run_start": "2026-11-29T23:22:23Z",
+    "run_end": "2026-11-29T23:23:03Z",
+    "wall_s": 40.86453341602464
+  }
+}

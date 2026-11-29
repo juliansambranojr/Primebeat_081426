@@ -22,6 +22,20 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · B12b: the (20,6) zero from the chain, depth 6 with no zero from row 80 on
+
+    DONE        Block B12b in `table_side.md`, designed and broken before the build; built in the
+                kernel (`TableDepthSix.lean`): no depth-6 cell of the π table is zero from row 80
+                on, with no hypothesis, from `TableRoute.cell_ne_zero_of_RH` and B12a's
+                `rh_through_depth_six`; (20,6) the only zero at depth 6, with rows 7 to 79 as one
+                named finite statement; `#print axioms` read; a unit; a commit.
+    ASSUMED     "To both" is the go for B12b after B12a. The low rows stay a named statement in the
+                kernel: rows 7 to 25 are proved in `lean/` on another toolchain, and rows 26 to 79
+                read π(2^n) that no Lean proof in the tree reaches.
+    DEPENDS     `Stage3.TableRoute` (built in the kernel), `TableCells`.
+    OUT         Pushing. Porting `lean/`'s π chunks (`PiRow25`) to the kernel. π(2^n) for n from 26
+                to 79 in Lean.
+
 ### 2026-11-29 · B12a: the far rows through the twisted table's depth-D cells, a round trip
 
     DONE        Block B12a in `table_side.md`, designed and broken before the build; built in the

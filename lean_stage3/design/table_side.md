@@ -1621,3 +1621,32 @@ Pieces, in `analysis/2026-11-28/lean_rh/TableCells.lean`:
 Built 2026-11-29, unit 0656. `TableCells.lean` checked on the first build; `lake build Twisted` with `TableCells` as a
 root exits 0. `TableCells.rh_through_depth_six` reads the standard three axioms. The cells carry no input: they come
 from `TableClose.far_rows` and return to it, with the rows' limit read from the same far rows.
+
+### B12b The (20,6) zero from the chain — BUILT (from row 80; rows 7 to 79 named)
+
+Julian, 2026-11-29: "B12a then B12b", then "To both". With RH proved in the kernel, the table's depth-6 column
+can be read from the chain. `Stage3/TableRoute.lean`, `cell_ne_zero_of_RH`: RH and `80 ≤ r` give
+`Construction.tableFrom rowN r 6 ≠ 0`, `rowN m = π(2^m) − π(2^(m−1))`.
+
+**Paths.**
+- P1, from row 80. `cell_ne_zero_of_RH` applied to B12a's `rh_through_depth_six`. Holds.
+- P2, rows 7 to 25 in the kernel. **Break 1:** they are proved in `lean/` (`Census25.only_four_zeros_le25`, no
+  input), on `v4.28.0`, from `PiRow25` and its chunk files (`PiL25_*`, `PiB20_*`), a few hundred generated modules.
+  The kernel is `v4.37.0-rc1`. Porting them is its own block. Not built.
+- P3, rows 26 to 79. **Break 2:** a depth-6 cell at row `r` reads `π(2^n)` for `n` from `r − 7` to `r`. No Lean proof
+  in either tree reaches `π(2^n)` past `n = 25`; `lean/Census25.lean` names the list on rows 26 to 92 as
+  `StmtPiData26`. Not built.
+- P4, parity. **Break 3:** the depth-6 cell is `Σ_{k ≤ 7} (−1)^k (7 choose k) π(2^(r−k))`, and every `(7 choose k)`
+  is odd, so the cell is congruent mod 2 to the sum of eight values of `π(2^n)`. An odd cell is nonzero. The
+  parities to row 93 come from the C route (unit 0626), with no Lean proof. Not built.
+**Break 4.** Rows below 7: the cell reads rows at or below 0, where `rowN` is 0, so those cells are 0 by the
+construction. The statement starts at row 7, as `Census25` does (`d < r`).
+
+Pieces, in `analysis/2026-11-28/lean_rh/TableDepthSix.lean`:
+- B12b.1 `ne_zero_from_80`: `80 ≤ r → tableFrom rowN r 6 ≠ 0`, no hypothesis.
+- B12b.2 `StmtDepthSixLow`: for `7 ≤ r < 80`, `tableFrom rowN r 6 = 0 ↔ r = 20`. A named finite statement.
+- B12b.3 `only_zero_20`: `StmtDepthSixLow → ∀ r ≥ 7, (tableFrom rowN r 6 = 0 ↔ r = 20)`.
+
+Built 2026-11-29, unit 0657. `TableDepthSix.lean` checked on the first build; `lake build Twisted` with
+`TableDepthSix` as a root exits 0. `ne_zero_from_80` and `only_zero_20` read the standard three axioms.
+`StmtDepthSixLow` stays a hypothesis: rows 7 to 25 are `lean/`'s (P2), rows 26 to 79 open (P3).

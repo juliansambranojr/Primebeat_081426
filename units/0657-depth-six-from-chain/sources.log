@@ -1,0 +1,23 @@
+# check_prose_source.py  2026-11-29T23:23:39Z
+# unit: 0657-depth-six-from-chain
+# sources searched: 1206
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:41619
+  Source: session transcript, 2026-11-29
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:54787
+  1. Build B12a as the round trip through the far rows.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:54788
+  2. Skip B12a and go straight to B12b.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:55492
+  theorem ne_zero_from_80 {r : ℤ} (hr : 80 ≤ r) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:55493
+  Construction.tableFrom TableRoute.rowN r 6 ≠ 0 :=
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:55494
+  TableRoute.cell_ne_zero_of_RH TableCells.rh_through_depth_six hr
+
+# 6 found, 0 missing

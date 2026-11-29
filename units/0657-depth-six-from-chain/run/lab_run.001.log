@@ -1,0 +1,104 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-29T23:22:23Z
+.TableLogZeta
+warning: Stage3/TableLogZeta.lean:82:2: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [23476/23486] Replayed TableRegion
+warning: TableRegion.lean:44:51: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TableRegion.lean:118:59: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: TableRegion.lean:363:0: 'TableRegion.exp_LSeries_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TableRegion.lean:364:0: 'TableRegion.product_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TableRegion.lean:365:0: 'TableRegion.Copy.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23478/23486] Replayed TableNear
+info: TableNear.lean:282:0: 'TableNear.rh_of_far_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23480/23486] Replayed TableClose
+info: TableClose.lean:100:0: 'TableClose.rh_of_table_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23482/23486] Replayed TableCells
+info: TableCells.lean:236:0: 'TableCells.rh_through_depth_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23484/23486] Built TableDepthSix (26s)
+info: TableDepthSix.lean:28:0: 'TableDepthSix.ne_zero_from_80' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TableDepthSix.lean:29:0: 'TableDepthSix.only_zero_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (23486 jobs).
+ 
+'TableDepthSix.ne_zero_from_80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableDepthSix.only_zero_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+ 
+{
+  "target": "Twisted",
+  "build_exit": 0,
+  "build_jobs": 23486,
+  "build_seconds": 33.0,
+  "files": {
+    "TableDepthSix.lean": {
+      "sha256": "7d3e85116b9d34cb95f21e672787c5bde8201f382a54f6250d8014b1fd2a2860",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 0,
+      "calls_New_grh": 0,
+      "calls_main_inequality": 0,
+      "calls_rh_proof_pnt": 0,
+      "calls_rh_proof_one_sided": 0,
+      "calls_nonvanishing_rows_prime": 0,
+      "calls_rh_of_far_rows": 0,
+      "calls_rh_of_principal": 0,
+      "calls_rh_proof_entireL_bound": 0,
+      "calls_rh_proof_logDerivMean_bound": 0,
+      "calls_pnt_ZetaZeroFree": 0,
+      "calls_pnt_LogDerivZetaBoundedAndHolo": 0,
+      "calls_pnt_ZetaNoZerosInBox": 0,
+      "calls_pnt_vertical_lines": 0,
+      "calls_MediumPNT": 0,
+      "calls_LFunctionTrivChar_eq_mul_riemannZeta": 0,
+      "calls_mathlib_product": 0,
+      "calls_table_product": 0,
+      "calls_table_region": 0,
+      "calls_principal_bound": 0,
+      "calls_exp_LSeries_w": 0,
+      "calls_table_far_rows": 0,
+      "calls_cells_of_rows": 0,
+      "calls_rows_of_cells": 0,
+      "calls_rows_limit_from_far_rows": 0,
+      "calls_table_near_rh_of_far_rows": 0,
+      "calls_cell_ne_zero_of_RH": 1,
+      "calls_rh_through_depth_six": 1
+    }
+  },
+  "theorems": {
+    "TableDepthSix.ne_zero_from_80": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    },
+    "TableDepthSix.only_zero_20": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    }
+  }
+}
+# exit 0 after 40.865s, ended 2026-11-29T23:23:03Z

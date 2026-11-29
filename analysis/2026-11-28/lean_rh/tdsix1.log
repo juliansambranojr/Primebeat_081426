@@ -1,0 +1,2 @@
+'TableDepthSix.ne_zero_from_80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableDepthSix.only_zero_20' depends on axioms: [propext, Classical.choice, Quot.sound]
