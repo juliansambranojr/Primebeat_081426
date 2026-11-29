@@ -1,0 +1,68 @@
+# check_prose_source.py  2026-11-29T07:34:59Z
+# unit: 0637-table-mellin-holo
+# sources searched: 1198
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1541
+  Source: session transcript, 2026-11-28, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28031
+  I think you should run the loop until we are done. 60 sec
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28959
+  Build one Lean module under the repo's module
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a12203c9cb2eb6dbc.jsonl:3
+  loop: block B7.2.8 of lean_stage3/design/table_side.md, module
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a12203c9cb2eb6dbc.jsonl:1122
+  theorem Mk_integrable {H : ℝ → ℝ} {X σ₀ : ℝ} (hX : 1 ≤ X)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:32953
+  (hm : AEStronglyMeasurable (fun y => (H y : ℂ)) (volume.restrict (Set.Ioi X)))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:32954
+  (hint : IntegrableOn (fun y => H y * y ^ (-σ₀ - 1)) (Set.Ioi X))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:32955
+  (k : ℕ) {s : ℂ} (hs : σ₀ < s.re) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:32956
+  IntegrableOn (fun y : ℝ => (H y : ℂ) * (-(Real.log y : ℂ)) ^ k * (y : ℂ) ^ (-s - 1))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a12203c9cb2eb6dbc.jsonl:1136
+  theorem Mk_hasDerivAt {H : ℝ → ℝ} {X σ₀ : ℝ} (hX : 1 ≤ X)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:32953
+  (hm : AEStronglyMeasurable (fun y => (H y : ℂ)) (volume.restrict (Set.Ioi X)))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:32954
+  (hint : IntegrableOn (fun y => H y * y ^ (-σ₀ - 1)) (Set.Ioi X))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:32955
+  (k : ℕ) {s : ℂ} (hs : σ₀ < s.re) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a12203c9cb2eb6dbc.jsonl:1140
+  HasDerivAt (Mk H X k) (Mk H X (k + 1) s) s := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a12203c9cb2eb6dbc.jsonl:1189
+  theorem iteratedDeriv_Mk {H : ℝ → ℝ} {X σ₀ : ℝ} (hX : 1 ≤ X)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:32953
+  (hm : AEStronglyMeasurable (fun y => (H y : ℂ)) (volume.restrict (Set.Ioi X)))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:32954
+  (hint : IntegrableOn (fun y => H y * y ^ (-σ₀ - 1)) (Set.Ioi X))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:32955
+  (k : ℕ) {s : ℂ} (hs : σ₀ < s.re) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a12203c9cb2eb6dbc.jsonl:1193
+  iteratedDeriv k (Mk H X 0) s = Mk H X k s := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a12203c9cb2eb6dbc.jsonl:1208
+  theorem Mk_real (H : ℝ → ℝ) (X : ℝ) (hX : 0 ≤ X) (σ : ℝ) (k : ℕ) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a12203c9cb2eb6dbc.jsonl:1210
+  ((∫ y in Set.Ioi X, H y * Real.log y ^ k * y ^ (-σ - 1) : ℝ) : ℂ) := by
+
+# 21 found, 0 missing

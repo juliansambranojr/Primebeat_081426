@@ -671,7 +671,7 @@ then is B7.3.
     Open.      none. Depends on B7.2.6 committed. Next: B7.2.8, M holomorphic on `re s > σ_c`
                and R holomorphic off θ.
 
-### B7.2.8 A Mellin transform is holomorphic right of a point of integrability — SKETCH
+### B7.2.8 A Mellin transform is holomorphic right of a point of integrability — PROVED (unit 0637: `TableMellinHolo.Mk_integrable`, `Mk_hasDerivAt`, `iteratedDeriv_Mk`, `Mk_real`, with `logpow_rpow_le`, `integrand_norm_le`, `Mk_differentiableOn`; first build clean)
 
 Generic in `H`, so it needs nothing of the rung and B7.2.9 (Landau's lemma) quotes it as is.
 `Mk H X 0` is B7.2.7's `M` when `H = TableHMellin.H C θ` (`pow_zero`, `mul_one`), read in B7.2.10.

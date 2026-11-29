@@ -1,0 +1,27 @@
+key	value	source
+module_lines	234	wc -l lean_stage3/Stage3/TableMellinHolo.lean
+theorems_proved	7	grep -c ^theorem lean_stage3/Stage3/TableMellinHolo.lean
+defs	1	grep -c ^def lean_stage3/Stage3/TableMellinHolo.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/TableMellinHolo.lean
+pins	4	Mk_integrable, Mk_hasDerivAt, iteratedDeriv_Mk, Mk_real
+errors_first	0	first lake build Stage3.TableMellinHolo, lines error: Stage3/TableMellinHolo.lean
+roots	0	no error on the first build
+cascade_lines	0	no pin cascade
+builds	1	lake build Stage3.TableMellinHolo compiled once; the warnings check, the package build and run/build.log replayed it
+scratch_passes	1	one run of the scratchpad file, the LOOP.md section 2 pass
+scratch_examples	20	examples in the scratchpad file: the composed names, the norm and cast identities, the measurability term
+scratch_fails	0	the pass ran clean apart from an unused-variable warning in the last example
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: the go for this slice, written before the build by the orchestrator
+extra_theorems	1	integrand_norm_le, the pointwise bound the block Proof line for Mk_integrable describes
+traps_hit	0	no TRAPS.md row hit on a build
+traps_added	1	TRAPS.md row B13, the orient gate refusing mid-loop after a SessionStart in the shared session
+traps_edited	0	no row edited
+gate_refusals	1	the orient gate refused the LOOP.md section 5 import edit once; a bare re-orient cleared it
+jobs_module	8655	run/build.log, lake build Stage3.TableMellinHolo
+jobs_package	9048	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	27	lean_stage3/LOOP.md version line at HEAD when the loop was read
+design	table_side.md#b728	B7.2.8 a Mellin transform is holomorphic right of a point of integrability
+loop_edits	0	no LOOP.md edit in this unit
