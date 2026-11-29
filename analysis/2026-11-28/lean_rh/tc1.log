@@ -1,0 +1,3 @@
+'TwistedTable.rh_of_twisted_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TablePolar.landau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableCriterion.rh_of_twisted_table'' depends on axioms: [propext, Classical.choice, Quot.sound]

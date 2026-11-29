@@ -1391,7 +1391,7 @@ scales and nothing more, the circularity the comparison named. The band is a mea
 has the size the shape asks for and lacks a second evaluation of the other scales; the open object stays a bound on
 the other scales' residuals together.
 
-### B8 The twisted table, closed by the table's own Landau — OPEN (path 2)
+### B8 The twisted table, closed by the table's own Landau — BUILT (path 2)
 
 Path 1 is built: `analysis/2026-11-28/lean_rh/TwistedTable.lean` (commit 030f8086, standard axioms) proves
 `TwistedTable.rh_of_twisted_table : RiemannHypothesis` in the combined kernel (v4.37.0-rc1, the RH proof's package as a
@@ -1412,3 +1412,14 @@ left of `σc`.
 - B8.2 `TableCriterion.lean`: the criterion's proof with `h_polar.landau` replaced by B8.1.
 - B8.3 `rh_of_twisted_table'`: `TwistedTable.nonvanishing_of_rows` with B8.2 in place of the criterion.
 Needs the table route ported into the kernel (the port of `Stage3.TableLandauClose`'s closure, running 2026-11-29).
+
+Built 2026-11-29. `analysis/2026-11-28/lean_rh/TablePolar.lean` proves `TablePolar.landau`, the statement of
+`IsPolar.landau`, with `landau_extend` as its core. The density is `H(y) = K·y^β − E(log y)·y` on `y > 1`, the RH proof's
+measure `K e^{βv} − E(v) e^v` read at `v = log y`; `K` is from `exists_mul_exp_le`. `int_far` and `mellin_eq` move the far
+right across `y = e^v` (`integrableOn_comp_exp_Ioi`, `integral_comp_exp_Ioi`), so `Mk H 1 0 s = K/(s − β) − Φ(s)` there.
+The abscissa argument is the RH proof's, with `Mk` in place of the moment generating function. At `a > β` the residue is
+`0` by its sign, `dslope` continues `Mk` across `a`, and `landau_extend` gives convergence left of `a`, which contradicts
+the choice of `a`. `analysis/2026-11-28/lean_rh/TableCriterion.lean` holds B8.2, `LFunction_ne_zero`, the criterion's
+proof with `TablePolar.landau` in its one Landau line, and B8.3, `rh_of_twisted_table'`. Receipts: `tp3.log` and
+`tc1.log`, each the standard three axioms. The three loose files are checked by compiling `TwistedTable.lean` and
+`TablePolar.lean` to oleans and putting their folder on `LEAN_PATH` before `lean TableCriterion.lean`.

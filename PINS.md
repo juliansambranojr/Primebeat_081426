@@ -22,6 +22,19 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · B8 path 2: `TablePolar.lean`, `TableCriterion.lean` — pins written AFTER the work
+
+    DONE        `TableCriterion.rh_of_twisted_table' : RiemannHypothesis` in the combined kernel,
+                its criterion closed by `TablePolar.landau`, whose core is
+                `TableLandauLemma.landau_extend`; `#print axioms` reads the standard three.
+    ASSUMED     Julian's "Finish path 2" is the go. The density is `K·y^β − E(log y)·y`, the
+                Mellin image of the RH proof's measure. The pins were not written before the work;
+                this entry records that.
+    DEPENDS     The port's built `Stage3.TableLandauLemma` in the kernel; the RH proof's
+                `isPolar_primeRemainder` and `eventually_primeRemainder_le_mul_rpow`, read, never written.
+    OUT         A `lean_lib` for the three loose files (the port's lake build is running);
+                checked by compiling them to oleans in the scratchpad.
+
 ### 2026-11-29 · port of the table route into the combined kernel `analysis/2026-11-28/lean_rh`
 
     DONE        The closure of `Stage3.TableLandauClose` (85 modules missing there) copied into
