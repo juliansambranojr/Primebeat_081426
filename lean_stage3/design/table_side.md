@@ -1251,3 +1251,14 @@ saving needs. In `tableFrom N (r + d) d` row `r` enters with weight `(−1)^d` a
 two scales of Alpoge's `totalRemainder_eq`. The missing piece is a two-sided bound on that cell which does not
 pass through the rows' residuals, the table's counterpart of his covolume. The candidates in the tree are the
 cell's integrality, `CornerSign`, and the per-depth growth `log(1 + √2)` measured in unit 0596 (edge-diagonal).
+
+**Integrality, which way it points (2026-11-29).** A nonzero cell is an integer, so `|cell| ≥ 1`. That bounds a
+cell from below, which limits how far the zeros' terms can cancel. A zero right of `1/2` makes cells larger.
+So `|cell| ≥ 1` alone bounds the wrong side for B7.3.
+Alpoge's integrality (Theorem C) bounds a covolume from below, and his remainder enters that covolume with a
+minus sign (`mainAmount ≤ … ≤ mainAmount − (n/dim)·m·rem`), so the lower bound caps `rem`.
+The design target, in that shape: a quantity `Q_r ≥ 0` on the table with two evaluations,
+- through the rows: `Q_r = M_r + λ_r·R_r`, with `λ_r` near `2^(r/2)` lifts;
+- through a second structure: `Q_r ≥ M_r − E_r`, with `E_r` near `r^k·2^(r/2)·λ_r^(1/2)` or smaller;
+then `R_r ≥ −E_r/λ_r`, which is `StmtRowsLower θ` for every `θ > 1/2`.
+The second evaluation is what Alpoge's field `E` supplies; its table counterpart is the open piece.
