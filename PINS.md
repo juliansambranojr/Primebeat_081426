@@ -45,6 +45,17 @@ below with their outcome.
     DEPENDS     nothing for this block.
     OUT         B7.2 (the π-form Landau criterion) and B7.3 (the rows' bound itself).
 
+### 2026-11-28 · block B7.2.1 of `lean_stage3/design/table_side.md`: `Stage3/TableLandauPi.lean`
+
+    DONE        `Stage3/TableLandauPi.lean` with `zeroFree_half_of_piLower`, `rh_of_piLower`,
+                `rh_of_rowsLower`: the π-form criterion as a statement, and RH from it and
+                the table's rows from below; standard axioms, committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
+                commit; built beside other builders, one `lake` process at a time, staging
+                only its own `import` line of `Stage3.lean`.
+    DEPENDS     unit 0629 (`TableLower.piLower_of_rowsLower`), committed in c4bffd25.
+    OUT         the proof of `StmtLandauPi` (B7.2.2 onward) and B7.3.
+
 ### 2026-11-28 · block B6.2a of `lean_stage3/design/target_logsaving.md`: `Stage3/PsiLogSaving.lean`
 
     DONE        `Stage3/PsiLogSaving.lean` with `psiLogSaving : StmtPsiLogSaving`

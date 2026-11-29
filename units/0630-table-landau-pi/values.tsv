@@ -1,0 +1,21 @@
+key	value	source
+module_lines	88	wc -l lean_stage3/Stage3/TableLandauPi.lean
+theorems_proved	3	grep -c ^theorem lean_stage3/Stage3/TableLandauPi.lean
+defs	1	grep -c ^def lean_stage3/Stage3/TableLandauPi.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/TableLandauPi.lean
+pins	3	zeroFree_half_of_piLower, rh_of_piLower, rh_of_rowsLower
+errors_first	0	first lake build Stage3.TableLandauPi, lines error: Stage3/TableLandauPi.lean
+roots	0	no error on the first build
+builds	1	the first compile; the package build and run/build.log replayed it
+scratch_examples	5	examples in the scratchpad file, the LOOP.md § 2 pass, all clean, file deleted
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: the go for this slice, written before the build
+extra_theorems	0	the three theorems of the block Theorems line, no more
+traps_added	0	no first-build error, no new class
+jobs_module	8782	run/build.log, lake build Stage3.TableLandauPi
+jobs_package	9040	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	24	lean_stage3/LOOP.md version line
+design	table_side.md#b721	B7.2.1 The π-form criterion as a statement, and RH from it
+loop_edits	0	no LOOP.md or TRAPS.md edit in this unit

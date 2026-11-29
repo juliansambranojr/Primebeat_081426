@@ -1,0 +1,41 @@
+# check_prose_source.py  2026-11-29T07:11:23Z
+# unit: 0630-table-landau-pi
+# sources searched: 1193
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a24c0d1dbb502bdaa.jsonl:1427
+  Source: session transcript, 2026-11-28, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28031
+  I think you should run the loop until we are done. 60 sec
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a4c09f1feb597baca.jsonl:1348
+  Build one Lean module under the repo's module loop: block B7.2.1 of lean_stage3/design/table_side.md
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:29963
+  ∀ θ : ℝ, 1 / 2 ≤ θ → θ < 1 → TableLower.StmtPiLower θ →
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:29964
+  ∀ s : ℂ, θ < s.re → s ≠ 1 → riemannZeta s ≠ 0
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a4c09f1feb597baca.jsonl:1023
+  theorem zeroFree_half_of_piLower (hL : StmtLandauPi)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:31143
+  (hP : ∀ θ : ℝ, 1 / 2 < θ → θ < 1 → TableLower.StmtPiLower θ) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28322
+  ∀ s : ℂ, 1 / 2 < s.re → riemannZeta s ≠ 0 := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a4c09f1feb597baca.jsonl:1038
+  theorem rh_of_piLower (hL : StmtLandauPi)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:31143
+  (hP : ∀ θ : ℝ, 1 / 2 < θ → θ < 1 → TableLower.StmtPiLower θ) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a4c09f1feb597baca.jsonl:1044
+  theorem rh_of_rowsLower (hL : StmtLandauPi)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:31149
+  (hR : ∀ θ : ℝ, 1 / 2 < θ → θ < 1 → TableLower.StmtRowsLower θ) :
+
+# 12 found, 0 missing

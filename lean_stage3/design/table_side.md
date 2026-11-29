@@ -94,7 +94,7 @@ pole's `k!` and one power of `|σ₀ − ρ|` less; with `k` of the order `(σ�
 a factor `k·|σ₀ − ρ|`, bounded above and below on the block of `k` that 7b uses. None
 grows. First slice B7.2.1.
 
-### B7.2.1 The π-form criterion as a statement, and RH from it — SKETCH
+### B7.2.1 The π-form criterion as a statement, and RH from it — PROVED (unit 0630: `TableLandauPi.zeroFree_half_of_piLower`, `rh_of_piLower`, `rh_of_rowsLower`; `StmtLandauPi` is a hypothesis of all three)
 
     Objects.   `TableLower.StmtPiLower θ` (B7.1). `LandauWindow.rh_of_zeroFree_half`.
     Sizes.     none; a reduction.
@@ -102,10 +102,14 @@ grows. First slice B7.2.1.
     Defs.      StmtLandauPi : Prop :=
                  ∀ θ : ℝ, 1 / 2 ≤ θ → θ < 1 → TableLower.StmtPiLower θ →
                    ∀ s : ℂ, θ < s.re → s ≠ 1 → riemannZeta s ≠ 0
-    Theorems.  zeroFree_half_of_piLower — StmtLandauPi, (∀ θ, Q1 → Q2 → StmtPiLower θ) —
+    Theorems.  zeroFree_half_of_piLower (hL : StmtLandauPi)
+                 (hP : ∀ θ : ℝ, 1 / 2 < θ → θ < 1 → TableLower.StmtPiLower θ) :
                  ∀ s : ℂ, 1 / 2 < s.re → riemannZeta s ≠ 0
-               rh_of_piLower — StmtLandauPi, (∀ θ, Q1 → Q2 → StmtPiLower θ) — RiemannHypothesis
-               rh_of_rowsLower — StmtLandauPi, (∀ θ, Q1 → Q2 → TableLower.StmtRowsLower θ) —
+               rh_of_piLower (hL : StmtLandauPi)
+                 (hP : ∀ θ : ℝ, 1 / 2 < θ → θ < 1 → TableLower.StmtPiLower θ) :
+                 RiemannHypothesis
+               rh_of_rowsLower (hL : StmtLandauPi)
+                 (hR : ∀ θ : ℝ, 1 / 2 < θ → θ < 1 → TableLower.StmtRowsLower θ) :
                  RiemannHypothesis
     Proof.     As `LandauWindow.zeroFree_half_of_window`: for `s` with `1 ≤ s.re` use
                `riemannZeta_ne_zero_of_one_le_re`; else θ := (1/2 + s.re)/2, so
@@ -113,10 +117,15 @@ grows. First slice B7.2.1.
                rowsLower: `TableLower.piLower_of_rowsLower` at each θ (its R1 from Q1).
     Composes.  theorem LandauWindow.rh_of_zeroFree_half
                  (h : ∀ s : ℂ, 1 / 2 < s.re → riemannZeta s ≠ 0) : RiemannHypothesis
-                 (`Stage3/LandauWindow.lean`; read its statement at the line before
-                 `#print axioms rh_of_zeroFree_half`)
-               riemannZeta_ne_zero_of_one_le_re (as `LandauCriterion.stmtLandauWindow` uses it)
-               TableLower.piLower_of_rowsLower — R1, R2, StmtRowsLower θ — StmtPiLower θ (B7.1)
+                 (`Stage3/LandauWindow.lean:114`)
+               lemma riemannZeta_ne_zero_of_one_le_re ⦃s : ℂ⦄ (hs : 1 ≤ s.re) :
+                 riemannZeta s ≠ 0          (Mathlib `NumberTheory/LSeries/Nonvanishing.lean:410`)
+               theorem TableLower.piLower_of_rowsLower {θ : ℝ} (hθ1 : 1 / 2 ≤ θ) (hθ2 : θ < 1)
+                 (h : StmtRowsLower θ) : StmtPiLower θ       (`Stage3/TableLower.lean:99`)
+               The case split is `LandauWindow.zeroFree_half_of_window`'s proof
+               (`Stage3/LandauWindow.lean:140–149`), with `hL θ (le_of_lt hθ1) hθ3 (hP θ hθ1 hθ3)
+               s hθ2 (s ≠ 1)` in place of its last line; `s ≠ 1` from `s.re < 1`
+               (`fun h => by rw [h] at h1'; simp at h1'`).
     Module.    `Stage3/TableLandauPi.lean`, namespace
                `TableLandauPi`, slug `b721`; imports `Stage3.TableLower`, `Stage3.LandauWindow`.
                Pinned: zeroFree_half_of_piLower, rh_of_piLower, rh_of_rowsLower.
