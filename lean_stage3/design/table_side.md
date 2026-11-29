@@ -1348,3 +1348,10 @@ window, by parts. Since `f` has compact support, `h` is continuous, so it is nev
 the matrix needs `ψ` at every `t ≤ 2^(d+1)`. The rows at `a = 1` alone fix `ψ` only at the powers of 2. The ladders
 `a ∈ [1,2]` of `StmtRowsLower` give `π(a·2^m)` at every point, so the matrix of depth `d` is read off the table's
 ladders through row `d + 1`, with `ψ` from `π` by the prime powers (`ψ = ∑_k θ(t^(1/k))`, `θ` from `π` by parts).
+Candidate 9, the margin (2026-11-29, read from `results/O20_connes_cutoff_sweep_T1600.json`, N = 100, T = 1600,
+dps = 150): the smallest even-sector eigenvalue `lambda_1` of the window's Weil form is positive at every cutoff and
+shrinks with it: 3.127e−59, 2.435e−80, 1.582e−90, 6.941e−107, 5.230e−124 at c = 13, 17, 19, 23, 29 (d = 6.40 to 8.72
+by `d = 2 log₂ c − 1`). The gap ratio `lambda_2/lambda_1` stays between 3.96e7 and 1.64e8. So positivity holds at
+each depth measured with a margin that falls about 28 decimal places per unit of depth; the uniform step has no
+growing margin to use, and the quantity that stays bounded is the gap ratio, Connes–van Suijlekom's Theorem 6.1
+hypothesis (simple, isolated, even ground state).
