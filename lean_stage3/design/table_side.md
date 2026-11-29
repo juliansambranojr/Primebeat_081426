@@ -1288,3 +1288,16 @@ So the second evaluation counts short integral vectors in a lattice whose integr
 prime. The table's counterpart needs the same two parts: a lattice built from the table, and a divisibility
 at each prime `p` up to the far row. `ParityCell.prime_dvd_cell_prime_pow` is a divisibility at `p`; it comes
 from `(p^k choose j) ≡ 0 mod p` and holds for every `N`, so it carries no prime count by itself.
+
+**A lattice from the table, searched (2026-11-29).** No file in `lean/` or `lean_stage3/Stage3/` builds a
+covolume or counts short vectors. The nearest structures:
+- `lean/JointLadder.lean`: the joint grid `{2^m 3^n}`, `log_indep` (line 111), `jointAliases_iff_eq` (line 234),
+  and its operator with the reciprocal Euler factors at 2 and 3 as eigenvalues;
+- `exists_dyadic_alias_ne` (line 267): the dyadic ladder alone cannot tell `γ` from another alias; O18 measured
+  the comb of identical peaks at spacing `2π/log 2`.
+What the lattice must supply, read off Alpoge: his `m` copies carry the same remainder because `Gal(E/K) = (ℤ/q₁)ˣ`
+permutes the places and each place sees the same prime sum. The sub-cells and the depths carry different cells
+(measured above), so the table's counterpart needs a symmetry whose orbit repeats one row's residual.
+The dyadic alias comb is a symmetry that repeats one zero's term with the same height; it acts on the zeros' side.
+B7.3a, next: state the comb as an exact identity on the row residual (each zero `ρ` and its aliases
+`ρ + 2πin/log 2` give the same row term), and size what it repeats.
