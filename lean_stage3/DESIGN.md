@@ -1,6 +1,6 @@
 # The design loop
 
-version: 21
+version: 22
 
 What LOOP.md is for the executor, this file is for the orchestrator. One
 worksheet block, from the sketch to a briefed agent to a checked unit.
@@ -109,6 +109,10 @@ in angle brackets; delete a line only when it has nothing to say.
       `integral_mul_left` does not exist at the pin; `integral_const_mul` does). A name made by
       `@[to_dual NAME]` has no `theorem NAME` line: grep `to_dual NAME` and read the source
       lemma's statement (`csInf_le` is the dual of `le_csSup`, `ConditionallyCompleteLattice/Basic.lean:197`).
+- [ ] An integral or lintegral rewrite that holds only on the domain names the set form,
+      `setIntegral_congr_fun` or `setLIntegral_congr_fun`, and quotes it under Composes (unit 0639:
+      `∫⁻ ofReal g = ∫⁻ ∑' ofReal Fn` holds on `Ioi X` only). A hypothesis no step of a theorem's
+      Proof uses is dropped from that theorem's line (unit 0639: P6 on `iteratedDeriv_eq_Mk`).
 - [ ] The Module line's imports are grepped like Composes, never "as X does" (unit 0628:
       the block said ExplicitBump imports MediumPNT; it imports only Mathlib). With two
       builders in the tree, each brief says to stage only its own `import` line of
@@ -140,7 +144,7 @@ in angle brackets; delete a line only when it has nothing to say.
 Fixed text; fill the brackets. Nothing else goes in.
 
     You are working in /Users/juliansambrano/GitHub/Primebeat_081426, a git
-    repository on branch main. Build one Lean module under the repo's module
+    repository, on the branch that is checked out. Build one Lean module under the repo's module
     loop: block <id> of lean_stage3/design/<rung>.md, module
     lean_stage3/Stage3/<Module>.lean, and commit it through the pre-commit
     gate with its unit.
