@@ -1320,5 +1320,12 @@ residual of cell `(r, d)`, `E(r,d) = ∑_k (−1)^k (d choose k) R_{r−k}`, has
 Row `r` enters with weight 1 at every depth, so the signal stays one copy and the error grows about `1.7^d`.
 Alpoge's lifts need the reverse: the signal `m` copies and the error flat. Differencing is ruled out as the lift.
 What a lift must do, stated for the table: a map `T` on row sequences with `T(R)` containing `R_r` with weight
-`k` after `k` steps and the other rows' weight bounded independent of `k`; a positive-weight average does that
-(the signal adds, the errors average), so the next candidate is an averaging operator whose weights are positive.
+`k` after `k` steps and the other rows' weight bounded independent of `k`.
+
+**The lift and the second evaluation are one object (2026-11-29).** A linear map on the rows alone gives `T(R) = k·R_r`
+trivially (`T = k·δ_r`), and a bound on `k·R_r` helps only if its error does not grow with `k`. That error bound is
+the second evaluation. In Alpoge the `m` lifts live inside the lattice, and `m·rem` appears only in the covolume
+(`star_inequality`); the lifts are a feature of the second evaluation. So B7.3 has one open object: a structure
+built from the table whose size is computed a second way, carrying `m` copies of a row's residual at an error flat
+in `m`, with `m` near `2^(r/2)`. Sized and ruled out as that object: depths, sub-cells, bases, the alias comb,
+differencing, Legendre's formula, a sum of squares of cells (informative only from above).
