@@ -1,0 +1,11 @@
+# check_prose_source.py  2026-11-29T21:29:29Z
+# unit: 0653-lab-exit-code-fallout
+# sources searched: 432
+
+FOUND  session/f17eb52d-626c-583d-a8ca-a17150f22dc7.jsonl:11724
+  Source: session transcript, 2026-11-29
+
+FOUND  session/f17eb52d-626c-583d-a8ca-a17150f22dc7.jsonl:13593
+  if sh([sys.executable, "-m", "lab", "check", u], tree).returncode != 0]
+
+# 2 found, 0 missing

@@ -1,0 +1,82 @@
+{
+ "commits": {
+  "before": "82792aaa",
+  "after": "ed99b52f"
+ },
+ "before": {
+  "units": 330,
+  "units_failing_check": 14,
+  "units_failing_not_baselined": 12,
+  "failing_units": [
+   "0000-smoke",
+   "0001-smoke-clean",
+   "0002-smoke-sealed",
+   "0003-run-smoke",
+   "0004-run-fails",
+   "0308-phase-2b-run-capture-and-one-home",
+   "0309-phase-2c-digits-and-sealed-baseline",
+   "0310-phase-3-index-both-directions",
+   "0311-phase-4-segments-and-chain",
+   "0312-phase-5-cite-brief-report",
+   "0313-phase-7-hook-fleet-retirement",
+   "0314-phase-8-quote-gate",
+   "0315-archive-superseded-files",
+   "0598-offline-gain"
+  ],
+  "refs_broken": 14,
+  "refs_broken_not_baselined": 0,
+  "refs_exit": 1,
+  "tests_passed": 378,
+  "tests_failed": 16,
+  "tests_errors": 4,
+  "failed_tests": [
+   "tests/test_lab.py::test_clean_fixture_exits_0_silently",
+   "tests/test_phase1.py::test_a_missing_manifest_on_a_sealed_unit_fails_check",
+   "tests/test_phase1.py::test_a_sealed_unit_checks_clean_and_says_so",
+   "tests/test_phase1.py::test_an_unsealed_unit_is_not_held_to_a_manifest",
+   "tests/test_phase1.py::test_deleting_and_adding_files_in_a_sealed_unit_fails_check",
+   "tests/test_phase1.py::test_new_scaffolds_a_unit_that_loads_and_checks_clean",
+   "tests/test_phase1.py::test_seal_refuses_to_reseal",
+   "tests/test_phase1.py::test_seal_writes_a_manifest_and_flips_the_front_matter",
+   "tests/test_phase1.py::test_tampering_with_a_sealed_units_prose_fails_check",
+   "tests/test_phase1.py::test_tampering_with_a_sealed_units_result_fails_check",
+   "tests/test_phase1.py::test_the_committed_fixture_is_sealed_and_verifies",
+   "tests/test_phase1.py::test_the_digest_ignores_a_change_confined_to_meta_keys",
+   "tests/test_phase1.py::test_the_manifest_round_trips_through_parse",
+   "tests/test_phase2.py::test_a_string_value_widens_the_pool_visibly",
+   "tests/test_phase2.py::test_the_clean_fixtures_stay_clean",
+   "tests/test_phase2c.py::test_a_resolving_follows_passes",
+   "tests/test_phase2c.py::test_a_unit_carrying_the_nested_block_loads_and_checks",
+   "tests/test_phase2c.py::test_the_committed_fixtures_still_pass",
+   "tests/test_phase2c.py::test_the_state_line_names_the_next_record",
+   "tests/test_phase7.py::test_settings_has_stop_check_response_prefix"
+  ],
+  "pytest_summary": "16 failed, 378 passed, 4 errors in 29.55s"
+ },
+ "after": {
+  "units": 330,
+  "units_failing_check": 9,
+  "units_failing_not_baselined": 0,
+  "failing_units": [
+   "0000-smoke",
+   "0308-phase-2b-run-capture-and-one-home",
+   "0309-phase-2c-digits-and-sealed-baseline",
+   "0310-phase-3-index-both-directions",
+   "0311-phase-4-segments-and-chain",
+   "0312-phase-5-cite-brief-report",
+   "0313-phase-7-hook-fleet-retirement",
+   "0314-phase-8-quote-gate",
+   "0315-archive-superseded-files"
+  ],
+  "refs_broken": 14,
+  "refs_broken_not_baselined": 0,
+  "refs_exit": 1,
+  "tests_passed": 397,
+  "tests_failed": 1,
+  "tests_errors": 0,
+  "failed_tests": [
+   "tests/test_phase7.py::test_settings_has_stop_check_response_prefix"
+  ],
+  "pytest_summary": "1 failed, 397 passed in 29.02s"
+ }
+}

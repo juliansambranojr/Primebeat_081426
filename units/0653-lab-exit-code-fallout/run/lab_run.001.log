@@ -1,0 +1,29 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-29T21:26:15Z
+{
+ "before": {
+  "units": 330,
+  "units_failing_check": 14,
+  "units_failing_not_baselined": 12,
+  "refs_broken": 14,
+  "refs_broken_not_baselined": 0,
+  "refs_exit": 1,
+  "tests_passed": 378,
+  "tests_failed": 16,
+  "tests_errors": 4,
+  "pytest_summary": "16 failed, 378 passed, 4 errors in 29.55s"
+ },
+ "after": {
+  "units": 330,
+  "units_failing_check": 9,
+  "units_failing_not_baselined": 0,
+  "refs_broken": 14,
+  "refs_broken_not_baselined": 0,
+  "refs_exit": 1,
+  "tests_passed": 397,
+  "tests_failed": 1,
+  "tests_errors": 0,
+  "pytest_summary": "1 failed, 397 passed in 29.02s"
+ }
+}
+# exit 0 after 130.161s, ended 2026-11-29T21:28:25Z
