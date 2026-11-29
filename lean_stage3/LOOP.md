@@ -1,6 +1,6 @@
 # The module loop
 
-version: 28
+version: 29
 
 One Stage-3 module, from block to commit. Commands in order. The checkers
 behind them refuse what is skipped (`utilities/check_lean_unit.py`, the
@@ -164,6 +164,14 @@ git commit -q -m "<Module>.lean: <what>; unit <id> logged"
 Checkers in one call, the commit in another. The worksheet block's mark
 goes to PROVED naming the theorems in the same commit. A hook edit needs
 `touch .approve/pre-commit` from Julian.
+In a shared tree run `git diff` on every shared file before the `git add`
+(`Stage3.lean`, `PINS.md`, `LOOP.md`, `TRAPS.md`, the design file): another
+builder's uncommitted lines sit there beside yours, and a whole-file `git add`
+commits them under your message (unit 0640: § 5's `sed` put this module's import
+on the line above B7.2.9's uncommitted `TableLandauLemma` import). When a file
+carries another builder's lines, stage yours alone as a blob, under the lock of
+`DESIGN.md` § 3: `git show HEAD:<file>`, your lines added, `git hash-object -w`,
+`git update-index --cacheinfo 100644,<blob>,<file>`.
 
 ## 7. Retrospective
 

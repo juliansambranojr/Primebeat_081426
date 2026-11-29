@@ -1,0 +1,47 @@
+# check_prose_source.py  2026-11-29T07:49:49Z
+# unit: 0640-table-phi
+# sources searched: 1200
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1541
+  Source: session transcript, 2026-11-28, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28031
+  I think you should run the loop until we are done. 60 sec
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28959
+  Build one Lean module under the repo's module
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a896d8b9e325c1f68.jsonl:3
+  loop: block B7.2.10 of lean_stage3/design/table_side.md, module
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a896d8b9e325c1f68.jsonl:4
+  lean_stage3/Stage3/TablePhi.lean, and commit it through the pre-commit
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a896d8b9e325c1f68.jsonl:1308
+  theorem Z_differentiable : Differentiable ℂ Z := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a896d8b9e325c1f68.jsonl:1390
+  theorem exp_Phi {C θ X : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) {s : ℂ} (hs : 1 < s.re) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a896d8b9e325c1f68.jsonl:1391
+  Complex.exp (Phi C θ X s) = Z s := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a896d8b9e325c1f68.jsonl:1434
+  theorem exp_Phi_of_integrable {C θ X σ₀ : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) (hσ₀ : θ ≤ σ₀)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:34755
+  IntegrableOn (fun y => TableHMellin.H C θ y * y ^ (-σ - 1)) (Set.Ioi X))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a896d8b9e325c1f68.jsonl:1391
+  Complex.exp (Phi C θ X s) = Z s := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a896d8b9e325c1f68.jsonl:1461
+  theorem zeta_ne_zero_of_integrable {C θ X σ₀ : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) (hσ₀ : θ ≤ σ₀)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:34755
+  IntegrableOn (fun y => TableHMellin.H C θ y * y ^ (-σ - 1)) (Set.Ioi X))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a896d8b9e325c1f68.jsonl:1464
+  {s : ℂ} (hs : σ₀ < s.re) (hs1 : s ≠ 1) : riemannZeta s ≠ 0 := by
+
+# 14 found, 0 missing

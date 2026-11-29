@@ -863,7 +863,7 @@ it uses B7.2.8 only.
                `Stage3.TableMellinHolo`. Pinned: moment_integrable, iteratedDeriv_eq_Mk, landau_extend.
     Open.      none. Depends on B7.2.8 committed. Next: B7.2.10, the assembly.
 
-### B7.2.10 Φ, and ζ ≠ 0 wherever H's Mellin integral converges — SKETCH
+### B7.2.10 Φ, and ζ ≠ 0 wherever H's Mellin integral converges — PROVED (unit 0640: `TablePhi.Z_differentiable`, `exp_Phi`, `exp_Phi_of_integrable`, `zeta_ne_zero_of_integrable`, with `Z_eq`, `Z_differentiableAt_of_ne`, `H_aesm`, `H_aesm_ofReal`, `M_eq_Mk`, `R_differentiableOn`, `Eent_differentiable`, `Phi_differentiableOn`; first build clean, and the copied `zetaE_differentiableAt_of_ne` is a theorem off the Theorems line)
 
 Steps 2–4 of the re-pricing. If `H·y^(−σ−1)` is integrable on `(X, ∞)` for every σ > σ₀ ≥ θ,
 then `exp Φ = (s − 1)ζ(s)` on `re s > σ₀`, so ζ has no zero there except at s = 1.

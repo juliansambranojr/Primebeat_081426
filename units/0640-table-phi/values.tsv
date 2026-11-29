@@ -1,0 +1,26 @@
+key	value	source
+module_lines	253	wc -l lean_stage3/Stage3/TablePhi.lean
+theorems_proved	12	grep -c ^theorem lean_stage3/Stage3/TablePhi.lean
+defs	2	grep -c ^def lean_stage3/Stage3/TablePhi.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/TablePhi.lean
+pins	4	Z_differentiable, exp_Phi, exp_Phi_of_integrable, zeta_ne_zero_of_integrable
+errors_first	0	first lake build Stage3.TablePhi, lines error: Stage3/TablePhi.lean
+roots	0	no error on the first build
+cascade_lines	0	no pin cascade
+builds	1	lake build Stage3.TablePhi once; the package build and run/build.log replayed it
+scratch_passes	1	one run of the scratchpad file, the LOOP.md section 2 pass
+scratch_examples	27	grep -c ^example on the scratchpad file
+scratch_fails	0	the one pass ran clean
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	2	PINS.md: the go for this slice, and the helper Z_differentiableAt_of_ne
+extra_theorems	1	Z_differentiableAt_of_ne, named on the block Proof line and absent from its Theorems line
+traps_hit	0	no error, so no row hit
+traps_added	0	no new row
+traps_edited	0	no row edited
+jobs_module	8847	run/build.log, lake build Stage3.TablePhi
+jobs_package	9051	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	27	lean_stage3/LOOP.md version line at HEAD when the loop was read
+design	table_side.md#b7210	B7.2.10 Phi, and zeta nonzero wherever the Mellin integral of H converges
+loop_edits	1	LOOP.md section 6: stage only your own import line of Stage3.lean in a shared tree

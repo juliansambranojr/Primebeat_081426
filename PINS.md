@@ -91,7 +91,9 @@ below with their outcome.
                 axioms, committed with its unit.
     ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
                 commit; built beside other builders, one `lake` process at a time, staging
-                under `.git/stage-lock` only its own lines of shared files.
+                under `.git/stage-lock` only its own lines of shared files. The block's Proof
+                line copies `zetaE_differentiableAt_of_ne` and its Theorems line does not list
+                it; the module states it as `Z_differentiableAt_of_ne` (builder, unit 0640).
     DEPENDS     B7.2.3 (0635), B7.2.4 (0633), B7.2.5 (0634), B7.2.7 (0638), B7.2.8 (0637) committed.
     OUT         B7.2.11.
 
