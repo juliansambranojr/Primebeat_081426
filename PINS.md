@@ -22,6 +22,22 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · B11: the nonprincipal characters' region, every path tried
+
+    DONE        Block B11 in `table_side.md`: each path to the far rows' bound for the
+                nonprincipal characters and the twists, designed and broken; the paths that
+                hold built in the kernel (`TableRegion.lean`, `TableClose.lean`): the twisted
+                table's exp identity, the 3-4-1 product from the table's weights, the RH
+                proof's region with that product in place of Mathlib's, and RH from it;
+                `#print axioms` read; a unit; a commit.
+    ASSUMED     Julian's "It's what closes so try all paths" is the go for B11. The RH proof's
+                region (`ZeroFreeRegion.lean`) is the classical 3-4-1 argument, generic in the
+                character, whose inputs are Mathlib's product inequality, Tau Ceti's growth
+                bound and Hadamard's three lines.
+    DEPENDS     Stage3's `TableLogZeta` and `TablePiR.lz`; Mathlib; Tau Ceti; the RH proof's
+                package, read, never written.
+    OUT         Pushing. A path whose break holds is named in the design and not built.
+
 ### 2026-11-29 · B10: the far rows' principal character from the plain table's ζ (PNT+)
 
     DONE        Block B10 in `table_side.md`, designed and broken; `TablePrincipal.lean` in the

@@ -1,0 +1,23 @@
+---
+id: 0654
+date: 2026-11-29
+type: run
+title: "The nonprincipal characters' zero-free region from the twisted table's 3-4-1 product, and RH with no call to the RH proof's region (B11)"
+refs: [none]
+supersedes: []
+follows: 0649
+context: block B11 of `lean_stage3/design/table_side.md`, six paths designed and broken before the build; built in `analysis/2026-11-28/lean_rh/TableRegion.lean`, `TableNear.lean` and `TableClose.lean`; a reachability trace of the closing theorem, `DepsCheck.lean`; no prereg, no verdict
+sealed: false
+---
+
+**Question.** Can the far rows' input for the nonprincipal characters and the twists, the RH proof's zero-free region, be proved with the twisted table's weights in place of Mathlib's product inequality for `L(σ,χ₀)³ L(σ+it,χ)⁴ L(σ+2it,χ²)`, and does the closing theorem then reach the RH proof's region anywhere?
+
+**What ran.** `run/axioms.py`, the script of unit 0649 with five more counters, and `run/deps.py`, through `run/run.sh` and `lab run`. The first runs `lake build Twisted` in `analysis/2026-11-28/lean_rh` and `lake env lean` on `TableRegion.lean`, `TableNear.lean` and `TableClose.lean`, and reads each `#print axioms` line. The second runs the kernel's `DepsCheck.lean`, which walks every constant the proof of `TableClose.rh_of_table_region` uses, transitively, and reports each probe as reached or not.
+
+**The build.** `lake build` exits `b11.build_exit` 0 after `b11.build_jobs` 23482 jobs. The files check with `b11.files.TableRegion.lean.errors` 0, `b11.files.TableNear.lean.errors` 0 and `b11.files.TableClose.lean.errors` 0 errors, and `b11.files.TableRegion.lean.sorry_in_source` 0, `b11.files.TableNear.lean.sorry_in_source` 0 and `b11.files.TableClose.lean.sorry_in_source` 0 `sorry`. `exp_LSeries_w`, `product_ge_one`, `region`, `TableNear.rh_of_far_rows` and `rh_of_table_region` each depend on `b11.theorems.TableClose.rh_of_table_region.count` 3 axioms, the standard three, with `b11.theorems.TableClose.rh_of_table_region.sorryAx` 0 `sorryAx`.
+
+**The chain.** `exp_LSeries_w` is the B7.2.3 identity twisted: `exp L(χ·lz, s) = L(s, χ)` on `re s > 1`. `product_ge_one` is the statement of Mathlib's `3-4-1` product, proved from it: the product's logarithm is one series with terms `lz(n) n^(−σ)·(3 + 4z + z²)`, and `re(3 + 4z + z²) = 2(1 + cos θ)² ≥ 0` on the unit circle. `region` is the RH proof's zero-free region, its five lemmas copied, with `product_ge_one` called `b11.files.TableRegion.lean.calls_table_product` 1 time in place of Mathlib's, called `b11.files.TableRegion.lean.calls_mathlib_product` 0 times. `TableNear` copies the near rows' data chain (the window prime `p ≡ 1` mod `M^k`, the data, their scales) and B9's three near-row steps onto the region; the main inequality is called there `b11.files.TableNear.lean.calls_main_inequality` 1 time. `TableClose` takes the principal characters from B10, called `b11.files.TableClose.lean.calls_principal_bound` 1 time, and the nonprincipal characters and the twists from `region`, called `b11.files.TableClose.lean.calls_table_region` 2 times.
+
+**The trace.** Of `deps.constants_reached` 226999 constants reached, the RH proof's `eventually_norm_logDeriv_entireL_le` is reached `deps.probes.New.eventually_norm_logDeriv_entireL_le` 0 times, its `norm_logDeriv_entireL_le` `deps.probes.New.norm_logDeriv_entireL_le` 0, and its prime number theorem `eventually_abs_primeRemainder_le` `deps.probes.New.eventually_abs_primeRemainder_le` 0. `MediumPNT` is reached `deps.probes.MediumPNT` 0 times. Mathlib's product is still reached (`deps.probes.DirichletCharacter.norm_LSeries_product_ge_one` 1), through Mathlib's `L(s, χ) ≠ 0` on `re s ≥ 1`, which the criterion uses. Chebyshev's bound is reached (`deps.probes.Chebyshev.psi_le_const_mul_self` 1), through the Tauberian step's regularity input, the RH proof's `abs_countError_le`. The RH proof's Tauberian theorem (`deps.probes.New.eventually_abs_le_inv_pow_of_transform` 1) and main inequality (`deps.probes.New.Data.primeRemainder_le` 1) are reached.
+
+**What it shows.** Every character's input to the far rows is now proved in the kernel: the principal ones from `ζ` by PNT+ (unit 0649), the rest from the twisted table's weights by the region built on that product inequality. The closing theorem calls the RH proof's zero-free region nowhere. What stays the RH proof's: the Tauberian theorem, the transform identity, the main inequality and its data, the criterion's polar part, and the region's assembly, copied. What stays Mathlib's: `L(s, χ) ≠ 0` on `re s ≥ 1`, whose proof uses its own copy of the product inequality. Unit 0649's sentence on Chebyshev's bound was wrong and is corrected there.

@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0654-table-region-nonprincipal",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "43b6ea094f55191fbbff761be5b5fa1fb058a55c",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "e2b48afee7c968c38bcae4e3a59809da004d0827d217281e1f2a61e2663d1dce",
+    "run_start": "2026-11-29T21:43:17Z",
+    "run_end": "2026-11-29T21:44:55Z",
+    "wall_s": 97.3271145830222
+  }
+}

@@ -1522,3 +1522,61 @@ three regions: `E_bound` (Break 3, each factor `‖p^(−w)‖ ≤ 3/4` on `re w
 unifier splits `(s − 1)` wrongly and the declaration times out; the product's differentiability is
 `DifferentiableAt.finsetProd`. `MediumPNT` itself is unused; its inputs `ZetaZeroFree`, `LogDerivZetaBoundedAndHolo`,
 `ZetaNoZerosInBox` and the vertical-line bound are what enter.
+
+### B11 The nonprincipal characters' region — BUILT
+
+After B10 the far rows' Tauberian step takes one input per character `ψ` mod `q` and per twist `ψ·(·/d)`:
+`eventually_norm_logDeriv_entireL_le`, `entireL` nonzero with `‖L'/L‖ ≤ 2 l^25` on `re s ≥ 1 − l^(−25)`, `|s| ≤ e^l`.
+B10 gave the principal one from `ζ`. The rest close the chain. The RH proof proves the bound for every character in
+`Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean` (the classical 3-4-1 region, Montgomery–Vaughan ch. 11), from:
+(i) Mathlib's `DirichletCharacter.norm_LSeries_product_ge_one`, `|L(σ,χ₀)³ L(σ+it,χ)⁴ L(σ+2it,χ²)| ≥ 1`;
+(ii) `|L(σ,χ₀)| ≤ 1 + 1/(σ − 1)`, from Tau Ceti's bound for `ζ(σ)`;
+(iii) Tau Ceti's linear bound `|L(s,χ)| ≤ N|s|/re s` (`norm_LFunction_le_level_mul_norm_div_re`), raised to
+`|L| ≤ l²` near `re s = 1` by Mathlib's three-lines theorem (`LFunctionGrowth.lean`), and Cauchy's estimate;
+(iv) Mathlib's `L(1,χ) ≠ 0` near `s = 1` when `χ²` is principal.
+
+**Paths.**
+- P1, PNT+. Its `ZetaBounds` uses (i) at modulus `1` only; it has no Dirichlet `L`. **Break:** nothing to take. Closed.
+- P2, the table's 3-4-1. `log L(s,χ) = L(χ·lz, s)`, the twisted table's weights `lz = Λ/log` (B7.2.3 twisted), and
+  `Re(3 + 4z + z²) = 2(1 + cos θ)² ≥ 0` at `z = e^(iθ)` (with `3·χ₀(n) + 4χ(n)n^(−it) + χ(n)²n^(−2it)`, all `0` at
+  `(n, N) > 1`), so the product's `log` has nonnegative real part: (i) from the table. Holds.
+- P3, the pole bound (ii) from the table and Chebyshev. `log ζ(σ) = Σ lz(n) n^(−σ)`; with `ψ(x) ≤ c·x` this gives
+  `ζ(σ) ≪ (σ − 1)^(−c)`. **Break:** the region's step across the line compares `|𝖿(v)| ≥ η^(3c/4)·l^(−7/4)` with the
+  change `4 l³ η`, so it needs `c < 4/3`; Chebyshev's `c = log 4 ≈ 1.386` fails it. `MediumPNT` gives every `c > 1`,
+  which holds, but (ii) is already the integer comparison `ζ(σ) ≤ 1 + 1/(σ − 1)`, with no primes in it. Not built:
+  the integers' bound stays.
+- P4, the growth (iii) from the table. **Break:** (iii) is partial summation over `n ≤ x` in residue classes
+  (`|Σ χ(n)| ≤ N`), a statement about the integers; the π table holds primes. Stays Tau Ceti's and Mathlib's.
+- P5, avoid the characters. **Break:** the twisted table's cell is `R_q`, the class `1 mod q` and the twist `(·/d)`;
+  at `q = 1` the twist is still a nonprincipal character. Inside the twisted route they cannot be avoided. The plain
+  route (B7.2, `rh_of_table`) needs B7.3, still open.
+- P6, the RH proof's region with P2 in place of (i): copy `ZeroFreeRegion.lean`'s four lemmas, one call changed. Holds.
+
+**Break 1 (P2).** Is the twisted identity `exp L(χ·lz, s) = L(s, χ)` the B7.2.3 proof? `F = L(·,χ)·exp(−L(χ·lz,·))`
+has `F' = 0` since `log·(χ·lz) = χ·Λ` and `L(χ·Λ, s) = −L'/L(s,χ)` (Mathlib's
+`LSeries_twist_vonMangoldt_eq`), `L(s,χ) ≠ 0` on `re s > 1`, and `F(σ) → χ(1)·1 = 1`. Holds.
+**Break 2 (P2).** The three series sit at three points. Write each as a `tsum` of terms; `3a + 4b + c` termwise, each
+term `lz(n) n^(−σ)·(3χ₀(n) + 4w + w²)` with `w = χ(n) n^(−it)`, real part `lz(n)n^(−σ)·2(1 + cos θ)²` when `|w| = 1`.
+`|exp u| = exp(re u) ≥ 1`. Holds.
+**Break 3.** What stays the RH proof's after B11: the Tauberian theorem, the transform identity, the main inequality,
+and the region's assembly (P6, copied). Chebyshev's bound does not serve P3 (its break), and it enters elsewhere: the
+Tauberian step's regularity input, `New.abs_countError_le` through `sum_Icc_vonMangoldt_le_six_mul`.
+
+Pieces, in `analysis/2026-11-28/lean_rh/TableRegion.lean`, `TableNear.lean` and `TableClose.lean`:
+- B11.1 `exp_LSeries_twist_lz`: `exp L(χ·lz, s) = L(s, χ)` on `re s > 1`.
+- B11.2 `product_ge_one`: the statement of Mathlib's `norm_LSeries_product_ge_one`, from B11.1 and `lz ≥ 0`.
+- B11.3 `region`: the RH proof's `eventually_norm_logDeriv_entireL_le`, with B11.2 in place of (i).
+- B11.4 `rh_of_table_region : RiemannHypothesis`: B10's chain with every character's bound from B11.3 (the principal
+  one from B10.1 or B11.3).
+- B11.5 (found by the trace, added in the build) `TableNear`: B9's near rows reach the RH proof's region through
+  the data's window prime `p ≡ 1` mod `M^k` (`exists_prime_modEq_one_log_mem`, its input
+  `eventually_norm_logDeriv_entireL_le_near_one`); the four lemmas of that chain and B9's three near-row steps
+  copied onto B11.3's `norm_logDeriv_entireL_le`.
+
+Built 2026-11-29, unit 0654. `TableRegion.exp_LSeries_w`, `product_ge_one`, `Copy.region`,
+`TableNear.rh_of_far_rows` and `TableClose.rh_of_table_region` build in `Twisted` with the standard three axioms.
+`DepsCheck.lean` walks every constant `rh_of_table_region` uses: the RH proof's `eventually_norm_logDeriv_entireL_le`,
+`norm_logDeriv_entireL_le` and `eventually_abs_primeRemainder_le` are not reached. Reached and not ours: Mathlib's
+product, through Mathlib's `L(s, χ) ≠ 0` on `re s ≥ 1` in the criterion; Chebyshev's bound
+(`Chebyshev.psi_le_const_mul_self`), through the Tauberian step's `abs_countError_le`; the RH proof's Tauberian
+theorem and main inequality. Port fix: `Stage3/TablePiR.lean` line 111, `PORT_TABLE.md`.

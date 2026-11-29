@@ -1,0 +1,51 @@
+TableNear.lean:78:40: error(lean.unknownIdentifier): Unknown identifier `natCast_eq_natCast_iff`
+TableNear.lean:81:23: error(lean.unknownIdentifier): Unknown identifier `residueClass`
+TableNear.lean:57:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+TableNear.lean:78:64: warning: This simp argument is unused:
+  Nat.cast_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← pow_mul, rpow_natCast, ← natCast_eq_natCast_iff, Set.mem_Icc] at hq hU h_exp ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TableNear.lean:124:62: error: unknown namespace `QuadField`
+TableNear.lean:128:29: error: Function expected at
+  Data
+but this term has type
+  ?m.2
+
+Note: Expected a function because this term is being applied to the argument
+  P
+
+Hint: The identifier `Data` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+TableNear.lean:130:17: error: Function expected at
+  exp
+but this term has type
+  ?m.3
+
+Note: Expected a function because this term is being applied to the argument
+  ((x : ℝ) ^ (ε / 6))
+
+Hint: The identifier `exp` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+TableNear.lean:131:44: error: Function expected at
+  exp
+but this term has type
+  ?m.3
+
+Note: Expected a function because this term is being applied to the argument
+  ((x : ℝ) ^ ε)
+
+Hint: The identifier `exp` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+TableNear.lean:136:25: error(lean.invalidField): Invalid field notation: Field projection operates on types of the form `C ...` where C is a constant. The expression
+  P
+has type `Parameters` which does not have the necessary form.
+TableNear.lean:166:18: error(lean.unknownIdentifier): Unknown identifier `exists_data`
+TableNear.lean:167:11: error: Invalid `⟨...⟩` notation: The expected type `?m.124.1 x` is not an inductive type
+
+Note: This notation can only be used when the expected type is an inductive type with a single constructor
+TableNear.lean:167:49: error: No goals to be solved
+'TableNear.rh_of_far_rows' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

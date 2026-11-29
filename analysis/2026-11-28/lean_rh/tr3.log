@@ -1,0 +1,15 @@
+TableRegion.lean:44:51: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+TableRegion.lean:118:59: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'TableRegion.exp_LSeries_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableRegion.product_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableRegion.Copy.region' depends on axioms: [propext, Classical.choice, Quot.sound]

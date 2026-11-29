@@ -1,0 +1,22 @@
+TableRegion.lean:44:51: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+TableRegion.lean:118:59: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+TableRegion.lean:181:6: warning: `Complex.exp_nat_mul` has been deprecated: Use `Complex.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+TableRegion.lean:181:29: warning: `Complex.exp_nat_mul` has been deprecated: Use `Complex.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+'TableRegion.exp_LSeries_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableRegion.product_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -108,7 +108,7 @@ private lemma piK_integral {s : ℂ} (hs : 1 < s.re) {n : ℕ} (hn : 1 ≤ n) :
       apply inter_eq_right.mpr
       intro y hy; exact mem_Ioi.mpr (lt_of_le_of_lt hn1 hy)
     rw [← e]
-    exact (Filter.EventuallyEq.refl _ _).inter Ioi_ae_eq_Ici.symm
+    exact (Filter.EventuallyEqSet.refl _ _).inter Ioi_ae_eq_Ici.symm
   simp only [piK]
   rw [setIntegral_indicator measurableSet_Ici, setIntegral_congr_set hset,
     integral_Ioi_cpow_of_lt (by simp; linarith) hn0]

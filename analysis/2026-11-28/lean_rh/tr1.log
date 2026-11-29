@@ -1,0 +1,168 @@
+TableRegion.lean:24:45: error: Application type mismatch: The argument
+  n
+has type
+  ZMod N
+but is expected to have type
+  ℕ
+in the application
+  Λ n
+TableRegion.lean:44:51: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+TableRegion.lean:47:8: warning: declaration uses `sorry`
+TableRegion.lean:64:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TableRegion.lean:65:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TableRegion.lean:63:2: warning: Unused tactic linter: `rw [logMul_w, heq, hd]` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TableRegion.lean:64:2: warning: Unused tactic linter: `field_simp` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TableRegion.lean:65:2: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+TableRegion.lean:140:83: error: unsolved goals
+N : ℕ
+χ : DirichletCharacter ℂ N
+x : ℝ
+hx : 0 < x
+y : ℝ
+n : ℕ
+hn : n > 0
+hn0 : n ≠ 0
+hnC : ↑n ≠ 0
+r : ℝ := TablePiR.lz n / ↑n ^ (1 + x)
+hr_def : r = TablePiR.lz n / ↑n ^ (1 + x)
+hr : 0 ≤ r
+v : ℂ := ↑n ^ (I * ↑y)
+hv_def : v = ↑n ^ (I * ↑y)
+hv : ‖v‖ = 1
+hv0 : v ≠ 0
+hreal : ↑n ^ (1 + ↑x) = ↑(↑n ^ (1 + x))
+e1 : ↑n ^ (1 + ↑x + I * ↑y) = ↑(↑n ^ (1 + x)) * v
+⊢ ↑n ^ 1 * ↑n ^ ↑x * ↑n ^ (I * ↑y * 2) = ↑n ^ (1 + ↑x) * (↑n ^ (I * ↑y)) ^ 2
+TableRegion.lean:144:15: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HPow ℂ ℝ ?m.408
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+TableRegion.lean:151:30: error(lean.invalidField): Invalid field `norm_eq_one`: The environment does not contain `MulChar.norm_eq_one`, so it is not possible to project the field `norm_eq_one` from an expression
+  χ
+of type `MulChar (ZMod N) ℂ`
+TableRegion.lean:162:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  3 * (1 ↑n * ↑(TablePiR.lz n) / ↑(↑n ^ (1 + x))) + 4 * (χ ↑n * ↑(TablePiR.lz n) / (↑(↑n ^ (1 + x)) * v)) +
+    χ ↑n ^ 2 * ↑(TablePiR.lz n) / (↑(↑n ^ (1 + x)) * v ^ 2)
+in the target expression
+  0 ≤
+    (3 * (1 ↑n * ↑(TablePiR.lz n) / ↑n ^ (1 + ↑x)) + 4 * (χ ↑n * ↑(TablePiR.lz n) / (↑n ^ (1 + ↑x) * v)) +
+        χ ↑n ^ 2 * ↑(TablePiR.lz n) / (↑n ^ (1 + ↑x) * v ^ 2)).re
+
+case pos
+N : ℕ
+χ : DirichletCharacter ℂ N
+x : ℝ
+hx : 0 < x
+y : ℝ
+n : ℕ
+hn : n > 0
+hn0 : n ≠ 0
+hnC : ↑n ≠ 0
+r : ℝ := TablePiR.lz n / ↑n ^ (1 + x)
+hr_def : r = TablePiR.lz n / ↑n ^ (1 + x)
+hr : 0 ≤ r
+v : ℂ := ↑n ^ (I * ↑y)
+hv_def : v = ↑n ^ (I * ↑y)
+hv : ‖v‖ = 1
+hv0 : v ≠ 0
+hreal : ↑n ^ (1 + ↑x) = ↑(↑n ^ (1 + x))
+e1 : ↑n ^ (1 + ↑x + I * ↑y) = ↑(↑n ^ (1 + x)) * v
+e2 : ↑n ^ (1 + ↑x + 2 * I * ↑y) = ↑(↑n ^ (1 + x)) * v ^ 2
+hden : sorry ≠ 0
+hχsq : (χ ^ 2) ↑n = χ ↑n ^ 2
+hu : IsUnit ↑n
+h1 : 1 ↑n = 1
+hχn : ‖χ ↑n‖ = 1
+z : ℂ := χ ↑n / v
+hz_def : z = χ ↑n / v
+hz : ‖z‖ = 1
+hform :
+  3 * (1 ↑n * ↑(TablePiR.lz n) / ↑(↑n ^ (1 + x))) + 4 * (χ ↑n * ↑(TablePiR.lz n) / (↑(↑n ^ (1 + x)) * v)) +
+      χ ↑n ^ 2 * ↑(TablePiR.lz n) / (↑(↑n ^ (1 + x)) * v ^ 2) =
+    ↑r * (3 + 4 * z + z ^ 2)
+⊢ 0 ≤
+    (3 * (1 ↑n * ↑(TablePiR.lz n) / ↑n ^ (1 + ↑x)) + 4 * (χ ↑n * ↑(TablePiR.lz n) / (↑n ^ (1 + ↑x) * v)) +
+        χ ↑n ^ 2 * ↑(TablePiR.lz n) / (↑n ^ (1 + ↑x) * v ^ 2)).re
+TableRegion.lean:180:6: warning: `Complex.exp_nat_mul` has been deprecated: Use `Complex.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+TableRegion.lean:180:29: warning: `Complex.exp_nat_mul` has been deprecated: Use `Complex.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+TableRegion.lean:183:38: error: don't know how to synthesize implicit argument `N`
+  @w ?m.296 1
+context:
+N : ℕ
+χ : DirichletCharacter ℂ N
+inst✝ : NeZero N
+x : ℝ
+hx : 0 < x
+y : ℝ
+hre0 : 1 < (1 + ↑x).re
+hre1 : 1 < (1 + ↑x + I * ↑y).re
+hre2 : 1 < (1 + ↑x + 2 * I * ↑y).re
+hs : ∀ (ψ : DirichletCharacter ℂ N) {s : ℂ}, 1 < s.re → LSeriesSummable (w ψ) s
+hsum :
+  Summable fun b =>
+    3 * LSeries.term (w 1) (1 + ↑x) b + 4 * LSeries.term (w χ) (1 + ↑x + I * ↑y) b +
+      LSeries.term (w (χ ^ 2)) (1 + ↑x + 2 * I * ↑y) b
+⊢ ℕ
+TableRegion.lean:183:40: error: don't know how to synthesize implicit argument
+  @OfNat.ofNat (DirichletCharacter ℂ ?m.296) 1 One.toOfNat1
+context:
+N : ℕ
+χ : DirichletCharacter ℂ N
+inst✝ : NeZero N
+x : ℝ
+hx : 0 < x
+y : ℝ
+hre0 : 1 < (1 + ↑x).re
+hre1 : 1 < (1 + ↑x + I * ↑y).re
+hre2 : 1 < (1 + ↑x + 2 * I * ↑y).re
+hs : ∀ (ψ : DirichletCharacter ℂ N) {s : ℂ}, 1 < s.re → LSeriesSummable (w ψ) s
+hsum :
+  Summable fun b =>
+    3 * LSeries.term (w 1) (1 + ↑x) b + 4 * LSeries.term (w χ) (1 + ↑x + I * ↑y) b +
+      LSeries.term (w (χ ^ 2)) (1 + ↑x + 2 * I * ↑y) b
+⊢ OfNat (DirichletCharacter ℂ ?m.296) 1
+TableRegion.lean:172:47: error: unsolved goals
+N : ℕ
+χ : DirichletCharacter ℂ N
+inst✝ : NeZero N
+x : ℝ
+hx : 0 < x
+y : ℝ
+hre0 : 1 < (1 + ↑x).re
+hre1 : 1 < (1 + ↑x + I * ↑y).re
+hre2 : 1 < (1 + ↑x + 2 * I * ↑y).re
+hs : ∀ (ψ : DirichletCharacter ℂ N) {s : ℂ}, 1 < s.re → LSeriesSummable (w ψ) s
+hsum :
+  Summable fun b =>
+    3 * LSeries.term (w 1) (1 + ↑x) b + 4 * LSeries.term (w χ) (1 + ↑x + I * ↑y) b +
+      LSeries.term (w (χ ^ 2)) (1 + ↑x + 2 * I * ↑y) b
+⊢ 0 ≤ (↑3 * L (w 1) (1 + ↑x) + ↑4 * L (w χ) (1 + ↑x + I * ↑y) + L (w (χ ^ 2)) (1 + ↑x + 2 * I * ↑y)).re
+'TableRegion.exp_LSeries_w' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'TableRegion.product_ge_one' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

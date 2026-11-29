@@ -1,0 +1,18 @@
+constants reached: 227003
+New.eventually_norm_logDeriv_entireL_le: not reached
+New.norm_logDeriv_entireL_le: reached
+New.pow_three_le_mul_norm_regularL_pow: reached
+DirichletCharacter.norm_LSeries_product_ge_one: reached
+TableRegion.product_ge_one: reached
+TableRegion.exp_LSeries_w: reached
+TableRegion.Copy.region: reached
+TableZeta.principal_bound: reached
+New.eventually_abs_primeRemainder_le: not reached
+New.eventually_primeRemainder_le_mul_rpow: not reached
+New.IsPolar.landau: not reached
+TableLandauLemma.landau_extend: reached
+New.eventually_abs_le_inv_pow_of_transform: reached
+New.Data.primeRemainder_le: reached
+MediumPNT: not reached
+Chebyshev.psi_le_const_mul_self: reached
+New.grh: not reached

@@ -1,0 +1,47 @@
+{
+  "sha256": "f4f08af65321e4ade5f30bd623aeead99d46894fa2e39e4ed2ef673a75e674ce",
+  "lean_exit": 0,
+  "probes": {
+    "New.eventually_norm_logDeriv_entireL_le": 0,
+    "New.norm_logDeriv_entireL_le": 0,
+    "New.pow_three_le_mul_norm_regularL_pow": 0,
+    "DirichletCharacter.norm_LSeries_product_ge_one": 1,
+    "TableRegion.product_ge_one": 1,
+    "TableRegion.exp_LSeries_w": 1,
+    "TableRegion.Copy.region": 1,
+    "TableZeta.principal_bound": 1,
+    "New.eventually_abs_primeRemainder_le": 0,
+    "New.eventually_primeRemainder_le_mul_rpow": 0,
+    "New.IsPolar.landau": 0,
+    "TableLandauLemma.landau_extend": 1,
+    "New.eventually_abs_le_inv_pow_of_transform": 1,
+    "New.Data.primeRemainder_le": 1,
+    "MediumPNT": 0,
+    "Chebyshev.psi_le_const_mul_self": 1,
+    "New.grh": 0
+  },
+  "paths": {
+    "New.norm_logDeriv_entireL_le": [],
+    "DirichletCharacter.norm_LSeries_product_ge_one": [
+      "TableClose.rh_of_table_region",
+      "TableNear.rh_of_far_rows",
+      "TableCriterion.nonvanishing_of_rows'",
+      "DirichletCharacter.LFunction_ne_zero_of_one_le_re",
+      "DirichletCharacter.LFunction_ne_zero_of_re_eq_one",
+      "_private.Mathlib.NumberTheory.LSeries.Nonvanishing.0.DirichletCharacter.LFunction_ne_zero_of_not_quadratic_or_ne_one",
+      "DirichletCharacter.norm_LFunction_product_ge_one",
+      "DirichletCharacter.norm_LSeries_product_ge_one"
+    ],
+    "Chebyshev.psi_le_const_mul_self": [
+      "TableClose.rh_of_table_region",
+      "TableClose.far_rows",
+      "TableClose.abs_primeRemainder_le",
+      "New.abs_primeRemainder_exp_sub_le",
+      "New.abs_primeRemainder_sub_le",
+      "New.abs_countError_le",
+      "New.sum_Icc_vonMangoldt_le_six_mul",
+      "Chebyshev.psi_le_const_mul_self"
+    ]
+  },
+  "constants_reached": 226999
+}

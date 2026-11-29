@@ -1,0 +1,249 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-29T21:43:17Z
+push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [23472/23482] Replayed Stage3.TablePiR
+warning: Stage3/TablePiR.lean:184:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [23474/23482] Replayed Stage3.TableLogZeta
+warning: Stage3/TableLogZeta.lean:82:2: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [23476/23482] Replayed TableRegion
+warning: TableRegion.lean:44:51: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TableRegion.lean:118:59: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: TableRegion.lean:363:0: 'TableRegion.exp_LSeries_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TableRegion.lean:364:0: 'TableRegion.product_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TableRegion.lean:365:0: 'TableRegion.Copy.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23478/23482] Replayed TableNear
+info: TableNear.lean:282:0: 'TableNear.rh_of_far_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23480/23482] Replayed TableClose
+info: TableClose.lean:100:0: 'TableClose.rh_of_table_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (23482 jobs).
+ 
+TableRegion.lean:44:51: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+TableRegion.lean:118:59: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'TableRegion.exp_LSeries_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableRegion.product_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableRegion.Copy.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ 
+'TableNear.rh_of_far_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ 
+'TableClose.rh_of_table_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ 
+{
+  "target": "Twisted",
+  "build_exit": 0,
+  "build_jobs": 23482,
+  "build_seconds": 6.6,
+  "files": {
+    "TableRegion.lean": {
+      "sha256": "c3933058449471599a5287792a18393c92b9dfa6401df739a4c0fd33fb6863dc",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 0,
+      "calls_New_grh": 0,
+      "calls_main_inequality": 0,
+      "calls_rh_proof_pnt": 0,
+      "calls_rh_proof_one_sided": 0,
+      "calls_nonvanishing_rows_prime": 0,
+      "calls_rh_of_far_rows": 0,
+      "calls_rh_of_principal": 0,
+      "calls_rh_proof_entireL_bound": 0,
+      "calls_rh_proof_logDerivMean_bound": 0,
+      "calls_pnt_ZetaZeroFree": 0,
+      "calls_pnt_LogDerivZetaBoundedAndHolo": 0,
+      "calls_pnt_ZetaNoZerosInBox": 0,
+      "calls_pnt_vertical_lines": 0,
+      "calls_MediumPNT": 0,
+      "calls_LFunctionTrivChar_eq_mul_riemannZeta": 0,
+      "calls_mathlib_product": 0,
+      "calls_table_product": 1,
+      "calls_table_region": 1,
+      "calls_principal_bound": 0,
+      "calls_exp_LSeries_w": 5
+    },
+    "TableNear.lean": {
+      "sha256": "aac27100d518ef84e348b93f95ed59224cf0d11a7f76edd3dd0e8fa8bcc318c1",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 0,
+      "calls_New_grh": 0,
+      "calls_main_inequality": 1,
+      "calls_rh_proof_pnt": 0,
+      "calls_rh_proof_one_sided": 0,
+      "calls_nonvanishing_rows_prime": 1,
+      "calls_rh_of_far_rows": 0,
+      "calls_rh_of_principal": 0,
+      "calls_rh_proof_entireL_bound": 0,
+      "calls_rh_proof_logDerivMean_bound": 0,
+      "calls_pnt_ZetaZeroFree": 0,
+      "calls_pnt_LogDerivZetaBoundedAndHolo": 0,
+      "calls_pnt_ZetaNoZerosInBox": 0,
+      "calls_pnt_vertical_lines": 0,
+      "calls_MediumPNT": 0,
+      "calls_LFunctionTrivChar_eq_mul_riemannZeta": 0,
+      "calls_mathlib_product": 0,
+      "calls_table_product": 0,
+      "calls_table_region": 0,
+      "calls_principal_bound": 0,
+      "calls_exp_LSeries_w": 0
+    },
+    "TableClose.lean": {
+      "sha256": "9e3f2bb0ca4c6125ea507a1c266cfb3d290a8ea63e1d778a0ab5a102b1ebb366",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 0,
+      "calls_New_grh": 0,
+      "calls_main_inequality": 0,
+      "calls_rh_proof_pnt": 0,
+      "calls_rh_proof_one_sided": 0,
+      "calls_nonvanishing_rows_prime": 0,
+      "calls_rh_of_far_rows": 0,
+      "calls_rh_of_principal": 0,
+      "calls_rh_proof_entireL_bound": 0,
+      "calls_rh_proof_logDerivMean_bound": 0,
+      "calls_pnt_ZetaZeroFree": 0,
+      "calls_pnt_LogDerivZetaBoundedAndHolo": 0,
+      "calls_pnt_ZetaNoZerosInBox": 0,
+      "calls_pnt_vertical_lines": 0,
+      "calls_MediumPNT": 0,
+      "calls_LFunctionTrivChar_eq_mul_riemannZeta": 0,
+      "calls_mathlib_product": 0,
+      "calls_table_product": 0,
+      "calls_table_region": 2,
+      "calls_principal_bound": 1,
+      "calls_exp_LSeries_w": 0
+    }
+  },
+  "theorems": {
+    "TableRegion.exp_LSeries_w": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    },
+    "TableRegion.product_ge_one": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    },
+    "TableRegion.Copy.region": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    },
+    "TableNear.rh_of_far_rows": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    },
+    "TableClose.rh_of_table_region": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    }
+  }
+}
+New.norm_logDeriv_entireL_le:
+  []
+DirichletCharacter.norm_LSeries_product_ge_one:
+  [TableClose.rh_of_table_region,
+ TableNear.rh_of_far_rows,
+ TableCriterion.nonvanishing_of_rows',
+ DirichletCharacter.LFunction_ne_zero_of_one_le_re,
+ DirichletCharacter.LFunction_ne_zero_of_re_eq_one,
+ _private.Mathlib.NumberTheory.LSeries.Nonvanishing.0.DirichletCharacter.LFunction_ne_zero_of_not_quadratic_or_ne_one,
+ DirichletCharacter.norm_LFunction_product_ge_one,
+ DirichletCharacter.norm_LSeries_product_ge_one]
+Chebyshev.psi_le_const_mul_self:
+  [TableClose.rh_of_table_region,
+ TableClose.far_rows,
+ TableClose.abs_primeRemainder_le,
+ New.abs_primeRemainder_exp_sub_le,
+ New.abs_primeRemainder_sub_le,
+ New.abs_countError_le,
+ New.sum_Icc_vonMangoldt_le_six_mul,
+ Chebyshev.psi_le_const_mul_self]
+constants reached: 226999
+New.eventually_norm_logDeriv_entireL_le: not reached
+New.norm_logDeriv_entireL_le: not reached
+New.pow_three_le_mul_norm_regularL_pow: not reached
+DirichletCharacter.norm_LSeries_product_ge_one: reached
+TableRegion.product_ge_one: reached
+TableRegion.exp_LSeries_w: reached
+TableRegion.Copy.region: reached
+TableZeta.principal_bound: reached
+New.eventually_abs_primeRemainder_le: not reached
+New.eventually_primeRemainder_le_mul_rpow: not reached
+New.IsPolar.landau: not reached
+TableLandauLemma.landau_extend: reached
+New.eventually_abs_le_inv_pow_of_transform: reached
+New.Data.primeRemainder_le: reached
+MediumPNT: not reached
+Chebyshev.psi_le_const_mul_self: reached
+New.grh: not reached
+ 
+# exit 0 after 97.327s, ended 2026-11-29T21:44:55Z
