@@ -1313,3 +1313,12 @@ different values. Alpoge's copies number about `x^11` because his field has that
 which carries the whole prime sum at an error that does not grow with the chain.
 B7.3b, next: an iterated map on the table that carries a row's residual once per step at an error that does not
 grow with the number of steps; differencing is iterated, and its stencil weights sum to `2^d`, so it is sized first.
+
+**B7.3b, differencing sized (2026-11-29).** Measured, exploratory, unlogged (`depth_error.py`, rows 50–91): the
+residual of cell `(r, d)`, `E(r,d) = ∑_k (−1)^k (d choose k) R_{r−k}`, has rms `E/2^(r/2)` = 0.0091, 0.0409,
+0.2830, 2.2097 at d = 0, 4, 8, 12; the growth per depth runs 1.32 → 1.68, toward `1 + 1/√2 = 1.707`.
+Row `r` enters with weight 1 at every depth, so the signal stays one copy and the error grows about `1.7^d`.
+Alpoge's lifts need the reverse: the signal `m` copies and the error flat. Differencing is ruled out as the lift.
+What a lift must do, stated for the table: a map `T` on row sequences with `T(R)` containing `R_r` with weight
+`k` after `k` steps and the other rows' weight bounded independent of `k`; a positive-weight average does that
+(the signal adds, the errors average), so the next candidate is an averaging operator whose weights are positive.
