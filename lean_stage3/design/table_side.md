@@ -1301,3 +1301,15 @@ permutes the places and each place sees the same prime sum. The sub-cells and th
 The dyadic alias comb is a symmetry that repeats one zero's term with the same height; it acts on the zeros' side.
 B7.3a, next: state the comb as an exact identity on the row residual (each zero `ρ` and its aliases
 `ρ + 2πin/log 2` give the same row term), and size what it repeats.
+
+**B7.3a, sized (2026-11-29): the alias comb gives no copies.** At an integer row `r`,
+`2^((ρ + 2πin/log 2)·r) = 2^(ρr)·e^(2πinr) = 2^(ρr)`, so the rows identify a zero with its aliases. That folds
+the zeros onto a circle of length `2π/log 2`; it repeats no row residual, so it supplies zero lifts.
+Count of what the table's integer data offers: rows, depths and cells containing row `r` number at most
+polynomially many in `r` (`(D choose 2)`-many cells to depth `D`); the sub-cells and the bases give `2^(r/2)` but
+different values. Alpoge's copies number about `x^11` because his field has that degree (`Data/Sizes.lean`,
+`2^s ≤ f ≤ q₁ ≤ x¹²`). So the copies act on the primes inside a row, a set of size near `2^r/r`, and the table's
+counterpart of his places is the row split by residue class: `π(2^r; q, c) − π(2^(r−1); q, c)` for `c ∈ (ℤ/q)ˣ`
+with `q` up to a power of `2^r`.
+B7.3b, next: measure the class-split rows at small `q` and look for a combination over `(ℤ/q)ˣ` that repeats
+one row's residual, the counterpart of `totalRemainder_eq`.
