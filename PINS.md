@@ -60,6 +60,17 @@ below with their outcome.
                 committed in d1b7bf23.
     OUT         B7.2.6–B7.2.10.
 
+### 2026-11-28 · block B6.2c of `lean_stage3/design/target_logsaving.md`: `Stage3/GLogSaving.lean`
+
+    DONE        `Stage3/GLogSaving.lean` with `c0_eq_zero`, `gLogSaving`, `rh_of_transfer_only`:
+                under PNT+'s log saving the constant of G is zero and `StmtGLogSaving` holds, so
+                RH follows from `StmtTransfer` alone; standard axioms, committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
+                commit; built beside other builders, one `lake` process at a time, staging
+                under `.git/stage-lock` only its own lines of shared files.
+    DEPENDS     B6.2a (0628), B6.2b (0631), B6.1 (0627) committed.
+    OUT         `StmtTransfer`.
+
 ### 2026-11-28 · block B7.2.11 of `lean_stage3/design/table_side.md`: `Stage3/TableLandauClose.lean`
 
     DONE        `Stage3/TableLandauClose.lean` with `Z_ne_zero_at`, `extend`, `integrable_all`,
