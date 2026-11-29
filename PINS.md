@@ -68,6 +68,8 @@ below with their outcome.
     ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
                 commit; built beside other builders, one `lake` process at a time, staging
                 under `.git/stage-lock` only its own lines of shared files.
+                The brief names branch `main`; the tree is on `claude/serene-knuth-jcsdkx`,
+                and the commit goes there, with no switch (builder, unit 0641).
     DEPENDS     B6.2a (0628), B6.2b (0631), B6.1 (0627) committed.
     OUT         `StmtTransfer`.
 

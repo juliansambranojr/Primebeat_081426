@@ -1,0 +1,27 @@
+key	value	source
+module_lines	338	wc -l lean_stage3/Stage3/GLogSaving.lean
+theorems_proved	9	grep -c ^theorem lean_stage3/Stage3/GLogSaving.lean
+defs	0	grep -c ^def lean_stage3/Stage3/GLogSaving.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/GLogSaving.lean
+pins	3	c0_eq_zero, gLogSaving, rh_of_transfer_only
+errors_first	0	first lake build Stage3.GLogSaving, lines error: Stage3/GLogSaving.lean
+roots	0	no error on the first build
+cascade_lines	0	no pin cascade
+builds	1	lake build Stage3.GLogSaving once; a replay read the warnings, none; the package build and run/build.log replayed it
+scratch_passes	1	one run of the scratchpad file, the LOOP.md section 2 pass
+scratch_examples	15	grep -c ^example on the scratchpad file
+scratch_fails	2	two error lines, the scratch file's own examples of WindowsOfRH.c0 and LandauMellinG.Phi as values, noncomputable; no composed name failed
+gate_refusals	2	orient gate: a heredoc naming the library path, then the names script after the session crumb was lost (TRAPS B13)
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	2	PINS.md: the go for this slice, and the branch the brief names
+extra_theorems	0	the module's theorems are the block's Theorems line
+traps_hit	0	no build error, so no row hit
+traps_added	0	no new row
+traps_edited	0	no row edited
+jobs_module	8850	run/build.log, lake build Stage3.GLogSaving
+jobs_package	9052	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	29	lean_stage3/LOOP.md version line at HEAD when the loop was read
+loop_edit	30	lean_stage3/LOOP.md version line after this unit's edit
+design	target_logsaving.md#b62c	B6.2c The constant is zero under the log saving, and the leaf

@@ -1,0 +1,23 @@
+# check_prose_source.py  2026-11-29T08:02:00Z
+# unit: 0641-g-log-saving
+# sources searched: 1202
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1541
+  Source: session transcript, 2026-11-28, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28031
+  I think you should run the loop until we are done. 60 sec
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a849910adb6087c70.jsonl:2254
+  Build one Lean module under the repo's module loop: block B6.2c of lean_stage3/design/target_logsavi...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a849910adb6087c70.jsonl:1760
+  theorem c0_eq_zero (h : PsiLogSaving.StmtPsiLogSaving) : WindowsOfRH.c0 = 0 := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a849910adb6087c70.jsonl:1770
+  theorem gLogSaving : TargetTransfer.StmtGLogSaving := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a849910adb6087c70.jsonl:1795
+  theorem rh_of_transfer_only (hT : TargetTransfer.StmtTransfer) : RiemannHypothesis :=
+
+# 6 found, 0 missing

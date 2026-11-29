@@ -152,7 +152,7 @@ every `B` (B6.2a). Then `E/t²` is integrable and `|r y| ≤ y/(B·(log y)^B)` (
                r_le_of_saving.
     Open.      none. Next: B6.2c.
 
-### B6.2c The constant is zero under the log saving, and the leaf — SKETCH (B6.2d folded in)
+### B6.2c The constant is zero under the log saving, and the leaf — PROVED (unit 0641: `GLogSaving.c0_eq_zero`, `GLogSaving.gLogSaving`, `GLogSaving.rh_of_transfer_only`; B6.2d folded in)
 
     Objects.   `WindowsOfRH.E, c0, r` and `PsiTail.G_eq_of_integrable` (B6.2b): `G y = c0·y + r y`
                on `(1, ∞)`. `LandauMellinG.Phi` is G's Mellin transform (`mellin_G`), regular at 1
