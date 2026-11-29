@@ -118,4 +118,4 @@ below, taken before this section existed, equals the sidecar.
 - secondary: `t = 0.02` observed 2512, null mean 1953.48, `p` = 0.08091908091908091; `t = 0.1` observed 10909, null mean 9746.17, `p` = 0.2007992007992008; mean correlation between windows in the null −0.0018; observed-to-null ratio by window: median 0.722, mean 1.212, from 0.0 to 11.533, above one in 15 of 48 windows
 - mechanical output of the decision rule: `consistent_with_chance`
 - output: `results/O104_base2_deep.json`
-- `verdict`: (Julian's to write)
+- `verdict`: `consistent_with_chance` — base 2's unseen deep edges show no excess of two thirds or more (four fifths caught 0.8 of the time); the count is about a fifth over the null mean, carried by a few windows, unproven. (Julian's word, 2026-11-29: "the line is fine")

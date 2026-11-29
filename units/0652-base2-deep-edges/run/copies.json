@@ -1,0 +1,9 @@
+{
+ "copies_match": {
+  "O104_base2_deep.json": true,
+  "O104_power.json": true,
+  "O104_validation.json": true,
+  "O104_asymptotic_check.json": true
+ },
+ "all_match": true
+}

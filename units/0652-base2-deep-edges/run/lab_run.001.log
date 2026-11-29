@@ -1,0 +1,4 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-29T00:27:43Z
+{'O104_base2_deep.json': True, 'O104_power.json': True, 'O104_validation.json': True, 'O104_asymptotic_check.json': True}
+# exit 0 after 0.019s, ended 2026-11-29T00:27:43Z
