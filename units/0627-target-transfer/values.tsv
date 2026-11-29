@@ -1,0 +1,19 @@
+key	value	source
+module_lines	142	wc -l lean_stage3/Stage3/TargetTransfer.lean
+theorems_proved	3	grep -c ^theorem lean_stage3/Stage3/TargetTransfer.lean
+defs	2	grep -c ^def lean_stage3/Stage3/TargetTransfer.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/TargetTransfer.lean
+pins	3	windowBound_of_transfer, target_of_transfer, rh_of_transfer
+errors_first	0	first lake build Stage3.TargetTransfer, lines error: Stage3/TargetTransfer.lean
+roots	0	no error on the first build
+builds	2	the first compile, and one after the header edit for the slug; the package build and run/build.log replayed the second
+hyps_dropped	0	every hypothesis of the block kept; θ < 1 is unused and gave no warning
+traps_added	1	lean_stage3/TRAPS.md row B12
+trap_row	B12	lean_stage3/TRAPS.md, Bench and gate traps
+assumed_pins	0	no hypothesis beyond the block's
+jobs_module	8738	run/build.log, lake build Stage3.TargetTransfer
+jobs_package	9038	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	22	lean_stage3/LOOP.md version line
+design	target_transfer.md#b61	B6.1 The transfer and a log saving give the target

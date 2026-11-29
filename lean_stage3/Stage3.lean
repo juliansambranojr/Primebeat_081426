@@ -195,7 +195,9 @@ import Stage3.NoHoles
 import Stage3.PerfectFit
 import Stage3.Doubling
 import Stage3.Target
+import Stage3.TargetTransfer
 import Stage3.WindowsOfRH
+import Stage3.PsiLogSaving
 import Stage3.ResidueRoute
 import Stage3.LadderAssembly
 import Stage3.ReachRoute

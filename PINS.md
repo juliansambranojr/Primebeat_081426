@@ -22,6 +22,78 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-28 · the loop on pieces A and B: the table to RH, `Stage3.Target`
+
+    DONE        A: a one-sided criterion that ends at RH, found or built in Stage3.
+                B: `lean_stage3/design/target_transfer.md`, the design for proving
+                `Stage3.Target` on our path, every name opened this session.
+    ASSUMED     Julian's "run the loop until we are done" covers A and B as stated
+                in the loop prompt; "can use parts of alpoge's proof" lets the
+                design read and cite the RH proof's source at 7c4ccbd.
+    DEPENDS     B's transfer step for the table's own weights: Julian's how.
+    OUT         Ported files, lean/ and the capstone: they run from RH to the table.
+
+### 2026-11-28 · block B7.1 of `lean_stage3/design/table_side.md`: `Stage3/TableLower.lean`
+
+    DONE        `Stage3/TableLower.lean` with `cellResid_zero`, `resid_telescope`,
+                `piLower_of_rowsLower`: the table's rows from below give π from below,
+                standard axioms, committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for each slice and its
+                commit; built beside B6.1 and B6.2a, one `lake` process at a time.
+    DEPENDS     nothing for this block.
+    OUT         B7.2 (the π-form Landau criterion) and B7.3 (the rows' bound itself).
+
+### 2026-11-28 · block B6.2a of `lean_stage3/design/target_logsaving.md`: `Stage3/PsiLogSaving.lean`
+
+    DONE        `Stage3/PsiLogSaving.lean` with `psiLogSaving : StmtPsiLogSaving`
+                from PNT+ `MediumPNT`, standard axioms, committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for each slice
+                and its commit; built beside B6.1, one `lake` process at a time.
+    DEPENDS     nothing for this block.
+    OUT         B6.2b–d (integrability, the constant, the leaf): later blocks.
+
+### 2026-11-28 · block B6.1 of `lean_stage3/design/target_transfer.md`: `Stage3/TargetTransfer.lean`
+
+    DONE        `Stage3/TargetTransfer.lean` with `windowBound_of_transfer`,
+                `target_of_transfer`, `rh_of_transfer` on the leaves `StmtTransfer`
+                and `StmtGLogSaving`, standard axioms, committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for each slice
+                and its commit, as his standing "log + commit each rung".
+    DEPENDS     nothing for this block.
+    OUT         Discharging either leaf: B6.2 is the log saving, the transfer is B6.3+.
+
+### 2026-11-28 · RH applied in one kernel: `StmtRoute13` with no hypothesis, on the RH proof's toolchain
+
+    DONE        a Lake project `lean_rh/` on leanprover/lean4:v4.37.0-rc1 that requires the RH
+                proof at commit 7c4ccbd (unit 0622) and holds a port of `Stage3.RouteTight`'s
+                closure (58 Stage3 modules, 24 PNT+ modules, 51233 lines); a theorem
+                `route13 : WeakDepths.StmtRoute13` whose proof applies `riemannHypothesis` to
+                `weakWindow13_of_RH`; `lake build` exit 0 and `#print axioms route13` showing
+                propext, Classical.choice, Quot.sound only
+    ASSUMED     Julian's "Do actual work" after "just put it together" asks for the connection the
+                weld names, RH discharged as a theorem; the first half (RH to the window) goes
+                first because it is 82 modules against the capstone side's 1865
+    DEPENDS     nothing from Julian to start; disk and build time on the Mac
+    OUT         the capstone side (lean/, 1865 modules, 1800 generated π-term files) until this half
+                builds; any change to lean/ or lean_stage3/ themselves (the port is a copy); commits
+
+### 2026-11-28 · The fast route to π(2^m) mod 2 on the Mac: rows 81 to 92 against the π list, then row 93
+
+    DONE        corner-cloud's `analysis/2026-11-28/fast_parity/` at 3b060cfc, copied by
+                `git archive` into `analysis/2026-11-28/fast_parity_mac/`, builds with Apple
+                clang and libomp; `test_dsum2` passes; rows 72 and 76 give the cloud's whole
+                output line; then rows 81 to 92 run with each parity compared to the π list,
+                then row 93, all in the background, every line in `rows.log`
+    ASSUMED     Julian's "Start" (2026-11-28) answers the question just asked: build, check
+                72 and 76, then run 81 to 93. Rows 81 to 92 start only if 72 and 76 match.
+                OMP_NUM_THREADS is 12, the Mac's performance cores. The Mac copy of the
+                driver replaces `date +%s.%N`, which macOS date lacks, and the thread count;
+                the cloud's files stay as they are.
+    DEPENDS     libomp, installed; the π list `units/0641-corner-residues/run/pi_2pow.txt`
+                from the same commit
+    OUT         a unit for the rows (ask Julian when they are in); committing anything on
+                the corner branch; merging claude/corner-cloud here
+
 ### 2026-11-27 · TuringRun600, Turing's method from height 438.626 to about 601.6, built in the kernel on the Mac
 
     DONE        `checks/turingrun600/gen_turingrun600.py --n 342 --write` regenerates
