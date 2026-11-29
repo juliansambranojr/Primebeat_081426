@@ -823,8 +823,21 @@ it uses B7.2.8 only.
                `= ∑' ofReal (a n)` (`ofReal_integral_eq_lintegral_ofReal` with (4)),
                `= ofReal (∑' a n) < ∞` (`ENNReal.ofReal_tsum_of_nonneg` with `Summable a`, `ENNReal.ofReal_lt_top`).
                Then `⟨z, by linarith, ⟨meas, finite⟩⟩` on `volume.restrict (Ioi X)`.
-    Composes.  TableMellinHolo.Mk, Mk_integrable, Mk_hasDerivAt, iteratedDeriv_Mk, Mk_real (B7.2.8,
-                 statements there)
+    Composes.  (from `Stage3/TableMellinHolo.lean`, unit 0637, namespace `TableMellinHolo`)
+               def Mk (H : ℝ → ℝ) (X : ℝ) (k : ℕ) (s : ℂ) : ℂ :=
+                 ∫ y in Set.Ioi X, (H y : ℂ) * (-(Real.log y : ℂ)) ^ k * (y : ℂ) ^ (-s - 1)
+               theorem Mk_integrable {H : ℝ → ℝ} {X σ₀ : ℝ} (hX : 1 ≤ X)
+                 (hm : AEStronglyMeasurable (fun y => (H y : ℂ)) (volume.restrict (Set.Ioi X)))
+                 (hint : IntegrableOn (fun y => H y * y ^ (-σ₀ - 1)) (Set.Ioi X))
+                 (k : ℕ) {s : ℂ} (hs : σ₀ < s.re) :
+                 IntegrableOn (fun y : ℝ => (H y : ℂ) * (-(Real.log y : ℂ)) ^ k * (y : ℂ) ^ (-s - 1))
+                   (Set.Ioi X)
+               theorem Mk_hasDerivAt (hX hm hint as Mk_integrable) (k : ℕ) {s : ℂ} (hs : σ₀ < s.re) :
+                 HasDerivAt (Mk H X k) (Mk H X (k + 1) s) s
+               theorem Mk_real (H : ℝ → ℝ) (X : ℝ) (hX : 0 ≤ X) (σ : ℝ) (k : ℕ) :
+                 Mk H X k (σ : ℂ) = (-1) ^ k *
+                   ((∫ y in Set.Ioi X, H y * Real.log y ^ k * y ^ (-σ - 1) : ℝ) : ℂ)
+               (open `Stage3/TableMellinHolo.lean` at `iteratedDeriv_Mk` only, for its induction)
                lemma Complex.hasSum_taylorSeries_on_ball ⦃f : ℂ → E⦄ ⦃c : ℂ⦄ ⦃r : ℝ⦄
                  (hf : DifferentiableOn ℂ f (Metric.ball c r)) ⦃z : ℂ⦄ (hz : z ∈ Metric.ball c r) :
                  HasSum (fun n : ℕ ↦ (n ! : ℂ)⁻¹ • (z - c) ^ n • iteratedDeriv n f c) (f z)

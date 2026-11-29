@@ -1,6 +1,6 @@
 # The design loop
 
-version: 19
+version: 20
 
 What LOOP.md is for the executor, this file is for the orchestrator. One
 worksheet block, from the sketch to a briefed agent to a checked unit.
@@ -101,6 +101,10 @@ in angle brackets; delete a line only when it has nothing to say.
       TRAPS 154). A hint for `s ≠ 0` from `1 < s.re` is
       `fun h => by rw [h, Complex.zero_re] at hs; linarith`, never `by simp [h] at hs`
       (unit 0636: the `simp` left `1 < 0` unclosed).
+- [ ] Composes quotes each statement, never "as quoted in <block>" or "statements there"
+      (unit 0637: the builder copied B7.2.4's call from another file rather than open B7.2.4).
+      A helper the Proof line states for two theorems is a Theorems line (unit 0637:
+      `integrand_norm_le`).
 - [ ] The Module line's imports are grepped like Composes, never "as X does" (unit 0628:
       the block said ExplicitBump imports MediumPNT; it imports only Mathlib). With two
       builders in the tree, each brief says to stage only its own `import` line of
