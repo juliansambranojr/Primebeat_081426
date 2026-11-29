@@ -1,0 +1,2 @@
+'TableZeta.principal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableZeta.rh_of_plain_table_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]

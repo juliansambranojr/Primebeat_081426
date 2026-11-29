@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0649-principal-character-from-zeta",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "ece8820371d09539d203b1a40a6fce33183a2079",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "638084f7787446285c380131061cc9675a4f87e99f62b6e2bda7165891b3ef13",
+    "run_start": "2026-11-29T20:38:01Z",
+    "run_end": "2026-11-29T20:38:43Z",
+    "wall_s": 42.63970758402138
+  }
+}

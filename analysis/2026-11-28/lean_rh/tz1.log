@@ -1,0 +1,25 @@
+TableZeta.lean:62:20: error(lean.unknownIdentifier): Unknown constant `DifferentiableAt.finset_prod`
+TableZeta.lean:114:65: error: Application type mismatch: The argument
+  hζ
+has type
+  riemannZeta s ≠ 0
+but is expected to have type
+  s ≠ 0
+in the application
+  mul_ne_zero hE.left hζ
+TableZeta.lean:115:7: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+TableZeta.lean:80:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+TableZeta.lean:253:8: error: (kernel) unknown constant 'TableZeta.principal_bound'
+'TableZeta.principal_bound' does not depend on any axioms
+'TableZeta.rh_of_plain_table_zeta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TableZeta.rh_of_plain_table_zeta]

@@ -1,0 +1,126 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-29T20:38:01Z
+ed Lib.DiscreteSeries.Bruhat.BigCell
+warning: src/Lib/DiscreteSeries/Bruhat/BigCell.lean:429:27: This simp argument is unused:
+  ← Subgroup.coe_inv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [orbitPoint, inv_inv]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [23217/23268] Replayed TwistedTable
+info: TwistedTable.lean:107:0: 'TwistedTable.rh_of_twisted_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23224/23268] Replayed TablePolar
+info: TablePolar.lean:203:0: 'TablePolar.landau' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23226/23268] Replayed TableCriterion
+info: TableCriterion.lean:101:0: 'TableCriterion.rh_of_twisted_table'' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23228/23268] Replayed TableFarRows
+info: TableFarRows.lean:189:0: 'TableFarRows.rh_of_far_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TableFarRows.lean:190:0: 'TableFarRows.rh_of_twisted_far_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23230/23268] Replayed TablePrincipal
+info: TablePrincipal.lean:106:0: 'TablePrincipal.rh_of_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23264/23268] Replayed PrimeNumberTheoremAnd.MediumPNT
+info: PrimeNumberTheoremAnd/MediumPNT.lean:4284:0: 'MediumPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23266/23268] Replayed TableZeta
+info: TableZeta.lean:272:0: 'TableZeta.principal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TableZeta.lean:273:0: 'TableZeta.rh_of_plain_table_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (23268 jobs).
+ 
+'TablePrincipal.rh_of_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ 
+'TableZeta.principal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableZeta.rh_of_plain_table_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+ 
+{
+  "target": "Twisted",
+  "build_exit": 0,
+  "build_jobs": 23268,
+  "build_seconds": 5.5,
+  "files": {
+    "TablePrincipal.lean": {
+      "sha256": "82b313f7eb9119f4030be40ef8e20bf4cf898f4dce06c0d4d0d9abe2372d64c5",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 0,
+      "calls_New_grh": 0,
+      "calls_main_inequality": 0,
+      "calls_rh_proof_pnt": 0,
+      "calls_rh_proof_one_sided": 0,
+      "calls_nonvanishing_rows_prime": 0,
+      "calls_rh_of_far_rows": 1,
+      "calls_rh_of_principal": 1,
+      "calls_rh_proof_entireL_bound": 2,
+      "calls_rh_proof_logDerivMean_bound": 0,
+      "calls_pnt_ZetaZeroFree": 0,
+      "calls_pnt_LogDerivZetaBoundedAndHolo": 0,
+      "calls_pnt_ZetaNoZerosInBox": 0,
+      "calls_pnt_vertical_lines": 0,
+      "calls_MediumPNT": 0,
+      "calls_LFunctionTrivChar_eq_mul_riemannZeta": 0
+    },
+    "TableZeta.lean": {
+      "sha256": "2a25611b2f172528a1de4460ed227ff9436884d066b412a576dddc0deb7804cf",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 0,
+      "calls_New_grh": 0,
+      "calls_main_inequality": 0,
+      "calls_rh_proof_pnt": 0,
+      "calls_rh_proof_one_sided": 0,
+      "calls_nonvanishing_rows_prime": 0,
+      "calls_rh_of_far_rows": 0,
+      "calls_rh_of_principal": 1,
+      "calls_rh_proof_entireL_bound": 0,
+      "calls_rh_proof_logDerivMean_bound": 0,
+      "calls_pnt_ZetaZeroFree": 1,
+      "calls_pnt_LogDerivZetaBoundedAndHolo": 1,
+      "calls_pnt_ZetaNoZerosInBox": 1,
+      "calls_pnt_vertical_lines": 1,
+      "calls_MediumPNT": 0,
+      "calls_LFunctionTrivChar_eq_mul_riemannZeta": 1
+    }
+  },
+  "theorems": {
+    "TablePrincipal.rh_of_principal": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    },
+    "TableZeta.principal_bound": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    },
+    "TableZeta.rh_of_plain_table_zeta": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    }
+  }
+}
+# exit 0 after 42.640s, ended 2026-11-29T20:38:43Z

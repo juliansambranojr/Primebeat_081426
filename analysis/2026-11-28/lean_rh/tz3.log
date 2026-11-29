@@ -1,0 +1,78 @@
+TableZeta.lean:114:66: error: unexpected token 'set_option'; expected 'lemma'
+TableZeta.lean:136:12: error: don't know how to synthesize placeholder for argument `w`
+context:
+N : ℕ
+inst✝ : NeZero N
+K : ℝ
+hK0 : 0 ≤ K
+hK : ∀ (w : ℂ), 1 / 2 ≤ w.re → E N w ≠ 0 ∧ DifferentiableAt ℂ (E N) w ∧ ‖logDeriv (E N) w‖ ≤ K
+A₁ : ℝ
+hA₁ : A₁ ∈ Ioc 0 (1 / 2)
+hzf : ∀ (σ t : ℝ), 3 < |t| → σ ∈ Ico (1 - A₁ / Real.log |t| ^ 9) 1 → riemannZeta (↑σ + ↑t * I) ≠ 0
+A₂ C : ℝ
+hC : 0 < C
+hA₂ : A₂ ∈ Ioc 0 (1 / 2)
+hbd : LogDerivZetaHasBound A₂ C
+σ₂ : ℝ
+hσ₂ : σ₂ < 1
+hbox : ∀ (t : ℝ), |t| ≤ 3 → ∀ σ' ≥ σ₂, riemannZeta (↑σ' + ↑t * I) ≠ 0
+A : ℝ := ⋯
+hA_def : A = min A₁ A₂
+hA : 0 < A
+σ₃ : ℝ := ⋯
+hσ₃_def : σ₃ = max σ₂ (1 / 2)
+hσ₃ : σ₃ < 1
+L : ℂ → ℂ := ⋯
+hLdiff : Differentiable ℂ L
+hζne_box : ∀ (s : ℂ), σ₂ ≤ s.re → |s.im| ≤ 3 → riemannZeta s ≠ 0
+hLne : ∀ (s : ℂ), 1 / 2 ≤ s.re → s = 1 ∨ riemannZeta s ≠ 0 → L s ≠ 0
+hlog_eq :
+  ∀ (s : ℂ),
+    s ≠ 1 → 1 / 2 ≤ s.re → riemannZeta s ≠ 0 → logDeriv L s = 1 / (s - 1) + logDeriv (E N) s + logDeriv riemannZeta s
+⊢ ℝ
+TableZeta.lean:135:84: error: unsolved goals
+N : ℕ
+inst✝ : NeZero N
+K : ℝ
+hK0 : 0 ≤ K
+hK : ∀ (w : ℂ), 1 / 2 ≤ w.re → E N w ≠ 0 ∧ DifferentiableAt ℂ (E N) w ∧ ‖logDeriv (E N) w‖ ≤ K
+A₁ : ℝ
+hA₁ : A₁ ∈ Ioc 0 (1 / 2)
+hzf : ∀ (σ t : ℝ), 3 < |t| → σ ∈ Ico (1 - A₁ / Real.log |t| ^ 9) 1 → riemannZeta (↑σ + ↑t * I) ≠ 0
+A₂ C : ℝ
+hC : 0 < C
+hA₂ : A₂ ∈ Ioc 0 (1 / 2)
+hbd : LogDerivZetaHasBound A₂ C
+σ₂ : ℝ
+hσ₂ : σ₂ < 1
+hbox : ∀ (t : ℝ), |t| ≤ 3 → ∀ σ' ≥ σ₂, riemannZeta (↑σ' + ↑t * I) ≠ 0
+A : ℝ := min A₁ A₂
+hA_def : A = min A₁ A₂
+hA : 0 < A
+σ₃ : ℝ := max σ₂ (1 / 2)
+hσ₃_def : σ₃ = max σ₂ (1 / 2)
+hσ₃ : σ₃ < 1
+L : ℂ → ℂ := LFunctionTrivChar₁ N
+hLdiff : Differentiable ℂ L
+hζne_box : ∀ (s : ℂ), σ₂ ≤ s.re → |s.im| ≤ 3 → riemannZeta s ≠ 0
+hLne : ∀ (s : ℂ), 1 / 2 ≤ s.re → s = 1 ∨ riemannZeta s ≠ 0 → L s ≠ 0
+hlog_eq :
+  ∀ (s : ℂ),
+    s ≠ 1 → 1 / 2 ≤ s.re → riemannZeta s ≠ 0 → logDeriv L s = 1 / (s - 1) + logDeriv (E N) s + logDeriv riemannZeta s
+⊢ ∃ M2, ∀ (s : ℂ), 2 ≤ s.re → ‖logDeriv riemannZeta s‖ ≤ M2
+TableZeta.lean:231:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+TableZeta.lean:253:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'TableZeta.principal_bound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'TableZeta.rh_of_plain_table_zeta' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

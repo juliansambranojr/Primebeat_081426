@@ -1478,3 +1478,47 @@ Pieces, in `analysis/2026-11-28/lean_rh/TableFarRows.lean`:
 Built 2026-11-29, unit 0648. `TableFarRows.rh_of_far_rows` (far rows at `q₀` and `1` give RH) and
 `TableFarRows.rh_of_twisted_far_rows` (the far rows discharged by `eventually_abs_primeRemainder_le`) build in the kernel's
 library `Twisted` with the standard three axioms (`tf1.log`, `tf2.log`). `MediumPNT` is unused, as Break 1 says.
+
+### B10 The far rows' principal character from the plain table — BUILT
+
+B9's far rows need `|R_q(y)| ≤ (log y)^(−B)` at `q = q₀` and `q = 1`. The RH proof gets it in one move
+(`eventually_abs_primeRemainder_le`, `New/Reduction/Zeros/PrimeNumberTheorem.lean`): a Tauberian theorem on the transform
+of `v ↦ R_q(e^v)`, which is `(F(s) − F(1))/(s − 1)` with `F = G_q/s`, and `G_q = logDerivMean d q` the mean over the
+characters `ψ` mod `q` of `logDeriv L(s, ψ·(·/d)) − logDeriv L(s, ψ)`, the principal `L` times `s − 1`. Its one analytic
+input is `eventually_norm_logDeriv_entireL_le`: each of these `L` is nonzero with `‖L'/L‖ ≤ 2 l^25` on
+`re s ≥ 1 − l^(−25)`, `|s| ≤ e^l`, for all large `l`.
+
+**Design v1.** Bound the plain table's summand directly: `U(y) = −∫_y^∞ (ψ(t) − t)/t² dt`, from `MediumPNT` and
+Chebyshev's `ψ(t) ≤ 6t` (`sum_Icc_vonMangoldt_le_six_mul`) for integrability; the rest as character rows.
+**Break 1.** The rest is `φ(q)` character rows at `q₀` and their twists, each a prime number theorem of its own; summing
+them back needs the orthogonality identity with its constants. The transform route does all of it in one Tauberian
+step, and each character enters it only through its `L`'s bound. **Fix 1.** Put the table where the transform takes
+its input: the principal character's `L` is `(s − 1)·ζ(s)·∏_{p | q}(1 − p^(−s))`, and `−ζ'/ζ` is the Dirichlet series
+of `Λ`, the plain π table's weights. So B10 replaces the RH proof's bound for `entireL 1` by one from PNT+'s `ζ`.
+
+**Break 2.** Do PNT+'s regions cover `re s ≥ 1 − l^(−25)`, `|s| ≤ e^l`? `ZetaZeroFree` and `LogDerivZetaHasBound`
+hold on `σ ≥ 1 − A/log^9|t|`, `|t| > 3`; at `|s| ≤ e^l`, `log|t| ≤ l`, so `l^(−25) ≤ A·l^(−9) ≤ A/log^9|t|` for large
+`l`, and the bound `C·log^9|t| ≤ C·l^9` is below `l^25`. At `|t| ≤ 3`, `ZetaNoZerosInBox 3` gives `σ₂ < 1` with no
+zero on `σ ≥ σ₂`; `LFunctionTrivChar₁` is entire and nonzero on the box `[σ₂', 2] × [−3, 3]`, so its logarithmic
+derivative is bounded there by compactness. At `σ ≥ 2` the Dirichlet series bounds it. Holds, in three regions.
+
+**Break 3.** The Euler factors at `p | q`: each `log p/(p^s − 1)` is bounded on `re s ≥ 1/2`, finitely many. Holds.
+
+**Break 4.** What stays the RH proof's: the nonprincipal characters' regions, the Tauberian theorem, the transform
+identity, and the main inequality. The table's input is `ζ`'s region, the analytic statement `MediumPNT` is built on.
+
+Pieces, in `analysis/2026-11-28/lean_rh/TablePrincipal.lean` (B10.2) and `TableZeta.lean` (B10.1, B10.3):
+- B10.1 `principal_bound N`: `entireL (1 : DirichletCharacter ℂ N)` nonzero with `‖logDeriv‖ ≤ 2 l^25` on the region,
+  from PNT+.
+- B10.2 the RH proof's `eventually_norm_logDerivMean_div_le` and `eventually_abs_primeRemainder_le` with the principal
+  character's bound as a hypothesis; then `TableFarRows.rh_of_far_rows`.
+- B10.3 `rh_of_plain_table_zeta : RiemannHypothesis`.
+
+Built 2026-11-29. `TablePrincipal.rh_of_principal` (B10.2: `PrincipalBound N` for every `N` gives RH) and
+`TableZeta.principal_bound`, `TableZeta.rh_of_plain_table_zeta` (B10.1, B10.3) build in the kernel's library `Twisted`
+with the standard three axioms (`lake build Twisted`, 23268 jobs, `tz_build.log`). `principal_bound` follows Break 2's
+three regions: `E_bound` (Break 3, each factor `‖p^(−w)‖ ≤ 3/4` on `re w ≥ 1/2`), `L_eq`, `L_ne` and `logDeriv_L_eq`
+(`L'/L = 1/(s − 1) + E'/E + ζ'/ζ` off `s = 1`). Two build notes: `logDeriv_mul` needs `f` and `g` named, or the
+unifier splits `(s − 1)` wrongly and the declaration times out; the product's differentiability is
+`DifferentiableAt.finsetProd`. `MediumPNT` itself is unused; its inputs `ZetaZeroFree`, `LogDerivZetaBoundedAndHolo`,
+`ZetaNoZerosInBox` and the vertical-line bound are what enter.

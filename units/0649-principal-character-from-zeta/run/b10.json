@@ -1,0 +1,90 @@
+{
+  "target": "Twisted",
+  "build_exit": 0,
+  "build_jobs": 23268,
+  "build_seconds": 5.5,
+  "files": {
+    "TablePrincipal.lean": {
+      "sha256": "82b313f7eb9119f4030be40ef8e20bf4cf898f4dce06c0d4d0d9abe2372d64c5",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 0,
+      "calls_New_grh": 0,
+      "calls_main_inequality": 0,
+      "calls_rh_proof_pnt": 0,
+      "calls_rh_proof_one_sided": 0,
+      "calls_nonvanishing_rows_prime": 0,
+      "calls_rh_of_far_rows": 1,
+      "calls_rh_of_principal": 1,
+      "calls_rh_proof_entireL_bound": 2,
+      "calls_rh_proof_logDerivMean_bound": 0,
+      "calls_pnt_ZetaZeroFree": 0,
+      "calls_pnt_LogDerivZetaBoundedAndHolo": 0,
+      "calls_pnt_ZetaNoZerosInBox": 0,
+      "calls_pnt_vertical_lines": 0,
+      "calls_MediumPNT": 0,
+      "calls_LFunctionTrivChar_eq_mul_riemannZeta": 0
+    },
+    "TableZeta.lean": {
+      "sha256": "2a25611b2f172528a1de4460ed227ff9436884d066b412a576dddc0deb7804cf",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 0,
+      "calls_New_grh": 0,
+      "calls_main_inequality": 0,
+      "calls_rh_proof_pnt": 0,
+      "calls_rh_proof_one_sided": 0,
+      "calls_nonvanishing_rows_prime": 0,
+      "calls_rh_of_far_rows": 0,
+      "calls_rh_of_principal": 1,
+      "calls_rh_proof_entireL_bound": 0,
+      "calls_rh_proof_logDerivMean_bound": 0,
+      "calls_pnt_ZetaZeroFree": 1,
+      "calls_pnt_LogDerivZetaBoundedAndHolo": 1,
+      "calls_pnt_ZetaNoZerosInBox": 1,
+      "calls_pnt_vertical_lines": 1,
+      "calls_MediumPNT": 0,
+      "calls_LFunctionTrivChar_eq_mul_riemannZeta": 1
+    }
+  },
+  "theorems": {
+    "TablePrincipal.rh_of_principal": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    },
+    "TableZeta.principal_bound": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    },
+    "TableZeta.rh_of_plain_table_zeta": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    }
+  }
+}

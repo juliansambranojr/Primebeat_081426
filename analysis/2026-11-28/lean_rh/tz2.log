@@ -1,0 +1,35 @@
+TableZeta.lean:81:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  NeZero N
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+TableZeta.lean:87:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  NeZero N
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+TableZeta.lean:89:10: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  NeZero N
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+TableZeta.lean:95:14: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  NeZero N
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+TableZeta.lean:97:13: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  NeZero N
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+TableZeta.lean:102:22: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  NeZero N
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+TableZeta.lean:114:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+TableZeta.lean:267:8: error: (kernel) unknown constant 'TableZeta.principal_bound'
+'TableZeta.principal_bound' does not depend on any axioms
+'TableZeta.rh_of_plain_table_zeta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TableZeta.rh_of_plain_table_zeta]

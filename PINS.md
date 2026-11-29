@@ -22,6 +22,20 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · B10: the far rows' principal character from the plain table's ζ (PNT+)
+
+    DONE        Block B10 in `table_side.md`, designed and broken; `TablePrincipal.lean` in the
+                kernel: the RH proof's far-row prime number theorem with its principal-character
+                input (the plain π table's `ζ`) taken from PNT+'s zero-free region and `ζ'/ζ`
+                bound, ending at RH; `#print axioms` read; a unit; a commit.
+    ASSUMED     Julian's "Keep going" is the go for B10. The plain π table's analytic side is
+                `ζ` (`−ζ'/ζ` is the Dirichlet series of `Λ`, the table's weights); PNT+'s region
+                is the input behind the table's `MediumPNT`.
+    DEPENDS     PNT+ in the kernel (`ZetaZeroFree`, `ZetaNoZerosInBox`, `LogDerivZetaBoundedAndHolo`);
+                the RH proof's package, read, never written.
+    OUT         The nonprincipal characters' zero-free regions, which stay the RH proof's.
+                Pushing.
+
 ### 2026-11-29 · B9: Alpoge's main inequality read on the table's rows, designed, broken, built
 
     DONE        Block B9 in `lean_stage3/design/table_side.md`: the RH proof's main inequality
