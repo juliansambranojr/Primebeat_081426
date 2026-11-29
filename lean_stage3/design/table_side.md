@@ -1216,3 +1216,13 @@ Which table fact carries the identity is the open design question, put to Julian
 Measured, exploratory, unlogged (2026-11-29, `rows_far.py` on the same rows, from row 10, `z_r = R_r / 2^(r/2)`):
 pairing row `r` with row `2r` (37 pairs) gives `corr(z_r, z_2r) = 0.393` and `max(−z_r − |z_2r|) = 0.0650`;
 row `3r` (21 pairs) gives `corr = −0.070` and `0.0715`. The envelope with no far row is `0.0755`.
+
+**The table's exact cancellation, a candidate for the identity (2026-11-29, unchecked as a route).**
+`EdgeDiagonal.fwdDiff_iter_two` (`lean/EdgeDiagonal.lean:43`): `(fwdDiff 1)^[d]` fixes `2^m`, so the shift
+operator `E − 2` kills `2^m` exactly. `fwdDiff_iter_geom` (line 31) sends a zero's term `z^m` to `(z − 1)^d z^m`.
+`ParityCell.prime_dvd_cell_prime_pow` (`lean/ParityCell.lean:63`): at depth `p^k` a cell is two rows mod `p`,
+an integrality relation, the table's counterpart of a lattice's.
+Measured, exploratory, unlogged (`rows_shift2.py`, rows 10–91, `T_m = N_{m+1} − 2N_m`):
+`T_m / N_m` reads −0.0954, −0.0493, −0.0330, −0.0248 at m = 20, 40, 60, 80, and the Li part reads the same to
+three places from m = 40; so `E − 2` takes the main term down by about `2/m`, a log factor per lift.
+The residual of `T_m` against its Li part lies in `[−0.0944, 0.1494]·2^(m/2)`.
