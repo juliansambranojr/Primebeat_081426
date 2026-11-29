@@ -1334,3 +1334,11 @@ balances it exactly on a stencil test function: the arithmetic side (primes, arc
 2644.06379905 and the spectral side over 200 zero pairs 2644.0608711. It is a second evaluation, and its second
 side is the zeros; it bounds a row's residual only given a bound on the zeros, which is what B7.3 is for. It is the
 identity B7.2 already uses through Landau. Ruled out as the flat-error evaluation.
+Candidate 9, sized (2026-11-29): Weil positivity window by window, the table's depth as Connes' window.
+CONTEXT.md O19/O20: a cell at depth `d` spans the value ratio `2^(d+1)`, Connes' `[λ⁻¹, λ]` spans `λ²`, so
+`λ = 2^((d+1)/2)`. Weil's criterion: RH holds iff the Weil form is nonnegative on every compactly supported test
+function, and each such function lies in one window. On the window of depth `d` the form's prime side uses the
+prime powers up to `2^(d+1)` and its other side the archimedean term: no zeros enter. O20 measured Connes'
+construction to cutoff `c = 29`. This is a second evaluation free of the zeros; it replaces B7.3's rows bound
+by positivity at every depth, a statement of the same strength. Its open piece is the uniform step from each depth
+to all depths; the per-depth statement is a finite matrix, checkable row by row of the table.
