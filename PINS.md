@@ -74,7 +74,10 @@ below with their outcome.
                 transform is L(Λ/log, s)/s; standard axioms, committed with its unit.
     ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
                 commit; built beside other builders, one `lake` process at a time, staging
-                only its own `import` line of `Stage3.lean`.
+                only its own `import` line of `Stage3.lean`. `pi_le_PiR` drops the block's
+                M2 `1 ≤ x` (unused, TRAPS row 20). Summability of L(lz, s) is from `lz ≤ 1`
+                (`lz_le_one`), since the block's term-by-term comparison with L(Λ, s) fails
+                at n = 2, where lz 2 = 1 > log 2 = Λ 2.
     DEPENDS     unit 0629 (`TableLower.StmtPiLower`), committed in c4bffd25.
     OUT         B7.2.3 (exp L(lz, s) = ζ(s)) and the rest of the B7.2 rung.
 

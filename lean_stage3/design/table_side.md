@@ -131,7 +131,7 @@ grows. First slice B7.2.1.
                Pinned: zeroFree_half_of_piLower, rh_of_piLower, rh_of_rowsLower.
     Open.      none. Depends on B7.1 committed. Next: B7.2.2, the Mellin form of the table.
 
-### B7.2.2 Riemann's count above the table's, and its Mellin form — SKETCH
+### B7.2.2 Riemann's count above the table's, and its Mellin form — PROVED (unit 0632: `TablePiR.pi_le_PiR`, `piRLower_of_piLower`, `mellin_PiR`, with `lz_le_one`; `1 ≤ x` is not used, and summability is from `lz ≤ 1`, the Λ-term comparison fails at n = 2)
 
 The simplification: Riemann's prime-power count `Π(x) = Σ_{n ≤ x} Λ(n)/log n`
 (`Λ(p^k)/log p^k = 1/k`) is at least `π(x)`, so the table's lower bound passes to `Π`

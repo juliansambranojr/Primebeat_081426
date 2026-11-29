@@ -161,6 +161,8 @@ build, 2026-09-08.
 | 148 | `unfold S` is ambiguous under `open Turing` | a root-level `S` from the imports clashes with `Turing.S` (row 48's family) | `unfold Turing.S` (unit 0571) |
 | 149 | a hypothesis `hx` is silently lost after `filter_upwards … with x hx hxI` | the binder `hx` shadows an outer `hx : x₁ ≤ x₂` (row 119's family, at a `filter_upwards` binder) | name the binder fresh, `with y hy hyI` (unit 0573) |
 | 150 | `rw [le_sub_iff_add_le]` finds no pattern in `g a ≤ F/h - X + c` | the top operation of the right side is `+`, `(F/h - X) + c` | state `g a + X - c ≤ F/h` as a `have` and close with `linarith` (unit 0573) |
+| 151 | `Unknown constant integrableOn_Ici_iff_integrableOn_Ioi.mpr` on a name the § 2 grep found as a `theorem` | the theorem takes an explicit auto-param argument, `(hb : ‖f b‖ₑ ≠ ∞ := by finiteness)`, so the bare name is a function and not an `Iff`; dot notation on it is read as a constant name (row 78's family, at an auto-param) | apply it first: `(integrableOn_Ici_iff_integrableOn_Ioi (f := fun t : ℝ => …)).mpr h` (unit 0632) |
+| 152 | `failed to synthesize instance Inter (ℝ → Prop)` at `Ici a ∩ Ioi b =ᵐ[volume] Ioi a`, and the proof that uses it reports `unsolved goals` with the fact as `sorry` | `=ᵐ[μ]` is `EventuallyEq` on functions, so the left side is elaborated at `ℝ → Prop` and `∩` has no instance there | ascribe the set: `(Ioi 1 ∩ Ici a : Set ℝ) =ᵐ[volume] Ioi a`, then `(Filter.EventuallyEq.refl _ _).inter Ioi_ae_eq_Ici.symm` (unit 0632) |
 
 ## Bench and gate traps
 

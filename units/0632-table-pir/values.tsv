@@ -1,0 +1,22 @@
+key	value	source
+module_lines	221	wc -l lean_stage3/Stage3/TablePiR.lean
+theorems_proved	6	grep -c ^theorem lean_stage3/Stage3/TablePiR.lean
+defs	3	grep -c ^def lean_stage3/Stage3/TablePiR.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/TablePiR.lean
+pins	3	pi_le_PiR, piRLower_of_piLower, mellin_PiR
+errors_first	4	first lake build Stage3.TablePiR, lines error: Stage3/TablePiR.lean
+roots	2	an auto-param theorem used with .mpr (TRAPS row 151); a set-valued =ᵐ elaborated at ℝ → Prop (TRAPS row 152); the other two lines are cascades
+builds	3	lake build Stage3.TablePiR three times; the package build and run/build.log replayed the third
+scratch_examples	13	examples in the scratchpad file, the LOOP.md § 2 pass, all clean
+hyps_dropped	1	M2 1 ≤ x of pi_le_PiR, unused (TRAPS row 20)
+assumed_pins	1	PINS.md: the go for this slice, with the dropped M2 and the summability route
+extra_theorems	1	lz_le_one, the bound lz n ≤ 1 for summability, not in the block's Theorems line
+extra_defs	1	piK, the kernel of one n, not in the block's Defs line
+traps_added	2	TRAPS.md rows 151 and 152
+jobs_module	8782	run/build.log, lake build Stage3.TablePiR
+jobs_package	9042	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	24	lean_stage3/LOOP.md version line
+design	table_side.md#b722	B7.2.2 Riemann's count above the table's, and its Mellin form
+loop_edits	0	no LOOP.md edit in this unit
