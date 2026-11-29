@@ -1,0 +1,2 @@
+'TableFarRows.rh_of_far_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableFarRows.rh_of_twisted_far_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

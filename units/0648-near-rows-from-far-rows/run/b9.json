@@ -1,0 +1,45 @@
+{
+  "target": "TableFarRows",
+  "build_exit": 0,
+  "build_jobs": 23229,
+  "build_seconds": 5.6,
+  "files": {
+    "TableFarRows.lean": {
+      "sha256": "055859ded62dc52a6b289d81f92ae2d22e9b1eb1e3dbe71a2e69116ebdccf95e",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 0,
+      "calls_New_grh": 0,
+      "calls_main_inequality": 1,
+      "calls_rh_proof_pnt": 1,
+      "calls_rh_proof_one_sided": 0,
+      "calls_nonvanishing_rows_prime": 1
+    }
+  },
+  "theorems": {
+    "TableFarRows.rh_of_far_rows": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    },
+    "TableFarRows.rh_of_twisted_far_rows": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0648-near-rows-from-far-rows",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "aaaf0b64b95290a7150d7a0dfa47aa1730fda4d7",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "e7a94ddd6472c9580b5987ab0a5cfa6b34de595b9628cd2c26879083196dbd25",
+    "run_start": "2026-11-29T20:19:17Z",
+    "run_end": "2026-11-29T20:19:52Z",
+    "wall_s": 34.34708695899462
+  }
+}

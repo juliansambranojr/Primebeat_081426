@@ -22,6 +22,20 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · B9: Alpoge's main inequality read on the table's rows, designed, broken, built
+
+    DONE        Block B9 in `lean_stage3/design/table_side.md`: the RH proof's main inequality
+                (`New.Reduction.MainInequality`) stated on the dyadic rows, each input named as a
+                table quantity or an Alpoge part; broken and fixed until it settles; then built in
+                the combined kernel as far as the design reaches, with `#print axioms` read, a unit
+                logged and a commit.
+    ASSUMED     Julian's "Finish 1-4" is the go for all four steps. "Our table" is the dyadic pi
+                table (rows `pi(2^r)`); the twisted table of unit 0646 is the RH proof's remainder
+                on those rows. Alpoge's parts are used where the design names them.
+    DEPENDS     The RH proof's package at riemann-hypothesis-src, read, never written; PNT+ in the
+                kernel.
+    OUT         Pushing. Changes to the RH proof's package.
+
 ### 2026-11-29 · B8 path 2: `TablePolar.lean`, `TableCriterion.lean` — pins written AFTER the work
 
     DONE        `TableCriterion.rh_of_twisted_table' : RiemannHypothesis` in the combined kernel,

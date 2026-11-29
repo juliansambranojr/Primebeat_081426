@@ -1423,3 +1423,58 @@ the choice of `a`. `analysis/2026-11-28/lean_rh/TableCriterion.lean` holds B8.2,
 proof with `TablePolar.landau` in its one Landau line, and B8.3, `rh_of_twisted_table'`. Receipts: `tp3.log` and
 `tc1.log`, each the standard three axioms. The three loose files are checked by compiling `TwistedTable.lean` and
 `TablePolar.lean` to oleans and putting their folder on `LEAN_PATH` before `lean TableCriterion.lean`.
+
+### B9 The near row from the far rows: the RH proof's main inequality on the table — BUILT
+
+B7.3 asks for a second evaluation of a row's residual: a fact that holds because the rows count primes and that bounds
+row `r`'s residual by quantities that do not grow with the count (unit 0644, unit 0645). The RH proof has one.
+`Data.primeRemainder_le` (`New/Reduction/OneSidedBound.lean`) bounds the twisted remainder at a scale `x` by
+`φ(q₀)·log⁶ b / m + |R_{q₀}(x₁)| + log b·|R₁(x₁)|`, with `m` a power of two in `[√x, 2√x]` and `x₁ ≥ x^(10⁶)`. Its source is
+`star_inequality` (`New/Reduction/MainInequality.lean`): `m·rem ≤ f·a·log⁵ b`, the covolume of short forms over a CM
+field's places bounded from above (Theorems A, B, Hadamard) and from below (Theorem C), the main amount cancelling between
+the two. Read on the dyadic rows: at `x = 2^r`, `m = 2^⌈r/2⌉`, and the near row's residual is at most a term of size
+`2^(−r/2)·log⁶ b` plus the residuals of two far rows near `log₂ x₁ ≥ 10⁶·r`. The far rows enter only through `|R|`, so they
+need no sign, only smallness: `eventually_abs_primeRemainder_exp_le` asks `|R_{q₀}|, |R₁| ≤ x^(−2)` there, which a saving
+of every power of `log` gives (`eventually_abs_primeRemainder_le`, the RH proof's prime number theorem for the weight
+`λ = Λ(1 − (n/d))`, a Tauberian theorem on the zero-free region near `re s = 1`).
+
+**Design v1.** Split the far input at `q = 1`: `λ = Λ − Λ·(n/d)` (`target_transfer.md:73`), so
+`R₁ = U − T` with `U` the plain remainder of the dyadic π table's `ψ` and `T` the Legendre-twisted one. Bound `U` from
+the table by `MediumPNT` (PNT+ in the kernel, `ψ − x = O(x·exp(−c (log x)^(1/10)))`), `T` separately.
+
+**Break 1.** `T` has no bound of its own in the RH proof. `eventually_abs_primeRemainder_le` is stated per weight
+`λ_{d,q}`, so `T = U − R₁` is bounded only through `R₁`'s bound, and then `U`'s bound from the table is a summand the
+chain already holds. The plain table adds nothing here: the far input is the twisted weight's, whole.
+
+**Fix 1.** State the far input as rows of the twisted table itself, the cells of unit 0646 at `q₀` and at `1`:
+`StmtFarRows d q := ∀ B, ∀ᶠ r, ∀ a ∈ [1, 2], |cell d q r a| ≤ (log (a·2^r))^(−B)`. The theorem to build is
+`rh_of_far_rows`: far rows saving every power of `log` (at `q₀` and at `1`, for every prime of the class) give the near
+rows' one-sided bound at every `β > 1/2` through the main inequality, and RH through path 2. The far rows are then
+discharged by the RH proof's prime number theorem.
+
+**Break 2.** Is `StmtFarRows` RH in disguise? It is a saving of every `log` power at a fixed modulus, the strength of the
+prime number theorem with the de la Vallée Poussin region (Siegel–Walfisz for a fixed modulus); it says nothing about
+zeros off a neighbourhood of `re s = 1`. The near rows get the `√x` saving from `m ≥ √x` lifts in the main inequality.
+So the design reads: PNT strength on the far rows plus the lattice inequality give RH strength on the near rows.
+That is the B7.3 shape (one row from many scales at once, the cancellation done by the main amount), and it holds.
+
+**Break 3.** The far scale `x₁ = exp l` is a real, `l ≥ x^(ε/12)`; the rows hold it as a ladder point (`exists_row`), so
+`StmtFarRows` gives `∀ᶠ y, |R(y)| ≤ (log y)^(−B)`, the form `eventually_abs_primeRemainder_exp_le` consumes. Holds.
+
+**Break 4.** The goal's words are Chebyshev's bound and the table. Chebyshev's bound gives `R = O(1)` on the far rows;
+the main inequality needs `|R(x₁)| ≤ x^(−2)·…`. So the far rows need prime number theorem strength, beyond Chebyshev's
+bound. Named here; the plain table's part of it is `U`, bounded by `MediumPNT` (Break 1 shows it is a summand), and the
+Legendre-twisted part `T` is a row of a second table, `ψ(2^r; (·/d))`. B10, the far rows from the plain and the Legendre
+tables, is the block after this one.
+
+Pieces, in `analysis/2026-11-28/lean_rh/TableFarRows.lean`:
+- B9.1 `far_of_rows`: `StmtFarRows d q` gives `∀ B, ∀ᶠ y, |primeRemainder d q y| ≤ (log y)^(−B)`.
+- B9.2 the RH proof's `eventually_abs_primeRemainder_exp_le`, `eventually_primeRemainder_natCast_le` and
+  `eventually_primeRemainder_le_mul_rpow` with the far rows as hypotheses in place of its prime number theorem.
+- B9.3 `rowsUpper_of_far_rows`: `StmtFarRows` at `q₀` and `1` give `TwistedTable.StmtRowsUpper q₀ (q₀/2 − 1) β`.
+- B9.4 `rh_of_far_rows`, through `TableCriterion.nonvanishing_of_rows'`; and `far_rows`, the far rows from
+  `eventually_abs_primeRemainder_le`; `rh_of_twisted_far_rows : RiemannHypothesis`.
+
+Built 2026-11-29, unit 0648. `TableFarRows.rh_of_far_rows` (far rows at `q₀` and `1` give RH) and
+`TableFarRows.rh_of_twisted_far_rows` (the far rows discharged by `eventually_abs_primeRemainder_le`) build in the kernel's
+library `Twisted` with the standard three axioms (`tf1.log`, `tf2.log`). `MediumPNT` is unused, as Break 1 says.
