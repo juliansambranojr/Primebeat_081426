@@ -183,6 +183,305 @@ for free, and `Π`'s Mellin transform is `L(Λ/log, s)/s`, whose exponential is 
                piRLower_of_piLower, mellin_PiR.
     Open.      none. Depends on B7.1 committed. Next: B7.2.3, `exp (L(lz, s)) = ζ(s)` for re s > 1.
 
+### B7.2.3 The exponential of Riemann's count's L-series is ζ — SKETCH
+
+The table's count, through `Π`, has Dirichlet series `L(lz, s)` with `exp L(lz, s) = ζ(s)`.
+So `L(lz, s) = log ζ(s)` has nonnegative coefficients and a logarithmic singularity at
+each zero of ζ: the π-form of Landau's lemma (B7.2.4 onward) reads zeros off it. The proof
+differentiates instead of regrouping prime powers: `F(s) = ζ(s)·exp(−L(lz, s))` has
+`F' = 0` on `re s > 1`, and `F(σ) → 1` as `σ → ∞`.
+
+    Objects.   `TablePiR.lz n = Λ n / Real.log n` (B7.2.2); `↗Λ` is `fun n => (Λ n : ℂ)`.
+               `LSeries.logMul f n = Complex.log n * f n` (an abbrev). The key identity
+               `logMul lz = ↗Λ` holds at every `n`: for `n ∈ {0, 1}` both sides are 0
+               (`Real.log n = 0` and `Λ n ≤ log n`, `Λ n ≥ 0`).
+               U := {s : ℂ | 1 < s.re}.
+    Sizes.     `‖lz n‖ ≤ 1` for `n ≠ 0`, so the abscissa is ≤ 1. No size is estimated.
+               Lost-factor check: none; an identity.
+               By hand at s = 2: `L(lz, 2) = Σ_p −log(1 − p^(−2))`; p = 2, 3, 5, 7, 11, 13 give
+               0.28768 + 0.11778 + 0.04082 + 0.02062 + 0.00830 + 0.00593 = 0.48113, and the
+               primes from 17 on add about Σ p^(−2) = 0.45225 − 0.43569 = 0.01656, so 0.4977;
+               `log ζ(2) = log(π²/6) = log 1.64493 = 0.49770`.
+    Regime.    Z1: 1 < s.re.
+    Defs.      none
+    Theorems.  logMul_lz :
+                 LSeries.logMul (fun n => (TablePiR.lz n : ℂ)) = fun n => (Λ n : ℂ)
+               abscissa_lz_le : LSeries.abscissaOfAbsConv (fun n => (TablePiR.lz n : ℂ)) ≤ 1
+               deriv_zeta_mul_exp {s : ℂ} (hs : 1 < s.re) :
+                 HasDerivAt (fun z => riemannZeta z
+                     * Complex.exp (-LSeries (fun n => (TablePiR.lz n : ℂ)) z)) 0 s
+               zeta_mul_exp_eq_one {s : ℂ} (hs : 1 < s.re) :
+                 riemannZeta s * Complex.exp (-LSeries (fun n => (TablePiR.lz n : ℂ)) s) = 1
+               exp_LSeries_lz {s : ℂ} (hs : 1 < s.re) :
+                 Complex.exp (LSeries (fun n => (TablePiR.lz n : ℂ)) s) = riemannZeta s
+    Proof.     logMul_lz: `funext n`; `simp only [LSeries.logMul, TablePiR.lz]`; push the cast
+               (`Complex.ofReal_div`) and rewrite `Complex.log n` as `(Real.log n : ℂ)` by
+               `← Complex.natCast_log`. Case `Real.log n = 0`: then `Λ n = 0` by `le_antisymm`
+               (`vonMangoldt_le_log` and `vonMangoldt_nonneg`), both sides `0` by `simp`. Else
+               `mul_div_cancel₀` with `Complex.ofReal_ne_zero`.
+               abscissa_lz_le: `LSeries.abscissaOfAbsConv_le_of_le_const ⟨1, fun n _ => _⟩`;
+               `‖(lz n : ℂ)‖ = |lz n|` (`Complex.norm_real`, `Real.norm_eq_abs`), `0 ≤ lz n`
+               (`div_nonneg vonMangoldt_nonneg (Real.log_natCast_nonneg n)`), and
+               `lz n ≤ 1` by `div_le_one_of_le₀ vonMangoldt_le_log (Real.log_natCast_nonneg n)`.
+               deriv_zeta_mul_exp: `habs : abscissaOfAbsConv lz < s.re` from abscissa_lz_le and
+               Z1 (`EReal.coe_lt_coe_iff`, `lt_of_le_of_lt`). `hL := LSeries_hasDerivAt habs`,
+               `hζ := (differentiableAt_riemannZeta hs1).hasDerivAt` with `s ≠ 1` from Z1
+               (`fun h => by simp [h] at hs`). `(hζ.mul hL.neg.cexp)` has derivative
+               `ζ' · e + ζ · (e · −(−L(logMul lz, s)))`; rewrite `logMul_lz`, then
+               `LSeries_vonMangoldt_eq_deriv_riemannZeta_div hs`, and the expression is 0 by
+               `field_simp` with `riemannZeta_ne_zero_of_one_le_re hs.le`, then `ring`.
+               Conclude with a typed `have h2 : HasDerivAt (fun z => riemannZeta z *
+               Complex.exp (-LSeries _ z)) (<the built derivative>) s := hζ.mul hL.neg.cexp`, then
+               `h2.congr_deriv`; never `convert`, since `.neg` builds a Pi negation (TRAPS 4, 41;
+               unit 0631).
+               zeta_mul_exp_eq_one: F := the function above. U is open
+               (`isOpen_lt continuous_const Complex.continuous_re`) and preconnected
+               (`(convex_halfSpace_re_gt 1).isPreconnected`); F is differentiable on U and
+               `deriv F = 0` on U, both from deriv_zeta_mul_exp. `IsOpen.exists_is_const_of_deriv_eq_zero`
+               gives `c` with `F z = c` on U. The limit along real σ: `L(lz, σ) → lz 1 = 0`
+               (`LSeries.tendsto_atTop`, abscissa ≤ 1 < ⊤; `lz 1 = 0` by `Real.log_one`,
+               `div_zero`); `ζ(σ) → 1` because `ζ σ = LSeries 1 σ` for σ > 1
+               (`LSeries_one_eq_riemannZeta`, eventually in atTop) and
+               `LSeries.tendsto_atTop` on `1` gives `→ (1 : ℕ → ℂ) 1 = 1`. Hence
+               `F σ → 1 · exp(−0) = 1`. F σ = c eventually, so `F σ → c`; `tendsto_nhds_unique`
+               gives `c = 1`, and `F s = c = 1`.
+               exp_LSeries_lz: `exp L = exp L · (ζ · exp(−L)) = ζ · (exp L · exp(−L)) = ζ`
+               by zeta_mul_exp_eq_one, `← Complex.exp_add`, `add_neg_cancel`, `Complex.exp_zero`.
+    Composes.  lemma LSeries_vonMangoldt_eq_deriv_riemannZeta_div {s : ℂ} (hs : 1 < s.re) :
+                 L ↗Λ s = - deriv riemannZeta s / riemannZeta s        (LSeries/Dirichlet.lean:434)
+               lemma LSeries_hasDerivAt {f : ℕ → ℂ} {s : ℂ} (h : abscissaOfAbsConv f < s.re) :
+                 HasDerivAt (LSeries f) (-LSeries (logMul f) s) s          (LSeries/Deriv.lean:80)
+               noncomputable abbrev LSeries.logMul (f : ℕ → ℂ) (n : ℕ) : ℂ := log n * f n  (:42)
+               lemma LSeries.tendsto_atTop {f : ℕ → ℂ} (ha : abscissaOfAbsConv f < ⊤) :
+                 Tendsto (fun x : ℝ ↦ LSeries f x) atTop (nhds (f 1))   (LSeries/Injectivity.lean:123)
+               lemma LSeries.abscissaOfAbsConv_le_of_le_const {f : ℕ → ℂ}
+                 (h : ∃ C, ∀ n ≠ 0, ‖f n‖ ≤ C) : abscissaOfAbsConv f ≤ 1  (LSeries/Convergence.lean:108)
+               lemma LSeries_one_eq_riemannZeta {s : ℂ} (hs : 1 < s.re) : L 1 s = riemannZeta s
+                 (LSeries/Dirichlet.lean:307)
+               theorem differentiableAt_riemannZeta {s : ℂ} (hs' : s ≠ 1) :
+                 DifferentiableAt ℂ riemannZeta s                  (LSeries/RiemannZeta.lean:139)
+               lemma riemannZeta_ne_zero_of_one_le_re ⦃s : ℂ⦄ (hs : 1 ≤ s.re) : riemannZeta s ≠ 0
+                 (LSeries/Nonvanishing.lean:410)
+               theorem HasDerivAt.cexp (hf : HasDerivAt f f' x) :
+                 HasDerivAt (fun x => Complex.exp (f x)) (Complex.exp (f x) * f') x
+               theorem IsOpen.exists_is_const_of_deriv_eq_zero (hs : IsOpen s)
+                 (hs' : IsPreconnected s) (hf : DifferentiableOn 𝕜 f s)
+                 (hf' : s.EqOn (deriv f) 0) : ∃ a, ∀ x ∈ s, f x = a   (Calculus/MeanValue.lean:761)
+               theorem convex_halfSpace_re_gt : Convex ℝ { c : ℂ | r < c.re }
+                 (Analysis/Complex/Convex.lean:57)
+               lemma Complex.natCast_log {n : ℕ} : Real.log n = log n
+               ArithmeticFunction.vonMangoldt_le_log : ∀ {n : ℕ}, Λ n ≤ Real.log (n : ℝ)
+               ArithmeticFunction.vonMangoldt_nonneg {n : ℕ} : 0 ≤ Λ n
+    Module.    `Stage3/TableLogZeta.lean`, namespace `TableLogZeta`, slug `b723`; imports
+               `Stage3.TablePiR` (B7.2.2). Opens `scoped LSeries.notation
+               ArithmeticFunction.vonMangoldt` as `Stage3/LandauMellin.lean:40` does.
+               Pinned: logMul_lz, zeta_mul_exp_eq_one, exp_LSeries_lz.
+    Open.      none. Depends on B7.2.2 committed. Next: B7.2.4, the π-form of Landau's lemma.
+
+### B7.2 re-priced, 2026-11-28 — the full-range route (replaces the window pricing above)
+
+`StmtPiLower θ` holds for every `x ≥ x₀`, with no windows. So the classical Landau
+argument applies, and none of `landau.md`'s 4a–7d (kernel, exponential sums, rates) is
+needed. The zero is read for its sign only; no Taylor coefficient of a zero is bounded.
+Lost-factor check: none, since no size is compared.
+
+With `H y = PiR y − Li y + C·y^θ ≥ 0` on `[x₀, ∞)` and `M(s) = ∫_{(x₀,∞)} H y·y^(−s−1)`:
+
+1. On `re s > 1`: `s·M(s) = L(lz, s) − J(s) + R(s)`, where `J(s) = ∫_{(2,∞)} y^(−s)/log y`
+   is the Mellin form of `Li` (by parts, `Li' = 1/log`, `Stage3/PsiToPi.lean:43`), and
+   `R` is holomorphic on `re s > θ` (the `C/(s − θ)` term and the finite range `(1, x₀]`).
+2. `J(s) + log(s − 1) = E(s)` on `re s > 1`, with `E` entire: both sides have the derivative
+   `dslope (fun s => 1 − 2^(1−s)) 1`, which is entire (`differentiableOn_dslope`), and `E` is
+   its primitive (`Differentiable.isExactOn_univ`).
+3. So `Φ(s) := s·M(s) − R(s) + E(s)` has `exp Φ = (s − 1)·ζ(s)` on `re s > 1` (B7.2.3).
+4. Let `σ_c` be the infimum of the real `σ > θ` at which `H·y^(−σ−1)` is integrable. Suppose
+   `σ_c > θ`. On `re s > σ_c`, M is holomorphic (LandauTaylor's pattern with `H` for `G`), so
+   `exp Φ = (s − 1)ζ` there by the identity theorem; hence ζ has no zero with `re s > σ_c`.
+5. The sign. For real `σ ↓ σ_c`, `M(σ) ≥ 0` because `H ≥ 0`, so `re Φ(σ) ≥ −|R(σ)| − |E(σ)|`
+   is bounded below (R, E continuous at `σ_c`), and `|(σ_c − 1)ζ(σ_c)| = lim |exp Φ(σ)|
+   = lim exp(re Φ(σ)) > 0`. So `(s − 1)ζ(s) ≠ 0` on a disc around `σ_c`. A real zero at
+   `σ_c` would send `re Φ(σ) → −∞`, which the sign forbids.
+6. On that disc, `((s−1)ζ)'/((s−1)ζ)` has a primitive (`DifferentiableOn.isExactOn_ball`), so
+   M extends holomorphically across `σ_c`.
+7. Landau's lemma: at `σ₁ = σ_c + r/4`, `iteratedDeriv k M σ₁ = (−1)^k ∫ H (log y)^k y^(−σ₁−1)`
+   (LandauTaylor's `iteratedDeriv_Phi` pattern), and `Complex.hasSum_taylorSeries_on_ball` at
+   `z = σ₁ − r/2` sums nonnegative terms `(r/2)^k/k! ∫ H (log y)^k y^(−σ₁−1)`. Monotone
+   convergence turns the sum into `∫ H y^(−(σ₁ − r/2) − 1) < ∞`, at `σ₁ − r/2 < σ_c`:
+   a contradiction. So `σ_c ≤ θ`, and ζ has no zero with `re s > θ`, `s ≠ 1`: `StmtLandauPi`.
+
+Slices (re-cut 2026-11-28 when step 1 was written out): B7.2.4 `J`, `E` and step 2;
+B7.2.5 a Mellin integral over a finite range is entire (for `R`'s pieces); B7.2.6 `Li`'s
+Mellin form by parts; B7.2.7 the Mellin form of `H` and step 1, with `R` holomorphic on
+`re s > θ`; B7.2.8 M's holomorphy and its derivatives on `re s > σ_c` (LandauTaylor with `H`);
+B7.2.9 Landau's lemma, step 7, for a general nonnegative `H`; B7.2.10 steps 3–6 and
+`StmtLandauPi`.
+
+Step 1 written out, with `x₀ ≥ 2` and `P₀(s) = ∫_{(1,x₀]} PiR·y^(−s−1)`,
+`J₀(s) = ∫_{(2,x₀]} y^(−s)/log y`:
+`∫_{(x₀,∞)} PiR·y^(−s−1) = L(lz,s)/s − P₀(s)` (B7.2.2);
+`∫_{(x₀,∞)} Li·y^(−s−1) = (Li(x₀)·x₀^(−s) + J(s) − J₀(s))/s` (by parts, `Li' = 1/log`);
+`∫_{(x₀,∞)} C·y^θ·y^(−s−1) = C·x₀^(θ−s)/(s − θ)`. So `s·M(s) = L(lz,s) − J(s) + R(s)` with
+`R(s) = −s·P₀(s) − Li(x₀)·x₀^(−s) + J₀(s) + s·C·x₀^(θ−s)/(s − θ)`, holomorphic off `s = θ`
+(P₀ and J₀ by B7.2.5).
+With B7.2.1 that gives `rh_of_rowsLower`: RH from the table's rows from below. What remains
+then is B7.3.
+
+### B7.2.4 The Mellin form of Li: `J`, and `J + log(s − 1)` entire — SKETCH
+
+    Objects.   `J s = ∫_{(2,∞)} y^(−s)/log y`, the part of `Li`'s Mellin transform that is
+               not holomorphic at 1 (step 1 of the re-pricing; `Stage3.Li`,
+               `Stage3/PsiToPi.lean:43`, has `Li' = 1/log`, used in B7.2.5).
+               `K = dslope (z ↦ 1 − 2^(1−z)) 1`, entire, `K s = (1 − 2^(1−s))/(s − 1)` off 1.
+               `Eprim` a primitive of K on ℂ; `Eent = Eprim + (J 2 − Eprim 2)`.
+    Sizes.     `‖y^(−s)/log y‖ = y^(−σ)/log y ≤ y^(−σ)/log 2` on `y > 2`; `∂_s` of the integrand is
+               `−y^(−s)`, of norm `y^(−σ)`. Lost-factor check: none; identities.
+               By hand: `J'(2) = 2^(−1)/(1 − 2) = −1/2`, and directly `−∫_{(2,∞)} y^(−2) = −1/2`.
+               `D' = 2^(1−s)/(1−s) + 1/(s−1) − (1 − 2^(1−s))/(s−1)
+                   = (−2^(1−s) + 1 − 1 + 2^(1−s))/(s−1) = 0`.
+    Regime.    J1: 1 < s.re.
+    Defs.      J (s : ℂ) : ℂ := ∫ y in Set.Ioi (2 : ℝ), (y : ℂ) ^ (-s) / (Real.log y : ℂ)
+               K (s : ℂ) : ℂ := dslope (fun z : ℂ => 1 - (2 : ℂ) ^ (1 - z)) 1 s
+               Eprim : ℂ → ℂ := Classical.choose (Differentiable.isExactOn_univ K_differentiable)
+               Eent (s : ℂ) : ℂ := Eprim s + (J 2 - Eprim 2)
+               (K_differentiable is a theorem stated before Eprim.)
+    Theorems.  K_differentiable : Differentiable ℂ K
+               hasDerivAt_Eprim (s : ℂ) : HasDerivAt Eprim (K s) s
+               K_of_ne {s : ℂ} (hs : s ≠ 1) : K s = (1 - (2 : ℂ) ^ (1 - s)) / (s - 1)
+               J_integrable {s : ℂ} (hs : 1 < s.re) :
+                 IntegrableOn (fun y : ℝ => (y : ℂ) ^ (-s) / (Real.log y : ℂ)) (Set.Ioi 2)
+               hasDerivAt_J {s : ℂ} (hs : 1 < s.re) :
+                 HasDerivAt J ((2 : ℂ) ^ (1 - s) / (1 - s)) s
+               J_eq {s : ℂ} (hs : 1 < s.re) : J s = Eent s - Complex.log (s - 1)
+    Proof.     K_differentiable: `f := fun z => 1 - (2:ℂ)^(1 - z)` is differentiable
+               (`(differentiableAt_const _).sub (((differentiableAt_const _).sub
+               differentiableAt_id).const_cpow (Or.inl two_ne_zero))` at each z);
+               `(differentiableOn_dslope Filter.univ_mem).2 hf.differentiableOn`, then
+               `differentiableOn_univ.1`. hasDerivAt_Eprim: `Classical.choose_spec (…) s (Set.mem_univ s)`.
+               K_of_ne: `dslope_of_ne _ hs`, `slope_def_field`, and `f 1 = 0` (`sub_self`, `cpow_zero`).
+               J_integrable: on Ioi 2, `0 < log y` (`Real.log_pos`, 1 < y) and `log 2 ≤ log y`;
+               `‖·‖ = y^(−σ)/log y` (`norm_div`, `Complex.norm_cpow_eq_rpow_re_of_pos`, `Complex.norm_real`)
+               `≤ (log 2)⁻¹ · y^(−σ)`, integrable by `(integrableOn_Ioi_rpow_of_lt (−σ < −1) two_pos).const_mul`;
+               measurability by `ContinuousOn.aestronglyMeasurable … measurableSet_Ioi` (cpow with
+               base `y > 0` and `log y ≠ 0` are continuous on Ioi 2). `Integrable.mono'`.
+               hasDerivAt_J: `LandauTaylor.mellinLog_hasDerivAt`'s proof (`Stage3/LandauTaylor.lean:104–144`)
+               with μ := `volume.restrict (Ioi 2)`, F x y := `(y:ℂ)^(-x) / (Real.log y : ℂ)`,
+               F' x y := `-(y:ℂ)^(-x)`, the ball of radius `(s.re − 1)/2` (its `hball` verbatim),
+               bound := `y ^ (-(1 + (s.re - 1)/2))` (integrable by `integrableOn_Ioi_rpow_of_lt`);
+               the pointwise derivative is `((hasDerivAt_id x).neg.const_cpow (Or.inl hyC)).div_const`
+               with `Complex.ofReal_log` and `div_self` on `log y ≠ 0`. Then `key.2` is
+               `HasDerivAt J (∫ F' s)`, and `∫_{Ioi 2} -(y:ℂ)^(-s) = -(-(2:ℂ)^(-s+1)/(-s+1))` by
+               `integral_neg` and `integral_Ioi_cpow_of_lt (a := -s) (by simp; linarith) two_pos`;
+               `-s + 1 = 1 - s` by `ring`.
+               J_eq: D z := `J z + Complex.log (z - 1) - Eent z` on U := `{z | 1 < z.re}`.
+               `HasDerivAt D 0 z` on U: `hasDerivAt_J`, `((hasDerivAt_id z).sub_const 1).clog`
+               (slit plane: `Complex.mem_slitPlane_iff.2 (Or.inl _)`, `(z − 1).re > 0`), and
+               `hasDerivAt_Eprim`, whose sum is 0 by `K_of_ne` (z ≠ 1), `field_simp` (z − 1 ≠ 0,
+               1 − z ≠ 0) and `ring`. U open (`isOpen_lt continuous_const Complex.continuous_re`),
+               preconnected (`(convex_halfSpace_re_gt 1).isPreconnected`);
+               `IsOpen.is_const_of_deriv_eq_zero` gives `D s = D 2`, and `D 2 = J 2 + log 1 − Eent 2 = 0`
+               (`Complex.log_one`, `Eent`, `ring`). Rearrange.
+    Composes.  theorem _root_.Differentiable.isExactOn_univ (hf : Differentiable ℂ f) : IsExactOn f univ
+               def IsExactOn (f : ℂ → E) (U : Set ℂ) : Prop := ∃ g, ∀ z ∈ U, HasDerivAt g (f z) z
+                 (both `Analysis/Complex/HasPrimitives.lean:309, :115`)
+               theorem differentiableOn_dslope {f : ℂ → E} {s : Set ℂ} {c : ℂ} (hc : s ∈ 𝓝 c) :
+                 DifferentiableOn ℂ (dslope f c) s ↔ DifferentiableOn ℂ f s
+                 (`Analysis/Complex/RemovableSingularity.lean:60`)
+               theorem dslope_of_ne (f : 𝕜 → E) (h : b ≠ a) : dslope f a b = slope f a b
+               theorem slope_def_field (f : k → k) (a b : k) : slope f a b = (f b - f a) / (b - a)
+               theorem DifferentiableAt.const_cpow (hf : DifferentiableAt ℂ f x) (h0 : c ≠ 0 ∨ f x ≠ 0) :
+                 DifferentiableAt ℂ (fun x => c ^ f x) x
+               theorem HasDerivAt.clog {f : ℂ → ℂ} {f' x : ℂ} (h₁ : HasDerivAt f f' x)
+                 (h₂ : f x ∈ slitPlane) : HasDerivAt (fun t => log (f t)) (f' / f x) x
+               lemma Complex.mem_slitPlane_iff {z : ℂ} : z ∈ slitPlane ↔ 0 < z.re ∨ z.im ≠ 0
+               theorem hasDerivAt_integral_of_dominated_loc_of_deriv_le (hs : s ∈ 𝓝 x₀)
+                 (hF_meas : ∀ᶠ x in 𝓝 x₀, AEStronglyMeasurable (F x) μ) (hF_int : Integrable (F x₀) μ)
+                 (hF'_meas : AEStronglyMeasurable (F' x₀) μ) (h_bound …) (bound_integrable …)
+                 (h_diff …) : Integrable (F' x₀) μ ∧ HasDerivAt (fun n => ∫ a, F n a ∂μ) (∫ a, F' x₀ a ∂μ) x₀
+                 (`Analysis/Calculus/ParametricIntegral.lean:288`; used as LandauTaylor uses it)
+               theorem integral_Ioi_cpow_of_lt {a : ℂ} (ha : a.re < -1) {c : ℝ} (hc : 0 < c) :
+                 (∫ t : ℝ in Ioi c, (t : ℂ) ^ a) = -(c : ℂ) ^ (a + 1) / (a + 1)
+               theorem integrableOn_Ioi_rpow_of_lt {a c : ℝ} (ha : a < -1) (hc : 0 < c) :
+                 IntegrableOn (fun t : ℝ ↦ t ^ a) (Ioi c)
+               theorem Complex.norm_cpow_eq_rpow_re_of_pos {x : ℝ} (hx : 0 < x) (y : ℂ) :
+                 ‖(x : ℂ) ^ y‖ = x ^ y.re
+               theorem IsOpen.is_const_of_deriv_eq_zero (hs : IsOpen s) (hs' : IsPreconnected s)
+                 (hf : DifferentiableOn 𝕜 f s) (hf' : s.EqOn (deriv f) 0) {x y : 𝕜} (hx : x ∈ s)
+                 (hy : y ∈ s) : f x = f y            (`Analysis/Calculus/MeanValue.lean:767`)
+               theorem convex_halfSpace_re_gt : Convex ℝ { c : ℂ | r < c.re };
+               protected theorem Convex.isPreconnected (h : Convex ℝ s) : IsPreconnected s
+    Module.    `Stage3/TableLiMellin.lean`, namespace `TableLiMellin`, slug `b724`; `import Mathlib`
+               (as `Stage3/Abscissa.lean` does). Pinned: K_differentiable, hasDerivAt_J, J_eq.
+    Open.      none. No dependency. Next: B7.2.5, the Mellin form of `H`.
+
+### B7.2.5 A Mellin integral over a finite range is entire — SKETCH
+
+    Objects.   For `f` bounded and measurable on `Ioc a b`, `0 < a`:
+               `Fin f a b z = ∫_{(a,b]} f y · y^(−z)`. B7.2.7 uses it for `P₀` (f = PiR, the
+               exponent `z = s + 1`) and `J₀` (f = 1/log y on `(2, x₀]`).
+    Sizes.     On `|re x| ≤ T` and `y ∈ (a, b]`: `‖y^(−x)‖ = y^(−re x) ≤ a^(−T) + b^T`, and
+               `|log y| ≤ |log a| + |log b|`. The bound is a constant on a set of finite measure.
+               Lost-factor check: none.
+               By hand, a = 1/2, b = 4, T = 2: at y = 1/2, x = 2: y^(−2) = 4 ≤ (1/2)^(−2) + 4^2
+               = 20; at y = 4, x = −2: 4^2 = 16 ≤ 20.
+    Regime.    F1: 0 < a.  F2: `∀ y ∈ Ioc a b, ‖f y‖ ≤ B`.  F3: 0 ≤ T.
+    Defs.      none
+    Theorems.  cpow_norm_le {a b T y : ℝ} (ha : 0 < a) (hy : y ∈ Set.Ioc a b) (hT : 0 ≤ T)
+                 {x : ℂ} (hx : |x.re| ≤ T) : ‖(y : ℂ) ^ (-x)‖ ≤ a ^ (-T) + b ^ T
+               log_abs_le {a b y : ℝ} (ha : 0 < a) (hy : y ∈ Set.Ioc a b) :
+                 |Real.log y| ≤ |Real.log a| + |Real.log b|
+               finMellin_hasDerivAt {f : ℝ → ℂ} {a b B : ℝ} (ha : 0 < a)
+                 (hf : AEStronglyMeasurable f (volume.restrict (Set.Ioc a b)))
+                 (hB : ∀ y ∈ Set.Ioc a b, ‖f y‖ ≤ B) (s : ℂ) :
+                 HasDerivAt (fun z : ℂ => ∫ y in Set.Ioc a b, f y * (y : ℂ) ^ (-z))
+                   (∫ y in Set.Ioc a b, f y * (-(Real.log y : ℂ)) * (y : ℂ) ^ (-s)) s
+               finMellin_differentiable {f : ℝ → ℂ} {a b B : ℝ} (ha : 0 < a)
+                 (hf : AEStronglyMeasurable f (volume.restrict (Set.Ioc a b)))
+                 (hB : ∀ y ∈ Set.Ioc a b, ‖f y‖ ≤ B) :
+                 Differentiable ℂ (fun z : ℂ => ∫ y in Set.Ioc a b, f y * (y : ℂ) ^ (-z))
+    Proof.     cpow_norm_le: `Complex.norm_cpow_eq_rpow_re_of_pos` (0 < y from F1), `Complex.neg_re`.
+               If y ≤ 1: `y^(−re x) ≤ y^(−T)` (`Real.rpow_le_rpow_of_exponent_ge`, −T ≤ −re x from
+               `abs_le`) `≤ a^(−T)` (`Real.rpow_le_rpow_of_nonpos ha hy.1.le`, −T ≤ 0); add
+               `b^T ≥ 0` (`Real.rpow_nonneg`, b > 0). If 1 ≤ y: `y^(−re x) ≤ y^T`
+               (`Real.rpow_le_rpow_of_exponent_le`) `≤ b^T` (`Real.rpow_le_rpow`, y ≤ b, F3); add
+               `a^(−T) ≥ 0`. log_abs_le: `Real.log_le_log` both ways gives
+               `log a ≤ log y ≤ log b`; `abs_le` and `le_abs_self`, `neg_abs_le`, `linarith`.
+               finMellin_hasDerivAt: `hasDerivAt_integral_of_dominated_loc_of_deriv_le` with
+               μ := `volume.restrict (Ioc a b)`, ball `Metric.ball s 1`, T := `|s.re| + 1`
+               (`|x.re| ≤ |s.re| + 1` on the ball by `Complex.abs_re_le_norm` on `x − s` and
+               `abs_sub_abs_le_abs_sub`), bound := the constant
+               `B * (|Real.log a| + |Real.log b|) * (a ^ (-T) + b ^ T)`, integrable by
+               `integrableOn_const` (`measure_Ioc_lt_top.ne`). The F-integrability at each x:
+               `Integrable.mono'` of the constant `B * (a^(−T) + b^T)`. Measurability of
+               `y ↦ f y * (y:ℂ)^(-x)`: `hf.mul` of the measurable `y ↦ (y:ℂ)^(-x)`, which is
+               `(Complex.measurable_ofReal.pow_const (-x)).aestronglyMeasurable`
+               (grep `Measurable.pow_const` before use; TRAPS first). Pointwise derivative:
+               `((hasDerivAt_id x).neg.const_cpow (Or.inl hyC)).const_mul (f y)`, then
+               `congr_deriv` with `Complex.ofReal_log hy0.le` and `ring` — as in
+               `LandauTaylor.mellinLog_hasDerivAt` (`Stage3/LandauTaylor.lean:134–143`). `key.2`.
+               finMellin_differentiable: `fun s => (finMellin_hasDerivAt ha hf hB s).differentiableAt`.
+    Composes.  theorem hasDerivAt_integral_of_dominated_loc_of_deriv_le (hs : s ∈ 𝓝 x₀)
+                 (hF_meas : ∀ᶠ x in 𝓝 x₀, AEStronglyMeasurable (F x) μ) (hF_int : Integrable (F x₀) μ)
+                 {F' : 𝕜 → α → E} (hF'_meas : AEStronglyMeasurable (F' x₀) μ) (h_bound …)
+                 (bound_integrable …) (h_diff …) :
+                 Integrable (F' x₀) μ ∧ HasDerivAt (fun n => ∫ a, F n a ∂μ) (∫ a, F' x₀ a ∂μ) x₀
+                 (`Analysis/Calculus/ParametricIntegral.lean:288`; the call pattern is
+                 `Stage3/LandauTaylor.lean:114–144`, open those lines only)
+               theorem Complex.norm_cpow_eq_rpow_re_of_pos {x : ℝ} (hx : 0 < x) (y : ℂ) :
+                 ‖(x : ℂ) ^ y‖ = x ^ y.re
+               theorem Real.rpow_le_rpow_of_exponent_ge (hx0 : 0 < x) (hx1 : x ≤ 1) (hyz : z ≤ y) :
+                 x ^ y ≤ x ^ z
+               lemma Real.rpow_le_rpow_of_nonpos (hx : 0 < x) (hxy : x ≤ y) (hz : z ≤ 0) : y ^ z ≤ x ^ z
+               theorem Real.rpow_le_rpow_of_exponent_le (hx : 1 ≤ x) (hyz : y ≤ z) : x ^ y ≤ x ^ z
+               Real.rpow_le_rpow (h : 0 ≤ x) (h₁ : x ≤ y) (h₂ : 0 ≤ z) : x ^ z ≤ y ^ z
+               theorem integrableOn_const {C : ε'} (hs : μ s ≠ ∞ := by finiteness)
+                 (hC : ‖C‖ₑ ≠ ∞ := by finiteness) : IntegrableOn (fun _ ↦ C) s μ
+               theorem Integrable.mono' (hg : Integrable g μ) (hf : AEStronglyMeasurable f μ)
+                 (h : ∀ᵐ a ∂μ, ‖f a‖ ≤ g a) : Integrable f μ
+    Module.    `Stage3/TableFinMellin.lean`, namespace `TableFinMellin`, slug `b725`;
+               `import Mathlib`. Pinned: cpow_norm_le, finMellin_hasDerivAt,
+               finMellin_differentiable.
+    Open.      none. No dependency. Next: B7.2.6, `Li`'s Mellin form by parts.
+
 ### B7.3 The transfer on the table — OPEN
 
 `StmtRowsLower θ` for every `θ > 1/2`: the rows of every ladder from below at size `2^(rθ)`.

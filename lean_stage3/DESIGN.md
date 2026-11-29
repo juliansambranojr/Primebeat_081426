@@ -1,6 +1,6 @@
 # The design loop
 
-version: 11
+version: 15
 
 What LOOP.md is for the executor, this file is for the orchestrator. One
 worksheet block, from the sketch to a briefed agent to a checked unit.
@@ -83,7 +83,18 @@ in angle brackets; delete a line only when it has nothing to say.
 - [ ] Every window parameter (`λ`, `h`, `m`) is free in the block unless the
       block says why it is fixed (blocks 13c–13d fixed `λ = 1` silently and
       13e had to restate 13d with the slope free).
-- [ ] The brief names one block and one module.
+- [ ] The brief names one block and one module. A dotted block id carries its slug on
+      the Module line (`B6.1` → `b61`), since the checker reads the slug from the header
+      (unit 0627, TRAPS B12). A Regime line the proof does not use is dropped from the
+      Theorems line (unit 0627: `θ < 1` carried unused).
+- [ ] A hint that builds a derivative with `.neg`, `.mul` or `.cexp` matches it to the target
+      by a typed `have` and `congr_deriv`, never `convert` (unit 0631: `.neg` gave a Pi
+      negation, and `convert` descended into instances; TRAPS 4, 41).
+- [ ] The Module line's imports are grepped like Composes, never "as X does" (unit 0628:
+      the block said ExplicitBump imports MediumPNT; it imports only Mathlib). With two
+      builders in the tree, each brief says to stage only its own `import` line of
+      `Stage3.lean` (`git add -p`): unit 0627's commit carried 0628's import while 0628's
+      module was untracked, and HEAD did not build between the two commits.
 - [ ] Objects are the tree's own definitions, and the lemma that connects the
       block's quantity to the theorem the rung states is named on the Objects
       line (for the zero form: `term_re_eq`, `what_eq`, block 13j). A block
@@ -135,6 +146,11 @@ Fixed text; fill the brackets. Nothing else goes in.
     block or the loop was unclear or wrong.
 
 The agent tier is Opus until a run says otherwise.
+
+With builders in parallel, the orchestrator commits the block and its PINS entry before the
+brief, when no builder has a staged index. Unit 0630: its pin sat in one added hunk with two
+other builders' pins, `git add -p` could not split it, and the builder staged its lines by
+writing index blobs by hand (`git hash-object`, `git update-index --cacheinfo`).
 
 Relay variant (LOOP.md § 4b, from unit 0352): the first paragraph of the
 brief ends with "under the relay of LOOP.md § 4b: stop after the first

@@ -74,8 +74,13 @@ RH. The routes the tree holds:
 | `grh` gives `ζ`, then `WindowsOfRH.windows_of_rh` | the RH proof's RH | runs from RH; Julian ruled it out |
 | a transfer native to the table | Julian's how | OPEN, nothing in the tree |
 
-The last row is the build. It needs Julian's how: what in the table carries a row's
-residual from a far higher row.
+The last row is the build: what in the table carries a row's residual from a far
+higher row.
+
+Outcome of B6.1 (unit 0627): `StmtTransfer` with `StmtGLogSaving` gives RH. The leaf is
+stated on `G` at every real `x`, not on the table's rows; it is progress only if it is
+proved without RH, as the RH proof proves its own for its weights. The table-side route
+is `table_side.md` (B7), because a one-sided bound on the table's π does not carry to `G`.
 
 ## Blocks
 

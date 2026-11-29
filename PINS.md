@@ -45,6 +45,17 @@ below with their outcome.
     DEPENDS     nothing for this block.
     OUT         B7.2 (the π-form Landau criterion) and B7.3 (the rows' bound itself).
 
+### 2026-11-28 · block B7.2.4 of `lean_stage3/design/table_side.md`: `Stage3/TableLiMellin.lean`
+
+    DONE        `Stage3/TableLiMellin.lean` with `K_differentiable`, `hasDerivAt_J`, `J_eq`:
+                `J s = ∫_{(2,∞)} y^(−s)/log y` equals an entire function minus `log(s − 1)` on
+                `re s > 1`; standard axioms, committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
+                commit; built beside other builders, one `lake` process at a time, staging
+                only its own `import` line of `Stage3.lean` and its own hunks of shared files.
+    DEPENDS     nothing for this block (Mathlib only).
+    OUT         B7.2.5–B7.2.8.
+
 ### 2026-11-28 · block B7.2.1 of `lean_stage3/design/table_side.md`: `Stage3/TableLandauPi.lean`
 
     DONE        `Stage3/TableLandauPi.lean` with `zeroFree_half_of_piLower`, `rh_of_piLower`,
@@ -55,6 +66,17 @@ below with their outcome.
                 only its own `import` line of `Stage3.lean`.
     DEPENDS     unit 0629 (`TableLower.piLower_of_rowsLower`), committed in c4bffd25.
     OUT         the proof of `StmtLandauPi` (B7.2.2 onward) and B7.3.
+
+### 2026-11-28 · block B7.2.2 of `lean_stage3/design/table_side.md`: `Stage3/TablePiR.lean`
+
+    DONE        `Stage3/TablePiR.lean` with `pi_le_PiR`, `piRLower_of_piLower`, `mellin_PiR`:
+                Riemann's count is above π, takes the table's lower bound, and its Mellin
+                transform is L(Λ/log, s)/s; standard axioms, committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
+                commit; built beside other builders, one `lake` process at a time, staging
+                only its own `import` line of `Stage3.lean`.
+    DEPENDS     unit 0629 (`TableLower.StmtPiLower`), committed in c4bffd25.
+    OUT         B7.2.3 (exp L(lz, s) = ζ(s)) and the rest of the B7.2 rung.
 
 ### 2026-11-28 · block B6.2b of `lean_stage3/design/target_logsaving.md`: `Stage3/PsiTail.lean`
 
@@ -86,6 +108,17 @@ below with their outcome.
                 and its commit, as his standing "log + commit each rung".
     DEPENDS     nothing for this block.
     OUT         Discharging either leaf: B6.2 is the log saving, the transfer is B6.3+.
+
+### 2026-11-28 · block B7.2.5 of `lean_stage3/design/table_side.md`: `Stage3/TableFinMellin.lean`
+
+    DONE        `Stage3/TableFinMellin.lean` with `cpow_norm_le`, `finMellin_hasDerivAt`,
+                `finMellin_differentiable`: a Mellin integral of a bounded function over a
+                finite range `(a, b]`, `0 < a`, is entire; standard axioms, committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
+                commit; built beside other builders, one `lake` process at a time, staging
+                only its own lines of shared files.
+    DEPENDS     nothing for this block (Mathlib only).
+    OUT         B7.2.6–B7.2.10.
 
 ### 2026-11-28 · RH applied in one kernel: `StmtRoute13` with no hypothesis, on the RH proof's toolchain
 
