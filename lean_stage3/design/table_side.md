@@ -1242,3 +1242,12 @@ The mean over the ladders has the sign and the size of the prime-square term (la
 `StmtRowsLower` asks for the minimum over ladders. In Alpoge's identity the `m` copies carry the same remainder,
 so his average is each term; here the ladders carry different cells, so the average bounds the mean and
 the minimum sits about four standard deviations below it.
+
+**Paths through the stencil (2026-11-29).** `Zeros.tableFrom_eq_stencil` (`lean/ZerosStencil.lean:66`):
+`tableFrom N r d = stencil d (fun k => N (r − k))`, the stencil `∑_{k ≤ d} (−1)^k (d choose k) g k` (line 55).
+A cell at depth `d` is a signed sum over `2^d` Pascal paths to `d + 1` rows, and `fwdDiff_iter_two` makes the
+main term `2^m` pass every path with factor one. At `d = r/2` the paths number `2^(r/2)`, the lift count the
+saving needs. In `tableFrom N (r + d) d` row `r` enters with weight `(−1)^d` and row `r + d` with weight 1, the
+two scales of Alpoge's `totalRemainder_eq`. The missing piece is a two-sided bound on that cell which does not
+pass through the rows' residuals, the table's counterpart of his covolume. The candidates in the tree are the
+cell's integrality, `CornerSign`, and the per-depth growth `log(1 + √2)` measured in unit 0596 (edge-diagonal).
