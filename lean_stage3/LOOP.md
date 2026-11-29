@@ -1,6 +1,6 @@
 # The module loop
 
-version: 24
+version: 25
 
 One Stage-3 module, from block to commit. Commands in order. The checkers
 behind them refuse what is skipped (`utilities/check_lean_unit.py`, the
@@ -59,6 +59,10 @@ When another builder works in the same tree, put the scratch file in the
 session scratchpad and run `lake env lean <its absolute path>` from
 `lean_stage3`: the shared `Stage3/Scratch.lean` collides, and either
 builder's commit is refused while the other's file exists (unit 0628).
+Gate every `lake` command in a shared tree as
+`pgrep -x lake || pgrep -x lean || lake build …`: the command runs only when
+both print nothing. `pgrep -x lake; pgrep -x lean; lake build …` prints the
+other builder's processes and builds anyway (unit 0631).
 
 ## 3. Parameterize downstream, copy upstream
 

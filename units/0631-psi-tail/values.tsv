@@ -1,0 +1,19 @@
+key	value	source
+module_lines	216	wc -l lean_stage3/Stage3/PsiTail.lean
+theorems_proved	6	grep -c ^theorem lean_stage3/Stage3/PsiTail.lean
+defs	0	grep -c ^def lean_stage3/Stage3/PsiTail.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/PsiTail.lean
+pins	4	integral_logTail, E_div_integrableOn_of_saving, G_eq_of_integrable, r_le_of_saving
+errors_first	4	first lake build Stage3.PsiTail, lines error: Stage3/PsiTail.lean
+roots	1	line 68, convert h using 1 on a HasDerivAt built with .neg went into the instances (TRAPS rows 4 and 41); the other three lines are the row-19 pin cascade
+scratch_errors	1	the section 2 scratch pass: one line, the scratch file's own example of LandauWindow.G, noncomputable; no composed name failed
+builds_to_clean	2	lake build Stage3.PsiTail, the second build clean
+traps_added	0	lean_stage3/TRAPS.md unchanged
+assumed_pins	0	no hypothesis beyond the block's
+jobs_module	8847	run/build.log, lake build Stage3.PsiTail
+jobs_package	9041	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran; the scratch file sat in the session scratchpad
+loop_version	24	lean_stage3/LOOP.md version line before this unit's edit
+loop_edit	25	lean_stage3/LOOP.md version line after this unit's edit
+design	target_logsaving.md#b62b	B6.2b Integrability and the tail under the log saving

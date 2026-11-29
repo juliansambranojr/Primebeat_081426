@@ -1,0 +1,44 @@
+# check_prose_source.py  2026-11-29T07:12:00Z
+# unit: 0631-psi-tail
+# sources searched: 1193
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a24c0d1dbb502bdaa.jsonl:1427
+  Source: session transcript, 2026-11-28, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28031
+  I think you should run the loop until we are done. 60 sec
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a24c0d1dbb502bdaa.jsonl:1708
+  Build one Lean module under the repo's module loop: block B6.2b of lean_stage3/design/target_logsavi...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a24c0d1dbb502bdaa.jsonl:1127
+  theorem integral_logTail {B a : ℝ} (hB : 0 < B) (ha : 1 < a) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:30847
+  IntegrableOn (fun t : ℝ => Real.log t ^ (-(B + 1)) / t) (Set.Ioi a) ∧
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a24c0d1dbb502bdaa.jsonl:1129
+  ∫ t in Set.Ioi a, Real.log t ^ (-(B + 1)) / t = Real.log a ^ (-B) / B := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a24c0d1dbb502bdaa.jsonl:1165
+  theorem E_div_integrableOn_of_saving (h : PsiLogSaving.StmtPsiLogSaving) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a24c0d1dbb502bdaa.jsonl:1166
+  IntegrableOn (fun t : ℝ => WindowsOfRH.E t / t ^ 2) (Set.Ioi 1) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:30856
+  (hint : IntegrableOn (fun t : ℝ => WindowsOfRH.E t / t ^ 2) (Set.Ioi 1))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a24c0d1dbb502bdaa.jsonl:1200
+  LandauWindow.G y = WindowsOfRH.c0 * y + WindowsOfRH.r y := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a24c0d1dbb502bdaa.jsonl:1231
+  theorem r_le_of_saving (h : PsiLogSaving.StmtPsiLogSaving) {B : ℝ} (hB : 0 < B) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:30860
+  ∃ y₀ : ℝ, 1 < y₀ ∧ ∀ y : ℝ, y₀ ≤ y →
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a24c0d1dbb502bdaa.jsonl:1233
+  |WindowsOfRH.r y| ≤ y * (Real.log y ^ (-B) / B) := by
+
+# 13 found, 0 missing

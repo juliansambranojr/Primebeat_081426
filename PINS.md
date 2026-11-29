@@ -56,6 +56,18 @@ below with their outcome.
     DEPENDS     unit 0629 (`TableLower.piLower_of_rowsLower`), committed in c4bffd25.
     OUT         the proof of `StmtLandauPi` (B7.2.2 onward) and B7.3.
 
+### 2026-11-28 · block B6.2b of `lean_stage3/design/target_logsaving.md`: `Stage3/PsiTail.lean`
+
+    DONE        `Stage3/PsiTail.lean` with `integral_logTail`, `E_div_integrableOn_of_saving`,
+                `G_eq_of_integrable`, `r_le_of_saving`: under the ψ log saving, E/t² is
+                integrable, G = c₀y + r, and |r y| ≤ y(log y)^(−B)/B; standard axioms,
+                committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
+                commit; built beside B7.1, one `lake` process at a time, staging only its
+                own `import` line of `Stage3.lean`.
+    DEPENDS     unit 0628 (`PsiLogSaving.StmtPsiLogSaving`), committed in 66e29cd7.
+    OUT         B6.2c (c₀ = 0) and B6.2d (the leaf): later blocks.
+
 ### 2026-11-28 · block B6.2a of `lean_stage3/design/target_logsaving.md`: `Stage3/PsiLogSaving.lean`
 
     DONE        `Stage3/PsiLogSaving.lean` with `psiLogSaving : StmtPsiLogSaving`
