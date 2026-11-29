@@ -1,6 +1,6 @@
 # The design loop
 
-version: 22
+version: 23
 
 What LOOP.md is for the executor, this file is for the orchestrator. One
 worksheet block, from the sketch to a briefed agent to a checked unit.
@@ -113,6 +113,10 @@ in angle brackets; delete a line only when it has nothing to say.
       `setIntegral_congr_fun` or `setLIntegral_congr_fun`, and quotes it under Composes (unit 0639:
       `∫⁻ ofReal g = ∫⁻ ∑' ofReal Fn` holds on `Ioi X` only). A hypothesis no step of a theorem's
       Proof uses is dropped from that theorem's line (unit 0639: P6 on `iteratedDeriv_eq_Mk`).
+- [ ] A hint `have h := lemma args` whose lemma still has an implicit binder after `args` is written
+      with its type, `have h : ∀ {s : ℂ}, … := fun hs => lemma args hs` (unit 0642: the bare form left
+      `s` unassigned at two sites, 11 error lines; TRAPS 156). A name declared inside `namespace Foo` has
+      no `theorem Foo.bar` line: grep `theorem bar` in the files that open `namespace Foo` (unit 0642).
 - [ ] The Module line's imports are grepped like Composes, never "as X does" (unit 0628:
       the block said ExplicitBump imports MediumPNT; it imports only Mathlib). With two
       builders in the tree, each brief says to stage only its own `import` line of

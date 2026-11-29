@@ -73,7 +73,7 @@ count. Its rung is B7.2.
                Pinned: cellResid_zero, resid_telescope, piLower_of_rowsLower.
     Open.      none. Next: B7.2.
 
-### B7.2 The π-form Landau criterion — OUTLINE (a rung)
+### B7.2 The π-form Landau criterion — PROVED (units 0630, 0632–0640, 0642: `TableLandauClose.stmtLandauPi` proves `TableLandauPi.StmtLandauPi`; `TableLandauClose.rh_of_table` gives RH from `∀ θ ∈ (1/2, 1), StmtRowsLower θ`)
 
 `StmtPiLower θ → ∀ s, θ < s.re → s ≠ 1 → riemannZeta s ≠ 0`, for `θ ∈ [1/2, 1)`; then
 `∀ θ ∈ (1/2,1), StmtPiLower θ` gives `RiemannHypothesis` by `LandauWindow.rh_of_zeroFree_half`'s
@@ -1185,6 +1185,11 @@ gives `StmtLandauPi`. With B7.2.1, RH follows from the table's rows from below.
     Open.      none. Depends on B7.2.9 and B7.2.10 committed. Next: B7.3, the rows' bound.
 
 ### B7.3 The transfer on the table — OPEN
+
+After B7.2 (unit 0642) this is the one open statement of the table route:
+`TableLandauClose.rh_of_table (hR : ∀ θ : ℝ, 1 / 2 < θ → θ < 1 → TableLower.StmtRowsLower θ) : RiemannHypothesis`.
+Measured, exploratory, unlogged (2026-11-28, rows 2–92 of `units/0596-edge-diagonal/run/pi_2pow.txt`, a = 1):
+the row residual is `≥ −0.4612·2^(r/2)` at every row, and `≥ −0.0755·2^(r/2)` from row 10.
 
 `StmtRowsLower θ` for every `θ > 1/2`: the rows of every ladder from below at size `2^(rθ)`.
 This is the table-side form of `target_transfer.md` B6: what carries a row's residual
