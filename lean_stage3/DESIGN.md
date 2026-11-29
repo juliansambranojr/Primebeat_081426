@@ -1,6 +1,6 @@
 # The design loop
 
-version: 15
+version: 16
 
 What LOOP.md is for the executor, this file is for the orchestrator. One
 worksheet block, from the sketch to a briefed agent to a checked unit.
@@ -74,6 +74,9 @@ in angle brackets; delete a line only when it has nothing to say.
       positivity the proof idea uses is cited on that line even when it is
       already a Regime line (unit 0350: `sin_im_ge_gen` used G1 uncited).
 - [ ] Every constant is a number or the name of an existing theorem.
+- [ ] A termwise comparison on the Sizes line is checked by hand at the smallest index it
+      covers (unit 0632: `lz n ≤ Λ n` was claimed for all n and fails at n = 2, where
+      `lz 2 = 1 > log 2`; the bound by 1 was the one the proof needed).
 - [ ] Sizes carries the lost-factor check, with the factor named or "none".
 - [ ] Every name under Composes exists: one grep, full path, no `cd`, the
       pattern `theorem NAME\b\|lemma NAME\b` (unit 0349: `geom_sum_Ico` is a

@@ -45,6 +45,18 @@ below with their outcome.
     DEPENDS     nothing for this block.
     OUT         B7.2 (the π-form Landau criterion) and B7.3 (the rows' bound itself).
 
+### 2026-11-28 · block B7.2.3 of `lean_stage3/design/table_side.md`: `Stage3/TableLogZeta.lean`
+
+    DONE        `Stage3/TableLogZeta.lean` with `logMul_lz`, `zeta_mul_exp_eq_one`,
+                `exp_LSeries_lz`: `exp L(Λ/log, s) = ζ(s)` on `re s > 1`; standard axioms,
+                committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
+                commit; built beside other builders, one `lake` process at a time, staging
+                only its own lines of shared files.
+    DEPENDS     unit 0632 (`TablePiR.lz`, and `TablePiR.lz_le_one` for the abscissa),
+                committed in d1b7bf23.
+    OUT         B7.2.6–B7.2.10.
+
 ### 2026-11-28 · block B7.2.4 of `lean_stage3/design/table_side.md`: `Stage3/TableLiMellin.lean`
 
     DONE        `Stage3/TableLiMellin.lean` with `K_differentiable`, `hasDerivAt_J`, `J_eq`:
