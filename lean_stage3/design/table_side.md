@@ -1370,3 +1370,15 @@ and the gap ratio is smallest at c = 2. The rule also puts 6 of the 8 other cuto
 (c = 3 −13.88, c = 7 +10.68, c = 29 −10.91), so the line misfits the curve and the rule does not separate the zeros'
 windows from the others; c = 2 is the smallest gap because it is the smallest cutoff. Read as written: the zeros' windows
 read as ordinary windows under this comparison.
+Candidate 11, the comparison written before the run (2026-11-29; exploratory, no prereg). Julian asked for the candidates
+in the tree; three searches (units, Lean, notes) came back to Chebyshev's identity first. `SelfBound.self_bound_resid`
+(`lean_stage3/Stage3/SelfBound.lean:97`): `∑_{k≤N} (ψ(N/k) − N/k) = log N! − N·H_N`, which has no prime in it and is
+`−(1+γ)N + O(log N)`. At `N = 2^R` the `k` with `N/k` in row `r`'s range `(2^(r−1), 2^r]` number `c ≈ 2^(R−r)`; take
+`r = round(2R/3)`, so `c ≈ 2^(r/2)`, the lift count. Split the sum: the band `B` (those `k`), the far side `F`
+(`N/k > 2^r`), the near side `P` (`N/k ≤ 2^(r−1)`, plus `(1+γ)N`). Then `B + F + P = G := log N! − N·H_N + (1+γ)N`,
+prime-free and `O(log N)`. Run for `R = 12..28`, each part over `c·2^(r/2)`: `b`, `f`, `p`, `g`.
+Read: (a) `G` from the prime side equals its prime-free value to relative `1e−9`. (b) The flat half of the shape passes
+if `|f|` and `|p|` stay at most 2 at every `R` and the least-squares slope of `|f| + |p|` against `R` is below `0.05`;
+it fails by size otherwise. (c) The isolation half: if `b ≈ −(f + p)` with `g ≈ 0`, the band is pinned only by the
+other scales' residuals, the same unknowns as the band (the sub-cells' circularity). Predicted on paper by sizes:
+`b`, `f`, `p` of order one, so (b) passes and (c) shows the circularity.
