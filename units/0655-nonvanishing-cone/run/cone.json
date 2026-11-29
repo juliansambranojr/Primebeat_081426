@@ -1,0 +1,71 @@
+{
+  "sha256": "df632e1e422f04c0b751f4ca0515148f541eba49da889241fdeee5bb7fe71439",
+  "lean_exit": 0,
+  "errors": 0,
+  "direct_users": {
+    "DirichletCharacter.LFunction_ne_zero_of_one_le_re": {
+      "count": 10,
+      "users": [
+        "New.norm_mul_mollifier_sub_le",
+        "TableCriterion.nonvanishing_of_rows'",
+        "ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux'",
+        "New.eventually_rpow_lt_thetaTailIntegral",
+        "DirichletCharacter.completedLFunction_ne_zero_of_one_le_re",
+        "ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux",
+        "New.entireL_ne_zero",
+        "riemannZeta_ne_zero_of_one_le_re",
+        "New.LSeriesHasSum_mul_vonMangoldt",
+        "ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux"
+      ]
+    },
+    "DirichletCharacter.LFunction_ne_zero_of_re_eq_one": {
+      "count": 1,
+      "users": [
+        "DirichletCharacter.LFunction_ne_zero_of_one_le_re"
+      ]
+    },
+    "riemannZeta_ne_zero_of_one_le_re": {
+      "count": 5,
+      "users": [
+        "ZetaInvBound1",
+        "ZetaInvBound2",
+        "ZetaNoZerosInBox",
+        "LogDerivZetaHolcLargeT",
+        "TableZeta.principal_bound"
+      ]
+    },
+    "DirichletCharacter.LFunction_apply_one_ne_zero": {
+      "count": 0,
+      "users": []
+    },
+    "DirichletCharacter.norm_LFunction_product_ge_one": {
+      "count": 1,
+      "users": [
+        "_private.Mathlib.NumberTheory.LSeries.Nonvanishing.0.DirichletCharacter.LFunction_ne_zero_of_not_quadratic_or_ne_one"
+      ]
+    },
+    "DirichletCharacter.norm_LSeries_product_ge_one": {
+      "count": 2,
+      "users": [
+        "norm_zeta_product_ge_one",
+        "DirichletCharacter.norm_LFunction_product_ge_one"
+      ]
+    }
+  },
+  "cone": {
+    "target": "DirichletCharacter.LFunction_ne_zero_of_one_le_re",
+    "size": 181,
+    "by_root": {
+      "TableZeta": 1,
+      "PrimeNumberTheoremAnd": 8,
+      "TableClose": 4,
+      "TableRegion": 1,
+      "Lib": 42,
+      "Mathlib": 19,
+      "TableCriterion": 2,
+      "New": 80,
+      "TauCeti": 16,
+      "TableNear": 8
+    }
+  }
+}

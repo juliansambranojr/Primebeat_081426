@@ -1,0 +1,11 @@
+# check_prose_source.py  2026-11-29T22:31:25Z
+# unit: 0655-nonvanishing-cone
+# sources searched: 1206
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:41619
+  Source: session transcript, 2026-11-29
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:52560
+  I can also log the 181-constant measurement as a unit. Do you want that?
+
+# 2 found, 0 missing

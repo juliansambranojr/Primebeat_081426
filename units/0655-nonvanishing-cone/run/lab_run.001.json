@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0655-nonvanishing-cone",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "6cdd13a0661fcb4b9138d70be0d190042796eb97",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "eb4b4f8349875a1afbd992193db197c772b0dff614835fc49aeceff8bf8da657",
+    "run_start": "2026-11-29T22:21:10Z",
+    "run_end": "2026-11-29T22:30:38Z",
+    "wall_s": 568.5028729999904
+  }
+}
