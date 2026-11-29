@@ -1194,3 +1194,22 @@ the row residual is `≥ −0.4612·2^(r/2)` at every row, and `≥ −0.0755·2
 `StmtRowsLower θ` for every `θ > 1/2`: the rows of every ladder from below at size `2^(rθ)`.
 This is the table-side form of `target_transfer.md` B6: what carries a row's residual
 from below.
+
+**Alpoge's parts, priced (2026-11-29, read at `riemann-hypothesis-src` 7c4ccbd).**
+His repo has no file with `sorry`. It closes at `src/Main.lean:9`,
+`theorem riemannHypothesis : RiemannHypothesis := New.zeta_zeros_on_line New.grh`.
+Its toolchain is `v4.37.0-rc1`; ours is `v4.32.2`, so any part we take is a backport.
+The chain starts from the table, so his closing theorem stays outside it; the parts we take are his mechanism.
+The mechanism, from the files read:
+- `New/Reduction/OneSidedBound.lean`, `Data.primeRemainder_le`:
+  `R_{q₀}(x) ≤ φ(q₀)·log⁶ b / m + |R_{q₀}(x₁)| + log b·|R₁(x₁)|`, a bound from one side.
+- `New/Reduction/PrimeSums.lean`, `totalRemainder_eq`: one weighted ramp sum over the places of
+  `E` splits exactly into the remainder at `x` and remainders at the far scale `x₁ ≥ x^(10⁶)`.
+- `New/Reduction/MainInequality.lean`, `star_inequality : D.m * D.totalRemainder ≤ D.f * D.a * D.logB ^ 5`:
+  a covolume bounded from both sides (short vectors above, twists and the height of `Z(1)/Z(ξ)` below);
+  the main amount cancels.
+- `New/Reduction/Data/Sizes.lean`: `m ∈ [√x, 2√x]` gives the saving `x^(−1/2)`, and `m ^ 22 = 2 ^ s`,
+  the `2^s` of the tower degree `towerDeg s = 3^c · 2^s`.
+The table form of each piece is the B7.3 design: a far row near `10⁶·r` under a log saving, an exact
+identity between the two rows whose main amounts cancel, and a gain near `2^(r/2)` from `m` lifts set by a power of 2.
+Which table fact carries the identity is the open design question, put to Julian 2026-11-29.
