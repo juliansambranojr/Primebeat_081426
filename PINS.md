@@ -60,6 +60,18 @@ below with their outcome.
                 committed in d1b7bf23.
     OUT         B7.2.6–B7.2.10.
 
+### 2026-11-28 · block B7.2.11 of `lean_stage3/design/table_side.md`: `Stage3/TableLandauClose.lean`
+
+    DONE        `Stage3/TableLandauClose.lean` with `Z_ne_zero_at`, `extend`, `integrable_all`,
+                `stmtLandauPi`, `rh_of_table`: H's Mellin integral converges for every σ > θ, so
+                `TableLandauPi.StmtLandauPi` holds, and RH follows from the table's rows from
+                below; standard axioms, committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
+                commit; built beside other builders, one `lake` process at a time, staging
+                under `.git/stage-lock` only its own lines of shared files.
+    DEPENDS     B7.2.9 (`TableLandauLemma`) and B7.2.10 (`TablePhi`) committed.
+    OUT         B7.3, the rows' bound `StmtRowsLower θ` for θ ∈ (1/2, 1).
+
 ### 2026-11-28 · block B7.2.10 of `lean_stage3/design/table_side.md`: `Stage3/TablePhi.lean`
 
     DONE        `Stage3/TablePhi.lean` with `Z_differentiable`, `exp_Phi`, `exp_Phi_of_integrable`,

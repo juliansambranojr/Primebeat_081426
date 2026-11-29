@@ -1003,6 +1003,166 @@ then `exp Φ = (s − 1)ζ(s)` on `re s > σ₀`, so ζ has no zero there except
     Open.      none. Depends on B7.2.7 committed. Next: B7.2.11, the sign and the extension
                (steps 5–7), `StmtLandauPi`.
 
+### B7.2.11 The sign, the extension, and `StmtLandauPi` — SKETCH
+
+Steps 5–7 of the re-pricing. With `I σ` for `IntegrableOn (fun y => TableHMellin.H C θ y *
+y ^ (-σ - 1)) (Set.Ioi X)`: let σc be the infimum of `{σ | θ ≤ σ ∧ I σ}`. If σc > θ, the sign of
+H gives `Z σc ≠ 0`, a logarithm of Z extends M across σc, and Landau's lemma (B7.2.9) puts a
+point of integrability left of σc, against the infimum. So `I σ` for every σ > θ, and B7.2.10
+gives `StmtLandauPi`. With B7.2.1, RH follows from the table's rows from below.
+
+    Objects.   `TableHMellin.H, M, R, H_nonneg, H_mellin_integrable` (B7.2.7);
+               `TablePhi.Z, Phi, H_aesm, H_aesm_ofReal, M_eq_Mk, R_differentiableOn,
+               Eent_differentiable, Phi_differentiableOn, exp_Phi_of_integrable,
+               zeta_ne_zero_of_integrable` (B7.2.10); `TableMellinHolo.Mk, Mk_real` (B7.2.8);
+               `TableLandauLemma.landau_extend` (B7.2.9); `TablePiR.piRLower_of_piLower` (B7.2.2);
+               `TableLandauPi.StmtLandauPi, rh_of_rowsLower` (B7.2.1). The connecting lemma to the
+               rung is stmtLandauPi, whose statement is `TableLandauPi.StmtLandauPi` itself.
+               `g s = −R s + Eent s`, so `Phi s = s·M(s) + g s` (`ring`).
+    Sizes.     The sign: at real σ > σc, `M σ = ∫ H·y^(−σ−1) ≥ 0` (`Mk_real` at k = 0), so
+               `re Phi σ = σ·M σ + re g σ ≥ −‖g σ‖ ≥ −(‖g σc‖ + 1) =: −K` once `‖g σ − g σc‖ < 1`, and
+               `‖Z σ‖ = exp(re Phi σ) ≥ exp(−K)`. If `Z σc = 0`, continuity gives `‖Z σ‖ < exp(−K)` near σc.
+               The radius: `r = min r₁ (σc − θ)`, so the ball has `re > θ`, avoids 0 (θ ≥ 0) and the zeros
+               of Z. Lost-factor check: none; only signs and continuity, no size of a moment.
+               By hand: θ = 0.6, σc = 0.8, r₁ = 0.5: r = 0.2, the ball's re lies in (0.6, 1.0), all > θ,
+               σ₁ = σc + r/2 = 0.9 ∈ V. And K: `‖g σc‖ = 3` gives K = 4, `exp(−4) = 0.0183 > 0`.
+    Regime.    G1: 2 ≤ X.  G2: θ < 1.  G3: 0 ≤ θ.  G4: `∀ y ∈ Set.Ioi X, 0 ≤ TableHMellin.H C θ y`.
+               G5: θ < σc.  G6: `∀ σ : ℝ, σc < σ → I σ` (written out in the module).  G7: `TablePhi.Z σc ≠ 0`.
+    Defs.      none
+    Theorems.  (each states `I σ` written out; the block abbreviates it)
+               integrable_mono {C θ X : ℝ} (hX : 1 ≤ X) (hH : G4) {σ σ' : ℝ} (hσ : σ ≤ σ')
+                 (h : I σ) : I σ'
+               integrable_two {C θ X : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) (hH : G4) : I 2
+               Z_ne_zero_at {C θ X σc : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) (hθ0 : 0 ≤ θ) (hH : G4)
+                 (hσc : θ < σc) (hint : G6) : TablePhi.Z σc ≠ 0
+               extend {C θ X σc : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) (hθ0 : 0 ≤ θ) (hσc : θ < σc)
+                 (hint : G6) (hZ : TablePhi.Z σc ≠ 0) :
+                 ∃ r : ℝ, 0 < r ∧ ∃ F : ℂ → ℂ, DifferentiableOn ℂ F (Metric.ball (σc : ℂ) r) ∧
+                   ∀ s ∈ Metric.ball (σc : ℂ) r, σc < s.re →
+                     F s = TableMellinHolo.Mk (TableHMellin.H C θ) X 0 s
+               integrable_all {C θ X : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) (hθ0 : 0 ≤ θ) (hH : G4) :
+                 ∀ σ : ℝ, θ < σ → I σ
+               stmtLandauPi : TableLandauPi.StmtLandauPi
+               rh_of_table (hR : ∀ θ : ℝ, 1 / 2 < θ → θ < 1 → TableLower.StmtRowsLower θ) :
+                 RiemannHypothesis
+    Proof.     integrable_mono: `Integrable.mono' h` with measurability
+               `(TablePhi.H_aesm hX).mul (measurable_id.pow_const (-σ' - 1)).aestronglyMeasurable` and the bound
+               by `(ae_restrict_iff' measurableSet_Ioi).2 (Filter.Eventually.of_forall fun y hy => _)`:
+               `Real.norm_eq_abs`, `abs_of_nonneg (mul_nonneg (hH y hy) (Real.rpow_nonneg _ _))`, then
+               `mul_le_mul_of_nonneg_left (Real.rpow_le_rpow_of_exponent_le (1 ≤ y) (by linarith)) (hH y hy)`.
+               integrable_two: `hI := TableHMellin.H_mellin_integrable hX hθ (s := 2) (by norm_num)`;
+               `IntegrableOn.congr_fun hI.norm _ measurableSet_Ioi`, pointwise on y > X:
+               `norm_mul`, `Complex.norm_real`, `Real.norm_eq_abs`, `abs_of_nonneg (hH y hy)`,
+               `Complex.norm_cpow_eq_rpow_re_of_pos (y > 0)`, and `(-(2 : ℂ) - 1).re = -2 - 1` by `norm_num`.
+               Z_ne_zero_at: hE := `TablePhi.exp_Phi_of_integrable hX hθ hσc.le hint`. g is continuous at σc:
+               `TablePhi.R_differentiableOn hX` is DifferentiableAt at σc on the open `{z | θ < z.re}`, and
+               `TablePhi.Eent_differentiable σc`; so `Metric.continuousAt_iff` at ε = 1 gives δ₂. By contradiction
+               `hZ0 : Z σc = 0`; `Metric.continuousAt_iff` for Z (`TablePhi.Z_differentiable.continuous.continuousAt`)
+               at ε = `Real.exp (-K)` gives δ₁. σ := σc + min δ₁ δ₂ / 2; `dist (σ:ℂ) σc = min δ₁ δ₂ / 2`
+               (`Complex.dist_eq`, `← Complex.ofReal_sub`, `Complex.norm_real`, `abs_of_pos`) `< δ₁, δ₂`.
+               Then `‖Z σ‖ = ‖exp (Phi σ)‖ = Real.exp (Phi σ).re` (hE, `Complex.norm_exp`); `Phi σ = σ * M σ + g σ`
+               (`simp only [TablePhi.Phi]; ring`); `M σ = ((∫ y in Ioi X, H y * y^(−σ−1) : ℝ) : ℂ)` by
+               `TablePhi.M_eq_Mk`, `TableMellinHolo.Mk_real _ X (by linarith) σ 0`, `pow_zero`, `one_mul`,
+               `mul_one`; so `(σ * M σ).re = σ * ∫… ≥ 0` (`← Complex.ofReal_mul`, `Complex.ofReal_re`,
+               `mul_nonneg`, `setIntegral_nonneg measurableSet_Ioi`). `-(‖g σc‖ + 1) ≤ (g σ).re` from
+               `(abs_le.mp (Complex.abs_re_le_norm _)).1` and `norm_sub_norm_le (g σ) (g σc)` with the δ₂ bound;
+               `Complex.add_re`, `Real.exp_le_exp.2`; against `‖Z σ‖ < Real.exp (-K)` (`hZ0`, `sub_zero`): `linarith`.
+               extend: r₁ from `Metric.continuousAt_iff` for Z at ε = ‖Z σc‖ (`norm_pos_iff.2 hZ`); on the ball
+               `Z s ≠ 0` (if `Z s = 0` then `‖Z σc‖ < ‖Z σc‖` by `dist_comm`, `Complex.dist_eq`, `norm_sub_rev`, `sub_zero`).
+               r := min r₁ (σc − θ), B := `Metric.ball (σc:ℂ) r`; `hBre : ∀ s ∈ B, θ < s.re` from
+               `abs_lt.mp ((Complex.abs_re_le_norm (s - σc)).trans_lt _)` with `Complex.sub_re`, `Complex.ofReal_re`,
+               `min_le_right`; `s ≠ 0` from `0 < s.re`. q := `fun s => deriv TablePhi.Z s / TablePhi.Z s`,
+               DifferentiableOn on B by `(TablePhi.Z_differentiable.deriv.differentiableOn).div
+               TablePhi.Z_differentiable.differentiableOn (Z ≠ 0)`; `⟨Lg, hLg⟩ := hq.isExactOn_ball`.
+               V := `B ∩ {s | σc < s.re}`, open (`Metric.isOpen_ball.inter (isOpen_lt continuous_const
+               Complex.continuous_re)`), preconnected (`((convex_ball _ _).inter (convex_halfSpace_re_gt σc)).isPreconnected`).
+               hP := `TablePhi.Phi_differentiableOn hX hσc.le hint`. For s ∈ V, `deriv (Phi C θ X) s = q s`:
+               `heq : (fun z => Complex.exp (Phi C θ X z)) =ᶠ[𝓝 s] TablePhi.Z` by `filter_upwards` on the open half
+               plane and hE; `h1 := ((hP s _).differentiableAt (open mem_nhds)).hasDerivAt.cexp`; `heq.deriv_eq`
+               and `h1.deriv` give `deriv Z s = exp (Phi s) * deriv Phi s`; `hE s _` and `Z s ≠ 0`;
+               `eq_div_iff`, `mul_comm`. Then `IsOpen.eqOn_of_deriv_eq hV hV' (f := Lg)
+               (g := fun z => Phi C θ X z + c)` with `c := Lg σ₁ − Phi C θ X σ₁`, σ₁ := `((σc + r/2 : ℝ) : ℂ) ∈ V`;
+               `deriv Lg z = q z` (`(hLg z _).deriv`), `deriv (fun z => Phi z + c) z = deriv Phi z` (`deriv_add_const`);
+               at σ₁ by `ring`. F := `fun s => (Lg s - c + TableHMellin.R C θ X s - TableLiMellin.Eent s) / s`.
+               DifferentiableOn F B pointwise: `(hLg s hs).differentiableAt`, R by `TablePhi.R_differentiableOn hX`
+               at s (open `{z | θ < z.re}`, `hBre`), `TablePhi.Eent_differentiable s`, `.div differentiableAt_id (s ≠ 0)`,
+               `.differentiableWithinAt`. On V: `Lg s - c = Phi s`, `Phi s + R s − Eent s = s * M s`
+               (`simp only [TablePhi.Phi]; ring`), `mul_div_cancel_left₀ _ (s ≠ 0)`, `TablePhi.M_eq_Mk`.
+               integrable_all: S := `{σ : ℝ | θ ≤ σ ∧ I σ}`; `h2 : (2:ℝ) ∈ S` (`by linarith`, integrable_two);
+               `hbdd : BddBelow S := ⟨θ, fun b hb => hb.1⟩`; σc := sInf S; `θ ≤ σc` by `le_csInf ⟨2, h2⟩ (fun b hb => hb.1)`;
+               `hup : ∀ σ, σc < σ → I σ` by `exists_lt_of_csInf_lt ⟨2, h2⟩` and integrable_mono (`hX` gives 1 ≤ X).
+               Given σ > θ: if σc < σ, hup. Else θ < σc (`lt_of_lt_of_le`). hZ := Z_ne_zero_at; `⟨r, hr, F, hF, hFM⟩ := extend`;
+               `⟨σ', hσ', hI'⟩ := TableLandauLemma.landau_extend (by linarith) (TablePhi.H_aesm_ofReal (by linarith))
+               hH hup hr F hF hFM`. σ'' := max σ' θ: `I σ''` (integrable_mono, `le_max_left`), `σ'' ∈ S` (`le_max_right`),
+               `csInf_le hbdd _ : σc ≤ σ''`, against `max_lt hσ' hσc' : σ'' < σc`; `linarith`/`absurd`.
+               stmtLandauPi: `intro θ hθ1 hθ2 hP s hs hs1`; `⟨C, x₀, hC⟩ := TablePiR.piRLower_of_piLower hP`;
+               X := `max x₀ 2`; hH from `TableHMellin.H_nonneg hC ((le_max_left _ _).trans hy.out.le)`;
+               `TablePhi.zeta_ne_zero_of_integrable (le_max_right _ _) hθ2 le_rfl
+               (integrable_all (le_max_right _ _) hθ2 (by linarith) hH) hs hs1`.
+               rh_of_table: `TableLandauPi.rh_of_rowsLower stmtLandauPi hR`.
+    Composes.  def TableHMellin.H (C θ : ℝ) (y : ℝ) : ℝ := TablePiR.PiR y - Stage3.Li y + C * y ^ θ
+               theorem TableHMellin.H_nonneg {C θ x₀ : ℝ}
+                 (hC : ∀ x : ℝ, x₀ ≤ x → -(C * x ^ θ) ≤ TablePiR.PiR x - Stage3.Li x)
+                 {y : ℝ} (hy : x₀ ≤ y) : 0 ≤ H C θ y
+               theorem TableHMellin.H_mellin_integrable {C θ X : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) {s : ℂ}
+                 (hs : 1 < s.re) :
+                 IntegrableOn (fun y : ℝ => (H C θ y : ℂ) * (y : ℂ) ^ (-s - 1)) (Set.Ioi X)
+               TablePhi (B7.2.10): the statements of Z, Phi, H_aesm, H_aesm_ofReal, M_eq_Mk,
+                 R_differentiableOn, Eent_differentiable, Z_differentiable, Phi_differentiableOn,
+                 exp_Phi_of_integrable, zeta_ne_zero_of_integrable are B7.2.10's Theorems lines;
+                 the orchestrator replaces this entry with their text as built before the brief
+               theorem TableMellinHolo.Mk_real (H : ℝ → ℝ) (X : ℝ) (hX : 0 ≤ X) (σ : ℝ) (k : ℕ) :
+                 Mk H X k (σ : ℂ) = (-1) ^ k *
+                   ((∫ y in Set.Ioi X, H y * Real.log y ^ k * y ^ (-σ - 1) : ℝ) : ℂ)
+               theorem TableLandauLemma.landau_extend {H : ℝ → ℝ} {X σc r : ℝ} {F : ℂ → ℂ} (hX : 1 ≤ X)
+                 (hm : AEStronglyMeasurable (fun y => (H y : ℂ)) (volume.restrict (Set.Ioi X)))
+                 (hH : ∀ y ∈ Set.Ioi X, 0 ≤ H y)
+                 (hint : ∀ σ : ℝ, σc < σ → IntegrableOn (fun y => H y * y ^ (-σ - 1)) (Set.Ioi X))
+                 (hr : 0 < r) (hF : DifferentiableOn ℂ F (Metric.ball (σc : ℂ) r))
+                 (hFM : ∀ s ∈ Metric.ball (σc : ℂ) r, σc < s.re → F s = TableMellinHolo.Mk H X 0 s) :
+                 ∃ σ : ℝ, σ < σc ∧ IntegrableOn (fun y : ℝ => H y * y ^ (-σ - 1)) (Set.Ioi X)
+                 (as B7.2.9 states it; the orchestrator re-quotes it as built before the brief)
+               theorem TablePiR.piRLower_of_piLower {θ : ℝ} (h : TableLower.StmtPiLower θ) :
+                 ∃ C x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → -(C * x ^ θ) ≤ PiR x - Stage3.Li x
+               def TableLandauPi.StmtLandauPi : Prop :=
+                 ∀ θ : ℝ, 1 / 2 ≤ θ → θ < 1 → TableLower.StmtPiLower θ →
+                   ∀ s : ℂ, θ < s.re → s ≠ 1 → riemannZeta s ≠ 0
+               theorem TableLandauPi.rh_of_rowsLower (hL : StmtLandauPi)
+                 (hR : ∀ θ : ℝ, 1 / 2 < θ → θ < 1 → TableLower.StmtRowsLower θ) : RiemannHypothesis
+               theorem Metric.continuousAt_iff [PseudoMetricSpace β] {f : α → β} {a : α} :
+                 ContinuousAt f a ↔ ∀ ε > 0, ∃ δ > 0, ∀ ⦃x : α⦄, dist x a < δ → dist (f x) (f a) < ε
+               theorem _root_.IsOpen.eqOn_of_deriv_eq {f g : 𝕜 → G} (hs : IsOpen s)
+                 (hs' : IsPreconnected s) (hf : DifferentiableOn 𝕜 f s) (hg : DifferentiableOn 𝕜 g s)
+                 (hf' : s.EqOn (deriv f) (deriv g)) (hx : x ∈ s) (hfgx : f x = g x) : s.EqOn f g
+               theorem _root_.DifferentiableOn.isExactOn_ball (hf : DifferentiableOn ℂ f (ball c r)) :
+                 IsExactOn f (ball c r)
+               def IsExactOn (f : ℂ → E) (U : Set ℂ) : Prop := ∃ g, ∀ z ∈ U, HasDerivAt g (f z) z
+               theorem _root_.Differentiable.deriv {f : ℂ → E} (hf : Differentiable ℂ f) :
+                 Differentiable ℂ (deriv f)
+               theorem exists_lt_of_csInf_lt (hs : s.Nonempty) (hb : sInf s < b) : ∃ a ∈ s, a < b
+               theorem csInf_le (h₁ : BddBelow s) (h₂ : a ∈ s) : sInf s ≤ a
+                 (the `to_dual` of `le_csSup`, `Order/ConditionallyCompleteLattice/Basic.lean:197`)
+               theorem le_csInf (h₁ : s.Nonempty) (h₂ : ∀ b ∈ s, a ≤ b) : a ≤ sInf s
+                 (the `to_dual` of `csSup_le`, `:201`)
+               theorem Complex.norm_exp (z : ℂ) : ‖exp z‖ = Real.exp z.re
+               theorem Complex.abs_re_le_norm (z : ℂ) : |z.re| ≤ ‖z‖
+               theorem Complex.dist_eq (z w : ℂ) : dist z w = ‖z - w‖
+               theorem norm_sub_norm_le (a b : E) : ‖a‖ - ‖b‖ ≤ ‖a - b‖  (to_additive of `norm_div_norm_le'`)
+               theorem convex_ball (a : E) (r : ℝ) : Convex ℝ (ball a r)  (`Analysis/Normed/Module/Convex.lean:63`)
+               theorem convex_halfSpace_re_gt : Convex ℝ { c : ℂ | r < c.re }
+               theorem setIntegral_nonneg (hs : MeasurableSet s) (hf : ∀ x, x ∈ s → 0 ≤ f x) :
+                 0 ≤ ∫ x in s, f x ∂μ
+               theorem Real.rpow_le_rpow_of_exponent_le (hx : 1 ≤ x) (hyz : y ≤ z) : x ^ y ≤ x ^ z
+               theorem HasDerivAt.cexp (hf : HasDerivAt f f' x) :
+                 HasDerivAt (fun x => Complex.exp (f x)) (Complex.exp (f x) * f') x
+               theorem deriv_add_const (c : F) : deriv (fun y ↦ f y + c) x = deriv f x
+               theorem Complex.norm_cpow_eq_rpow_re_of_pos {x : ℝ} (hx : 0 < x) (y : ℂ) :
+                 ‖(x : ℂ) ^ y‖ = x ^ y.re
+    Module.    `Stage3/TableLandauClose.lean`, namespace `TableLandauClose`, slug `b7211`; imports
+               `Stage3.TablePhi`, `Stage3.TableLandauLemma`, `Stage3.TableLandauPi`.
+               Pinned: Z_ne_zero_at, extend, integrable_all, stmtLandauPi, rh_of_table.
+    Open.      none. Depends on B7.2.9 and B7.2.10 committed. Next: B7.3, the rows' bound.
+
 ### B7.3 The transfer on the table — OPEN
 
 `StmtRowsLower θ` for every `θ > 1/2`: the rows of every ladder from below at size `2^(rθ)`.
