@@ -1,6 +1,6 @@
 # The design loop
 
-version: 20
+version: 21
 
 What LOOP.md is for the executor, this file is for the orchestrator. One
 worksheet block, from the sketch to a briefed agent to a checked unit.
@@ -105,6 +105,10 @@ in angle brackets; delete a line only when it has nothing to say.
       (unit 0637: the builder copied B7.2.4's call from another file rather than open B7.2.4).
       A helper the Proof line states for two theorems is a Theorems line (unit 0637:
       `integrand_norm_le`).
+- [ ] Every lemma name on the Proof line is grepped like Composes (unit 0638: the hint's
+      `integral_mul_left` does not exist at the pin; `integral_const_mul` does). A name made by
+      `@[to_dual NAME]` has no `theorem NAME` line: grep `to_dual NAME` and read the source
+      lemma's statement (`csInf_le` is the dual of `le_csSup`, `ConditionallyCompleteLattice/Basic.lean:197`).
 - [ ] The Module line's imports are grepped like Composes, never "as X does" (unit 0628:
       the block said ExplicitBump imports MediumPNT; it imports only Mathlib). With two
       builders in the tree, each brief says to stage only its own `import` line of

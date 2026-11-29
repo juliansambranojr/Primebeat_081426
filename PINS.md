@@ -60,6 +60,18 @@ below with their outcome.
                 committed in d1b7bf23.
     OUT         B7.2.6–B7.2.10.
 
+### 2026-11-28 · block B7.2.10 of `lean_stage3/design/table_side.md`: `Stage3/TablePhi.lean`
+
+    DONE        `Stage3/TablePhi.lean` with `Z_differentiable`, `exp_Phi`, `exp_Phi_of_integrable`,
+                `zeta_ne_zero_of_integrable`: if H's Mellin integral converges for every σ > σ₀ ≥ θ,
+                then exp Φ = (s − 1)ζ(s) on re s > σ₀ and ζ has no zero there but at 1; standard
+                axioms, committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
+                commit; built beside other builders, one `lake` process at a time, staging
+                under `.git/stage-lock` only its own lines of shared files.
+    DEPENDS     B7.2.3 (0635), B7.2.4 (0633), B7.2.5 (0634), B7.2.7 (0638), B7.2.8 (0637) committed.
+    OUT         B7.2.11.
+
 ### 2026-11-28 · block B7.2.9 of `lean_stage3/design/table_side.md`: `Stage3/TableLandauLemma.lean`
 
     DONE        `Stage3/TableLandauLemma.lean` with `moment_integrable`, `iteratedDeriv_eq_Mk`,

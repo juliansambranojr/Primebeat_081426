@@ -863,6 +863,146 @@ it uses B7.2.8 only.
                `Stage3.TableMellinHolo`. Pinned: moment_integrable, iteratedDeriv_eq_Mk, landau_extend.
     Open.      none. Depends on B7.2.8 committed. Next: B7.2.10, the assembly.
 
+### B7.2.10 Φ, and ζ ≠ 0 wherever H's Mellin integral converges — SKETCH
+
+Steps 2–4 of the re-pricing. If `H·y^(−σ−1)` is integrable on `(X, ∞)` for every σ > σ₀ ≥ θ,
+then `exp Φ = (s − 1)ζ(s)` on `re s > σ₀`, so ζ has no zero there except at s = 1.
+
+    Objects.   `TableHMellin.H, M, R` (B7.2.7), `TableLiMellin.J, Eent, J_eq` (B7.2.4),
+               `TableLogZeta.exp_LSeries_lz` (B7.2.3), `TableMellinHolo.Mk` (B7.2.8).
+               `Z` is `(s − 1)ζ(s)` with the value 1 filled in at s = 1: `Slice3.zetaE`
+               (`Stage3/LineBound.lean:369`), copied with its two proofs, since LineBound's
+               imports are heavy. `Phi C θ X s = s·M(s) − R(s) + Eent(s)`. On `re s > 1`:
+               `Phi = L(lz,s) − J(s) + Eent(s) = L(lz,s) + log(s − 1)` (mellin_H, J_eq), so
+               `exp Phi = ζ(s)·(s − 1) = Z s`. The connecting lemma to the rung is
+               zeta_ne_zero_of_integrable, which is `StmtLandauPi`'s conclusion once B7.2.11
+               gives the integrability for every σ > θ.
+    Sizes.     None compared; identities and the identity theorem. Lost-factor check: none.
+               By hand, s = 2: `log(s − 1) = 0`, so `exp L(lz, 2) = ζ(2) = π²/6 = 1.6449`;
+               `L(lz, 2) = log 1.6449 = 0.4977`, and its first terms `1/4 + 1/9 + 1/32 + 1/25
+               + 1/49 + 1/192 + 1/162 = 0.4643` increase toward it.
+    Regime.    F1: 2 ≤ X.  F2: θ < 1.  F3: θ ≤ σ₀.
+               F4: `∀ σ : ℝ, σ₀ < σ → IntegrableOn (fun y => TableHMellin.H C θ y * y ^ (-σ - 1))
+               (Set.Ioi X)`.  F5: 1 ≤ X (measurability only).
+    Defs.      Z : ℂ → ℂ := Function.update (fun s => (s - 1) * riemannZeta s) 1 1
+               Phi (C θ X : ℝ) (s : ℂ) : ℂ :=
+                 s * TableHMellin.M C θ X s - TableHMellin.R C θ X s + TableLiMellin.Eent s
+    Theorems.  Z_eq {s : ℂ} (hs : s ≠ 1) : Z s = (s - 1) * riemannZeta s
+               Z_differentiable : Differentiable ℂ Z
+               H_aesm {C θ X : ℝ} (hX : 1 ≤ X) :
+                 AEStronglyMeasurable (TableHMellin.H C θ) (volume.restrict (Set.Ioi X))
+               H_aesm_ofReal {C θ X : ℝ} (hX : 1 ≤ X) :
+                 AEStronglyMeasurable (fun y => (TableHMellin.H C θ y : ℂ)) (volume.restrict (Set.Ioi X))
+               M_eq_Mk (C θ X : ℝ) (s : ℂ) :
+                 TableHMellin.M C θ X s = TableMellinHolo.Mk (TableHMellin.H C θ) X 0 s
+               R_differentiableOn {C θ X : ℝ} (hX : 2 ≤ X) :
+                 DifferentiableOn ℂ (TableHMellin.R C θ X) {s : ℂ | θ < s.re}
+               Eent_differentiable : Differentiable ℂ TableLiMellin.Eent
+               exp_Phi {C θ X : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) {s : ℂ} (hs : 1 < s.re) :
+                 Complex.exp (Phi C θ X s) = Z s
+               Phi_differentiableOn {C θ X σ₀ : ℝ} (hX : 2 ≤ X) (hσ₀ : θ ≤ σ₀)
+                 (hint : ∀ σ : ℝ, σ₀ < σ →
+                   IntegrableOn (fun y => TableHMellin.H C θ y * y ^ (-σ - 1)) (Set.Ioi X)) :
+                 DifferentiableOn ℂ (Phi C θ X) {s : ℂ | σ₀ < s.re}
+               exp_Phi_of_integrable {C θ X σ₀ : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) (hσ₀ : θ ≤ σ₀)
+                 (hint : as Phi_differentiableOn, written out) {s : ℂ} (hs : σ₀ < s.re) :
+                 Complex.exp (Phi C θ X s) = Z s
+               zeta_ne_zero_of_integrable {C θ X σ₀ : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) (hσ₀ : θ ≤ σ₀)
+                 (hint : as Phi_differentiableOn, written out) {s : ℂ} (hs : σ₀ < s.re)
+                 (hs1 : s ≠ 1) : riemannZeta s ≠ 0
+               (the module states `hint` in full on each line; "as" here only saves the block's width)
+    Proof.     Z_eq, Z_differentiable: `Slice3.zetaE_eq`, `zetaE_differentiableAt_of_ne`,
+               `zetaE_differentiable` (`Stage3/LineBound.lean:372–396`), verbatim with `Z` for
+               `zetaE` and `riemannZeta` for `ζ` (open those lines only).
+               H_aesm: `H C θ` is `fun y => PiR y − Li y + C * y ^ θ` (`rfl`/`show`); then
+               `(TableHMellin.PiR_measurable.aestronglyMeasurable.sub hLi).add
+               ((measurable_id.pow_const θ).aestronglyMeasurable.const_mul C)`, with
+               `hLi := (ContinuousOn Stage3.Li (Ioi X)).aestronglyMeasurable measurableSet_Ioi` from
+               `fun y hy => (Stage3.hasDerivAt_Li (by linarith [hy.out])).continuousAt.continuousWithinAt`
+               (as `TableLiPart.lean:42–43`). H_aesm_ofReal: `Complex.continuous_ofReal.comp_aestronglyMeasurable`.
+               M_eq_Mk: `simp only [TableHMellin.M, TableMellinHolo.Mk, pow_zero, mul_one]`.
+               R_differentiableOn: unfold R. `P₀ X` is `fun z => ∫ y in Ioc 1 X, (PiR y : ℂ) * y^(−z)`
+               at `z = s + 1` (`-(s + 1)` is P₀'s own exponent): `TableFinMellin.finMellin_differentiable
+               one_pos _ (B := X + 1)` with the bound `‖(PiR y : ℂ)‖ = PiR y ≤ y + 1 ≤ X + 1`
+               (`Complex.norm_real`, `abs_of_nonneg (PiR_nonneg y)`, `TableHMellin.PiR_le`), composed
+               with `differentiable_id.add_const 1`. `J₀ X` likewise at `z = s` with `a = 2`,
+               `f y = ((Real.log y)⁻¹ : ℂ)`, bound `(Real.log 2)⁻¹` (`inv_le_inv₀`, `Real.log_le_log`,
+               `Real.log_pos`, y > 2). Measurability: `(Complex.measurable_ofReal.comp
+               TableHMellin.PiR_measurable).aestronglyMeasurable` and
+               `(Complex.measurable_ofReal.comp Real.measurable_log.inv).aestronglyMeasurable`
+               (`Complex.ofReal_inv` under `simp`). `X^(−s)`, `X^(θ−s)`: `DifferentiableAt.const_cpow`
+               with `Or.inl (X ≠ 0)`. Division by `s − θ`: nonzero since `(s − θ).re = s.re − θ > 0`.
+               Assemble with `.mul`, `.sub`, `.add`, `.div` at each point, `DifferentiableAt.differentiableWithinAt`.
+               Eent_differentiable: `fun s => ((TableLiMellin.hasDerivAt_Eprim s).differentiableAt).add_const _`
+               after `show` of `Eent`'s body (`Eent s = Eprim s + (J 2 − Eprim 2)`).
+               exp_Phi: `s ≠ 1` and `s − 1 ≠ 0` from re; `Phi = L − J + Eent` by `TableHMellin.mellin_H` and
+               `ring`; `J_eq hs` turns it into `L + log(s − 1)`; `Complex.exp_add`,
+               `TableLogZeta.exp_LSeries_lz hs`, `Complex.exp_log`, `Z_eq`, `mul_comm`.
+               Phi_differentiableOn: at s with σ₀ < re s, σ' := (σ₀ + s.re)/2; `M_eq_Mk` (funext) and
+               `TableMellinHolo.Mk_differentiableOn (by linarith) (H_aesm_ofReal _) (hint σ' _)` on the
+               open `{z | σ' < z.re}` (`isOpen_lt continuous_const Complex.continuous_re`), `.differentiableAt`
+               by `IsOpen.mem_nhds`; `R_differentiableOn hX` at s (θ ≤ σ₀ < re s), also by `.differentiableAt`
+               on the open `{z | θ < z.re}`; `Eent_differentiable s`. Then `differentiableAt_id.mul`, `.sub`, `.add`.
+               exp_Phi_of_integrable: U := `{z | σ₀ < z.re}`, preconnected by `(convex_halfSpace_re_gt σ₀).isPreconnected`,
+               open. f := `fun z => Complex.exp (Phi C θ X z)`, analytic on U by
+               `(Phi_differentiableOn …).cexp.analyticOnNhd hU` (`DifferentiableOn.cexp`); g := Z by
+               `Z_differentiable.differentiableOn.analyticOnNhd hU`. z₀ := `((|σ₀| + 2 : ℝ) : ℂ)`, in U and
+               with re > 1 (`le_abs_self`). `f =ᶠ[𝓝 z₀] g`: `filter_upwards [(isOpen_lt continuous_const
+               Complex.continuous_re).mem_nhds (_ : (1:ℝ) < z₀.re)]` and `exp_Phi`. Then
+               `AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq hf hg hU' h₀ hfg hs`.
+               zeta_ne_zero_of_integrable: `Z s ≠ 0` from `exp_Phi_of_integrable` and `Complex.exp_ne_zero`;
+               `Z_eq hs1`; `right_ne_zero_of_mul`.
+    Composes.  def TableHMellin.H (C θ : ℝ) (y : ℝ) : ℝ := TablePiR.PiR y - Stage3.Li y + C * y ^ θ
+               def TableHMellin.M (C θ X : ℝ) (s : ℂ) : ℂ :=
+                 ∫ y in Set.Ioi X, (H C θ y : ℂ) * (y : ℂ) ^ (-s - 1)
+               def TableHMellin.P₀ (X : ℝ) (s : ℂ) : ℂ :=
+                 ∫ y in Set.Ioc 1 X, (TablePiR.PiR y : ℂ) * (y : ℂ) ^ (-(s + 1))
+               def TableHMellin.J₀ (X : ℝ) (s : ℂ) : ℂ :=
+                 ∫ y in Set.Ioc 2 X, ((Real.log y)⁻¹ : ℂ) * (y : ℂ) ^ (-s)
+               def TableHMellin.R (C θ X : ℝ) (s : ℂ) : ℂ :=
+                 -s * P₀ X s - (Stage3.Li X : ℂ) * (X : ℂ) ^ (-s) + J₀ X s
+                   + s * C * (X : ℂ) ^ ((θ : ℂ) - s) / (s - θ)
+               theorem TableHMellin.PiR_nonneg (y : ℝ) : 0 ≤ TablePiR.PiR y
+               theorem TableHMellin.PiR_le {y : ℝ} (hy : 0 ≤ y) : TablePiR.PiR y ≤ y + 1
+               theorem TableHMellin.PiR_measurable : Measurable TablePiR.PiR
+               theorem TableHMellin.mellin_H {C θ X : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) {s : ℂ} (hs : 1 < s.re) :
+                 s * M C θ X s = LSeries (fun n => (TablePiR.lz n : ℂ)) s - TableLiMellin.J s + R C θ X s
+               def TableLiMellin.Eent (s : ℂ) : ℂ := Eprim s + (J 2 - Eprim 2)
+               theorem TableLiMellin.hasDerivAt_Eprim (s : ℂ) : HasDerivAt Eprim (K s) s
+               theorem TableLiMellin.J_eq {s : ℂ} (hs : 1 < s.re) : J s = Eent s - Complex.log (s - 1)
+               theorem TableLogZeta.exp_LSeries_lz {s : ℂ} (hs : 1 < s.re) :
+                 Complex.exp (LSeries (fun n => (TablePiR.lz n : ℂ)) s) = riemannZeta s
+               theorem TableFinMellin.finMellin_differentiable {f : ℝ → ℂ} {a b B : ℝ} (ha : 0 < a)
+                 (hf : AEStronglyMeasurable f (volume.restrict (Set.Ioc a b)))
+                 (hB : ∀ y ∈ Set.Ioc a b, ‖f y‖ ≤ B) :
+                 Differentiable ℂ (fun z : ℂ => ∫ y in Set.Ioc a b, f y * (y : ℂ) ^ (-z))
+               def TableMellinHolo.Mk (H : ℝ → ℝ) (X : ℝ) (k : ℕ) (s : ℂ) : ℂ :=
+                 ∫ y in Set.Ioi X, (H y : ℂ) * (-(Real.log y : ℂ)) ^ k * (y : ℂ) ^ (-s - 1)
+               theorem TableMellinHolo.Mk_differentiableOn {H : ℝ → ℝ} {X σ₀ : ℝ} (hX : 1 ≤ X)
+                 (hm : AEStronglyMeasurable (fun y => (H y : ℂ)) (volume.restrict (Set.Ioi X)))
+                 (hint : IntegrableOn (fun y => H y * y ^ (-σ₀ - 1)) (Set.Ioi X)) :
+                 DifferentiableOn ℂ (Mk H X 0) {s : ℂ | σ₀ < s.re}
+               theorem Stage3.hasDerivAt_Li {y : ℝ} (hy : 1 < y) : HasDerivAt Li (1 / Real.log y) y
+                 (`Stage3/RowLeaves.lean:42`)
+               theorem AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq {f g : E → F} {U : Set E}
+                 (hf : AnalyticOnNhd 𝕜 f U) (hg : AnalyticOnNhd 𝕜 g U) (hU : IsPreconnected U)
+                 {z₀ : E} (h₀ : z₀ ∈ U) (hfg : f =ᶠ[𝓝 z₀] g) : EqOn f g U
+               theorem DifferentiableOn.analyticOnNhd {s : Set ℂ} {f : ℂ → E}
+                 (hd : DifferentiableOn ℂ f s) (hs : IsOpen s) : AnalyticOnNhd ℂ f s
+               theorem convex_halfSpace_re_gt : Convex ℝ { c : ℂ | r < c.re }
+               protected theorem Convex.isPreconnected {s : Set E} (h : Convex ℝ s) : IsPreconnected s
+               theorem analyticAt_of_differentiable_on_punctured_nhds_of_continuousAt {f : ℂ → E} {c : ℂ}
+                 (hd : ∀ᶠ z in 𝓝[≠] c, DifferentiableAt ℂ f z) (hc : ContinuousAt f c) : AnalyticAt ℂ f c
+               lemma riemannZeta_residue_one :
+                 Tendsto (fun s ↦ (s - 1) * riemannZeta s) (𝓝[≠] 1) (𝓝 1)
+               theorem Complex.exp_log {x : ℂ} (hx : x ≠ 0) : exp (log x) = x
+               theorem Complex.exp_add : exp (x + y) = exp x * exp y
+    Module.    `Stage3/TablePhi.lean`, namespace `TablePhi`, slug `b7210`; imports `Stage3.TableHMellin`,
+               `Stage3.TableMellinHolo`, `Stage3.TableLogZeta`, `Stage3.TableFinMellin`.
+               Pinned: Z_differentiable, exp_Phi, exp_Phi_of_integrable, zeta_ne_zero_of_integrable.
+    Open.      none. Depends on B7.2.7 committed. Next: B7.2.11, the sign and the extension
+               (steps 5–7), `StmtLandauPi`.
+
 ### B7.3 The transfer on the table — OPEN
 
 `StmtRowsLower θ` for every `θ > 1/2`: the rows of every ladder from below at size `2^(rθ)`.
