@@ -57,6 +57,17 @@ below with their outcome.
                 committed in d1b7bf23.
     OUT         B7.2.6–B7.2.10.
 
+### 2026-11-28 · block B7.2.7 of `lean_stage3/design/table_side.md`: `Stage3/TableHMellin.lean`
+
+    DONE        `Stage3/TableHMellin.lean` with `PiR_mellin_integrable`, `H_mellin_integrable`,
+                `mellin_H`: for H = PiR − Li + C·y^θ, `s·M(s) = L(lz, s) − J(s) + R(s)` on
+                `re s > 1`; standard axioms, committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
+                commit; built beside other builders, one `lake` process at a time, staging
+                under `.git/stage-lock` only its own lines of shared files.
+    DEPENDS     units 0632 (TablePiR), 0633 (TableLiMellin), and B7.2.6 (TableLiPart) committed.
+    OUT         B7.2.8–B7.2.10.
+
 ### 2026-11-28 · block B7.2.6 of `lean_stage3/design/table_side.md`: `Stage3/TableLiPart.lean`
 
     DONE        `Stage3/TableLiPart.lean` with `Li_mellin_integrable`, `Li_mul_cpow_tendsto`,

@@ -567,6 +567,110 @@ then is B7.3.
                Li_mul_cpow_tendsto, mellin_Li.
     Open.      none. No dependency outside committed modules. Next: B7.2.7, H's Mellin form.
 
+### B7.2.7 The Mellin form of H, step 1 — SKETCH
+
+    Objects.   `TablePiR.PiR`, `TablePiR.lz` (B7.2.2), `Stage3.Li`, `TableLiMellin.J` (B7.2.4),
+               `TableLiPart.mellin_Li` (B7.2.6). The table's bound enters as the hypothesis
+               form of `TablePiR.piRLower_of_piLower`: `∀ x, x₀ ≤ x → -(C * x ^ θ) ≤ PiR x - Li x`.
+               `H C θ y = PiR y − Li y + C·y^θ`, nonnegative on `[x₀, ∞)`; `X ≥ max x₀ 2` is
+               where its Mellin integral starts. `P₀`, `J₀` are written in B7.2.5's shape
+               `∫_{(a,b]} f y · y^(−z)` so that B7.2.8 can quote `finMellin_differentiable`.
+    Sizes.     `0 ≤ PiR y ≤ y + 1` (`lz ≤ 1`, `⌊y⌋₊ + 1` terms), so `‖PiR·y^(−s−1)‖ ≤ 2·y^(−σ)`
+               on `y ≥ 1`. The C-term needs `θ < σ`; at σ > 1 > θ it holds.
+               Lost-factor check: none; identities.
+               By hand, the C-term at θ = 1/2, X = 4, s = 2: `∫_{(4,∞)} y^(1/2)·y^(−3) = ∫ y^(−5/2)
+               = 4^(−3/2)/(3/2) = (1/8)·(2/3) = 1/12`, and `X^(θ−s)/(s−θ) = 4^(−3/2)/(3/2) = 1/12`.
+    Regime.    H1: 2 ≤ X.  H2: θ < 1.  H3: 1 < s.re.  H4: θ < s.re (from H2, H3 in the identity).
+    Defs.      H (C θ : ℝ) (y : ℝ) : ℝ := TablePiR.PiR y - Stage3.Li y + C * y ^ θ
+               M (C θ X : ℝ) (s : ℂ) : ℂ := ∫ y in Set.Ioi X, (H C θ y : ℂ) * (y : ℂ) ^ (-s - 1)
+               P₀ (X : ℝ) (s : ℂ) : ℂ :=
+                 ∫ y in Set.Ioc 1 X, (TablePiR.PiR y : ℂ) * (y : ℂ) ^ (-(s + 1))
+               J₀ (X : ℝ) (s : ℂ) : ℂ :=
+                 ∫ y in Set.Ioc 2 X, ((Real.log y)⁻¹ : ℂ) * (y : ℂ) ^ (-s)
+               R (C θ X : ℝ) (s : ℂ) : ℂ :=
+                 -s * P₀ X s - (Stage3.Li X : ℂ) * (X : ℂ) ^ (-s) + J₀ X s
+                   + s * C * (X : ℂ) ^ ((θ : ℂ) - s) / (s - θ)
+    Theorems.  PiR_nonneg (y : ℝ) : 0 ≤ TablePiR.PiR y
+               PiR_le {y : ℝ} (hy : 0 ≤ y) : TablePiR.PiR y ≤ y + 1
+               PiR_measurable : Measurable TablePiR.PiR
+               PiR_mellin_integrable {s : ℂ} (hs : 1 < s.re) :
+                 IntegrableOn (fun y : ℝ => (TablePiR.PiR y : ℂ) * (y : ℂ) ^ (-s - 1)) (Set.Ioi 1)
+               rpow_mellin {θ X : ℝ} (hX : 0 < X) {s : ℂ} (hθs : θ < s.re) :
+                 IntegrableOn (fun y : ℝ => ((y ^ θ : ℝ) : ℂ) * (y : ℂ) ^ (-s - 1)) (Set.Ioi X) ∧
+                   ∫ y in Set.Ioi X, ((y ^ θ : ℝ) : ℂ) * (y : ℂ) ^ (-s - 1)
+                     = (X : ℂ) ^ ((θ : ℂ) - s) / (s - θ)
+               H_nonneg {C θ x₀ : ℝ}
+                 (hC : ∀ x : ℝ, x₀ ≤ x → -(C * x ^ θ) ≤ TablePiR.PiR x - Stage3.Li x)
+                 {y : ℝ} (hy : x₀ ≤ y) : 0 ≤ H C θ y
+               H_mellin_integrable {C θ X : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) {s : ℂ} (hs : 1 < s.re) :
+                 IntegrableOn (fun y : ℝ => (H C θ y : ℂ) * (y : ℂ) ^ (-s - 1)) (Set.Ioi X)
+               mellin_H {C θ X : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) {s : ℂ} (hs : 1 < s.re) :
+                 s * M C θ X s
+                   = LSeries (fun n => (TablePiR.lz n : ℂ)) s - TableLiMellin.J s + R C θ X s
+    Proof.     PiR_nonneg: `Finset.sum_nonneg` with `TablePiR.lz_nonneg`.
+               PiR_le: `Finset.sum_le_sum` against the constant 1 (`TablePiR.lz_le_one`), then
+               `Finset.sum_const`, `Finset.card_range`, `nsmul_eq_mul`, `mul_one`, `Nat.cast_add`,
+               and `(⌊y⌋₊ : ℝ) + 1 ≤ y + 1` by `Nat.floor_le hy`.
+               PiR_measurable: `PiR = (fun n : ℕ => ∑ k ∈ range (n + 1), lz k) ∘ Nat.floor`
+               (`funext`, `rfl`); `measurable_from_nat.comp Nat.measurable_floor`.
+               PiR_mellin_integrable: `Integrable.mono'` with `2 * y ^ (-s.re)`
+               (`integrableOn_Ioi_rpow_of_lt (by linarith) one_pos` `.const_mul 2`); pointwise on
+               y > 1: `‖·‖ = PiR y · y^(−σ−1)` (`Complex.norm_real`, `abs_of_nonneg PiR_nonneg`,
+               `Complex.norm_cpow_eq_rpow_re_of_pos`) `≤ (y + 1)·y^(−σ−1) ≤ 2y·y^(−σ−1) = 2y^(−σ)`
+               (`y * y^(−σ−1) = y^(−σ)` by `Real.rpow_add` with `1 + (−σ−1) = −σ`, `Real.rpow_one`).
+               Measurability: `(Complex.measurable_ofReal.comp PiR_measurable).mul
+               (Complex.measurable_ofReal.pow_const _)`, `.aestronglyMeasurable`.
+               rpow_mellin: on y > 0, `((y^θ : ℝ) : ℂ) = (y:ℂ)^(θ:ℂ)` (`Complex.ofReal_cpow`) and
+               `(y:ℂ)^θ * (y:ℂ)^(-s-1) = (y:ℂ)^((θ:ℂ) - s - 1)` (`← Complex.cpow_add`, y ≠ 0, `ring_nf`);
+               `setIntegral_congr_fun measurableSet_Ioi`, then `integral_Ioi_cpow_of_lt` at
+               `a = θ − s − 1` (re `= θ − σ − 1 < −1`), giving `-(X)^(θ - s)/(θ - s)`
+               `= X^(θ−s)/(s−θ)` (`neg_div`, `div_neg`, `neg_sub`). Integrability likewise by
+               `integrableOn_Ioi_cpow_of_lt` (`MeasureTheory/…/ImproperIntegrals.lean:190`, grep
+               its statement before use) and `IntegrableOn.congr_fun`.
+               H_nonneg: `simp only [H]; linarith [hC y hy]`.
+               H_mellin_integrable: H's integrand is `PiR·k − Li·k + C·(y^θ·k)` with
+               `k = y^(−s−1)` (`push_cast`, `ring`); the three pieces by `PiR_mellin_integrable`
+               (`.mono_set (Set.Ioi_subset_Ioi (by linarith))`), `TableLiPart.Li_mellin_integrable hX hs`,
+               `(rpow_mellin (by linarith) (by linarith)).1 .const_mul C`; `.sub`, `.add`,
+               `IntegrableOn.congr_fun`.
+               mellin_H: `M = ∫PiR·k − ∫Li·k + C·∫y^θ·k` (`integral_add`, `integral_sub`,
+               `integral_mul_left`, after the same `congr_fun`). Then:
+               (i) `∫_{Ioi X} PiR·k = L(lz,s)/s − P₀ X s`: `TablePiR.mellin_PiR hs` and
+               `setIntegral_union (Set.Ioc_disjoint_Ioi le_rfl) measurableSet_Ioi` on
+               `Set.Ioc_union_Ioi_eq_Ioi (1 ≤ X)` — as `WindowsOfRH.G_eq`'s `hsplit`
+               (`Stage3/WindowsOfRH.lean:377–380`); `-s - 1 = -(s + 1)` by `ring` inside P₀.
+               (ii) `∫_{Ioi X} Li·k = (Li X·X^(−s) + J s − J₀ X s)/s`: `TableLiPart.mellin_Li hX hs`,
+               and `∫_{Ioi X} y^(−s)/log y = J s − J₀ X s` by the same split of `Ioi 2` at X with
+               `TableLiMellin.J_integrable hs`; J₀'s integrand is `y^(−s)/log y` after
+               `div_eq_inv_mul`, `Complex.ofReal_inv`.
+               (iii) `∫_{Ioi X} y^θ·k = X^(θ−s)/(s−θ)`: `(rpow_mellin _ _).2`.
+               Multiply by s (`s ≠ 0`), `field_simp` (s ≠ 0, s − θ ≠ 0 from H4 via `re`), `ring`.
+    Composes.  def TablePiR.PiR (x : ℝ) : ℝ := ∑ n ∈ Finset.range (⌊x⌋₊ + 1), lz n
+               theorem TablePiR.lz_nonneg (n : ℕ) : 0 ≤ lz n
+               theorem TablePiR.lz_le_one (n : ℕ) : lz n ≤ 1
+               theorem TablePiR.mellin_PiR {s : ℂ} (hs : 1 < s.re) :
+                 ∫ y in Set.Ioi (1 : ℝ), (PiR y : ℂ) * (y : ℂ) ^ (-s - 1)
+                   = LSeries (fun n => (lz n : ℂ)) s / s          (`Stage3/TablePiR.lean:163`)
+               def TableLiMellin.J (s : ℂ) : ℂ :=
+                 ∫ y in Set.Ioi (2 : ℝ), (y : ℂ) ^ (-s) / (Real.log y : ℂ)
+               theorem TableLiMellin.J_integrable {s : ℂ} (hs : 1 < s.re) :
+                 IntegrableOn (fun y : ℝ => (y : ℂ) ^ (-s) / (Real.log y : ℂ)) (Set.Ioi 2)
+               TableLiPart.Li_mellin_integrable, TableLiPart.mellin_Li (B7.2.6, statements there)
+               theorem Nat.measurable_floor : Measurable (Nat.floor : R → ℕ)
+               theorem measurable_from_nat {f : ℕ → α} : Measurable f
+               theorem Complex.ofReal_cpow {x : ℝ} (hx : 0 ≤ x) (y : ℝ) :
+                 ((x ^ y : ℝ) : ℂ) = (x : ℂ) ^ (y : ℂ)
+               theorem Complex.cpow_add {x : ℂ} (y z : ℂ) (hx : x ≠ 0) : x ^ (y + z) = x ^ y * x ^ z
+               theorem Set.Ioc_union_Ioi_eq_Ioi (h : a ≤ b) : Ioc a b ∪ Ioi b = Ioi a
+               theorem integral_Ioi_cpow_of_lt {a : ℂ} (ha : a.re < -1) {c : ℝ} (hc : 0 < c) :
+                 (∫ t : ℝ in Ioi c, (t : ℂ) ^ a) = -(c : ℂ) ^ (a + 1) / (a + 1)
+               theorem Nat.floor_le (ha : 0 ≤ a) : (⌊a⌋₊ : R) ≤ a
+    Module.    `Stage3/TableHMellin.lean`, namespace `TableHMellin`, slug `b727`; imports
+               `Stage3.TablePiR`, `Stage3.TableLiMellin`, `Stage3.TableLiPart`.
+               Pinned: PiR_mellin_integrable, H_mellin_integrable, mellin_H.
+    Open.      none. Depends on B7.2.6 committed. Next: B7.2.8, M holomorphic on `re s > σ_c`
+               and R holomorphic off θ.
+
 ### B7.3 The transfer on the table — OPEN
 
 `StmtRowsLower θ` for every `θ > 1/2`: the rows of every ladder from below at size `2^(rθ)`.

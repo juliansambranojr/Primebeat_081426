@@ -1,6 +1,6 @@
 # The design loop
 
-version: 17
+version: 18
 
 What LOOP.md is for the executor, this file is for the orchestrator. One
 worksheet block, from the sketch to a briefed agent to a checked unit.
@@ -92,7 +92,9 @@ in angle brackets; delete a line only when it has nothing to say.
       Theorems line (unit 0627: `θ < 1` carried unused).
 - [ ] A hint that builds a derivative with `.neg`, `.mul` or `.cexp` matches it to the target
       by a typed `have` and `congr_deriv`, never `convert` (unit 0631: `.neg` gave a Pi
-      negation, and `convert` descended into instances; TRAPS 4, 41).
+      negation, and `convert` descended into instances; TRAPS 4, 41). The inner derivative is
+      typed too, `have h1 : HasDerivAt (fun z : ℂ => -z) (-1) x`, never `(hasDerivAt_id x).neg`
+      (unit 0634: that left `(-id) x` in the goal, which `ring` would not match; TRAPS 153).
 - [ ] The Module line's imports are grepped like Composes, never "as X does" (unit 0628:
       the block said ExplicitBump imports MediumPNT; it imports only Mathlib). With two
       builders in the tree, each brief says to stage only its own `import` line of
