@@ -1262,3 +1262,14 @@ The design target, in that shape: a quantity `Q_r ≥ 0` on the table with two e
 - through a second structure: `Q_r ≥ M_r − E_r`, with `E_r ≤ C·λ_r·2^(rθ)`;
 then `R_r ≥ −E_r/λ_r`, which is `StmtRowsLower θ` for every `θ > 1/2`.
 The second evaluation is what Alpoge's field `E` supplies; its table counterpart is the open piece.
+
+**Two candidates for `Q_r`, sized (2026-11-29).**
+1. A sum of squares of stencil cells, `Q_r = ∑_d cell(r, d)²`. `Q_r ≥ 0` holds for every table, so it carries no
+   information; the information is an upper bound on `Q_r`, which caps a weighted residual sum from above.
+   That is the mirror of B7.1–B7.2 (rows from above); Landau's lemma takes either sign.
+2. Legendre as the second evaluation: `Legendre.primeCounting_eq_phi` (`lean/Legendre.lean:154`) is exact,
+   `π x + 1 = phi x (primesTo s) + π s` for `s² ≤ x < (s+1)²`. Measured, exploratory, unlogged
+   (`legendre_main.py`, x = 2^r): its main amount `x·∏_{p ≤ √x}(1 − 1/p)` over `phi` reads 1.0135, 1.0490,
+   1.0694, 1.0807 at r = 16, 24, 32, 40, climbing toward Mertens' `2e^(−γ) = 1.1229`; the fractional parts carry
+   `(main − phi)/2^(r/2)` = 0.3, 12.9, 215.3, 3171.5. That term is the main term's size: the loss is about
+   `2^(r/2)/r`, a size failure, so Legendre's sum over all `d ∣ P(√x)` is ruled out as `Q_r`'s second evaluation.
