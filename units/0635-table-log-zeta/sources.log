@@ -1,0 +1,26 @@
+# check_prose_source.py  2026-11-29T07:26:36Z
+# unit: 0635-table-log-zeta
+# sources searched: 1196
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1541
+  Source: session transcript, 2026-11-28, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28031
+  I think you should run the loop until we are done. 60 sec
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a9a662b1c9c14ae07.jsonl:1102
+  LSeries.logMul (fun n => (TablePiR.lz n : ℂ)) = fun n => (Λ n : ℂ) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a9a662b1c9c14ae07.jsonl:1143
+  theorem zeta_mul_exp_eq_one {s : ℂ} (hs : 1 < s.re) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a9a662b1c9c14ae07.jsonl:1144
+  riemannZeta s * Complex.exp (-LSeries (fun n => (TablePiR.lz n : ℂ)) s) = 1 := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a9a662b1c9c14ae07.jsonl:1184
+  theorem exp_LSeries_lz {s : ℂ} (hs : 1 < s.re) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a9a662b1c9c14ae07.jsonl:1185
+  Complex.exp (LSeries (fun n => (TablePiR.lz n : ℂ)) s) = riemannZeta s := by
+
+# 7 found, 0 missing

@@ -1,0 +1,21 @@
+key	value	source
+module_lines	148	wc -l lean_stage3/Stage3/TableLogZeta.lean
+theorems_proved	5	grep -c ^theorem lean_stage3/Stage3/TableLogZeta.lean
+defs	0	grep -c ^def lean_stage3/Stage3/TableLogZeta.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/TableLogZeta.lean
+pins	3	logMul_lz, zeta_mul_exp_eq_one, exp_LSeries_lz
+errors_first	5	first lake build Stage3.TableLogZeta, lines error: Stage3/TableLogZeta.lean
+roots	2	a rewrite stated as a beta-redex against a reduced hypothesis (TRAPS row 155); the local name L, a token under LSeries.notation (TRAPS row 154); the other three lines are cascades
+builds	2	lake build Stage3.TableLogZeta twice to clean; run/build.log and a warnings check replayed the second
+scratch_examples	24	examples in the scratchpad file, the LOOP.md § 2 pass in two runs, all clean
+hyps_dropped	0	every hypothesis of the block's Theorems line is used
+assumed_pins	1	PINS.md: LSeries_vonMangoldt_eq_deriv_riemannZeta_div qualified with ArithmeticFunction
+extra_theorems	0	the five theorems are the block's Theorems line
+traps_added	2	TRAPS.md rows 154 and 155
+jobs_module	8783	run/build.log, lake build Stage3.TableLogZeta
+jobs_package	9045	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	26	lean_stage3/LOOP.md version line when the module was built
+design	table_side.md#b723	B7.2.3 The exponential of Riemann's count's L-series is ζ
+loop_edits	1	LOOP.md v27: every lake line of § 4 to § 6 behind the § 2 wait

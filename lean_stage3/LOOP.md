@@ -1,6 +1,6 @@
 # The module loop
 
-version: 26
+version: 27
 
 One Stage-3 module, from block to commit. Commands in order. The checkers
 behind them refuse what is skipped (`utilities/check_lean_unit.py`, the
@@ -89,6 +89,9 @@ cd lean_stage3 && lake build Stage3.<Module> 2>&1 \
   | grep -B2 -A25 'error\|Built Stage3.<Module>'
 ```
 
+In a shared tree every `lake` line of § 4, § 5 and § 6 runs behind § 2's
+wait loop, the rebuilds and the warnings check included (unit 0635: a bare
+`lake build` to read the module's warnings ran beside another builder).
 Every `ring` the first command lists becomes `try ring` before the build;
 the checker refuses a bare one (`TRAPS.md` row 1). Classify every error
 against `TRAPS.md` before fixing any. `errors_first` is the count of lines

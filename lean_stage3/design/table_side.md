@@ -183,7 +183,7 @@ for free, and `Π`'s Mellin transform is `L(Λ/log, s)/s`, whose exponential is 
                piRLower_of_piLower, mellin_PiR.
     Open.      none. Depends on B7.1 committed. Next: B7.2.3, `exp (L(lz, s)) = ζ(s)` for re s > 1.
 
-### B7.2.3 The exponential of Riemann's count's L-series is ζ — SKETCH
+### B7.2.3 The exponential of Riemann's count's L-series is ζ — PROVED (unit 0635: `TableLogZeta.logMul_lz`, `zeta_mul_exp_eq_one`, `exp_LSeries_lz`, with `abscissa_lz_le`, `deriv_zeta_mul_exp`; `LSeries_vonMangoldt_eq_deriv_riemannZeta_div` is `ArithmeticFunction.`-qualified)
 
 The table's count, through `Π`, has Dirichlet series `L(lz, s)` with `exp L(lz, s) = ζ(s)`.
 So `L(lz, s) = log ζ(s)` has nonnegative coefficients and a logarithmic singularity at
