@@ -1,6 +1,6 @@
 # The module loop
 
-version: 23
+version: 24
 
 One Stage-3 module, from block to commit. Commands in order. The checkers
 behind them refuse what is skipped (`utilities/check_lean_unit.py`, the
@@ -65,6 +65,11 @@ builder's commit is refused while the other's file exists (unit 0628).
 A module downstream of the window takes the term as a parameter with its
 bounds as hypotheses (units 0334–0335). A module that repeats an old one
 copies the old one in full with the names changed.
+Before writing a proof the block sketches, run `grep -n '^theorem' <file>` on
+every module the block imports: a lemma the block offers to build may be there
+already, and a sibling direction already proved is the copy (unit 0629: the
+block's `resid_bdd` was `CellResidual.base_bound`, its unfolding of the stencil
+was `stencilR_one`, and the split `x = a·2^r` came from `schoenfeldWeak_of_cells`).
 
 ## 4. Build
 

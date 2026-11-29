@@ -40,6 +40,8 @@ below with their outcome.
                 standard axioms, committed with its unit.
     ASSUMED     Julian's "run the loop until we are done" is the go for each slice and its
                 commit; built beside B6.1 and B6.2a, one `lake` process at a time.
+                The block's regime R3 (`r₀ ≤ r`) on `resid_telescope` has no `r` in its
+                statement; it is read as `n : ℕ`, the rung `r₀ + n` (builder, unit 0629).
     DEPENDS     nothing for this block.
     OUT         B7.2 (the π-form Landau criterion) and B7.3 (the rows' bound itself).
 

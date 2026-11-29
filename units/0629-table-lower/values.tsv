@@ -1,0 +1,21 @@
+key	value	source
+module_lines	192	wc -l lean_stage3/Stage3/TableLower.lean
+theorems_proved	4	grep -c ^theorem lean_stage3/Stage3/TableLower.lean
+defs	2	grep -c ^def lean_stage3/Stage3/TableLower.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/TableLower.lean
+pins	3	cellResid_zero, resid_telescope, piLower_of_rowsLower
+errors_first	0	first lake build Stage3.TableLower, lines error: Stage3/TableLower.lean
+roots	0	no error on the first build
+builds	1	the first compile; the package build and run/build.log replayed it
+scratch_examples	16	examples in Stage3/Scratch.lean, the LOOP.md § 2 pass, all clean, file deleted
+hyps_dropped	1	R3 of resid_telescope: the statement has no r to bind, n : ℕ carries it
+assumed_pins	1	PINS.md: R3 read as n : ℕ
+extra_theorems	1	rows_sum_le, the geometric sum, not in the block's Theorems line
+traps_added	0	no first-build error, no new class
+jobs_module	8781	run/build.log, lake build Stage3.TableLower
+jobs_package	9039	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	22	lean_stage3/LOOP.md version line
+design	table_side.md#b71	B7.1 The rows from below give π from below
+loop_after	24	lean_stage3/LOOP.md version line after the retrospective edit
