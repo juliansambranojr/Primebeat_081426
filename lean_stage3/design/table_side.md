@@ -482,6 +482,91 @@ then is B7.3.
                finMellin_differentiable.
     Open.      none. No dependency. Next: B7.2.6, `Li`'s Mellin form by parts.
 
+### B7.2.6 Li's Mellin form, by parts — SKETCH
+
+    Objects.   `Stage3.Li` (`Stage3/PsiToPi.lean:43`), with `Stage3.hasDerivAt_Li`
+               (`Stage3/RowLeaves.lean:42`, `Li' = 1/log` on `y > 1`) and `HalfClean.Li_bounds`
+               (`Stage3/HalfClean.lean:18`, `0 ≤ Li x ≤ 4x` on `x ≥ 2`). The parts pair:
+               u y = `(Li y : ℂ)`, u' y = `((1 / Real.log y : ℝ) : ℂ)`,
+               v y = `(y : ℂ) ^ (-s - 1 + 1) / (-s - 1 + 1)` (= −y^(−s)/s), v' y = `(y : ℂ) ^ (-s - 1)`.
+    Sizes.     `‖u·v'‖ ≤ 4y · y^(−σ−1) = 4·y^(−σ)`, integrable on `(x₀, ∞)` at σ > 1;
+               `‖u'·v‖ ≤ y^(−σ)/(log 2 · ‖s‖)`; `‖u·v‖ ≤ (4/‖s‖)·y^(1−σ) → 0`.
+               Lost-factor check: none; an identity.
+               By hand, the formula's shape with u y = y (u' = 1), s = 2:
+               `∫_{(x₀,∞)} y · y^(−3) = 1/x₀`, and `(u(x₀)·x₀^(−2) + ∫_{(x₀,∞)} y^(−2))/2
+               = (1/x₀ + 1/x₀)/2 = 1/x₀`.
+    Regime.    L1: 2 ≤ x₀.  L2: 1 < s.re.
+    Defs.      none
+    Theorems.  Li_mellin_integrable {x₀ : ℝ} (hx₀ : 2 ≤ x₀) {s : ℂ} (hs : 1 < s.re) :
+                 IntegrableOn (fun y : ℝ => (Stage3.Li y : ℂ) * (y : ℂ) ^ (-s - 1)) (Set.Ioi x₀)
+               logKernel_integrable {x₀ : ℝ} (hx₀ : 2 ≤ x₀) {s : ℂ} (hs : 1 < s.re) :
+                 IntegrableOn (fun y : ℝ => (y : ℂ) ^ (-s) / (Real.log y : ℂ)) (Set.Ioi x₀)
+               Li_mul_cpow_tendsto {s : ℂ} (hs : 1 < s.re) :
+                 Tendsto (fun y : ℝ => (Stage3.Li y : ℂ) * ((y : ℂ) ^ (-s - 1 + 1) / (-s - 1 + 1)))
+                   atTop (𝓝 0)
+               mellin_Li {x₀ : ℝ} (hx₀ : 2 ≤ x₀) {s : ℂ} (hs : 1 < s.re) :
+                 ∫ y in Set.Ioi x₀, (Stage3.Li y : ℂ) * (y : ℂ) ^ (-s - 1)
+                   = ((Stage3.Li x₀ : ℂ) * (x₀ : ℂ) ^ (-s)
+                       + ∫ y in Set.Ioi x₀, (y : ℂ) ^ (-s) / (Real.log y : ℂ)) / s
+    Proof.     Common: on `y ≥ 2`, `0 < y`, `log 2 ≤ log y`, `0 < log y`; `s ≠ 0` from L2
+               (`fun h => by simp [h] at hs`), so `-s - 1 ≠ -1`; `-s - 1 + 1 = -s` by `ring`.
+               Norms by `norm_mul`, `Complex.norm_real`, `Complex.norm_cpow_eq_rpow_re_of_pos`,
+               with `(-s - 1).re = -s.re - 1` (`simp`). Measurability: Li is continuous on
+               `Ioi 1` (`(Stage3.hasDerivAt_Li h).continuousAt.continuousWithinAt`), and so is
+               `y ↦ (y:ℂ)^w` there; `ContinuousOn.aestronglyMeasurable measurableSet_Ioi`.
+               Li_mellin_integrable: `Integrable.mono'` with `4 * y ^ (-s.re)`, integrable by
+               `(integrableOn_Ioi_rpow_of_lt (by linarith) (by linarith)).const_mul 4`; pointwise
+               `|Li y| · y^(−σ−1) ≤ 4y · y^(−σ−1) = 4·y^(−σ)` (`HalfClean.Li_bounds`,
+               `Real.rpow_add_one` or `← Real.rpow_natCast`-free `y * y^(−σ−1) = y^(−σ)` by
+               `Real.rpow_add` with `1 + (−σ − 1) = −σ`).
+               logKernel_integrable: `Integrable.mono'` with `(Real.log 2)⁻¹ * y ^ (-s.re)`;
+               `y^(−σ)/log y ≤ y^(−σ)/log 2` by `div_le_div_of_nonneg_left`.
+               Li_mul_cpow_tendsto: `squeeze_zero_norm'` with `a y = 4 / ‖s‖ * y ^ (1 - s.re)`,
+               eventually (y ≥ 2, `Filter.eventually_ge_atTop 2`); the bound by `Li_bounds` and
+               `y · y^(−σ) = y^(1−σ)`; `a → 0` by `(tendsto_rpow_neg_atTop (by linarith :
+               0 < s.re - 1)).const_mul _` after `1 - s.re = -(s.re - 1)` (`neg_sub`), and
+               `mul_zero`.
+               mellin_Li: `integral_Ioi_mul_deriv_eq_deriv_mul` with a := x₀, the pair above.
+               hu: `(Stage3.hasDerivAt_Li (by linarith)).ofReal_comp`. hv:
+               `hasDerivAt_ofReal_cpow_const' (ne_of_gt …) (r := -s - 1) (by …)`. huv' is
+               Li_mellin_integrable (after `Pi.mul_def` / `funext`). hu'v is
+               logKernel_integrable times the constant `(-s)⁻¹`
+               (`.const_mul`, then `IntegrableOn.congr_fun` with `field_simp`).
+               h_zero: `tendsto_nhdsWithin_of_tendsto_nhds` of
+               `((hu x₀ _).continuousAt.mul (hv x₀ _).continuousAt).tendsto` (hu, hv at x₀ itself,
+               since 1 < x₀), with a' = `u x₀ * v x₀`. h_infty: Li_mul_cpow_tendsto, b' = 0.
+               The result `∫ u v' = 0 − u x₀ · v x₀ − ∫ u' v`; rewrite
+               `v x₀ = −x₀^(−s)/s`, `∫ u' v = −(1/s)·∫ y^(−s)/log y` (`integral_mul_left`
+               after `setIntegral_congr_fun` with `field_simp`), and close by `field_simp`, `ring`.
+    Composes.  theorem Stage3.hasDerivAt_Li {y : ℝ} (hy : 1 < y) : HasDerivAt Li (1 / Real.log y) y
+               theorem HalfClean.Li_bounds {x : ℝ} (hx : 2 ≤ x) : 0 ≤ Stage3.Li x ∧ Stage3.Li x ≤ 4 * x
+               theorem integral_Ioi_mul_deriv_eq_deriv_mul
+                 (hu : ∀ x ∈ Ioi a, HasDerivAt u (u' x) x) (hv : ∀ x ∈ Ioi a, HasDerivAt v (v' x) x)
+                 (huv' : IntegrableOn (u * v') (Ioi a)) (hu'v : IntegrableOn (u' * v) (Ioi a))
+                 (h_zero : Tendsto (u * v) (𝓝[>] a) (𝓝 a')) (h_infty : Tendsto (u * v) atTop (𝓝 b')) :
+                 ∫ (x : ℝ) in Ioi a, u x * v' x = b' - a' - ∫ (x : ℝ) in Ioi a, u' x * v x
+                 (`MeasureTheory/Integral/IntegralEqImproper.lean:1350`, A a complete normed ring)
+               theorem hasDerivAt_ofReal_cpow_const' {x : ℝ} (hx : x ≠ 0) {r : ℂ} (hr : r ≠ -1) :
+                 HasDerivAt (fun y : ℝ => (y : ℂ) ^ (r + 1) / (r + 1)) (x ^ r) x
+               theorem HasDerivAt.ofReal_comp {f : ℝ → ℝ} {u : ℝ} (hf : HasDerivAt f u z) :
+                 HasDerivAt (fun y : ℝ => ↑(f y) : ℝ → ℂ) u z
+               theorem squeeze_zero_norm' {f : α → E} {a : α → ℝ} {t₀ : Filter α}
+                 (h : ∀ᶠ n in t₀, ‖f n‖ ≤ a n) (h' : Tendsto a t₀ (𝓝 0)) : Tendsto f t₀ (𝓝 0)
+                 (the `to_additive` of `squeeze_one_norm'`, `Analysis/Normed/Group/Continuity.lean:96`)
+               theorem tendsto_rpow_neg_atTop {y : ℝ} (hy : 0 < y) :
+                 Tendsto (fun x : ℝ => x ^ (-y)) atTop (𝓝 0)
+               theorem tendsto_nhdsWithin_of_tendsto_nhds (h : Tendsto f (𝓝 a) l) : Tendsto f (𝓝[s] a) l
+               theorem integrableOn_Ioi_rpow_of_lt {a c : ℝ} (ha : a < -1) (hc : 0 < c) :
+                 IntegrableOn (fun t : ℝ ↦ t ^ a) (Ioi c)
+               theorem Complex.norm_cpow_eq_rpow_re_of_pos {x : ℝ} (hx : 0 < x) (y : ℂ) :
+                 ‖(x : ℂ) ^ y‖ = x ^ y.re
+    Module.    `Stage3/TableLiPart.lean`, namespace `TableLiPart`, slug `b726`; imports
+               `Stage3.HalfClean` (which carries `Stage3.Li`, `Stage3.hasDerivAt_Li` through
+               `Stage3.HalfSieve`; grepped: HalfClean.lean:11 `import Stage3.HalfSieve`, and
+               HalfSieve.lean:169 uses `Stage3.hasDerivAt_Li`). Pinned: Li_mellin_integrable,
+               Li_mul_cpow_tendsto, mellin_Li.
+    Open.      none. No dependency outside committed modules. Next: B7.2.7, H's Mellin form.
+
 ### B7.3 The transfer on the table — OPEN
 
 `StmtRowsLower θ` for every `θ > 1/2`: the rows of every ladder from below at size `2^(rθ)`.

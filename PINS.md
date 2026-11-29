@@ -57,6 +57,17 @@ below with their outcome.
                 committed in d1b7bf23.
     OUT         B7.2.6–B7.2.10.
 
+### 2026-11-28 · block B7.2.6 of `lean_stage3/design/table_side.md`: `Stage3/TableLiPart.lean`
+
+    DONE        `Stage3/TableLiPart.lean` with `Li_mellin_integrable`, `Li_mul_cpow_tendsto`,
+                `mellin_Li`: `∫_{(x₀,∞)} Li·y^(−s−1) = (Li(x₀)·x₀^(−s) + ∫_{(x₀,∞)} y^(−s)/log y)/s`
+                for `x₀ ≥ 2`, `re s > 1`; standard axioms, committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
+                commit; built beside other builders, one `lake` process at a time, staging
+                only its own lines of shared files.
+    DEPENDS     `Stage3.hasDerivAt_Li`, `HalfClean.Li_bounds` (committed before this loop).
+    OUT         B7.2.7–B7.2.10.
+
 ### 2026-11-28 · block B7.2.4 of `lean_stage3/design/table_side.md`: `Stage3/TableLiMellin.lean`
 
     DONE        `Stage3/TableLiMellin.lean` with `K_differentiable`, `hasDerivAt_J`, `J_eq`:
