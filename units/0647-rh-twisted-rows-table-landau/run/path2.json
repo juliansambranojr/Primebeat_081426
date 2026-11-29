@@ -1,0 +1,52 @@
+{
+  "target": "TableCriterion",
+  "build_exit": 0,
+  "build_jobs": 23227,
+  "build_seconds": 4.4,
+  "files": {
+    "TablePolar.lean": {
+      "sha256": "8053db8234ec881034d6b9138883fb00cf77c2bf0f38fcfda50a33c5ec6f2e83",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 1,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 0,
+      "calls_New_grh": 0
+    },
+    "TableCriterion.lean": {
+      "sha256": "cbc11d46562d2add0ef4029829f5ae9f7da1470dc86e89cd25d254cfd4580676",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 1,
+      "calls_criterion": 0,
+      "calls_New_grh": 0
+    }
+  },
+  "theorems": {
+    "TablePolar.landau": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    },
+    "TableCriterion.rh_of_twisted_table'": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    }
+  }
+}

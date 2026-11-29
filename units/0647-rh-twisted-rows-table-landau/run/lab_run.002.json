@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0647-rh-twisted-rows-table-landau",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "5ea8eb57af7f619230a140753ad4822e4fb0be3d",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "5237b11738b51414c549012b527ee30b40216797b7ed004d7db0409f43cc106a",
+    "run_start": "2026-11-29T20:08:39Z",
+    "run_end": "2026-11-29T20:09:17Z",
+    "wall_s": 37.80595491602435
+  }
+}

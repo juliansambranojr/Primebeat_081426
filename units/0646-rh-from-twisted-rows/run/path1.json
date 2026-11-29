@@ -1,0 +1,31 @@
+{
+  "target": "TwistedTable",
+  "build_exit": 0,
+  "build_jobs": 23218,
+  "build_seconds": 4.2,
+  "files": {
+    "TwistedTable.lean": {
+      "sha256": "de458cc15b62d0dd1a5772de92979885b01aba1a336ceb9e35a07ba552ddbc64",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 1,
+      "calls_New_grh": 0
+    }
+  },
+  "theorems": {
+    "TwistedTable.rh_of_twisted_table": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    }
+  }
+}

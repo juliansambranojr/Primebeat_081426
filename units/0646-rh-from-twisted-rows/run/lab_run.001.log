@@ -1,0 +1,70 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-29T20:06:31Z
+d in theorem `New.Variety.exists_eq_of_blowup_glue_eq`:
+  [ThePrime p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [ThePrime p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [22654/22711] Replayed New.UpperBound.Size.ShortColumns
+warning: src/New/UpperBound/Size/ShortColumns.lean:204:0: automatically included section variable(s) unused in theorem `New.norm_weylEval_le_one_of_integral`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [22893/23218] Replayed New.Spanning.MainTerm.GlobalSieve
+info: src/New/Spanning/MainTerm/GlobalSieve.lean:294:25: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [22903/23218] Replayed Lib.DiscreteSeries.Bruhat.BigCell
+warning: src/Lib/DiscreteSeries/Bruhat/BigCell.lean:429:27: This simp argument is unused:
+  ← Subgroup.coe_inv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [orbitPoint, inv_inv]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [23217/23218] Replayed TwistedTable
+info: TwistedTable.lean:107:0: 'TwistedTable.rh_of_twisted_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (23218 jobs).
+ 
+'TwistedTable.rh_of_twisted_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ 
+{
+  "target": "TwistedTable",
+  "build_exit": 0,
+  "build_jobs": 23218,
+  "build_seconds": 8.5,
+  "files": {
+    "TwistedTable.lean": {
+      "sha256": "de458cc15b62d0dd1a5772de92979885b01aba1a336ceb9e35a07ba552ddbc64",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 1,
+      "calls_New_grh": 1
+    }
+  },
+  "theorems": {
+    "TwistedTable.rh_of_twisted_table": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    }
+  }
+}
+# exit 0 after 38.748s, ended 2026-11-29T20:07:10Z
