@@ -1390,3 +1390,25 @@ scales and nothing more, the circularity the comparison named. The band is a mea
 (`b = −0.016` at `R = 28`, where the row's own residual reads `+0.257`). Read as written: the self-bound identity
 has the size the shape asks for and lacks a second evaluation of the other scales; the open object stays a bound on
 the other scales' residuals together.
+
+### B8 The twisted table, closed by the table's own Landau — OPEN (path 2)
+
+Path 1 is built: `analysis/2026-11-28/lean_rh/TwistedTable.lean` (commit 030f8086, standard axioms) proves
+`TwistedTable.rh_of_twisted_table : RiemannHypothesis` in the combined kernel (v4.37.0-rc1, the RH proof's package as a
+dependency). The twisted table's cell is the RH proof's remainder at `a·2^r`; `rowsUpper` reads its one-sided bound
+(`eventually_primeRemainder_le_mul_rpow`, `OneSidedBound.lean:213`) on the rows, `bound_of_rows` returns it to every real
+`x`, and the RH proof's criterion (`LFunction_ne_zero_of_primeRemainder_le`, `Zeros/Criterion.lean:41`) closes. There the
+table step is a re-indexing; the closing is the criterion's.
+
+Path 2 puts the table's Landau where the criterion uses its own. The criterion's one Landau step is
+`h_polar.landau` (`Criterion.lean`, `IsPolar.landau` at `Lib/Analytic/Landau.lean:229`): a transform with at most simple
+poles, real residues `≥ 0` right of `β`, and the one-sided bound `E v ≤ A e^((β−1)v)` give `r ρ = 0` for `re ρ > β`.
+The table's Landau is `TableLandauLemma.landau_extend` (`lean_stage3/Stage3/TableLandauLemma.lean:111`), the Mellin form:
+`H ≥ 0` on `(X, ∞)` whose integral converges right of `σc` and whose transform continues on a ball around `σc` converges
+left of `σc`.
+- B8.1 `TablePolar.lean`: `IsPolar E r`, `r x ≥ 0` at real `x > β`, `E (log y) ≤ A y^(β−1)` give `r ρ = 0`, proved with
+  `landau_extend` at `H y = A·y^(β−1) − E(log y)` (nonnegative past `X`), its Mellin transform being
+  `K/(s − β) − Φ(s)` from `IsPolar`; the residues' sign makes the abscissa `σc ≤ β` exactly as in B7.2.11's `integrable_all`.
+- B8.2 `TableCriterion.lean`: the criterion's proof with `h_polar.landau` replaced by B8.1.
+- B8.3 `rh_of_twisted_table'`: `TwistedTable.nonvanishing_of_rows` with B8.2 in place of the criterion.
+Needs the table route ported into the kernel (the port of `Stage3.TableLandauClose`'s closure, running 2026-11-29).
