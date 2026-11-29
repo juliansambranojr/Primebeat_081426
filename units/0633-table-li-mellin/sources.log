@@ -1,0 +1,38 @@
+# check_prose_source.py  2026-11-29T07:18:46Z
+# unit: 0633-table-li-mellin
+# sources searched: 1195
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1541
+  Source: session transcript, 2026-11-28, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28031
+  I think you should run the loop until we are done. 60 sec
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1979
+  Build one Lean module under the repo's module loop: block B7.2.4 of lean_stage3/design/table_side.md
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1260
+  def J (s : ℂ) : ℂ := ∫ y in Set.Ioi (2 : ℝ), (y : ℂ) ^ (-s) / (Real.log y : ℂ)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1055
+  def K (s : ℂ) : ℂ := dslope (fun z : ℂ => 1 - (2 : ℂ) ^ (1 - z)) 1 s
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1273
+  def Eprim : ℂ → ℂ := Classical.choose (Differentiable.isExactOn_univ K_differentiable)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1276
+  def Eent (s : ℂ) : ℂ := Eprim s + (J 2 - Eprim 2)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1266
+  theorem K_differentiable : Differentiable ℂ K := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1309
+  theorem hasDerivAt_J {s : ℂ} (hs : 1 < s.re) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1310
+  HasDerivAt J ((2 : ℂ) ^ (1 - s) / (1 - s)) s := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1362
+  theorem J_eq {s : ℂ} (hs : 1 < s.re) : J s = Eent s - Complex.log (s - 1) := by
+
+# 11 found, 0 missing

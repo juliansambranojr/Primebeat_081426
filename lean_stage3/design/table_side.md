@@ -326,7 +326,7 @@ Step 1 written out, with `x₀ ≥ 2` and `P₀(s) = ∫_{(1,x₀]} PiR·y^(−s
 With B7.2.1 that gives `rh_of_rowsLower`: RH from the table's rows from below. What remains
 then is B7.3.
 
-### B7.2.4 The Mellin form of Li: `J`, and `J + log(s − 1)` entire — SKETCH
+### B7.2.4 The Mellin form of Li: `J`, and `J + log(s − 1)` entire — PROVED (unit 0633: `TableLiMellin.K_differentiable`, `hasDerivAt_J`, `J_eq`, with `hasDerivAt_Eprim`, `K_of_ne`, `J_integrable`)
 
     Objects.   `J s = ∫_{(2,∞)} y^(−s)/log y`, the part of `Li`'s Mellin transform that is
                not holomorphic at 1 (step 1 of the re-pricing; `Stage3.Li`,

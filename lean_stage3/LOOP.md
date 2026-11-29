@@ -1,6 +1,6 @@
 # The module loop
 
-version: 25
+version: 26
 
 One Stage-3 module, from block to commit. Commands in order. The checkers
 behind them refuse what is skipped (`utilities/check_lean_unit.py`, the
@@ -62,7 +62,12 @@ builder's commit is refused while the other's file exists (unit 0628).
 Gate every `lake` command in a shared tree as
 `pgrep -x lake || pgrep -x lean || lake build …`: the command runs only when
 both print nothing. `pgrep -x lake; pgrep -x lean; lake build …` prints the
-other builder's processes and builds anyway (unit 0631).
+other builder's processes and builds anyway (unit 0631). The `||` form
+does nothing when the other builder is running, so the call is spent. Wait
+instead, in one background call:
+`until ! pgrep -x lake >/dev/null && ! pgrep -x lean >/dev/null; do sleep 3; done; lake build …`
+(unit 0633: the scratch pass found another builder's `lean` running, and
+every later build went through this wait with no retry).
 
 ## 3. Parameterize downstream, copy upstream
 
