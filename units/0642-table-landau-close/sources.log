@@ -1,0 +1,59 @@
+# check_prose_source.py  2026-11-29T08:04:56Z
+# unit: 0642-table-landau-close
+# sources searched: 1202
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1541
+  Source: session transcript, 2026-11-28, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28031
+  I think you should run the loop until we are done. 60 sec
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28959
+  Build one Lean module under the repo's module
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-ade764e630545f286.jsonl:3
+  loop: block B7.2.11 of lean_stage3/design/table_side.md, module
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-ade764e630545f286.jsonl:4
+  lean_stage3/Stage3/TableLandauClose.lean, and commit it through the pre-commit
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-ade764e630545f286.jsonl:1485
+  theorem Z_ne_zero_at {C θ X σc : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) (hθ0 : 0 ≤ θ)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-ade764e630545f286.jsonl:1486
+  (hH : ∀ y ∈ Set.Ioi X, 0 ≤ TableHMellin.H C θ y) (hσc : θ < σc)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:34755
+  IntegrableOn (fun y => TableHMellin.H C θ y * y ^ (-σ - 1)) (Set.Ioi X)) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-ade764e630545f286.jsonl:1558
+  theorem extend {C θ X σc : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) (hθ0 : 0 ≤ θ) (hσc : θ < σc)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:34755
+  IntegrableOn (fun y => TableHMellin.H C θ y * y ^ (-σ - 1)) (Set.Ioi X))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:35091
+  ∃ r : ℝ, 0 < r ∧ ∃ F : ℂ → ℂ, DifferentiableOn ℂ F (Metric.ball (σc : ℂ) r) ∧
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:33266
+  ∀ s ∈ Metric.ball (σc : ℂ) r, σc < s.re →
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-ade764e630545f286.jsonl:1564
+  F s = TableMellinHolo.Mk (TableHMellin.H C θ) X 0 s := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-ade764e630545f286.jsonl:1664
+  theorem integrable_all {C θ X : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) (hθ0 : 0 ≤ θ)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-ade764e630545f286.jsonl:1473
+  (hH : ∀ y ∈ Set.Ioi X, 0 ≤ TableHMellin.H C θ y) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-ade764e630545f286.jsonl:1667
+  IntegrableOn (fun y => TableHMellin.H C θ y * y ^ (-σ - 1)) (Set.Ioi X) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-ade764e630545f286.jsonl:1710
+  theorem stmtLandauPi : TableLandauPi.StmtLandauPi := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-ade764e630545f286.jsonl:1720
+  theorem rh_of_table (hR : ∀ θ : ℝ, 1 / 2 < θ → θ < 1 → TableLower.StmtRowsLower θ) :
+
+# 18 found, 0 missing

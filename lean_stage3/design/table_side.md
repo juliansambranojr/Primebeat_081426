@@ -1003,7 +1003,7 @@ then `exp Φ = (s − 1)ζ(s)` on `re s > σ₀`, so ζ has no zero there except
     Open.      none. Depends on B7.2.7 committed. Next: B7.2.11, the sign and the extension
                (steps 5–7), `StmtLandauPi`.
 
-### B7.2.11 The sign, the extension, and `StmtLandauPi` — SKETCH
+### B7.2.11 The sign, the extension, and `StmtLandauPi` — PROVED (unit 0642: `TableLandauClose.Z_ne_zero_at`, `extend`, `integrable_all`, `stmtLandauPi`, `rh_of_table`, with `integrable_mono`, `integrable_two`; the Proof line's `hE := TablePhi.exp_Phi_of_integrable hX hθ hσc.le hint` leaves the implicit `s` open, and the module states `hE` with its binder, TRAPS row 156)
 
 Steps 5–7 of the re-pricing. With `I σ` for `IntegrableOn (fun y => TableHMellin.H C θ y *
 y ^ (-σ - 1)) (Set.Ioi X)`: let σc be the infimum of `{σ | θ ≤ σ ∧ I σ}`. If σc > θ, the sign of

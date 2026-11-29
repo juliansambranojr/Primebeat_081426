@@ -1,0 +1,26 @@
+key	value	source
+module_lines	336	wc -l lean_stage3/Stage3/TableLandauClose.lean
+theorems_proved	7	grep -c ^theorem lean_stage3/Stage3/TableLandauClose.lean
+defs	0	grep -c ^def lean_stage3/Stage3/TableLandauClose.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/TableLandauClose.lean
+pins	5	Z_ne_zero_at, extend, integrable_all, stmtLandauPi, rh_of_table
+errors_first	11	first lake build Stage3.TableLandauClose, lines error: Stage3/TableLandauClose.lean
+roots	1	have hE := exp_Phi_of_integrable with its implicit s left open, at two sites
+cascade_lines	5	the five axiom pins, each with sorryAx (TRAPS row 19)
+builds	2	lake build Stage3.TableLandauClose twice; the warnings read and run/build.log replayed it
+scratch_passes	1	one run of the scratchpad file Scratch7211.lean, the LOOP.md section 2 pass
+scratch_examples	37	grep -c ^example on the scratchpad file
+scratch_fails	0	the one pass ran clean
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	2	PINS.md: the go for this slice, and the binder of hE
+extra_theorems	0	the 7 theorems are the block Theorems line
+traps_hit	1	row 19, the pin cascade
+traps_added	1	row 156, a have of a lemma stopped before an implicit argument
+traps_edited	0	no row edited
+jobs_module	8850	run/build.log, lake build Stage3.TableLandauClose
+jobs_package	9053	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	29	lean_stage3/LOOP.md version line at HEAD when the loop was read
+design	table_side.md#b7211	B7.2.11 the sign, the extension, and StmtLandauPi
+loop_edits	0	the retrospective edit is the TRAPS row; LOOP.md is unchanged by this unit

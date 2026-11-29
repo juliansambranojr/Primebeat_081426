@@ -82,6 +82,9 @@ below with their outcome.
     ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
                 commit; built beside other builders, one `lake` process at a time, staging
                 under `.git/stage-lock` only its own lines of shared files.
+                The block's Proof line writes `hE := TablePhi.exp_Phi_of_integrable hX hθ hσc.le hint`;
+                that `have` leaves the implicit `s` open, and the module states `hE` with its binder
+                `∀ {s : ℂ}, σc < s.re → …` (builder, unit 0642).
     DEPENDS     B7.2.9 (`TableLandauLemma`) and B7.2.10 (`TablePhi`) committed.
     OUT         B7.3, the rows' bound `StmtRowsLower θ` for θ ∈ (1/2, 1).
 
