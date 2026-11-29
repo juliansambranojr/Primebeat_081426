@@ -82,6 +82,10 @@ stated on `G` at every real `x`, not on the table's rows; it is progress only if
 proved without RH, as the RH proof proves its own for its weights. The table-side route
 is `table_side.md` (B7), because a one-sided bound on the table's π does not carry to `G`.
 
+Outcome of B6.2 (units 0628, 0631, 0641): `StmtGLogSaving` is PROVED from PNT+'s `MediumPNT`
+(`GLogSaving.gLogSaving`), and `GLogSaving.rh_of_transfer_only : StmtTransfer → RiemannHypothesis`.
+`StmtTransfer` is the one open statement of this route.
+
 ## Blocks
 
 The statement, copied from `Stage3/Target.lean` and restated nowhere else:
