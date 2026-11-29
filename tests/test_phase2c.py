@@ -64,7 +64,7 @@ def unit_with(tmp_path, body, front=None):
     path = tmp_path / "units" / "0100-probe"
     (path / "run").mkdir(parents=True)
     fields = {"id": "0100", "date": "2026-09-03", "type": "run",
-              "title": "probe", "refs": [], "supersedes": [], "sealed": False}
+              "title": "probe", "refs": ["none"], "supersedes": [], "sealed": False}
     fields.update(front or {})
     (path / "unit.md").write_text(
         "---\n" + unit_mod.format_front_matter(fields) + "\n---\n\n" + body,
@@ -193,7 +193,7 @@ def test_a_unit_carrying_the_nested_block_loads_and_checks(tmp_path):
     (path / "run").mkdir(parents=True)
     (path / "unit.md").write_text(
         "---\nid: 0100\ndate: 2026-09-03\ntype: run\ntitle: probe\n"
-        "refs: []\nsupersedes: []\n"
+        "refs: [none]\nsupersedes: []\n"
         "agents:\n  - id: a0a8bf60ac645202f\n    role: build\n"
         "    block: transcript/b01.md\n"
         "sealed: false\n---\n\n**What ran.** Nothing.\n", encoding="utf-8")
@@ -305,7 +305,7 @@ def sealed_unit(root, unit_id, slug="sealed"):
     path = root / f"{unit_id}-{slug}"
     (path / "run").mkdir(parents=True)
     fields = {"id": unit_id, "date": "2026-09-03", "type": "run",
-              "title": slug, "refs": [], "supersedes": [], "sealed": True}
+              "title": slug, "refs": ["none"], "supersedes": [], "sealed": True}
     (path / "unit.md").write_text(
         "---\n" + unit_mod.format_front_matter(fields) + "\n---\n\n"
         "**What ran.** Nothing.\n", encoding="utf-8")
@@ -470,7 +470,13 @@ def test_the_state_line_names_the_next_record():
     r = subprocess.run(
         [sys.executable, str(ROOT / "utilities" / "check_refs.py")],
         cwd=ROOT, capture_output=True, text=True)
-    assert r.returncode == 0, r.stdout
+    # check_refs.py exits 1 on any break, baselined or not; the gate is the
+    # pre-commit's: no BROKEN line outside utilities/refs_baseline.txt. This
+    # test asserted exit 0 and failed once the baseline held entries (14 on
+    # 2026-11-29, all historical); it now applies the pre-commit's rule.
+    baseline = set((ROOT / "utilities" / "refs_baseline.txt").read_text().splitlines())
+    new = [l for l in r.stdout.split("\n") if l.startswith("BROKEN") and l not in baseline]
+    assert not new, "\n".join(new)
     state = [l for l in r.stdout.split("\n") if l.startswith("notebook:")]
     assert len(state) == 1, r.stdout
     assert "newest 307" in state[0] and "FROZEN" in state[0], state[0]

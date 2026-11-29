@@ -25,3 +25,10 @@
 
 units/0000-smoke   the permanent failing fixture: two numbers in prose and one in a fenced block have no line in values.tsv, on purpose (tests/test_lab.py)
 units/0308-phase-2b-run-capture-and-one-home   sealed 2026-09-03, before Phase 2c existed: its prose spells 4 counts in words (`Two files`, `four corrections`, `four-line`, `Four runs`) and its `follows: 0307` names notebook entry 307, which is not a unit. Both rules were written FROM this unit's own findings, and a sealed unit is immutable, so it is recorded here rather than repaired
+units/0309-phase-2c-digits-and-sealed-baseline   written 2026-09-03, before the refs rule and the question.md rule: its refs list the units 0305-0308 it builds on (the rule now takes lean declarations or [none]) and its question.md is the scaffold placeholder; filling it needs the session transcript of that day, which is on the Mac, not in the cloud checkout. Recorded 2026-11-29 when `python3 -m lab check` began reporting its exit code; backfill on the Mac and remove this line
+units/0310-phase-3-index-both-directions   as 0309: refs list units 0305-0309, question.md a placeholder whose transcript is on the Mac
+units/0311-phase-4-segments-and-chain   as 0309: refs list units 0305-0310, question.md a placeholder whose transcript is on the Mac
+units/0312-phase-5-cite-brief-report   as 0309: refs list units 0305-0311, question.md a placeholder whose transcript is on the Mac
+units/0313-phase-7-hook-fleet-retirement   as 0309: refs list units 0305-0312, question.md a placeholder whose transcript is on the Mac
+units/0314-phase-8-quote-gate   as 0309: refs list units 0305-0313, question.md a placeholder whose transcript is on the Mac
+units/0315-archive-superseded-files   as 0309 (refs list units 0313-0314, question.md a placeholder whose transcript is on the Mac), and its 'What it shows' bullets predate the citation-tag rule ([§N subject])

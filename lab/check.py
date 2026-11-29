@@ -383,6 +383,20 @@ REF_LEAN = re.compile(r"^(lean(?:_stage3)?/.+\.lean)::(\S+)$")
 LEAN_DECL = re.compile(r"^(?:theorem|lemma|def|noncomputable def)\s+(\S+)")
 
 
+# THE SMOKE FIXTURES ARE OUTSIDE THE PROVENANCE RULES. units/0000-smoke .. units/0004-run-fails exist to exercise
+# the number check and the run capture (tests/test_lab.py, test_phase1.py, test_phase2*.py). They were written
+# before the refs rule and the question.md rule, they carry no real question and no lean theorem, and 0002 is
+# sealed, so it cannot be brought up to a later rule without breaking the seal the tests verify. Holding them to
+# those two rules made `lab check` fail every fixture and so made the fixtures test the wrong thing. They are
+# exempt from refs_problems and question_problems by name, and from nothing else: 0000 still fails on its
+# unmatched numbers, which is what it is for. (2026-11-29, on Julian's word "Can we fix it please".)
+SMOKE_FIXTURES = frozenset({"0000-smoke", "0001-smoke-clean", "0002-smoke-sealed", "0003-run-smoke", "0004-run-fails"})
+
+
+def is_smoke_fixture(unit):
+    return unit.path.name in SMOKE_FIXTURES
+
+
 def refs_problems(unit):
     """[problem, ...] for refs that are empty or don't resolve. Empty is clean.
 
@@ -732,7 +746,7 @@ def check(arg, out, cwd=None):
     bad_follows = follows_problems(unit)
     for problem in bad_follows:
         print(problem, file=out)
-    bad_refs = refs_problems(unit)
+    bad_refs = [] if is_smoke_fixture(unit) else refs_problems(unit)
     for problem in bad_refs:
         print(problem, file=out)
     bad_prov = provenance_problems(unit)
@@ -753,7 +767,7 @@ def check(arg, out, cwd=None):
     for problem, snippet in bad_keydump:
         line = f"{problem}  |  {snippet}" if snippet else problem
         print(line, file=out)
-    bad_question = question_problems(unit)
+    bad_question = [] if is_smoke_fixture(unit) else question_problems(unit)
     for problem in bad_question:
         print(problem, file=out)
     numeric, from_strings = pool_parts(unit.values)

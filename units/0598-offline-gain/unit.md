@@ -9,7 +9,7 @@ follows: 0597
 sealed: false
 ---
 
-**Question.** The deep corner reads the zeros (the two units before this one), and a zero off the line at real part β enters an edge cell with a factor up to `2^β + 1` per depth, above the on-line top `2^(1/2) + 1`. Does going deeper in the table make an offline zero easier to see than going higher in the row?
+**Question.** The deep corner reads the zeros (the units just before this one), and a zero off the line at real part β enters an edge cell with a factor up to `2^β + 1` per depth, above the on-line top `2^(1/2) + 1`. Does going deeper in the table make an offline zero easier to see than going higher in the row?
 
 **What ran.** `lean/OfflineGain.lean`, built by `lake build` with exit 0 and pinned by `#guard_msgs` at `propext, Classical.choice, Quot.sound`. `run/gain.py`, by `run/run.sh`, through `lab run`, evaluates both gains at a few β.
 

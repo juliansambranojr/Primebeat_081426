@@ -94,12 +94,19 @@ def test_new_scaffolds_a_unit_that_loads_and_checks_clean(units, tmp_path):
     assert unit.id == "0000"
     assert unit.front_matter["sealed"] is False
     assert unit.front_matter["title"] == "fixed-window-Lc"
-    assert unit.front_matter["refs"] == []
+    assert unit.front_matter["refs"] == ["none"]
     assert unit.values == {}
 
+    # The scaffold's question.md is a placeholder, and a placeholder is a finding (lab/check.py question_problems):
+    # the number check is clean, and the only findings are the placeholder's; filled in, the unit checks clean.
     code, out, _ = check(path)
-    assert code == 0
+    assert code == 1
     assert "0 number(s) in prose, 0 matched, 0 unmatched" in out
+    findings = [l for l in out.splitlines() if l.strip() and not l.startswith(str(path))]
+    assert findings and all(l.startswith("QUESTION") for l in findings), out
+    _fill_question(path)
+    code, out, _ = check(path)
+    assert code == 0, out
 
 
 def test_new_values_file_is_what_lab_values_regenerates(units, tmp_path):
@@ -215,11 +222,24 @@ def test_values_needs_a_unit(tmp_path):
 
 # --- lab seal ---------------------------------------------------------------
 
+QUESTION_MD = ("> Source: session transcript, 2026-09-02\n\n> measure the ladder\n\n"
+               "From `run/ladder.json`:\n\n```\n{\"ladder\": 1}\n```\n")
+SOURCES_LOG = "# check_prose_source.py\n# 1 found, 0 missing\n"
+
+
+def _fill_question(path):
+    """What a real unit carries before it is sealed: a question.md with its source header and a fenced block, and
+    the sources.log check_prose_source.py writes (lab/check.py question_problems)."""
+    (path / "question.md").write_text(QUESTION_MD, encoding="utf-8")
+    (path / "sources.log").write_text(SOURCES_LOG, encoding="utf-8")
+
+
 def _sealable(units, tmp_path, slug="sealable"):
     new(slug, cwd=tmp_path)
     path = units / f"0000-{slug}"
     _write_json(path / "run" / "ladder.json", RESULT)
     values(path)
+    _fill_question(path)
     return path
 
 
@@ -233,7 +253,7 @@ def test_seal_writes_a_manifest_and_flips_the_front_matter(units, tmp_path):
     manifest = path / digest_mod.MANIFEST
     files, stable, unit_digest = digest_mod.parse(
         manifest.read_text(encoding="utf-8"))
-    assert set(files) == {"unit.md", "question.md", "values.tsv",
+    assert set(files) == {"unit.md", "question.md", "sources.log", "values.tsv",
                           "run/.gitkeep", "run/ladder.json"}
     assert digest_mod.MANIFEST not in files      # never hashes itself
     assert len(unit_digest) == 64 and stable is not None
