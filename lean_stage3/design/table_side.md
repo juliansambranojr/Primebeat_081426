@@ -1342,3 +1342,9 @@ prime powers up to `2^(d+1)` and its other side the archimedean term: no zeros e
 construction to cutoff `c = 29`. This is a second evaluation free of the zeros; it replaces B7.3's rows bound
 by positivity at every depth, a statement of the same strength. Its open piece is the uniform step from each depth
 to all depths; the per-depth statement is a finite matrix, checkable row by row of the table.
+Candidate 9, what the depth-`d` Weil matrix reads (2026-11-29). Its prime side is
+`∑_{n ≤ λ²} Λ(n) n^(−1/2) h(log n) = −∫ ψ(t) d(t^(−1/2) h(log t))`, with `h = f * f̃` for `f` supported in the
+window, by parts. Since `f` has compact support, `h` is continuous, so it is never constant on a dyadic cell;
+the matrix needs `ψ` at every `t ≤ 2^(d+1)`. The rows at `a = 1` alone fix `ψ` only at the powers of 2. The ladders
+`a ∈ [1,2]` of `StmtRowsLower` give `π(a·2^m)` at every point, so the matrix of depth `d` is read off the table's
+ladders through row `d + 1`, with `ψ` from `π` by the prime powers (`ψ = ∑_k θ(t^(1/k))`, `θ` from `π` by parts).
