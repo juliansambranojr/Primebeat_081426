@@ -1213,3 +1213,6 @@ The mechanism, from the files read:
 The table form of each piece is the B7.3 design: a far row near `10⁶·r` under a log saving, an exact
 identity between the two rows whose main amounts cancel, and a gain near `2^(r/2)` from `m` lifts set by a power of 2.
 Which table fact carries the identity is the open design question, put to Julian 2026-11-29.
+Measured, exploratory, unlogged (2026-11-29, `rows_far.py` on the same rows, from row 10, `z_r = R_r / 2^(r/2)`):
+pairing row `r` with row `2r` (37 pairs) gives `corr(z_r, z_2r) = 0.393` and `max(−z_r − |z_2r|) = 0.0650`;
+row `3r` (21 pairs) gives `corr = −0.070` and `0.0715`. The envelope with no far row is `0.0755`.
