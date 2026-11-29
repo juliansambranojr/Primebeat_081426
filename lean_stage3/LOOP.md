@@ -1,6 +1,6 @@
 # The module loop
 
-version: 22
+version: 23
 
 One Stage-3 module, from block to commit. Commands in order. The checkers
 behind them refuse what is skipped (`utilities/check_lean_unit.py`, the
@@ -55,6 +55,10 @@ name one-liner as an `example` at the module's own types, never a bare
 `#check` (row 37, unit 0365), in `Stage3/Scratch.lean`, run with
 `lake env lean Stage3/Scratch.lean` from `lean_stage3`. Delete the file
 before the commit; the checker refuses a tree that has it (unit 0349).
+When another builder works in the same tree, put the scratch file in the
+session scratchpad and run `lake env lean <its absolute path>` from
+`lean_stage3`: the shared `Stage3/Scratch.lean` collides, and either
+builder's commit is refused while the other's file exists (unit 0628).
 
 ## 3. Parameterize downstream, copy upstream
 

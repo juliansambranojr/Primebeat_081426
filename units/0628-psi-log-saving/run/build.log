@@ -1,0 +1,3 @@
+ℹ [3606/3607] Replayed PrimeNumberTheoremAnd.MediumPNT
+info: PrimeNumberTheoremAnd/MediumPNT.lean:4282:0: 'MediumPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3607 jobs).

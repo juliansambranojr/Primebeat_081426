@@ -1,0 +1,20 @@
+key	value	source
+module_lines	96	wc -l lean_stage3/Stage3/PsiLogSaving.lean
+theorems_proved	1	grep -c ^theorem lean_stage3/Stage3/PsiLogSaving.lean
+defs	1	grep -c ^def lean_stage3/Stage3/PsiLogSaving.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/PsiLogSaving.lean
+pins	1	psiLogSaving
+errors_first	0	first lake build Stage3.PsiLogSaving, lines error: Stage3/PsiLogSaving.lean
+roots	0	no error on the first build
+scratch_errors	3	the section 2 scratch pass: three lines from one root, (ψ - id) x stated without a type for the difference
+builds	3	the first lake build of the module, lake env lean on it for warnings, and the package build after the header edit for the slug
+traps_added	0	lean_stage3/TRAPS.md unchanged
+trap_row	B12	lean_stage3/TRAPS.md, Bench and gate traps; met before the first checker run
+assumed_pins	0	no hypothesis beyond the block's
+jobs_module	3607	run/build.log, lake build Stage3.PsiLogSaving
+jobs_package	9038	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran; the scratch file sat in the session scratchpad
+loop_version	22	lean_stage3/LOOP.md version line before this unit's edit
+loop_edit	23	lean_stage3/LOOP.md version line after this unit's edit
+design	target_logsaving.md#b62a	B6.2a The ψ log saving from MediumPNT

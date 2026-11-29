@@ -1,0 +1,20 @@
+# check_prose_source.py  2026-11-29T07:00:13Z
+# unit: 0628-psi-log-saving
+# sources searched: 1189
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a5c04dc114031cf79.jsonl:1288
+  Source: session transcript, 2026-11-28, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28031
+  I think you should run the loop until we are done. 60 sec
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-ad1264753ede3d8a6.jsonl:1
+  Build one Lean module under the repo's module loop: block B6.2a of lean_stage3/design/target_logsavi...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:29490
+  ∀ B : ℝ, 0 < B → ∃ t₀ : ℝ, ∀ t : ℝ, t₀ ≤ t →
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-ad1264753ede3d8a6.jsonl:901
+  theorem psiLogSaving : StmtPsiLogSaving := by
+
+# 5 found, 0 missing
