@@ -22,6 +22,18 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · port of the table route into the combined kernel `analysis/2026-11-28/lean_rh`
+
+    DONE        The closure of `Stage3.TableLandauClose` (85 modules missing there) copied into
+                `analysis/2026-11-28/lean_rh/Stage3` and built on v4.37.0-rc1 beside the RH proof's
+                package; `#print axioms TableLandauClose.rh_of_table` reads the standard three.
+    ASSUMED     Julian's "build the fucking proof" is the go for the port. Statements are kept as
+                they are; only proofs change where the newer Mathlib renamed or moved a lemma.
+                The GRH package at riemann-hypothesis-src is read, never written.
+    DEPENDS     The combined kernel of 2026-11-28 (build16.log: 23438 jobs, exit 0).
+    OUT         The bridge from the RH proof's one-sided bound to `StmtRowsLower θ` or its
+                twisted form, which is Julian's call.
+
 ### 2026-11-29 · B7.3 search and sizing: units 0643, 0644, 0645 — pins written AFTER the work
 
     DONE        Unit 0643 (the prime and composite tables' pattern pass), unit 0644 (the search
