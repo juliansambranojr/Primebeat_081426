@@ -1,0 +1,38 @@
+# RH applied in one kernel: Stage3.RouteTight's closure, ported to the RH proof's toolchain, with
+# the RH proof (grh-lean, unit 0622) as a dependency. Options as lean_stage3's and PNT+'s.
+name = "lean_rh"
+defaultTargets = ["RHApply"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+maxHeartbeats = 4000000
+pp.unicode.fun = true
+
+[[require]]
+name = "GRH"
+path = "/Users/juliansambrano/GitHub/riemann-hypothesis-src"
+
+[[lean_lib]]
+name = "Architect"
+
+[[lean_lib]]
+name = "PrimeNumberTheoremAnd"
+allowNonModules = true
+globs = ["PrimeNumberTheoremAnd.+"]
+
+[[lean_lib]]
+name = "Stage3"
+allowNonModules = true
+globs = ["Stage3.+"]
+
+[[lean_lib]]
+name = "RHApply"
+allowNonModules = true
+
+# Path 1 and path 2 of table_side.md B8: RH from the twisted table.
+[[lean_lib]]
+name = "Twisted"
+allowNonModules = true
+roots = ["TwistedTable", "TablePolar", "TableCriterion"]

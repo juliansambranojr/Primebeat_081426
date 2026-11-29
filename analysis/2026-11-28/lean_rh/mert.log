@@ -1,0 +1,12 @@
+PrimeNumberTheoremAnd/IEANTN/Mertens.lean:1234:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/IEANTN/Mertens.lean:1386:66: error: Application type mismatch: The argument
+  EventuallyEq.rfl
+has type
+  ?m.519 =ᶠ[?m.518] ?m.519
+but is expected to have type
+  Set.Ici ↑d =ᵐ[volume] Set.Ici ↑d
+in the application
+  ae_eq_set_inter Ioi_ae_eq_Ici EventuallyEq.rfl

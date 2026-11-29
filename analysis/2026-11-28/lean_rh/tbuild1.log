@@ -1,0 +1,584 @@
+ℹ [18321/18528] Replayed PrimeNumberTheoremAnd.MediumPNT
+info: PrimeNumberTheoremAnd/MediumPNT.lean:4284:0: 'MediumPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18323/18528] Replayed PrimeNumberTheoremAnd.StrongPNT
+warning: PrimeNumberTheoremAnd/StrongPNT.lean:2865:8: declaration uses `sorry`
+warning: PrimeNumberTheoremAnd/StrongPNT.lean:3273:6: declaration uses `sorry`
+warning: PrimeNumberTheoremAnd/StrongPNT.lean:3363:6: declaration uses `sorry`
+⚠ [18389/18528] Replayed Stage3.WeilDetect
+warning: Stage3/WeilDetect.lean:99:30: `Set.nonempty_iff_ne_empty` has been deprecated: Use `Set.ne_empty_iff_nonempty` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u} {s : Set α}, s ≠ ∅ ↔ s.Nonempty
+instead of
+  ∀ {α : Type u} {s : Set α}, s.Nonempty ↔ s ≠ ∅
+✖ [18391/18528] Building Stage3.TablePort.Zeros (254ms)
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/Stage3/TablePort/Zeros.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/TablePort/Zeros.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/TablePort/Zeros.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/TablePort/Zeros.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/TablePort/Zeros.setup.json --json
+info: Stage3/TablePort/Zeros.lean:251:0: 'Zeros.pair_shares_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+error: Stage3/TablePort/Zeros.lean:250:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'Zeros.pair_shares_diagonal' depends on axioms: [propext, Quot.sound]
++ info: 'Zeros.pair_shares_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18395/18528] Replayed Stage3.DirichletMean
+warning: Stage3/DirichletMean.lean:175:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/DirichletMean.lean:175:33: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/DirichletMean.lean:175:43: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/DirichletMean.lean:180:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/DirichletMean.lean:180:33: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/DirichletMean.lean:180:52: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/DirichletMean.lean:189:44: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Stage3/DirichletMean.lean:196:44: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Stage3/DirichletMean.lean:249:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/DirichletMean.lean:249:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/DirichletMean.lean:249:44: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/DirichletMean.lean:249:56: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/DirichletMean.lean:253:50: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/DirichletMean.lean:264:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Stage3/DirichletMean.lean:279:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ℹ [18427/18528] Replayed Stage3.Glue
+info: Stage3/Glue.lean:867:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+ℹ [18441/18528] Replayed Stage3.GlueFloor
+info: Stage3/GlueFloor.lean:348:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+ℹ [18443/18528] Replayed Stage3.GlueNum
+info: Stage3/GlueNum.lean:951:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [18445/18528] Replayed Stage3.ExplicitLeft
+warning: Stage3/ExplicitLeft.lean:356:6: Unused tactic linter: there are no goals left for `try norm_num`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [18449/18528] Replayed Stage3.LineBound
+info: Stage3/LineBound.lean:862:0: 'Slice3.logDerivZeta_crude' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:863:0: 'Slice3.logDerivZeta_sq_at_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:864:0: 'Slice4.zetaE_disk_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:865:0: 'Slice4.logDerivZeta_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:866:0: 'Slice4b.logDerivZeta_norm_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:867:0: 'Slice4b.logDerivZeta_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:868:0: 'Slice8.schoenfeldWeak_of_psiWeak_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:1015:0: @Slice5.norm_logDerivZeta_of_one_lt_re : ∀ {s : ℂ},
+  1 < s.re → ‖deriv riemannZeta s / riemannZeta s‖ ≤ 2 / (s.re - 1) + 4 / (s.re - 1) ^ 2
+info: Stage3/LineBound.lean:1017:0: 'Slice5.norm_logDerivZeta_of_one_lt_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Stage3/LineBound.lean:1018:0: 'Slice5.norm_logDerivZeta_sigma0' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18451/18528] Replayed Stage3.VonKochScaffold
+warning: Stage3/VonKochScaffold.lean:107:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Stage3/VonKochScaffold.lean:363:18: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Stage3/VonKochScaffold.lean:363:18: This simp argument is unused:
+  Set.mem_setOf_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [region]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Stage3/VonKochScaffold.lean:370:8: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲
+warning: Stage3/VonKochScaffold.lean:373:8: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲
+warning: Stage3/VonKochScaffold.lean:376:8: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲
+warning: Stage3/VonKochScaffold.lean:616:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Stage3/VonKochScaffold.lean:631:6: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18459/18528] Replayed Stage3.ZetaEM
+warning: Stage3/ZetaEM.lean:289:2: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18461/18528] Replayed Stage3.Mollified
+warning: Stage3/Mollified.lean:68:10: `Complex.natCast_mul_natCast_cpow` has been deprecated: Use `Complex.natCast_mul_cpow` instead
+
+Note: The updated constant has a different type:
+  ∀ (a : ℕ) (b r : ℂ), (↑a * b) ^ r = ↑a ^ r * b ^ r
+instead of
+  ∀ (m n : ℕ) (s : ℂ), (↑m * ↑n) ^ s = ↑m ^ s * ↑n ^ s
+warning: Stage3/Mollified.lean:87:48: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [18465/18528] Replayed Stage3.CellZeros
+warning: Stage3/CellZeros.lean:102:6: `Complex.exp_int_mul` has been deprecated: Use `Complex.exp_intCast_mul` instead
+
+Hint: Replace the deprecated name:
+  Complex.exp_intC̲a̲s̲t̲_mul
+warning: Stage3/CellZeros.lean:121:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [18467/18528] Replayed Stage3.PerronTwo
+warning: Stage3/PerronTwo.lean:88:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/PerronTwo.lean:110:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:120:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/PerronTwo.lean:122:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:202:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/PerronTwo.lean:205:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:227:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/PerronTwo.lean:287:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:403:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:464:10: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/PerronTwo.lean:554:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:565:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/PerronTwo.lean:591:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/PerronTwo.lean:615:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/PerronTwo.lean:651:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/PerronTwo.lean:675:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:682:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:711:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:739:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:654:8: Unused tactic linter: there are no goals left for `try positivity`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/PerronTwo.lean:674:14: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/PerronTwo.lean:778:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/PerronTwo.lean:778:45: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/PerronTwo.lean:779:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:780:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:787:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:903:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:946:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/PerronTwo.lean:1062:6: Unused tactic linter: there are no goals left for `try positivity`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/PerronTwo.lean:1082:14: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18471/18528] Replayed Stage3.SquareMean
+warning: Stage3/SquareMean.lean:132:6: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [18481/18528] Built Stage3.WeilBridgeLeaf (11s)
+warning: Stage3/WeilBridgeLeaf.lean:84:17: `ENat.map_coe` has been deprecated: Use `ENat.map_natCast` instead
+
+Hint: Replace the deprecated name:
+  ENat.map_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: Stage3/WeilBridgeLeaf.lean:84:51: `ENat.toNat_coe` has been deprecated: Use `ENat.toNat_natCast` instead
+
+Hint: Replace the deprecated name:
+  ENat.toNat_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: Stage3/WeilBridgeLeaf.lean:91:58: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [18483/18528] Built Stage3.StencilWeil (1.7s)
+warning: Stage3/StencilWeil.lean:96:67: `Complex.exp_nat_mul` has been deprecated: Use `Complex.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+✔ [18485/18528] Built Stage3.WeilTransform (13s)
+⚠ [18487/18528] Built Stage3.DirichletMeanW (13s)
+warning: Stage3/DirichletMeanW.lean:89:10: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/DirichletMeanW.lean:110:8: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/DirichletMeanW.lean:152:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/DirichletMeanW.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/DirichletMeanW.lean:167:27: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Stage3/DirichletMeanW.lean:170:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/DirichletMeanW.lean:176:43: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/DirichletMeanW.lean:188:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Stage3/DirichletMeanW.lean:201:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18489/18528] Built Stage3.TableLandauLemma (13s)
+✖ [18491/18528] Building Stage3.PiToPsi (14s)
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/Stage3/PiToPsi.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/PiToPsi.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/PiToPsi.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/PiToPsi.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/PiToPsi.setup.json --json
+error: Stage3/PiToPsi.lean:56:24: unsolved goals
+x : ℝ
+hx : 2 ≤ x
+t : ℝ
+ht : t ∈ Icc 2 x
+⊢ ?m.25 < 2
+info: Stage3/PiToPsi.lean:300:0: 'PiToPsi.Li_mul_log_sub_integral' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Stage3/PiToPsi.lean:299:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'PiToPsi.Li_mul_log_sub_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'PiToPsi.Li_mul_log_sub_integral' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: Stage3/PiToPsi.lean:304:0: 'PiToPsi.theta_sub_id_eq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Stage3/PiToPsi.lean:303:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'PiToPsi.theta_sub_id_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'PiToPsi.theta_sub_id_eq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: Stage3/PiToPsi.lean:308:0: 'PiToPsi.psiWeak_of_schoenfeldWeak' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Stage3/PiToPsi.lean:307:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'PiToPsi.psiWeak_of_schoenfeldWeak' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'PiToPsi.psiWeak_of_schoenfeldWeak' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: Stage3/PiToPsi.lean:312:0: 'PiToPsi.RH_of_schoenfeldWeak' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Stage3/PiToPsi.lean:311:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'PiToPsi.RH_of_schoenfeldWeak' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'PiToPsi.RH_of_schoenfeldWeak' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: Stage3/PiToPsi.lean:316:0: 'PiToPsi.RH_iff_schoenfeldWeak' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Stage3/PiToPsi.lean:315:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'PiToPsi.RH_iff_schoenfeldWeak' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'PiToPsi.RH_iff_schoenfeldWeak' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+⚠ [18493/18528] Built Stage3.TablePort.Chain (14s)
+warning: Stage3/TablePort/Chain.lean:548:15: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Stage3/TablePort/Chain.lean:548:28: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [18495/18528] Built Stage3.MirrorArea (1.5s)
+⚠ [18497/18528] Built Stage3.WeilLobe (2.0s)
+warning: Stage3/WeilLobe.lean:139:68: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/WeilLobe.lean:144:48: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18499/18528] Built Stage3.TablePort.Superposition (2.4s)
+⚠ [18501/18528] Built Stage3.CellModes (2.6s)
+warning: Stage3/CellModes.lean:39:61: `Complex.exp_int_mul` has been deprecated: Use `Complex.exp_intCast_mul` instead
+
+Hint: Replace the deprecated name:
+  Complex.exp_intC̲a̲s̲t̲_mul
+⚠ [18503/18528] Built Stage3.WeilBackground (2.8s)
+warning: Stage3/WeilBackground.lean:131:17: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/WeilBackground.lean:137:17: Unused tactic linter: there are no goals left for `try norm_num`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/WeilBackground.lean:144:2: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/WeilBackground.lean:147:2: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18505/18528] Built Stage3.MollifiedMean (6.1s)
+warning: Stage3/MollifiedMean.lean:111:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/MollifiedMean.lean:111:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/MollifiedMean.lean:114:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/MollifiedMean.lean:117:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/MollifiedMean.lean:119:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/MollifiedMean.lean:122:4: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/MollifiedMean.lean:434:6: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18507/18528] Built Stage3.AliasClass (2.8s)
+⚠ [18509/18528] Built Stage3.WeilBands (2.9s)
+warning: Stage3/WeilBands.lean:51:10: `ENat.map_coe` has been deprecated: Use `ENat.map_natCast` instead
+
+Hint: Replace the deprecated name:
+  ENat.map_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: Stage3/WeilBands.lean:51:10: This simp argument is unused:
+  ENat.map_coe
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Stage3/WeilBands.lean:52:4: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18511/18528] Built Stage3.LadderFading (2.7s)
+✔ [18513/18528] Built Stage3.WeilTiles (2.7s)
+⚠ [18515/18528] Built Stage3.LadderMean (2.7s)
+warning: Stage3/LadderMean.lean:104:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/LadderMean.lean:113:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/LadderMean.lean:193:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/LadderMean.lean:193:31: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/LadderMean.lean:195:65: `div_left_inj'` has been deprecated: Use `div_left_inj₀` instead
+
+Hint: Replace the deprecated name:
+  div_left_inj'̵₀̲
+warning: Stage3/LadderMean.lean:196:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/LadderMean.lean:196:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/LadderMean.lean:203:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/LadderMean.lean:204:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/LadderMean.lean:212:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/LadderMean.lean:214:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/LadderMean.lean:215:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✖ [18517/18528] Building Stage3.LeftKernel (27s)
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/Stage3/LeftKernel.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/LeftKernel.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/LeftKernel.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/LeftKernel.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/LeftKernel.setup.json --json
+error: Stage3/LeftKernel.lean:155:29: `fun_prop` was unable to prove `Continuous fun t ↦ { cauchy := 1 * a.cauchy * a.cauchy + 1 * t.cauchy * t.cauchy }`
+
+Issues:
+  No theorems found for `Real.ofCauchy` in order to prove `Continuous fun t0 ↦ { cauchy := t0 }`
+  No theorems found for `Real.ofCauchy` in order to prove `Continuous fun t ↦ { cauchy := 1 * a.cauchy * a.cauchy + 1 * t.cauchy * t.cauchy }`
+info: Stage3/LeftKernel.lean:174:0: 'LeftKernel.kernel_bound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Stage3/LeftKernel.lean:173:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'LeftKernel.kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'LeftKernel.kernel_bound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+warning: Stage3/LeftKernel.lean:193:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: Stage3/LeftKernel.lean:363:0: 'LeftKernel.series_side' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Stage3/LeftKernel.lean:362:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'LeftKernel.series_side' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'LeftKernel.series_side' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+⚠ [18523/18528] Built Stage3.WeilSeries (3.2s)
+warning: Stage3/WeilSeries.lean:132:10: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/WeilSeries.lean:140:10: Unused tactic linter: there are no goals left for `try ring`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✖ [18525/18528] Building Stage3.ZeroSquares (90s)
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/Stage3/ZeroSquares.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/ZeroSquares.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/ZeroSquares.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/ZeroSquares.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/ZeroSquares.setup.json --json
+error: Stage3/ZeroSquares.lean:377:4: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: Stage3/ZeroSquares.lean:303:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+info: Stage3/ZeroSquares.lean:389:0: 'ZeroSquares.card_zeros_le' does not depend on any axioms
+error: Stage3/ZeroSquares.lean:388:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'ZeroSquares.card_zeros_le' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'ZeroSquares.card_zeros_le' does not depend on any axioms
+Some required targets logged failures:
+- Stage3.TablePort.Zeros
+- Stage3.PiToPsi
+- Stage3.LeftKernel
+- Stage3.ZeroSquares
+error: build failed
+EXIT 1

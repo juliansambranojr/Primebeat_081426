@@ -1,0 +1,16 @@
+TwistedTable.lean:28:25: error: failed to prove nonzeroness, but it would be possible to prove nonnegativity if desired
+TwistedTable.lean:63:74: error: unsolved goals
+q₀ : ℕ
+inst✝ : NeZero q₀
+hq₀ : 18480 ∣ q₀
+β : ℝ
+hβ : 1 / 2 < β
+d : Nat.Primes
+hd : ↑d ≡ q₀ / 2 - 1 [MOD q₀]
+h_exp : β - 1 = -1 / 2 + (β - 1 / 2)
+hb : ∀ᶠ (y : ℝ) in atTop, primeRemainder (↑d) q₀ y ≤ (128 * ↑q₀.totient + 32) * y ^ (β - 1)
+Y : ℝ
+hY : ∀ (b : ℝ), Y ≤ b → primeRemainder (↑d) q₀ b ≤ (128 * ↑q₀.totient + 32) * b ^ (β - 1)
+⊢ 1 < ?m.135
+'TwistedTable.rh_of_twisted_table' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+lake env lean TwistedTable.lean  1.49s user 5.45s system 71% cpu 9.720 total

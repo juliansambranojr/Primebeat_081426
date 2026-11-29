@@ -1,0 +1,926 @@
+⚠ [21392/21602] Replayed Lib.GLn.SchurModule.SchurMatrix
+warning: src/Lib/GLn/SchurModule/SchurMatrix.lean:539:0: automatically included section variable(s) unused in theorem `New.schur_map`:
+  [(τ : Φ) → DecidableEq (n' τ)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Lib/GLn/SchurModule/SchurMatrix.lean:577:0: automatically included section variable(s) unused in theorem `New.schur_mul_right`:
+  [(τ : Φ) → DecidableEq (n' τ)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Lib/GLn/SchurModule/SchurMatrix.lean:600:0: automatically included section variable(s) unused in theorem `New.schur_apply_eq_prod`:
+  [(τ : Φ) → DecidableEq (n' τ)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Lib/GLn/SchurModule/SchurMatrix.lean:758:0: automatically included section variable(s) unused in theorem `New.schur_mulVec_weylEval`:
+  [(τ : Φ) → DecidableEq (n' τ)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [21396/21602] Replayed Lib.GLn.SchurModule.WeylKernel
+warning: src/Lib/GLn/SchurModule/WeylKernel.lean:407:0: automatically included section variable(s) unused in theorem `New.map_toPoly`:
+  [(τ : Φ) → DecidableEq (n τ)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(τ : Φ) → DecidableEq (n τ)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Lib/GLn/SchurModule/WeylKernel.lean:501:0: automatically included section variable(s) unused in theorem `New.GL.vecMul_schur_eq_iff`:
+  [(τ : Φ) → DecidableEq (n' τ)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [21398/21602] Replayed Lib.GLn.SchurModule.GramMatrix
+warning: src/Lib/GLn/SchurModule/GramMatrix.lean:76:0: automatically included section variable(s) unused in theorem `New.fockPairing_toPoly_nablaBasis_eq_mulVec`:
+  [(τ : Φ) → DecidableEq (n τ)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(τ : Φ) → DecidableEq (n τ)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: src/Lib/GLn/SchurModule/GramMatrix.lean:334:0: automatically included section variable(s) unused in theorem `New.GL.star_weylEval`:
+  [(τ : Φ) → DecidableEq (n τ)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(τ : Φ) → DecidableEq (n τ)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [22274/22678] Replayed Lib.General.Algebra.PerfectAlgebras
+warning: src/Lib/General/Algebra/PerfectAlgebras.lean:344:0: automatically included section variable(s) unused in theorem `New.Variety.exists_eq_of_blowup_glue_eq`:
+  [ThePrime p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [ThePrime p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [22652/22678] Replayed New.UpperBound.Size.ShortColumns
+warning: src/New/UpperBound/Size/ShortColumns.lean:204:0: automatically included section variable(s) unused in theorem `New.norm_weylEval_le_one_of_integral`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [22892/23219] Replayed New.Spanning.MainTerm.GlobalSieve
+info: src/New/Spanning/MainTerm/GlobalSieve.lean:294:25: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [22902/23219] Replayed Lib.DiscreteSeries.Bruhat.BigCell
+warning: src/Lib/DiscreteSeries/Bruhat/BigCell.lean:429:27: This simp argument is unused:
+  ← Subgroup.coe_inv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [orbitPoint, inv_inv]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [23223/23305] Replayed PrimeNumberTheoremAnd.Auxiliary
+warning: PrimeNumberTheoremAnd/Auxiliary.lean: imports `Mathlib.Analysis.Complex.RealDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Auxiliary.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23224/23305] Ran PrimeNumberTheoremAnd.Auxiliary:irArts
+warning: PrimeNumberTheoremAnd/Auxiliary.lean: imports `Mathlib.Analysis.Complex.RealDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Auxiliary.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23225/23305] Replayed PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.Basic
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Algebra.Order.Floor.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Algebra.Order.Floor.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Algebra.Order.Floor.Semiring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Continuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23226/23305] Ran PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.Basic:irArts
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Algebra.Order.Floor.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Algebra.Order.Floor.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Algebra.Order.Floor.Semiring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Continuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23227/23305] Replayed PrimeNumberTheoremAnd.Rectangle
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Analysis.Complex.Convex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Analysis.Normed.Order.Lattice` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Order.Interval.Set.Monotone` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23228/23305] Ran PrimeNumberTheoremAnd.Rectangle:irArts
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Analysis.Complex.Convex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Analysis.Normed.Order.Lattice` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Order.Interval.Set.Monotone` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23229/23305] Replayed PrimeNumberTheoremAnd.ZetaConj
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Calculus.Deriv.Star` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23230/23305] Ran PrimeNumberTheoremAnd.ZetaConj:irArts
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Calculus.Deriv.Star` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23231/23305] Replayed PrimeNumberTheoremAnd.Mathlib.Algebra.Notation.Support
+warning: PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean: imports `Mathlib.Algebra.Notation.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23232/23305] Ran PrimeNumberTheoremAnd.Mathlib.Algebra.Notation.Support:irArts
+warning: PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean: imports `Mathlib.Algebra.Notation.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23233/23305] Replayed PrimeNumberTheoremAnd.SmoothExistence
+warning: PrimeNumberTheoremAnd/SmoothExistence.lean: imports `Mathlib.Geometry.Manifold.PartitionOfUnity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/SmoothExistence.lean: imports `Mathlib.Tactic.Bound` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean: imports `Mathlib.Algebra.Notation.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean: imports `Mathlib.Algebra.Notation.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23234/23305] Ran PrimeNumberTheoremAnd.SmoothExistence:irArts
+warning: PrimeNumberTheoremAnd/SmoothExistence.lean: imports `Mathlib.Geometry.Manifold.PartitionOfUnity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/SmoothExistence.lean: imports `Mathlib.Tactic.Bound` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean: imports `Mathlib.Algebra.Notation.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean: imports `Mathlib.Algebra.Notation.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [23237/23305] Running Mathlib.Analysis.SpecialFunctions.Integrability.LogMeromorphic
+error: no such file or directory (error code: 2)
+  file: /Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Integrability/LogMeromorphic.lean
+✔ [23239/23305] Built PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Norm (3.0s)
+✔ [23241/23305] Built PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.PosLog (3.0s)
+✔ [23243/23305] Built PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Exp (3.1s)
+✔ [23245/23305] Built PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.LocallyUniformLimit (3.1s)
+⚠ [23247/23305] Built PrimeNumberTheoremAnd.Mathlib.Topology.MetricSpace.Annulus (3.2s)
+warning: PrimeNumberTheoremAnd/Mathlib/Topology/MetricSpace/Annulus.lean:8:0: 'Mathlib.Data.Nat.SuccPred' has been deprecated: please replace this import by
+
+import Mathlib.Order.SuccPred.Nat
+✔ [23249/23305] Built PrimeNumberTheoremAnd.Tactic.LinearCombinationPrime (3.3s)
+✖ [23251/23305] Building PrimeNumberTheoremAnd.EulerMaclaurin (3.3s)
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/PrimeNumberTheoremAnd/EulerMaclaurin.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/PrimeNumberTheoremAnd/EulerMaclaurin.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/PrimeNumberTheoremAnd/EulerMaclaurin.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/PrimeNumberTheoremAnd/EulerMaclaurin.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/PrimeNumberTheoremAnd/EulerMaclaurin.setup.json --json
+error: PrimeNumberTheoremAnd/EulerMaclaurin.lean:20:2: `fun_prop` was unable to prove `AEStronglyMeasurable (fun x ↦ x - ↑⌊x⌋₊ - 1 / 2) volume`
+
+Issues:
+  No theorems found for `Nat.floor` in order to prove `AEStronglyMeasurable (fun i ↦ ⌊i⌋₊) volume`
+  No theorems found for `NatCast.natCast` in order to prove `Continuous fun i2 ↦ ↑i2`
+  No theorems found for `NatCast.natCast` in order to prove `AEStronglyMeasurable (fun i ↦ ↑⌊i⌋₊) volume`
+✔ [23253/23305] Built PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Complex.LogBounds (3.3s)
+✔ [23255/23305] Built PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Basic (3.2s)
+✔ [23257/23311] Built PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.ExpGrowth (751ms)
+✖ [23259/23311] Running PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Growth
+error: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/ValueDistribution/LogCounting/Growth.lean: bad import 'Mathlib.Analysis.SpecialFunctions.Integrability.LogMeromorphic'
+✔ [23261/23311] Built PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.WeierstrassFactor (1.1s)
+✔ [23263/23311] Built PrimeNumberTheoremAnd.Mathlib.Analysis.Meromorphic.DivisorHolomorphic (738ms)
+✔ [23265/23311] Built PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.Dyadic (877ms)
+✖ [23267/23313] Building PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CanonicalProduct (813ms)
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CanonicalProduct.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CanonicalProduct.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CanonicalProduct.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CanonicalProduct.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CanonicalProduct.setup.json --json
+error: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CanonicalProduct.lean:122:10: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  logDeriv (?m.121 * ?m.122) z
+in the target expression
+  logDeriv (fun w ↦ (1 - w / a) * cexp (w / a)) z = 1 / (z - a) + 1 / a
+
+a z : ℂ
+ha : a ≠ 0
+hz : z ≠ a
+hE : (fun w ↦ weierstrassFactor 1 (w / a)) = fun w ↦ (1 - w / a) * cexp (w / a)
+hf : 1 - z / a ≠ 0
+⊢ logDeriv (fun w ↦ (1 - w / a) * cexp (w / a)) z = 1 / (z - a) + 1 / a
+✖ [23289/23313] Running PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Summability
+error: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean: bad import 'PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Growth'
+⚠ [23291/23313] Built PrimeNumberTheoremAnd.Tactic.AdditiveCombination (2.3s)
+warning: PrimeNumberTheoremAnd/Tactic/AdditiveCombination.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23292/23313] Ran PrimeNumberTheoremAnd.Tactic.AdditiveCombination:irArts
+warning: PrimeNumberTheoremAnd/Tactic/AdditiveCombination.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [23293/23313] Building PrimeNumberTheoremAnd.MellinCalculus (11s)
+warning: PrimeNumberTheoremAnd/MellinCalculus.lean: imports `Mathlib.Algebra.GroupWithZero.Units.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/MellinCalculus.lean: imports `Mathlib.Analysis.MellinTransform` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/MellinCalculus.lean: imports `Mathlib.MeasureTheory.Integral.IntegrableOn` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/MellinCalculus.lean: imports `Mathlib.Tactic.Bound` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/MellinCalculus.lean: imports `Mathlib.Tactic.GCongr` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Auxiliary.lean: imports `Mathlib.Analysis.Complex.RealDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Auxiliary.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Auxiliary.lean: imports `Mathlib.Analysis.Complex.RealDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Auxiliary.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/PrimeNumberTheoremAnd/MellinCalculus.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/PrimeNumberTheoremAnd/MellinCalculus.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/PrimeNumberTheoremAnd/MellinCalculus.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/PrimeNumberTheoremAnd/MellinCalculus.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/PrimeNumberTheoremAnd/MellinCalculus.setup.json --json
+error: PrimeNumberTheoremAnd/MellinCalculus.lean:224:47: Application type mismatch: The argument
+  hx
+has type
+  x ∈ Ioi ?m.146
+but is expected to have type
+  0 < x
+in the application
+  Ioi_mem_nhds hx
+error: PrimeNumberTheoremAnd/MellinCalculus.lean:225:47: Application type mismatch: The argument
+  hx
+has type
+  x ∈ Ioi ?m.146
+but is expected to have type
+  0 < x
+in the application
+  Ioi_mem_nhds hx
+warning: PrimeNumberTheoremAnd/MellinCalculus.lean:429:8: `Complex.mul_cpow_ofReal_nonneg` has been deprecated: Use `Complex.ofReal_mul_cpow` instead
+
+Note: The updated constant has a different type:
+  ∀ {a : ℝ}, 0 ≤ a → ∀ (b r : ℂ), (↑a * b) ^ r = ↑a ^ r * b ^ r
+instead of
+  ∀ {a b : ℝ}, 0 ≤ a → 0 ≤ b → ∀ (r : ℂ), (↑a * ↑b) ^ r = ↑a ^ r * ↑b ^ r
+warning: PrimeNumberTheoremAnd/MellinCalculus.lean:832:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: PrimeNumberTheoremAnd/MellinCalculus.lean:1008:80: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeNumberTheoremAnd/MellinCalculus.lean:1282:40: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: PrimeNumberTheoremAnd/MellinCalculus.lean:1282:40: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+error: PrimeNumberTheoremAnd/MellinCalculus.lean:1290:33: Application type mismatch: The argument
+  Smeas
+has type
+  MeasurableSet S
+but is expected to have type
+  NullMeasurableSet ?m.542 ?m.543
+in the application
+  Integrable.piecewise Smeas
+error: PrimeNumberTheoremAnd/MellinCalculus.lean:1293:51: Application type mismatch: The argument
+  LE.le.eventuallyLE ?m.580
+has type
+  ?m.578 ≤ᶠ[?m.577] ?m.579
+but is expected to have type
+  ?m.570 ≤ᵐ[?m.572] ?m.571
+in the application
+  Measure.restrict_mono' (LE.le.eventuallyLE ?m.580)
+error: PrimeNumberTheoremAnd/MellinCalculus.lean:1293:51: Application type mismatch: The argument
+  SsubT
+has type
+  S ⊆ Tx ×ˢ Ty
+but is expected to have type
+  ?m.578 ≤ ?m.579
+in the application
+  LE.le.eventuallyLE SsubT
+error: PrimeNumberTheoremAnd/MellinCalculus.lean:1198:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: PrimeNumberTheoremAnd/MellinCalculus.lean:1334:6: (kernel) unknown constant 'MellinOfSmooth1a'
+error: PrimeNumberTheoremAnd/MellinCalculus.lean:1374:6: (kernel) unknown constant 'MellinOfSmooth1a'
+warning: PrimeNumberTheoremAnd/MellinCalculus.lean:1464:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+error: PrimeNumberTheoremAnd/MellinCalculus.lean:1483:8: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  fun x_1 ↦ if 0 < x_1 / x ∧ x_1 / x ≤ 1 then 1 else 0
+in the target expression
+  ContinuousAt
+    (fun x_1 ↦
+      Bool.rec (motive := fun x_2 ↦ x_2.Reflects (0 < x_1 / x ∧ x_1 / x ≤ 1) → ℝ) (fun x ↦ 0) (fun x ↦ 1)
+        (decide (0 < x_1 / x ∧ x_1 / x ≤ 1)) ⋯)
+    y
+
+SmoothingF : ℝ → ℝ
+diffSmoothingF : ContDiff ℝ 1 SmoothingF
+SmoothingFpos : ∀ x > 0, 0 ≤ SmoothingF x
+suppSmoothingF : Function.support SmoothingF ⊆ Icc (1 / 2) 2
+ε : ℝ
+εpos : 0 < ε
+y : ℝ
+ypos : 0 < y
+this✝ : ∀ᵐ (a : ℝ) ∂volume.restrict (Ioi 0), a ≠ y
+x : ℝ
+hx2 : x ≠ y
+hx : 0 < x
+this : (fun x_1 ↦ if 0 < x_1 / x ∧ x_1 / x ≤ 1 then 1 else 0) = (Ioc 0 x).indicator fun x ↦ 1
+⊢ ContinuousAt
+    (fun x_1 ↦
+      Bool.rec (motive := fun x_2 ↦ x_2.Reflects (0 < x_1 / x ∧ x_1 / x ≤ 1) → ℝ) (fun x ↦ 0) (fun x ↦ 1)
+        (decide (0 < x_1 / x ∧ x_1 / x ≤ 1)) ⋯)
+    y
+✖ [23295/23313] Building PrimeNumberTheoremAnd.Sobolev (11s)
+warning: PrimeNumberTheoremAnd/Sobolev.lean: imports `Mathlib.Analysis.Calculus.Deriv.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Sobolev.lean: imports `Mathlib.Analysis.Distribution.SchwartzSpace.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Sobolev.lean: imports `Mathlib.Order.Filter.ZeroAndBoundedAtFilter` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/PrimeNumberTheoremAnd/Sobolev.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/PrimeNumberTheoremAnd/Sobolev.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/PrimeNumberTheoremAnd/Sobolev.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/PrimeNumberTheoremAnd/Sobolev.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/PrimeNumberTheoremAnd/Sobolev.setup.json --json
+error: PrimeNumberTheoremAnd/Sobolev.lean:217:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: PrimeNumberTheoremAnd/Sobolev.lean:227:8: (kernel) unknown constant 'W21.hf'
+⚠ [23297/23313] Ran PrimeNumberTheoremAnd.Fourier
+warning: PrimeNumberTheoremAnd/Fourier.lean: imports `Mathlib.Analysis.Distribution.SchwartzSpace.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Fourier.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Fourier.lean: imports `Mathlib.Topology.ContinuousMap.Bounded.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Fourier.lean: imports `Mathlib.Order.Filter.ZeroAndBoundedAtFilter` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Fourier.lean: imports `Mathlib.Analysis.Fourier.FourierTransformDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23299/23313] Ran PrimeNumberTheoremAnd.Defs
+warning: PrimeNumberTheoremAnd/Defs.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23301/23313] Ran PrimeNumberTheoremAnd.IEANTN.ZetaDefinitions
+warning: PrimeNumberTheoremAnd/IEANTN/ZetaDefinitions.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/ZetaDefinitions.lean: imports `Mathlib.Analysis.Meromorphic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/ZetaDefinitions.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [23303/23377] Building PrimeNumberTheoremAnd.ResidueCalcOnRectangles (6.7s)
+warning: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean: imports `Mathlib.Analysis.Complex.Convex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean: imports `Mathlib.Analysis.Complex.RemovableSingularity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean: imports `Mathlib.Analysis.Meromorphic.NormalForm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Analysis.Complex.Convex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Analysis.Normed.Order.Lattice` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Order.Interval.Set.Monotone` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Analysis.Complex.Convex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Analysis.Normed.Order.Lattice` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Rectangle.lean: imports `Mathlib.Order.Interval.Set.Monotone` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Tactic/AdditiveCombination.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Tactic/AdditiveCombination.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/PrimeNumberTheoremAnd/ResidueCalcOnRectangles.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/PrimeNumberTheoremAnd/ResidueCalcOnRectangles.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/PrimeNumberTheoremAnd/ResidueCalcOnRectangles.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/PrimeNumberTheoremAnd/ResidueCalcOnRectangles.setup.json --json
+error: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:535:11: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:520:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+warning: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:549:6: `push Not` made no progress on the goal
+warning: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:552:6: `push Not` made no progress on the goal
+error: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:543:6: (kernel) unknown constant 'integral_const_div_self_add_im'
+error: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:561:6: (kernel) unknown constant 'integral_const_div_self_add_im'
+error: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:647:6: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:645:73: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:609:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:722:11: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:712:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:930:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:994:14: (kernel) unknown constant '_private.PrimeNumberTheoremAnd.ResidueCalcOnRectangles.0.principalPart_meromorphicOn'
+error: PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean:1141:14: (kernel) unknown constant '_private.PrimeNumberTheoremAnd.ResidueCalcOnRectangles.0.principalPart_meromorphicOn'
+⚠ [23305/23377] Ran PrimeNumberTheoremAnd.ZetaBounds
+warning: PrimeNumberTheoremAnd/ZetaBounds.lean: imports `Mathlib.MeasureTheory.Function.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaBounds.lean: imports `Mathlib.MeasureTheory.Order.Group.Lattice` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaBounds.lean: imports `Mathlib.NumberTheory.Harmonic.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaBounds.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Auxiliary.lean: imports `Mathlib.Analysis.Complex.RealDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Auxiliary.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Auxiliary.lean: imports `Mathlib.Analysis.Complex.RealDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Auxiliary.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Algebra.Order.Floor.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Algebra.Order.Floor.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Algebra.Order.Floor.Semiring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Continuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Algebra.Order.Floor.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Algebra.Order.Floor.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Algebra.Order.Floor.Semiring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Basic.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Continuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23307/23377] Ran Stage3.PerronKernel
+warning: Stage3/PerronKernel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23309/23377] Ran PrimeNumberTheoremAnd.MediumPNT
+warning: PrimeNumberTheoremAnd/MediumPNT.lean: imports `Mathlib.Algebra.Group.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/MediumPNT.lean: imports `Mathlib.Analysis.MellinInversion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/MediumPNT.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/MediumPNT.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Calculus.Deriv.Star` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Calculus.Deriv.Star` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/SmoothExistence.lean: imports `Mathlib.Geometry.Manifold.PartitionOfUnity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/SmoothExistence.lean: imports `Mathlib.Tactic.Bound` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean: imports `Mathlib.Algebra.Notation.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean: imports `Mathlib.Algebra.Notation.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/SmoothExistence.lean: imports `Mathlib.Geometry.Manifold.PartitionOfUnity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/SmoothExistence.lean: imports `Mathlib.Tactic.Bound` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean: imports `Mathlib.Algebra.Notation.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean: imports `Mathlib.Algebra.Notation.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23311/23377] Ran PrimeNumberTheoremAnd.StrongPNT
+warning: PrimeNumberTheoremAnd/StrongPNT.lean: imports `Mathlib.Algebra.Lie.OfAssociative` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/StrongPNT.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/StrongPNT.lean: imports `Mathlib.Analysis.CStarAlgebra.Classes` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/StrongPNT.lean: imports `Mathlib.Analysis.Complex.HasPrimitives` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/StrongPNT.lean: imports `Mathlib.Data.Rat.Cast.OfScientific` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/StrongPNT.lean: imports `Mathlib.Algebra.Order.Star.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/StrongPNT.lean: imports `Mathlib.RingTheory.SimpleRing.Principal` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/StrongPNT.lean: imports `Mathlib.Analysis.Complex.BorelCaratheodory` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [23313/23377] Running PrimeNumberTheoremAnd.Backlund.ZeroCountCrude
+warning: PrimeNumberTheoremAnd/Backlund/ZeroCountCrude.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Calculus.Deriv.Star` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Calculus.Deriv.Star` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: PrimeNumberTheoremAnd/Backlund/ZeroCountCrude.lean: bad import 'PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Summability'
+✖ [23315/23377] Running PrimeNumberTheoremAnd.IEANTN.KadiriZeroCounting
+warning: PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Calculus.Deriv.Star` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Calculus.Deriv.Star` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean: bad import 'PrimeNumberTheoremAnd.Backlund.ZeroCountCrude'
+✖ [23317/23377] Running Stage3.ZeroSum
+warning: Stage3/ZeroSum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/ZeroSum.lean: bad import 'PrimeNumberTheoremAnd.IEANTN.KadiriZeroCounting'
+✖ [23319/23377] Running Stage3.RvMCrude
+warning: Stage3/RvMCrude.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/RvMCrude.lean: bad import 'PrimeNumberTheoremAnd.IEANTN.KadiriZeroCounting'
+error: Stage3/RvMCrude.lean: bad import 'Stage3.ZeroSum'
+✖ [23321/23377] Running Stage3.ArgCrude
+warning: Stage3/ArgCrude.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/ArgCrude.lean: bad import 'Stage3.RvMCrude'
+✖ [23323/23377] Running Stage3.JensenCount
+warning: Stage3/JensenCount.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/JensenCount.lean: bad import 'Stage3.ArgCrude'
+⚠ [23325/23377] Replayed Stage3.Statement
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23326/23377] Ran Stage3.Statement:irArts
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23327/23377] Replayed Stage3.PsiToPi
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23328/23377] Ran Stage3.PsiToPi:irArts
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [23329/23377] Running Stage3.Assembly
+warning: Stage3/Assembly.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/Assembly.lean: bad import 'PrimeNumberTheoremAnd.IEANTN.KadiriZeroCounting'
+error: Stage3/Assembly.lean: bad import 'Stage3.ZeroSum'
+⚠ [23331/23377] Ran PrimeNumberTheoremAnd.RectangleArgumentPrinciple
+warning: PrimeNumberTheoremAnd/RectangleArgumentPrinciple.lean: imports `Mathlib.Analysis.Calculus.LogDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/RectangleArgumentPrinciple.lean: imports `Mathlib.Analysis.Meromorphic.Divisor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [23333/23377] Running Stage3.ContourShift
+error: Stage3/ContourShift.lean: bad import 'Stage3.JensenCount'
+error: Stage3/ContourShift.lean: bad import 'Stage3.Assembly'
+✖ [23335/23377] Running Stage3.ZetaGrowth
+error: Stage3/ZetaGrowth.lean: bad import 'Stage3.ContourShift'
+✖ [23337/23377] Running Stage3.EdgeBound
+error: Stage3/EdgeBound.lean: bad import 'Stage3.ZetaGrowth'
+✖ [23339/23377] Running Stage3.BoxBounds
+error: Stage3/BoxBounds.lean: bad import 'Stage3.ZetaGrowth'
+✖ [23341/23377] Running Stage3.LowCount
+error: Stage3/LowCount.lean: bad import 'Stage3.EdgeBound'
+error: Stage3/LowCount.lean: bad import 'Stage3.BoxBounds'
+✖ [23343/23377] Running Stage3.LowEdge
+error: Stage3/LowEdge.lean: bad import 'Stage3.LowCount'
+✖ [23345/23377] Running Stage3.EdgeNum
+error: Stage3/EdgeNum.lean: bad import 'Stage3.LowEdge'
+✖ [23347/23377] Running Stage3.Glue
+error: Stage3/Glue.lean: bad import 'Stage3.EdgeBound'
+✖ [23351/23377] Running Stage3.Stirling
+warning: Stage3/Stirling.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/Stirling.lean: bad import 'Stage3.RvMCrude'
+✖ [23353/23377] Running Stage3.ArgIdentity
+warning: Stage3/ArgIdentity.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/ArgIdentity.lean: bad import 'PrimeNumberTheoremAnd.IEANTN.KadiriZeroCounting'
+error: Stage3/ArgIdentity.lean: bad import 'Stage3.Stirling'
+error: Stage3/ArgIdentity.lean: bad import 'Stage3.ArgCrude'
+error: Stage3/ArgIdentity.lean: bad import 'Stage3.JensenCount'
+✖ [23355/23377] Running Stage3.ArgLegs
+error: Stage3/ArgLegs.lean: bad import 'Stage3.ArgIdentity'
+✖ [23357/23377] Running Stage3.ReZetaCount
+error: Stage3/ReZetaCount.lean: bad import 'Stage3.JensenCount'
+✖ [23359/23377] Running Stage3.ArgCount
+error: Stage3/ArgCount.lean: bad import 'Stage3.ArgLegs'
+error: Stage3/ArgCount.lean: bad import 'Stage3.ReZetaCount'
+✖ [23361/23377] Running Stage3.AssemblyFloor
+error: Stage3/AssemblyFloor.lean: bad import 'Stage3.Glue'
+error: Stage3/AssemblyFloor.lean: bad import 'Stage3.ArgCount'
+✖ [23363/23377] Running Stage3.GlueFloor
+error: Stage3/GlueFloor.lean: bad import 'Stage3.AssemblyFloor'
+✖ [23365/23377] Running Stage3.GlueNum
+error: Stage3/GlueNum.lean: bad import 'Stage3.EdgeNum'
+error: Stage3/GlueNum.lean: bad import 'Stage3.GlueFloor'
+⚠ [23367/23377] Replayed Stage3.LandauWindow
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23368/23377] Ran Stage3.LandauWindow:irArts
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23369/23377] Replayed Stage3.LandauMellin
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauMellin.lean:125:2: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/LandauMellin.lean:193:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [23370/23377] Ran Stage3.LandauMellin:irArts
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23371/23377] Replayed Stage3.LandauMellinG
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauMellinG.lean:140:2: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/LandauMellinG.lean:215:2: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/LandauMellinG.lean:263:2: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [23372/23377] Ran Stage3.LandauMellinG:irArts
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [23373/23377] Running Stage3.LandauPoleLocal
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/LandauPoleLocal.lean: bad import 'Stage3.ContourShift'
+✖ [23375/23393] Building Stage3.LandauPoleSub (17s)
+warning: Stage3/LandauPoleSub.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/Stage3/LandauPoleSub.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/LandauPoleSub.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/LandauPoleSub.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/LandauPoleSub.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/LandauPoleSub.setup.json --json
+warning: Stage3/LandauPoleSub.lean:56:53: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/LandauPoleSub.lean:70:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/LandauPoleSub.lean:76:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+error: Stage3/LandauPoleSub.lean:88:12: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: Stage3/LandauPoleSub.lean:59:2: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: Stage3/LandauPoleSub.lean:42:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+info: Stage3/LandauPoleSub.lean:157:0: 'LandauPoleSub.exists_differentiableOn_sub_poles' does not depend on any axioms
+error: Stage3/LandauPoleSub.lean:156:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'LandauPoleSub.exists_differentiableOn_sub_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'LandauPoleSub.exists_differentiableOn_sub_poles' does not depend on any axioms
+✖ [23377/23393] Running Stage3.LandauPoleDisc
+error: Stage3/LandauPoleDisc.lean: bad import 'Stage3.LandauPoleLocal'
+⚠ [23379/23393] Replayed Stage3.LandauTrig
+warning: Stage3/LandauTrig.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauTrig.lean:137:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Stage3/LandauTrig.lean:148:15: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Stage3/LandauTrig.lean:163:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Stage3/LandauTrig.lean:215:4: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [23380/23393] Ran Stage3.LandauTrig:irArts
+warning: Stage3/LandauTrig.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23381/23393] Replayed Stage3.LandauCrude
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23382/23393] Ran Stage3.LandauCrude:irArts
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [23383/23393] Running PrimeNumberTheoremAnd.IEANTN.Mertens
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.Algebra.Order.Field.GeomSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.Analysis.SumIntegralComparisons` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.NumberTheory.Harmonic.EulerMascheroni` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.NumberTheory.LSeries.PrimesInAP` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.NumberTheory.Harmonic.GammaDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.Analysis.Asymptotics.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrability.LogMeromorphic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.NumberTheory.EulerProduct.DirichletLSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.NumberTheory.EulerProduct.ExpLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.LogBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Summable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: imports `Mathlib.Algebra.Group.Submonoid.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: PrimeNumberTheoremAnd/IEANTN/Mertens.lean: bad import 'Mathlib.Analysis.SpecialFunctions.Integrability.LogMeromorphic'
+✖ [23385/23393] Running Stage3.LandauChebyshev
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/LandauChebyshev.lean: bad import 'PrimeNumberTheoremAnd.IEANTN.Mertens'
+⚠ [23387/23393] Replayed Stage3.LandauKernel
+warning: Stage3/LandauKernel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauKernel.lean:122:2: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Stage3/LandauKernel.lean:157:4: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [23388/23393] Ran Stage3.LandauKernel:irArts
+warning: Stage3/LandauKernel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [23389/23393] Running Stage3.LandauTaylor
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauWindow.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauKernel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauKernel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/LandauTaylor.lean: bad import 'Stage3.LandauChebyshev'
+✖ [23391/23423] Building Stage3.LandauTail (2.4s)
+warning: Stage3/LandauKernel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauKernel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/Stage3/LandauTail.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/LandauTail.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/LandauTail.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/LandauTail.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/LandauTail.setup.json --json
+error: Stage3/LandauTail.lean:70:38: Application type mismatch: The argument
+  LE.le.eventuallyLE ?m.841
+has type
+  ?m.835 ≤ᶠ[?m.834] ?m.836
+but is expected to have type
+  Ioc 1 Y ≤ᵐ[volume] Ioi 1
+in the application
+  setIntegral_mono_set hgI hgnn (LE.le.eventuallyLE ?m.841)
+error: Stage3/LandauTail.lean:70:58: Application type mismatch: The argument
+  Ioc_subset_Ioi_self
+has type
+  Ioc ?m.840 ?m.839 ⊆ Ioi ?m.840
+but is expected to have type
+  ?m.835 ≤ ?m.836
+in the application
+  LE.le.eventuallyLE Ioc_subset_Ioi_self
+error: Stage3/LandauTail.lean:116:38: Application type mismatch: The argument
+  LE.le.eventuallyLE ?m.924
+has type
+  ?m.922 ≤ᶠ[?m.921] ?m.923
+but is expected to have type
+  Ioi Z ≤ᵐ[volume] Ioi 1
+in the application
+  setIntegral_mono_set hgI hgnn (LE.le.eventuallyLE ?m.924)
+error: Stage3/LandauTail.lean:116:58: Application type mismatch: The argument
+  hsub
+has type
+  Ioi Z ⊆ Ioi 1
+but is expected to have type
+  ?m.922 ≤ ?m.923
+in the application
+  LE.le.eventuallyLE hsub
+info: Stage3/LandauTail.lean:122:0: 'LandauTail.lower_tail_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Stage3/LandauTail.lean:121:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'LandauTail.lower_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'LandauTail.lower_tail_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: Stage3/LandauTail.lean:126:0: 'LandauTail.upper_tail_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Stage3/LandauTail.lean:125:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'LandauTail.upper_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'LandauTail.upper_tail_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+✖ [23393/23423] Running Stage3.LandauPrimeSide
+error: Stage3/LandauPrimeSide.lean: bad import 'Stage3.LandauTaylor'
+✖ [23395/23423] Running Stage3.LandauZeroSide
+warning: Stage3/LandauTrig.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauTrig.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/LandauZeroSide.lean: bad import 'Stage3.LandauPoleDisc'
+error: Stage3/LandauZeroSide.lean: bad import 'Stage3.LandauPrimeSide'
+⚠ [23397/23423] Replayed Stage3.LandauRates
+warning: Stage3/LandauRates.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23398/23423] Ran Stage3.LandauRates:irArts
+warning: Stage3/LandauRates.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [23399/23423] Running Stage3.LandauCriterion
+warning: Stage3/LandauRates.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauRates.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/LandauCriterion.lean: bad import 'Stage3.LandauZeroSide'
+✖ [23401/23423] Running Stage3.LineBound
+warning: Stage3/LineBound.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LineBound.lean: imports `Mathlib.Analysis.SumIntegralComparisons` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LineBound.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Calculus.Deriv.Star` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Calculus.Deriv.Star` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd/ZetaConj.lean: imports `Mathlib.NumberTheory.Harmonic.ZetaAsymp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/LineBound.lean: bad import 'Stage3.JensenCount'
+error: Stage3/LineBound.lean: bad import 'Stage3.Assembly'
+✖ [23403/23423] Running Stage3.Abscissa
+warning: Stage3/Abscissa.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/Abscissa.lean: bad import 'Stage3.LineBound'
+✖ [23405/23423] Running Stage3.ThetaLine
+warning: Stage3/ThetaLine.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/ThetaLine.lean: bad import 'Stage3.Abscissa'
+✖ [23407/23423] Running Stage3.ThetaPull
+warning: Stage3/ThetaPull.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/ThetaPull.lean: bad import 'Stage3.ThetaLine'
+✖ [23409/23423] Running Stage3.ThetaPsi
+warning: Stage3/ThetaPsi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/ThetaPsi.lean: bad import 'Stage3.ThetaPull'
+✖ [23411/23423] Running Stage3.ThetaPi
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/ThetaPi.lean: bad import 'Stage3.ThetaPsi'
+✖ [23413/23423] Running Stage3.JointWindowDial
+error: Stage3/JointWindowDial.lean: bad import 'Stage3.LandauCriterion'
+error: Stage3/JointWindowDial.lean: bad import 'Stage3.ThetaPi'
+✖ [23415/23423] Running Stage3.JointDialGate
+warning: Stage3/LandauKernel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/LandauKernel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/JointDialGate.lean: bad import 'Stage3.JointWindowDial'
+✖ [23417/23423] Running Stage3.JointFloorGate
+error: Stage3/JointFloorGate.lean: bad import 'Stage3.GlueFloor'
+error: Stage3/JointFloorGate.lean: bad import 'Stage3.JointDialGate'
+✖ [23419/23423] Running Stage3.RealSegment
+error: Stage3/RealSegment.lean: bad import 'Stage3.Assembly'
+✖ [23421/23440] Building Stage3.RowLeaves (2.4s)
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/Stage3/RowLeaves.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/RowLeaves.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Stage3/RowLeaves.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/RowLeaves.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Stage3/RowLeaves.setup.json --json
+error: Stage3/RowLeaves.lean:48:28: unsolved goals
+y : ℝ
+hy : 1 < y
+hl : Real.log y ≠ 0
+hy0 : y ≠ 0
+t : ℝ
+ht : t ∈ uIcc 2 y
+h1 : 2 ≤ t
+right✝ : t ≤ y
+⊢ ?m.92 < 2
+info: Stage3/RowLeaves.lean:154:0: 'Stage3.hasDerivAt_Li' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Stage3/RowLeaves.lean:153:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'Stage3.hasDerivAt_Li' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'Stage3.hasDerivAt_Li' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: Stage3/RowLeaves.lean:158:0: 'Stage3.Li_two_rpow' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Stage3/RowLeaves.lean:157:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'Stage3.Li_two_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'Stage3.Li_two_rpow' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+✖ [23423/23440] Running Stage3.RouteGate
+error: Stage3/RouteGate.lean: bad import 'Stage3.JointFloorGate'
+error: Stage3/RouteGate.lean: bad import 'Stage3.RealSegment'
+✖ [23425/23440] Running Stage3.RouteNum
+error: Stage3/RouteNum.lean: bad import 'Stage3.GlueNum'
+error: Stage3/RouteNum.lean: bad import 'Stage3.RouteGate'
+✖ [23427/23440] Running Stage3.Stirling2
+warning: Stage3/Stirling2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/Stirling2.lean: bad import 'Stage3.Stirling'
+✖ [23429/23440] Running Stage3.RvMSharp
+error: Stage3/RvMSharp.lean: bad import 'Stage3.ArgCount'
+error: Stage3/RvMSharp.lean: bad import 'Stage3.Stirling2'
+✖ [23431/23440] Running Stage3.RouteSharp
+error: Stage3/RouteSharp.lean: bad import 'Stage3.RouteNum'
+error: Stage3/RouteSharp.lean: bad import 'Stage3.RvMSharp'
+⚠ [23433/23440] Replayed Stage3.PsiToPiSharp
+warning: Stage3/PsiToPiSharp.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [23434/23440] Ran Stage3.PsiToPiSharp:irArts
+warning: Stage3/PsiToPiSharp.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [23435/23440] Running Stage3.RouteTight
+warning: Stage3/PsiToPiSharp.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/PsiToPiSharp.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/PsiToPi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Stage3/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: Stage3/RouteTight.lean: bad import 'Stage3.RouteSharp'
+✖ [23437/23440] Running RHApply
+error: RHApply.lean: bad import 'Stage3.RouteTight'
+Some required targets logged failures:
+- Mathlib.Analysis.SpecialFunctions.Integrability.LogMeromorphic
+- PrimeNumberTheoremAnd.EulerMaclaurin
+- PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Growth
+- PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CanonicalProduct
+- PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Summability
+- PrimeNumberTheoremAnd.MellinCalculus
+- PrimeNumberTheoremAnd.Sobolev
+- PrimeNumberTheoremAnd.ResidueCalcOnRectangles
+- PrimeNumberTheoremAnd.Backlund.ZeroCountCrude
+- PrimeNumberTheoremAnd.IEANTN.KadiriZeroCounting
+- Stage3.ZeroSum
+- Stage3.RvMCrude
+- Stage3.ArgCrude
+- Stage3.JensenCount
+- Stage3.Assembly
+- Stage3.ContourShift
+- Stage3.ZetaGrowth
+- Stage3.EdgeBound
+- Stage3.BoxBounds
+- Stage3.LowCount
+- Stage3.LowEdge
+- Stage3.EdgeNum
+- Stage3.Glue
+- Stage3.Stirling
+- Stage3.ArgIdentity
+- Stage3.ArgLegs
+- Stage3.ReZetaCount
+- Stage3.ArgCount
+- Stage3.AssemblyFloor
+- Stage3.GlueFloor
+- Stage3.GlueNum
+- Stage3.LandauPoleLocal
+- Stage3.LandauPoleSub
+- Stage3.LandauPoleDisc
+- PrimeNumberTheoremAnd.IEANTN.Mertens
+- Stage3.LandauChebyshev
+- Stage3.LandauTaylor
+- Stage3.LandauTail
+- Stage3.LandauPrimeSide
+- Stage3.LandauZeroSide
+- Stage3.LandauCriterion
+- Stage3.LineBound
+- Stage3.Abscissa
+- Stage3.ThetaLine
+- Stage3.ThetaPull
+- Stage3.ThetaPsi
+- Stage3.ThetaPi
+- Stage3.JointWindowDial
+- Stage3.JointDialGate
+- Stage3.JointFloorGate
+- Stage3.RealSegment
+- Stage3.RowLeaves
+- Stage3.RouteGate
+- Stage3.RouteNum
+- Stage3.Stirling2
+- Stage3.RvMSharp
+- Stage3.RouteSharp
+- Stage3.RouteTight
+- RHApply
+error: build failed
+EXIT 1

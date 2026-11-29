@@ -1,0 +1,7 @@
+TwistedTable.lean:63:2: error: Type mismatch
+  pow_unbounded_of_one_lt Y ?m.142
+has type
+  ∃ n, Y < 2 ^ n
+but is expected to have type
+  ∃ N, Y ≤ 2 ^ N
+'TwistedTable.rh_of_twisted_table' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

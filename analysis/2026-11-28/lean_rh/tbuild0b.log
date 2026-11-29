@@ -1,0 +1,52 @@
+ℹ [18379/18444] Replayed PrimeNumberTheoremAnd.MediumPNT
+info: PrimeNumberTheoremAnd/MediumPNT.lean:4284:0: 'MediumPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18381/18444] Replayed PrimeNumberTheoremAnd.StrongPNT
+warning: PrimeNumberTheoremAnd/StrongPNT.lean:2865:8: declaration uses `sorry`
+warning: PrimeNumberTheoremAnd/StrongPNT.lean:3273:6: declaration uses `sorry`
+warning: PrimeNumberTheoremAnd/StrongPNT.lean:3363:6: declaration uses `sorry`
+ℹ [18419/18444] Replayed Stage3.Glue
+info: Stage3/Glue.lean:867:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+ℹ [18433/18444] Replayed Stage3.GlueFloor
+info: Stage3/GlueFloor.lean:348:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+ℹ [18435/18444] Replayed Stage3.GlueNum
+info: Stage3/GlueNum.lean:951:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [18437/18444] Built Stage3.SieveExact (11s)
+warning: Stage3/SieveExact.lean:99:13: This simp argument is unused:
+  survivors
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [smallPrimes, Finset.mem_insert, Finset.mem_filter, Finset.mem_Icc, Finset.mem_range]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18439/18444] Built Stage3.ZetaEM (12s)
+warning: Stage3/ZetaEM.lean:289:2: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18441/18444] Built Stage3.WeilDetect (14s)
+warning: Stage3/WeilDetect.lean:99:30: `Set.nonempty_iff_ne_empty` has been deprecated: Use `Set.ne_empty_iff_nonempty` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u} {s : Set α}, s ≠ ∅ ↔ s.Nonempty
+instead of
+  ∀ {α : Type u} {s : Set α}, s.Nonempty ↔ s ≠ ∅
+⚠ [18443/18444] Built Stage3.ExplicitLeft (55s)
+warning: Stage3/ExplicitLeft.lean:356:6: Unused tactic linter: there are no goals left for `try norm_num`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (18444 jobs).
+EXIT 0
