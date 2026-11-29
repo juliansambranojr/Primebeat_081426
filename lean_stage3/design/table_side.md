@@ -1361,3 +1361,12 @@ sit at depths 1, 1, 3, 6, so at windows `λ = 2, 2, 4, 2^3.5 ≈ 11.31`. Run: `O
 neighbours (c = 3, 5, 7). A zero's window stands out if its `log10 lambda_1` sits more than 2 off the least-squares
 line through the neighbours and c = 13..29 against `log c`, or if its gap ratio `lambda_2/lambda_1` is the smallest or the
 largest of the nine cutoffs 2..29. Otherwise the zeros' windows read as ordinary windows.
+Candidate 10, read out (2026-11-29; exploratory, no prereg; the run's JSON is in the session scratchpad,
+`O20_small_cutoffs.json`, T = 1600, N = 100, dps = 150). `lambda_1` at c = 2, 3, 4, 5, 7, 11: 1.319e−3, 5.447e−8,
+7.384e−13, 9.378e−18, 7.117e−28, 1.055e−48; gap ratio 5.00e2, 2.65e4, 2.04e5, 5.18e5, 2.51e6, 1.80e7. `lambda_1` is
+positive at all eleven cutoffs 2..29. The written rule: the line through c = 3, 5, 7, 13..29 is
+`log10 lambda_1 = 64.229 − 52.444 log c`; the zeros' windows sit −30.76 (c = 2), −3.66 (c = 4), +13.55 (c = 11) off it,
+and the gap ratio is smallest at c = 2. The rule also puts 6 of the 8 other cutoffs more than 2 off the same line
+(c = 3 −13.88, c = 7 +10.68, c = 29 −10.91), so the line misfits the curve and the rule does not separate the zeros'
+windows from the others; c = 2 is the smallest gap because it is the smallest cutoff. Read as written: the zeros' windows
+read as ordinary windows under this comparison.
