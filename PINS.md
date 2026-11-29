@@ -22,6 +22,17 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · B7.3 search and sizing: units 0643, 0644, 0645 — pins written AFTER the work
+
+    DONE        Unit 0643 (the prime and composite tables' pattern pass), unit 0644 (the search
+                for B7.3's second evaluation, a decision unit) and unit 0645 (the self-bound
+                identity split at a row's band, under candidate 11's comparison, 779a9893);
+                each passes `lab check`, unsealed, committed with candidate 11's readout.
+    ASSUMED     Julian's "Yes log it and run it" covers the three units and the run. The pins
+                were not written before the work; this entry records that.
+    DEPENDS     The pi list of unit 0596; `SelfBound.self_bound_resid` (unit 0486).
+    OUT         B7.3's open object: a bound on the other scales' residuals together.
+
 ### 2026-11-28 · the loop on pieces A and B: the table to RH, `Stage3.Target`
 
     DONE        A: a one-sided criterion that ends at RH, found or built in Stage3.

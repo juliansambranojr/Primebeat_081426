@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0643-two-tables-one-frontier",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "779a9893179854c763bde4a4505e0a9f8a28dd7e",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "ebbfc3e93ac5bf2a2598c0e174fd7bea893d51c1677b75ccf9e472717e2d40c8",
+    "run_start": "2026-11-29T19:24:26Z",
+    "run_end": "2026-11-29T19:24:26Z",
+    "wall_s": 0.04548025000258349
+  }
+}

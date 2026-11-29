@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0645-self-bound-band",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "779a9893179854c763bde4a4505e0a9f8a28dd7e",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "1b34c37a848f6ff5a365470e37bc60085e0788c6d858fc59cd09b316d6f565cf",
+    "run_start": "2026-11-29T19:25:28Z",
+    "run_end": "2026-11-29T19:25:29Z",
+    "wall_s": 1.3218632919888478
+  }
+}

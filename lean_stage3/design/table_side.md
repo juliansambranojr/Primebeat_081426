@@ -1382,3 +1382,11 @@ if `|f|` and `|p|` stay at most 2 at every `R` and the least-squares slope of `|
 it fails by size otherwise. (c) The isolation half: if `b ≈ −(f + p)` with `g ≈ 0`, the band is pinned only by the
 other scales' residuals, the same unknowns as the band (the sub-cells' circularity). Predicted on paper by sizes:
 `b`, `f`, `p` of order one, so (b) passes and (c) shows the circularity.
+Candidate 11, read out (2026-11-29; exploratory, no prereg; unit 0645). (a) The three parts add to the prime-free
+`G` to a relative 5.9e−15 of `log N!` at every `R = 12..28`. (b) `|f| ≤ 0.143`, `|p| ≤ 0.285`, and the slope of
+`|f| + |p|` against `R` is −0.0185: the flat half passes as written; the other scales shrink against the band's
+`2^(r/2)` copies on this range. (c) `corr(b, −(f + p)) = 0.997` with `|g| ≤ 0.018`: the band is minus the other
+scales and nothing more, the circularity the comparison named. The band is a mean over the row
+(`b = −0.016` at `R = 28`, where the row's own residual reads `+0.257`). Read as written: the self-bound identity
+has the size the shape asks for and lacks a second evaluation of the other scales; the open object stays a bound on
+the other scales' residuals together.
