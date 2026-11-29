@@ -1355,3 +1355,9 @@ by `d = 2 log₂ c − 1`). The gap ratio `lambda_2/lambda_1` stays between 3.96
 each depth measured with a margin that falls about 28 decimal places per unit of depth; the uniform step has no
 growing margin to use, and the quantity that stays bounded is the gap ratio, Connes–van Suijlekom's Theorem 6.1
 hypothesis (simple, isolated, even ground state).
+Candidate 10, the comparison written before the run reads out (2026-11-29; exploratory, no prereg). The table's zeros
+sit at depths 1, 1, 3, 6, so at windows `λ = 2, 2, 4, 2^3.5 ≈ 11.31`. Run: `O20_connes_cutoff_sweep.py --cutoffs
+2,3,4,5,7,11 --T 1600` (integer cutoffs only). Read: the windows of the zeros (c = 2, 4, 11) against their
+neighbours (c = 3, 5, 7). A zero's window stands out if its `log10 lambda_1` sits more than 2 off the least-squares
+line through the neighbours and c = 13..29 against `log c`, or if its gap ratio `lambda_2/lambda_1` is the smallest or the
+largest of the nine cutoffs 2..29. Otherwise the zeros' windows read as ordinary windows.
