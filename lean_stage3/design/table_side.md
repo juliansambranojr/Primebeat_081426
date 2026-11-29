@@ -1226,3 +1226,19 @@ Measured, exploratory, unlogged (`rows_shift2.py`, rows 10–91, `T_m = N_{m+1} 
 `T_m / N_m` reads −0.0954, −0.0493, −0.0330, −0.0248 at m = 20, 40, 60, 80, and the Li part reads the same to
 three places from m = 40; so `E − 2` takes the main term down by about `2/m`, a log factor per lift.
 The residual of `T_m` against its Li part lies in `[−0.0944, 0.1494]·2^(m/2)`.
+
+**Lifts, counted (2026-11-29).** The lifts must number about `2^(r/2)` to give the saving.
+The depths at row `r` number at most `r`, so a lift per depth (the congruence at depth `p^k`) gives a log factor;
+the shortfall is `2^(r/2)/r`, a size failure (CLAUDE.md, a lost factor is a design failure).
+The ladders `a ∈ [1,2]` already in `StmtRowsLower` supply `2^(r/2)` sub-cells per row at spacing `2^(−r/2)`.
+Measured, exploratory, unlogged (`subcells.py`, a numpy sieve to `2^25`, `a_j = 1 + j·2^(−m/2)`, c in units of `2^(m/2)`):
+| m | ladders | min | mean | sd | −½(Li(2^(m/2)) − Li(2^((m−1)/2))) |
+|---|---|---|---|---|---|
+| 12 | 64 | −0.1385 | −0.0498 | 0.0431 | −0.0367 |
+| 16 | 256 | −0.1452 | −0.0426 | 0.0333 | −0.0272 |
+| 20 | 1024 | −0.0967 | −0.0286 | 0.0259 | −0.0216 |
+| 24 | 4096 | −0.0826 | −0.0165 | 0.0209 | −0.0180 |
+The mean over the ladders has the sign and the size of the prime-square term (last column, at a = 1).
+`StmtRowsLower` asks for the minimum over ladders. In Alpoge's identity the `m` copies carry the same remainder,
+so his average is each term; here the ladders carry different cells, so the average bounds the mean and
+the minimum sits about four standard deviations below it.
