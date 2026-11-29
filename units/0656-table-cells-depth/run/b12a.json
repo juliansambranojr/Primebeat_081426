@@ -1,0 +1,55 @@
+{
+  "target": "Twisted",
+  "build_exit": 0,
+  "build_jobs": 23484,
+  "build_seconds": 34.3,
+  "files": {
+    "TableCells.lean": {
+      "sha256": "2e478d454d8b3687d8f6678c0a5d4fc375797f9226996154f7038834a1690bc3",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 0,
+      "calls_New_grh": 0,
+      "calls_main_inequality": 0,
+      "calls_rh_proof_pnt": 0,
+      "calls_rh_proof_one_sided": 0,
+      "calls_nonvanishing_rows_prime": 0,
+      "calls_rh_of_far_rows": 0,
+      "calls_rh_of_principal": 0,
+      "calls_rh_proof_entireL_bound": 0,
+      "calls_rh_proof_logDerivMean_bound": 0,
+      "calls_pnt_ZetaZeroFree": 0,
+      "calls_pnt_LogDerivZetaBoundedAndHolo": 0,
+      "calls_pnt_ZetaNoZerosInBox": 0,
+      "calls_pnt_vertical_lines": 0,
+      "calls_MediumPNT": 0,
+      "calls_LFunctionTrivChar_eq_mul_riemannZeta": 0,
+      "calls_mathlib_product": 0,
+      "calls_table_product": 0,
+      "calls_table_region": 0,
+      "calls_principal_bound": 0,
+      "calls_exp_LSeries_w": 0,
+      "calls_table_far_rows": 2,
+      "calls_cells_of_rows": 1,
+      "calls_rows_of_cells": 1,
+      "calls_rows_limit_from_far_rows": 1,
+      "calls_table_near_rh_of_far_rows": 1
+    }
+  },
+  "theorems": {
+    "TableCells.rh_through_depth_six": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    }
+  }
+}

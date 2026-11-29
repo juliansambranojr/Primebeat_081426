@@ -22,6 +22,20 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · B12a: the far rows through the twisted table's depth-D cells, a round trip
+
+    DONE        Block B12a in `table_side.md`, designed and broken before the build; built in the
+                kernel (`TableCells.lean`): the depth-D cells of the twisted table (forward
+                differences along the rows at a fixed ladder point), far rows to cells at every
+                depth, cells at depth D plus the rows' limit back to the far rows, and RH through
+                depth 6; `#print axioms` read; a unit; a commit.
+    ASSUMED     Julian's "To both" is the go for B12a as the round trip through the far rows, and
+                then B12b. The near rows stay out (one-sided). The rows' limit, which the cells
+                cannot supply, is read from the far rows and named in the design.
+    DEPENDS     `TableClose.far_rows`, `TableNear.rh_of_far_rows`; the RH proof's package, read,
+                never written.
+    OUT         Pushing. A depth bound that does not come from the rows (B7.3's open piece).
+
 ### 2026-11-29 · B11: the nonprincipal characters' region, every path tried
 
     DONE        Block B11 in `table_side.md`: each path to the far rows' bound for the

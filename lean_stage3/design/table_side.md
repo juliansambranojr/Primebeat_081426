@@ -1580,3 +1580,44 @@ Built 2026-11-29, unit 0654. `TableRegion.exp_LSeries_w`, `product_ge_one`, `Cop
 product, through Mathlib's `L(s, χ) ≠ 0` on `re s ≥ 1` in the criterion; Chebyshev's bound
 (`Chebyshev.psi_le_const_mul_self`), through the Tauberian step's `abs_countError_le`; the RH proof's Tauberian
 theorem and main inequality. Port fix: `Stage3/TablePiR.lean` line 111, `PORT_TABLE.md`.
+
+### B12a The far rows through the twisted table's depth-D cells — BUILT (a round trip)
+
+Julian, 2026-11-29: "B12a then B12b", then "To both" (the round trip through the far rows, and B12b).
+The chain after B11 reads no cell of depth above 0. B12a puts the depth-`D` cells of the twisted table into it.
+
+**Objects.** At a fixed ladder point `a ∈ [1, 2]` the twisted table's row `r` is `TwistedTable.cell d q r a`,
+the RH proof's `primeRemainder d q (a·2^r)`. The depth-`D` cell is the `D`-th forward difference along the rows:
+`dcell 0 r a = cell d q r a`, `dcell (D + 1) r a = dcell D (r + 1) a − dcell D r a`.
+`StmtFarCells D d q`: for every `B`, from some row on, `|dcell D r a| ≤ 1/r^B` at every `a ∈ [1, 2]`.
+
+**Paths.**
+- P1, the near rows. **Break 1:** `TwistedTable.StmtRowsUpper` bounds a row from above only. A cell of depth `D ≥ 1`
+  is a sum of rows with alternating signs, so its bound needs each row from both sides. Closed.
+- P2, the far rows. `TableFarRows.StmtFarRows` is two-sided, `|cell| ≤ 1/log(a·2^r)^B` for every `B`. Holds.
+
+**Break 2 (P2).** Is there a doubling gain? `primeRemainder` (`New/Reduction/Zeros/PrimeError.lean:74` in the RH
+proof) is a sum weighted by `1/n` minus `log x/φ(q)` and a constant; it does not grow with the row. Recovering a
+depth from the one below is a tail sum over the rows above, `dcell D r = −Σ_{j ≥ r} dcell (D + 1) j`, with no
+geometric factor. The doubling enters only through `log(a·2^r) ∈ [r log 2, (r + 1) log 2]`.
+**Break 3 (P2).** What the cells cannot give. `dcell (D + 1)` vanishes on every row sequence that is a polynomial
+in `r` of degree at most `D`, so the depth-`D` cells give the rows only up to such a polynomial. The limit
+`cell d q r a → 0` removes it. That limit is read from the far rows (`B = 1`). So the round trip adds no input:
+the far rows give the cells, and the cells with the rows' limit give the far rows back.
+**Break 4 (P2).** Uniformity in `a`. The tail bound uses the cell bound's threshold, the same for every `a`; the
+limit is taken at each `a` separately by `le_of_tendsto`. Holds.
+**Break 5 (P2).** The sizes. Down one depth: `|Δ| ≤ 1/(r + 1)^(B+1) + 1/r^(B+1) ≤ 1/r^B` for `r ≥ 2`. Up one depth:
+`Σ_{j < n} 1/(r + j)^(B+2) ≤ (1/r^B)·(1/(r − 1))` by `1/k² ≤ 1/(k − 1) − 1/k`, so `|dcell D r| ≤ 1/r^B` at `r ≥ 2`.
+Rows to depth 0: `B ↦ 2B`, with `(r log 2)² ≥ r` from `r ≥ 3`. Depth 0 to rows: `B ↦ B + 1`, with
+`log(a·2^r) ≤ 2r` and `2^B ≤ r`. No factor grows with `D` or `r`. Holds.
+
+Pieces, in `analysis/2026-11-28/lean_rh/TableCells.lean`:
+- B12a.1 `cells_of_rows D`: `StmtFarRows d q → StmtFarCells D d q`.
+- B12a.2 `rows_of_cells D`: `StmtFarCells D d q → (∀ a ∈ [1, 2], cell d q · a → 0) → StmtFarRows d q`.
+- B12a.3 `far_rows_through D`: `TableClose.far_rows` through B12a.1 and B12a.2.
+- B12a.4 `rh_through_depth D : RiemannHypothesis`, B11.4's chain with the far rows from B12a.3; and
+  `rh_through_depth_six := rh_through_depth 6`, depth 6 the depth of the (20,6) zero.
+
+Built 2026-11-29, unit 0656. `TableCells.lean` checked on the first build; `lake build Twisted` with `TableCells` as a
+root exits 0. `TableCells.rh_through_depth_six` reads the standard three axioms. The cells carry no input: they come
+from `TableClose.far_rows` and return to it, with the rows' limit read from the same far rows.

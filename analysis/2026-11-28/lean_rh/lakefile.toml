@@ -35,4 +35,4 @@ allowNonModules = true
 [[lean_lib]]
 name = "Twisted"
 allowNonModules = true
-roots = ["TwistedTable", "TablePolar", "TableCriterion", "TableFarRows", "TablePrincipal", "TableZeta", "TableRegion", "TableNear", "TableClose"]
+roots = ["TwistedTable", "TablePolar", "TableCriterion", "TableFarRows", "TablePrincipal", "TableZeta", "TableRegion", "TableNear", "TableClose", "TableCells"]

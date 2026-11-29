@@ -1,0 +1,95 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-29T23:18:35Z
+ push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [23472/23484] Replayed Stage3.TablePiR
+warning: Stage3/TablePiR.lean:184:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [23474/23484] Replayed Stage3.TableLogZeta
+warning: Stage3/TableLogZeta.lean:82:2: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [23476/23484] Replayed TableRegion
+warning: TableRegion.lean:44:51: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TableRegion.lean:118:59: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: TableRegion.lean:363:0: 'TableRegion.exp_LSeries_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TableRegion.lean:364:0: 'TableRegion.product_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TableRegion.lean:365:0: 'TableRegion.Copy.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23478/23484] Replayed TableNear
+info: TableNear.lean:282:0: 'TableNear.rh_of_far_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23480/23484] Replayed TableClose
+info: TableClose.lean:100:0: 'TableClose.rh_of_table_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23482/23484] Built TableCells (27s)
+info: TableCells.lean:236:0: 'TableCells.rh_through_depth_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (23484 jobs).
+ 
+'TableCells.rh_through_depth_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+ 
+{
+  "target": "Twisted",
+  "build_exit": 0,
+  "build_jobs": 23484,
+  "build_seconds": 34.3,
+  "files": {
+    "TableCells.lean": {
+      "sha256": "2e478d454d8b3687d8f6678c0a5d4fc375797f9226996154f7038834a1690bc3",
+      "lean_exit": 0,
+      "errors": 0,
+      "sorry_in_source": 0,
+      "calls_IsPolar_landau": 0,
+      "calls_table_landau_extend": 0,
+      "calls_TablePolar_landau": 0,
+      "calls_criterion": 0,
+      "calls_New_grh": 0,
+      "calls_main_inequality": 0,
+      "calls_rh_proof_pnt": 0,
+      "calls_rh_proof_one_sided": 0,
+      "calls_nonvanishing_rows_prime": 0,
+      "calls_rh_of_far_rows": 0,
+      "calls_rh_of_principal": 0,
+      "calls_rh_proof_entireL_bound": 0,
+      "calls_rh_proof_logDerivMean_bound": 0,
+      "calls_pnt_ZetaZeroFree": 0,
+      "calls_pnt_LogDerivZetaBoundedAndHolo": 0,
+      "calls_pnt_ZetaNoZerosInBox": 0,
+      "calls_pnt_vertical_lines": 0,
+      "calls_MediumPNT": 0,
+      "calls_LFunctionTrivChar_eq_mul_riemannZeta": 0,
+      "calls_mathlib_product": 0,
+      "calls_table_product": 0,
+      "calls_table_region": 0,
+      "calls_principal_bound": 0,
+      "calls_exp_LSeries_w": 0,
+      "calls_table_far_rows": 2,
+      "calls_cells_of_rows": 1,
+      "calls_rows_of_cells": 1,
+      "calls_rows_limit_from_far_rows": 1,
+      "calls_table_near_rh_of_far_rows": 1
+    }
+  },
+  "theorems": {
+    "TableCells.rh_through_depth_six": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "count": 3,
+      "sorryAx": 0,
+      "standard_only": 1
+    }
+  }
+}
+# exit 0 after 45.456s, ended 2026-11-29T23:19:21Z

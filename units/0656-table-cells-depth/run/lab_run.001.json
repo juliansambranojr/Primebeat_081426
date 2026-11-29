@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0656-table-cells-depth",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "c296414afc695e28a12b5e151363edd9c649b3a2",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "5ff097217c3aabb2ac418b63856afc77b090acaec9b4c46f8d3237803b973332",
+    "run_start": "2026-11-29T23:18:35Z",
+    "run_end": "2026-11-29T23:19:21Z",
+    "wall_s": 45.45598841700121
+  }
+}
