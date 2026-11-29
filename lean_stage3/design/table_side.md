@@ -1295,8 +1295,9 @@ covolume or counts short vectors. The nearest structures:
   and its operator with the reciprocal Euler factors at 2 and 3 as eigenvalues;
 - `exists_dyadic_alias_ne` (line 267): the dyadic ladder alone cannot tell `γ` from another alias; O18 measured
   the comb of identical peaks at spacing `2π/log 2`.
-What the lattice must supply, read off Alpoge: his `m` copies carry the same remainder because `Gal(E/K) = (ℤ/q₁)ˣ`
-permutes the places and each place sees the same prime sum. The sub-cells and the depths carry different cells
+What the lattice must supply, read off Alpoge (`MainInequality.lean` header): `D.m` is the number of lifts, each
+lift carries the prime sums once, so `rem` enters as `m·rem`, and the errors per dimension (`f a log⁴ b`) do not
+grow with `m`. The places multiply both `rem` (by `#Φ_b`) and the errors (by `f`), and cancel. The sub-cells and the depths carry different cells
 (measured above), so the table's counterpart needs a symmetry whose orbit repeats one row's residual.
 The dyadic alias comb is a symmetry that repeats one zero's term with the same height; it acts on the zeros' side.
 B7.3a, next: state the comb as an exact identity on the row residual (each zero `ρ` and its aliases
@@ -1308,8 +1309,7 @@ the zeros onto a circle of length `2π/log 2`; it repeats no row residual, so it
 Count of what the table's integer data offers: rows, depths and cells containing row `r` number at most
 polynomially many in `r` (`(D choose 2)`-many cells to depth `D`); the sub-cells and the bases give `2^(r/2)` but
 different values. Alpoge's copies number about `x^11` because his field has that degree (`Data/Sizes.lean`,
-`2^s ≤ f ≤ q₁ ≤ x¹²`). So the copies act on the primes inside a row, a set of size near `2^r/r`, and the table's
-counterpart of his places is the row split by residue class: `π(2^r; q, c) − π(2^(r−1); q, c)` for `c ∈ (ℤ/q)ˣ`
-with `q` up to a power of `2^r`.
-B7.3b, next: measure the class-split rows at small `q` and look for a combination over `(ℤ/q)ˣ` that repeats
-one row's residual, the counterpart of `totalRemainder_eq`.
+`2^s ≤ f ≤ q₁ ≤ x¹²`). The places cancel between the remainder and the errors, so the copies are the `m` lifts, a chain of maps each of
+which carries the whole prime sum at an error that does not grow with the chain.
+B7.3b, next: an iterated map on the table that carries a row's residual once per step at an error that does not
+grow with the number of steps; differencing is iterated, and its stencil weights sum to `2^d`, so it is sized first.
