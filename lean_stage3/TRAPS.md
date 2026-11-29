@@ -11,7 +11,7 @@ build, 2026-09-08.
 
 | # | pattern in the build output | cause | fix |
 |---|---|---|---|
-| 1 | `No goals to be solved` at a `ring` after `field_simp` or `simp` | the previous tactic closed the goal | delete the tactic, or `try ring` |
+| 1 | `No goals to be solved` at a `ring` after `field_simp` or `simp`, or after `congr 1` on a real power | the previous tactic closed the goal; `congr 1` closes `y ^ (1 + -σ) = y ^ (1 - σ)` by `rfl`, since `a - b` unfolds to `a + -b`, while the sibling `y ^ (1 + (-σ - 1)) = y ^ (-σ)` still needs the `ring` (unit 0636) | delete the tactic, or `try ring`; a scratch pass that checks one exponent shape does not certify the other |
 | 2 | `Unknown identifier X` where `X` lives in another `Stage3` namespace | namespace not opened | add it to `open` |
 | 3 | `mod_cast has type ¬↑m.succ = 0 but is expected ¬False` | `exact_mod_cast` on a cast nonzero fact | `Nat.cast_add_one_ne_zero m` directly, no cast tactic |
 | 4 | goals `instAddCommGroup = ...` after `convert h using 1` on a `HasDerivAt.mul` | `convert` diffed into the instances | `funext` the function equality, `rw` it, then `refine h.congr_deriv ?_` |

@@ -1,0 +1,26 @@
+key	value	source
+module_lines	168	wc -l lean_stage3/Stage3/TableLiPart.lean
+theorems_proved	4	grep -c ^theorem lean_stage3/Stage3/TableLiPart.lean
+defs	0	grep -c ^def lean_stage3/Stage3/TableLiPart.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/TableLiPart.lean
+pins	3	Li_mellin_integrable, Li_mul_cpow_tendsto, mellin_Li
+errors_first	3	first lake build Stage3.TableLiPart, lines error: Stage3/TableLiPart.lean
+roots	1	congr 1 closed y ^ (1 + -s.re) = y ^ (1 - s.re) by rfl, so the ring after it had no goal (TRAPS row 1); the other two lines are pin cascades (TRAPS row 19)
+cascade_lines	2	the two #guard_msgs pins of Li_mul_cpow_tendsto and mellin_Li, sorryAx from the failed proof
+builds	2	lake build Stage3.TableLiPart twice: the first, and the fixed file; the package build and run/build.log replayed the second
+scratch_passes	2	two runs of the scratchpad file, the LOOP.md section 2 pass
+scratch_examples	24	14 examples in the first pass, 10 in the second
+scratch_fails	2	first pass: the block's s ≠ 0 hint (simp [h] at hs leaves 1 < 0) and the rpow rewrite at -σ, which rewrote inside the left side too; the second pass ran clean
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: the go for this slice, written before the build
+extra_theorems	0	every theorem is on the block Theorems line
+traps_hit	2	TRAPS.md rows 1 and 19
+traps_added	0	no new row
+traps_edited	1	TRAPS.md row 1 widened to congr 1 on a real power
+jobs_module	8839	run/build.log, lake build Stage3.TableLiPart
+jobs_package	9047	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	26	lean_stage3/LOOP.md version line at HEAD when the loop was read
+design	table_side.md#b726	B7.2.6 Li's Mellin form, by parts
+loop_edits	0	no LOOP.md edit in this unit

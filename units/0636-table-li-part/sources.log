@@ -1,0 +1,41 @@
+# check_prose_source.py  2026-11-29T07:28:00Z
+# unit: 0636-table-li-part
+# sources searched: 1197
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a023edef22c2d982b.jsonl:1541
+  Source: session transcript, 2026-11-28, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28031
+  I think you should run the loop until we are done. 60 sec
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:28959
+  Build one Lean module under the repo's module
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a7e0cabf84ccfd629.jsonl:3
+  loop: block B7.2.6 of lean_stage3/design/table_side.md, module
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a7e0cabf84ccfd629.jsonl:1159
+  theorem Li_mellin_integrable {x₀ : ℝ} (hx₀ : 2 ≤ x₀) {s : ℂ} (hs : 1 < s.re) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a7e0cabf84ccfd629.jsonl:1160
+  IntegrableOn (fun y : ℝ => (Stage3.Li y : ℂ) * (y : ℂ) ^ (-s - 1)) (Set.Ioi x₀) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a7e0cabf84ccfd629.jsonl:1209
+  theorem Li_mul_cpow_tendsto {s : ℂ} (hs : 1 < s.re) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:32373
+  Tendsto (fun y : ℝ => (Stage3.Li y : ℂ) * ((y : ℂ) ^ (-s - 1 + 1) / (-s - 1 + 1)))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a7e0cabf84ccfd629.jsonl:1234
+  theorem mellin_Li {x₀ : ℝ} (hx₀ : 2 ≤ x₀) {s : ℂ} (hs : 1 < s.re) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:32376
+  ∫ y in Set.Ioi x₀, (Stage3.Li y : ℂ) * (y : ℂ) ^ (-s - 1)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:32377
+  = ((Stage3.Li x₀ : ℂ) * (x₀ : ℂ) ^ (-s)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2/subagents/agent-a7e0cabf84ccfd629.jsonl:1237
+  + ∫ y in Set.Ioi x₀, (y : ℂ) ^ (-s) / (Real.log y : ℂ)) / s := by
+
+# 12 found, 0 missing

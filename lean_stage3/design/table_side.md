@@ -482,7 +482,7 @@ then is B7.3.
                finMellin_differentiable.
     Open.      none. No dependency. Next: B7.2.6, `Li`'s Mellin form by parts.
 
-### B7.2.6 Li's Mellin form, by parts — SKETCH
+### B7.2.6 Li's Mellin form, by parts — PROVED (unit 0636: `TableLiPart.Li_mellin_integrable`, `Li_mul_cpow_tendsto`, `mellin_Li`, with `logKernel_integrable`; the block's `s ≠ 0` hint `simp [h] at hs` leaves `1 < 0`, closed by `rw [h, Complex.zero_re] at hs; linarith`)
 
     Objects.   `Stage3.Li` (`Stage3/PsiToPi.lean:43`), with `Stage3.hasDerivAt_Li`
                (`Stage3/RowLeaves.lean:42`, `Li' = 1/log` on `y > 1`) and `HalfClean.Li_bounds`
