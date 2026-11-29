@@ -1,7 +1,7 @@
 # Prereg — base 2's edge excess on its own, on depths never counted (v1)
 
-STATUS: DRAFT, written 2026-11-28 by the cloud session at Julian's word ("Test base 2 on its own then", "Scope",
-"Build it"). Not locked: no sidecar exists. Julian locks it; the text is committed before `O104_base2_deep.py` runs.
+STATUS: LOCKED on Julian's word, 2026-11-29 ("Lock and run it"). Drafted 2026-11-28 at his word ("Test base 2 on
+its own then", "Scope", "Build it"). The text is committed before `O104_base2_deep.py` runs.
 
 ## Background
 
@@ -97,12 +97,12 @@ Deterministic, no flags, seed as locked. Output `results/O104_base2_deep.json` b
 
 ## Lock chain
 
-- `lock_written_at`: (fill at lock)
+- `lock_written_at`: 2026-11-29T00:16:26Z
 - `pre_compute_sha256`: in the sidecar `preregs/base2_deep_edges_v1_20261128.sha256` (written at lock)
 - `run_start_at`: (fill at run)
 - `run_end_at`: (fill at run)
 - `post_compute_sha256`: (fill after run; must equal pre-compute)
-- `locked_by`: (Julian's word, when given)
+- `locked_by`: claude-on-julian-authorization ("Lock and run it", 2026-11-29)
 
 ## Run record
 
