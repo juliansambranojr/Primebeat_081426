@@ -752,6 +752,104 @@ Generic in `H`, so it needs nothing of the rung and B7.2.9 (Landau's lemma) quot
                Pinned: Mk_integrable, Mk_hasDerivAt, iteratedDeriv_Mk, Mk_real.
     Open.      none. No dependency. Next: B7.2.9, Landau's lemma for a nonnegative H.
 
+### B7.2.9 Landau's lemma for a nonnegative H — SKETCH
+
+If H ≥ 0, its Mellin integral converges right of σc, and the transform continues
+holomorphically to a disc around σc, then it converges somewhat left of σc. Generic in H;
+it uses B7.2.8 only.
+
+    Objects.   `TableMellinHolo.Mk H X k` (B7.2.8). σ₁ := σc + r/4 (the Taylor centre),
+               t := r/2, z := σ₁ − t = σc − r/4 (the point left of σc). The real moments
+               `I n = ∫_{(X,∞)} H y · (log y)^n · y^(−σ₁−1) ≥ 0`, and
+               `a n = t^n/n! · I n`. The functions `Fn n y = H y · y^(−σ₁−1) · (t·log y)^n / n!`,
+               each ≥ 0 on `Ioi X` with `∫ Fn n = a n`, and `Σ_n Fn n y = H y · y^(−z−1)`.
+    Sizes.     `|z − σ₁| = r/2 < 3r/4`, and `ball σ₁ (3r/4) ⊆ ball σc r` since `3r/4 + r/4 ≤ r`.
+               The Taylor terms at z are `(n!)⁻¹(−t)^n · Mk n σ₁ = (n!)⁻¹(−t)^n(−1)^n I n = a n ≥ 0`
+               (`Mk_real`), so the complex Taylor sum is a sum of nonnegative reals.
+               Lost-factor check: none; the sum is exact (no bound on I n is used).
+               By hand, H ≡ 1, X = 1: `I n = n!/σ₁^(n+1)`, so `Σ a n = (1/σ₁)·Σ (t/σ₁)^n
+               = 1/(σ₁ − t)`, which is `∫_{(1,∞)} y^(−(σ₁−t)−1)`. With σ₁ = 1, t = 1/2: `Σ = 2`,
+               and `∫_1^∞ y^(−3/2) = 2`.
+    Regime.    P1: 1 ≤ X.  P2: `AEStronglyMeasurable (fun y => (H y : ℂ)) (volume.restrict (Ioi X))`.
+               P3: `∀ y ∈ Ioi X, 0 ≤ H y`.  P4: `∀ σ : ℝ, σc < σ → IntegrableOn
+               (fun y => H y * y ^ (-σ - 1)) (Ioi X)`.  P5: 0 < r.
+               P6: `DifferentiableOn ℂ F (Metric.ball (σc : ℂ) r)`.
+               P7: `∀ s ∈ Metric.ball (σc : ℂ) r, σc < s.re → F s = TableMellinHolo.Mk H X 0 s`.
+    Defs.      none
+    Theorems.  moment_integrable (P1 P2 P3) (hint : IntegrableOn (fun y => H y * y ^ (-σ₀ - 1))
+                 (Set.Ioi X)) (n : ℕ) {σ : ℝ} (hσ : σ₀ < σ) :
+                 IntegrableOn (fun y : ℝ => H y * Real.log y ^ n * y ^ (-σ - 1)) (Set.Ioi X)
+               iteratedDeriv_eq_Mk (P1 P2 P4 P6 P7 as above) (n : ℕ) {s : ℂ}
+                 (hs : s ∈ Metric.ball (σc : ℂ) r) (hre : σc < s.re) :
+                 iteratedDeriv n F s = TableMellinHolo.Mk H X n s
+               exp_series_pointwise (H : ℝ → ℝ) {y : ℝ} (hy : 0 < y) (t σ : ℝ) :
+                 HasSum (fun n : ℕ => H y * y ^ (-σ - 1) * (t * Real.log y) ^ n / n.factorial)
+                   (H y * y ^ (-(σ - t) - 1))
+               landau_extend {H : ℝ → ℝ} {X σc r : ℝ} {F : ℂ → ℂ} (P1 … P7) :
+                 ∃ σ : ℝ, σ < σc ∧ IntegrableOn (fun y : ℝ => H y * y ^ (-σ - 1)) (Set.Ioi X)
+               (every theorem states P1–P7 by name and type in full, as on the Regime line)
+    Proof.     moment_integrable: `(TableMellinHolo.Mk_integrable P1 P2 hint n (s := (σ:ℂ)) (by simpa)).norm`
+               and `IntegrableOn.congr_fun` with the norm `= H y · (log y)^n · y^(−σ−1)` on Ioi X
+               (`norm_mul`, `norm_pow`, `norm_neg`, `Complex.norm_real`, `abs_of_nonneg` P3 and
+               `Real.log_nonneg` (y ≥ 1), `Complex.norm_cpow_eq_rpow_re_of_pos`, `(-(σ:ℂ) - 1).re = -σ - 1`).
+               iteratedDeriv_eq_Mk: U := `ball (σc:ℂ) r ∩ {s | σc < s.re}`, open
+               (`Metric.isOpen_ball.inter (isOpen_lt continuous_const Complex.continuous_re)`).
+               Induction on n generalizing s, as `TableMellinHolo.iteratedDeriv_Mk`: base `iteratedDeriv_zero`
+               and P7; step `iteratedDeriv_succ`, `heq : iteratedDeriv n F =ᶠ[𝓝 s] Mk H X n` by
+               `filter_upwards [hU.mem_nhds ⟨hs, hre⟩]` and the hypothesis of induction,
+               `heq.deriv_eq`, and `(TableMellinHolo.Mk_hasDerivAt P1 P2 (P4 σ' _) n _).deriv` at any
+               σ' ∈ (σc, s.re), e.g. σ' := (σc + s.re)/2.
+               exp_series_pointwise: `NormedSpace.expSeries_div_hasSum_exp (t * Real.log y)` with
+               `← Real.exp_eq_exp_ℝ`, then `.mul_left (H y * y ^ (-σ - 1))` and `mul_div_assoc`;
+               the value: `Real.exp (t * log y) = y ^ t` (`Real.rpow_def_of_pos hy`, `mul_comm`) and
+               `y^(−σ−1) · y^t = y^(−(σ−t)−1)` (`← Real.rpow_add hy`, `ring_nf`).
+               landau_extend: σ₁, t, z as in Objects; σ' := σc + r/8 for the integrability (P4).
+               (1) `hF' : DifferentiableOn ℂ F (ball (σ₁:ℂ) (3*r/4)) := P6.mono (ball_subset_ball' _)`,
+               `dist (σ₁:ℂ) σc = r/4` (`Complex.dist_eq`, `Complex.ofReal_sub`, `Complex.norm_real`).
+               (2) `hT := Complex.hasSum_taylorSeries_on_ball hF' (hz : (z:ℂ) ∈ ball (σ₁:ℂ) (3*r/4))`.
+               (3) Each term equals `((a n : ℝ) : ℂ)`: `iteratedDeriv_eq_Mk` at σ₁ (in the ball, re > σc),
+               `TableMellinHolo.Mk_real H X (by linarith) σ₁ n`, `(z:ℂ) − σ₁ = ((−t : ℝ) : ℂ)`,
+               `smul_eq_mul`, `push_cast`, `(−t)^n·(−1)^n = t^n` (`← mul_pow`, `neg_mul_neg`, `mul_one`),
+               `ring`. So `Summable a` by `Complex.summable_ofReal.mp hT.summable` (after `funext`).
+               (4) `∫ Fn n = a n`: `Fn n y = (t^n / n!) * (H y * log y ^ n * y^(−σ₁−1))` (`mul_pow`, `ring`),
+               `integral_mul_left`; `Fn n` integrable from moment_integrable (σ₀ := σ', σ := σ₁).
+               (5) g y := H y * y^(−z−1). On Ioi X, `g y = ∑' n, Fn n y` (`(exp_series_pointwise …).tsum_eq.symm`,
+               z = σ₁ − t). Integrable: measurability of the real H from P2 by
+               `hm' : AEStronglyMeasurable H _ := by simpa using Complex.continuous_re.comp_aestronglyMeasurable P2`
+               (`Complex.ofReal_re` closes the `simpa`), times the measurable `y ↦ y^(−z−1)` by
+               `(measurable_id.pow_const _).aestronglyMeasurable`. Finite integral: `hasFiniteIntegral_iff_ofReal` (g ≥ 0 a.e.);
+               `∫⁻ ofReal (g y) = ∫⁻ ∑' ofReal (Fn n y)` (`ENNReal.ofReal_tsum_of_nonneg`, pointwise
+               summable from (5)), `= ∑' ∫⁻ ofReal (Fn n y)` (`lintegral_tsum`, `AEMeasurable.ennreal_ofReal`),
+               `= ∑' ofReal (a n)` (`ofReal_integral_eq_lintegral_ofReal` with (4)),
+               `= ofReal (∑' a n) < ∞` (`ENNReal.ofReal_tsum_of_nonneg` with `Summable a`, `ENNReal.ofReal_lt_top`).
+               Then `⟨z, by linarith, ⟨meas, finite⟩⟩` on `volume.restrict (Ioi X)`.
+    Composes.  TableMellinHolo.Mk, Mk_integrable, Mk_hasDerivAt, iteratedDeriv_Mk, Mk_real (B7.2.8,
+                 statements there)
+               lemma Complex.hasSum_taylorSeries_on_ball ⦃f : ℂ → E⦄ ⦃c : ℂ⦄ ⦃r : ℝ⦄
+                 (hf : DifferentiableOn ℂ f (Metric.ball c r)) ⦃z : ℂ⦄ (hz : z ∈ Metric.ball c r) :
+                 HasSum (fun n : ℕ ↦ (n ! : ℂ)⁻¹ • (z - c) ^ n • iteratedDeriv n f c) (f z)
+                 (`Analysis/Complex/TaylorSeries.lean:45`)
+               theorem NormedSpace.expSeries_div_hasSum_exp (x : 𝔸) : HasSum (fun n => x ^ n / n !) (exp x)
+               theorem Real.exp_eq_exp_ℝ : Real.exp = NormedSpace.exp
+               theorem Complex.summable_ofReal {f : α → ℝ} :
+                 (Summable (fun x => (f x : ℂ)) L) ↔ Summable f L       (`Analysis/Complex/Basic.lean:603`)
+               theorem Metric.ball_subset_ball' (h : ε₁ + dist x y ≤ ε₂) : ball x ε₁ ⊆ ball y ε₂
+               theorem ENNReal.ofReal_tsum_of_nonneg {f : α → ℝ} (hf_nonneg : ∀ n, 0 ≤ f n)
+                 (hf : Summable f) : ENNReal.ofReal (∑' n, f n) = ∑' n, ENNReal.ofReal (f n)
+               theorem MeasureTheory.lintegral_tsum [Countable β] {f : β → α → ℝ≥0∞}
+                 (hf : ∀ i, AEMeasurable (f i) μ) : ∫⁻ a, ∑' i, f i a ∂μ = ∑' i, ∫⁻ a, f i a ∂μ
+               theorem MeasureTheory.ofReal_integral_eq_lintegral_ofReal {f : α → ℝ}
+                 (hfi : Integrable f μ) (f_nn : 0 ≤ᵐ[μ] f) :
+                 ENNReal.ofReal (∫ x, f x ∂μ) = ∫⁻ x, ENNReal.ofReal (f x) ∂μ
+               theorem MeasureTheory.hasFiniteIntegral_iff_ofReal {f : α → ℝ} (h : 0 ≤ᵐ[μ] f) :
+                 HasFiniteIntegral f μ ↔ (∫⁻ a, ENNReal.ofReal (f a) ∂μ) < ∞
+               theorem Continuous.comp_aestronglyMeasurable {g : β → γ} {f : α → β} (hg : Continuous g)
+                 (hf : AEStronglyMeasurable f μ) : AEStronglyMeasurable (fun x => g (f x)) μ
+               theorem Measurable.pow_const (hf : Measurable f) (c : γ) : Measurable fun x => f x ^ c
+    Module.    `Stage3/TableLandauLemma.lean`, namespace `TableLandauLemma`, slug `b729`; imports
+               `Stage3.TableMellinHolo`. Pinned: moment_integrable, iteratedDeriv_eq_Mk, landau_extend.
+    Open.      none. Depends on B7.2.8 committed. Next: B7.2.10, the assembly.
+
 ### B7.3 The transfer on the table — OPEN
 
 `StmtRowsLower θ` for every `θ > 1/2`: the rows of every ladder from below at size `2^(rθ)`.

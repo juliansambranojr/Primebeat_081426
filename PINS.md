@@ -60,6 +60,18 @@ below with their outcome.
                 committed in d1b7bf23.
     OUT         B7.2.6–B7.2.10.
 
+### 2026-11-28 · block B7.2.9 of `lean_stage3/design/table_side.md`: `Stage3/TableLandauLemma.lean`
+
+    DONE        `Stage3/TableLandauLemma.lean` with `moment_integrable`, `iteratedDeriv_eq_Mk`,
+                `exp_series_pointwise`, `landau_extend`: for H ≥ 0 whose Mellin integral converges
+                right of σc and whose transform continues to a disc around σc, the integral
+                converges at some σ < σc; standard axioms, committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
+                commit; built beside other builders, one `lake` process at a time, staging
+                under `.git/stage-lock` only its own lines of shared files.
+    DEPENDS     B7.2.8 (`TableMellinHolo`) committed.
+    OUT         B7.2.10.
+
 ### 2026-11-28 · block B7.2.8 of `lean_stage3/design/table_side.md`: `Stage3/TableMellinHolo.lean`
 
     DONE        `Stage3/TableMellinHolo.lean` with `Mk_integrable`, `Mk_hasDerivAt`,
