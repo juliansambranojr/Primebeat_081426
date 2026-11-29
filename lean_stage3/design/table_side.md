@@ -671,6 +671,87 @@ then is B7.3.
     Open.      none. Depends on B7.2.6 committed. Next: B7.2.8, M holomorphic on `re s > σ_c`
                and R holomorphic off θ.
 
+### B7.2.8 A Mellin transform is holomorphic right of a point of integrability — SKETCH
+
+Generic in `H`, so it needs nothing of the rung and B7.2.9 (Landau's lemma) quotes it as is.
+`Mk H X 0` is B7.2.7's `M` when `H = TableHMellin.H C θ` (`pow_zero`, `mul_one`), read in B7.2.10.
+
+    Objects.   H : ℝ → ℝ with `(H · : ℂ)` a.e.-strongly measurable on `Ioi X`, `1 ≤ X`, and one
+               real σ₀ with `y ↦ H y · y^(−σ₀−1)` integrable on `Ioi X`.
+               `Mk H X k s = ∫_{(X,∞)} H y · (−log y)^k · y^(−s−1)`; the k-th derivative of `Mk 0`.
+               The pattern is `Stage3/LandauTaylor.lean` (mellinLog for G), with the crude
+               bound on G replaced by the integrability at σ₀.
+    Sizes.     At `re z ≥ σ₀ + δ`: `‖H y (−log y)^k y^(−z−1)‖ = |H y| y^(−σ₀−1) · (log y)^k y^(−(re z − σ₀))
+               ≤ ((k/δ)^k + 1) · |H y| y^(−σ₀−1)`, since `(log y)^k ≤ (k/δ)^k y^δ` on y ≥ 1
+               (`Real.log_le_rpow_div` at ε = δ/k). Lost-factor check: the factor `(k/δ)^k` grows
+               with k, but k is fixed in each lemma; nothing here sums over k (B7.2.9 sums the
+               Taylor series through Mathlib's `hasSum_taylorSeries_on_ball`, which needs no bound
+               on the derivatives). None lost.
+               By hand, k = 2, δ = 1, y = e²: `(log y)² y^(−1) = 4/e² = 0.541 ≤ (2/1)² + 1 = 5`;
+               the maximum over y is `(k/(eδ))^k = (2/e)² = 0.541`.
+    Regime.    K1: 1 ≤ X.  K2: `AEStronglyMeasurable (fun y => (H y : ℂ)) (volume.restrict (Ioi X))`.
+               K3: `IntegrableOn (fun y => H y * y ^ (-σ₀ - 1)) (Ioi X)`.  K4: σ₀ < s.re.  K5: 0 < δ.
+    Defs.      Mk (H : ℝ → ℝ) (X : ℝ) (k : ℕ) (s : ℂ) : ℂ :=
+                 ∫ y in Set.Ioi X, (H y : ℂ) * (-(Real.log y : ℂ)) ^ k * (y : ℂ) ^ (-s - 1)
+    Theorems.  logpow_rpow_le {k : ℕ} {δ y : ℝ} (hδ : 0 < δ) (hy : 1 ≤ y) :
+                 Real.log y ^ k * y ^ (-δ) ≤ ((k : ℝ) / δ) ^ k + 1
+               Mk_integrable {H : ℝ → ℝ} {X σ₀ : ℝ} (hX : 1 ≤ X)
+                 (hm : AEStronglyMeasurable (fun y => (H y : ℂ)) (volume.restrict (Set.Ioi X)))
+                 (hint : IntegrableOn (fun y => H y * y ^ (-σ₀ - 1)) (Set.Ioi X))
+                 (k : ℕ) {s : ℂ} (hs : σ₀ < s.re) :
+                 IntegrableOn (fun y : ℝ => (H y : ℂ) * (-(Real.log y : ℂ)) ^ k * (y : ℂ) ^ (-s - 1))
+                   (Set.Ioi X)
+               Mk_hasDerivAt (hX hm hint as above) (k : ℕ) {s : ℂ} (hs : σ₀ < s.re) :
+                 HasDerivAt (Mk H X k) (Mk H X (k + 1) s) s
+               Mk_differentiableOn (hX hm hint as above) :
+                 DifferentiableOn ℂ (Mk H X 0) {s : ℂ | σ₀ < s.re}
+               iteratedDeriv_Mk (hX hm hint as above) (k : ℕ) {s : ℂ} (hs : σ₀ < s.re) :
+                 iteratedDeriv k (Mk H X 0) s = Mk H X k s
+               Mk_real (H : ℝ → ℝ) (X : ℝ) (hX : 0 ≤ X) (σ : ℝ) (k : ℕ) :
+                 Mk H X k (σ : ℂ) = (-1) ^ k *
+                   ((∫ y in Set.Ioi X, H y * Real.log y ^ k * y ^ (-σ - 1) : ℝ) : ℂ)
+    Proof.     logpow_rpow_le: k = 0: `pow_zero, one_mul`, `y^(−δ) ≤ 1` (`Real.rpow_le_one_of_one_le_of_nonpos`),
+               and `1 ≤ 0^0 + 1 = 2`. k ≥ 1: ε := δ/k > 0; `Real.log_le_rpow_div (y ≥ 0) hε` gives
+               `log y ≤ (k/δ)·y^(δ/k)`; `pow_le_pow_left₀ (log_nonneg) _ k`; `mul_pow`;
+               `(y^(δ/k))^k = y^δ` by `← Real.rpow_natCast`, `← Real.rpow_mul`, `(δ/k)·k = δ`
+               (`field_simp`); then `y^δ·y^(−δ) = 1` by `← Real.rpow_add`, `add_neg_cancel`,
+               `Real.rpow_zero`; add `0 ≤ 1`.
+               Mk_integrable: δ := s.re − σ₀. `Integrable.mono'` with `((k/δ)^k + 1) * ‖H y * y^(−σ₀−1)‖`
+               (`hint.norm.const_mul`); measurability `hm.mul` of the measurable
+               `y ↦ (−log y)^k · y^(−s−1)` (`Real.measurable_log`, `Complex.measurable_ofReal`,
+               `Measurable.pow_const`, as unit 0633 did). Pointwise on y > X ≥ 1: `norm_mul`,
+               `norm_pow`, `norm_neg`, `Complex.norm_real`, `Complex.norm_cpow_eq_rpow_re_of_pos`;
+               `y^(−σ−1) = y^(−σ₀−1) · y^(−δ)` (`← Real.rpow_add`, `ring_nf` on the exponent);
+               then logpow_rpow_le, factorwise `mul_le_mul_of_nonneg_left` (DESIGN § 2: no nlinarith).
+               Mk_hasDerivAt: `LandauTaylor.mellinLog_hasDerivAt`'s proof (`Stage3/LandauTaylor.lean:104–144`)
+               with μ := `volume.restrict (Ioi X)`, the ball of radius `δ/2` with δ := s.re − σ₀
+               (`hball`: every x in it has `σ₀ + δ/2 ≤ x.re`, its proof verbatim with `1` read as σ₀),
+               bound := `((((k+1 : ℕ) : ℝ) / (δ/2)) ^ (k+1) + 1) * ‖H y * y ^ (-σ₀ - 1)‖`, its
+               integrability `hint.norm.const_mul _`. The pointwise derivative is that file's
+               lines 134–143 verbatim (typed `h1 : HasDerivAt (fun z : ℂ => -z - 1) (-1) x`, then
+               `const_cpow`, `const_mul`, `congr_deriv`, `Complex.ofReal_log`, `ring`).
+               Mk_differentiableOn: `fun s hs => (Mk_hasDerivAt … 0 hs).differentiableAt.differentiableWithinAt`.
+               iteratedDeriv_Mk: `LandauTaylor.iteratedDeriv_Phi`'s proof (`:148–163`), base case
+               `iteratedDeriv_zero`, step with the open set `{z | σ₀ < z.re}`
+               (`isOpen_lt continuous_const Complex.continuous_re`), `Filter.EventuallyEq.deriv_eq`,
+               and `(Mk_hasDerivAt … k hs).deriv`.
+               Mk_real: `LandauTaylor.mellinLog_real`'s proof (`:165–176`) verbatim with `Ioi X`
+               and `H` for `G`; `0 ≤ y` from `X ≥ 0`.
+    Composes.  lemma Real.log_le_rpow_div {x ε : ℝ} (hx : 0 ≤ x) (hε : 0 < ε) : log x ≤ x ^ ε / ε
+               Real.rpow_mul {x : ℝ} (hx : 0 ≤ x) (y z : ℝ) : x ^ (y * z) = (x ^ y) ^ z
+               Real.rpow_natCast (x : ℝ) (n : ℕ) : x ^ (n : ℝ) = x ^ n   (grep before use)
+               Real.rpow_add (hx : 0 < x) (y z : ℝ) : x ^ (y + z) = x ^ y * x ^ z
+               pow_le_pow_left₀ (ha : 0 ≤ a) (hab : a ≤ b) (n : ℕ) : a ^ n ≤ b ^ n (grep before use)
+               theorem hasDerivAt_integral_of_dominated_loc_of_deriv_le (… as quoted in B7.2.4)
+               theorem Complex.norm_cpow_eq_rpow_re_of_pos {x : ℝ} (hx : 0 < x) (y : ℂ) :
+                 ‖(x : ℂ) ^ y‖ = x ^ y.re
+               theorem Integrable.mono' (hg : Integrable g μ) (hf : AEStronglyMeasurable f μ)
+                 (h : ∀ᵐ a ∂μ, ‖f a‖ ≤ g a) : Integrable f μ
+               (open `Stage3/LandauTaylor.lean` lines 104–176 only, for the three proofs copied)
+    Module.    `Stage3/TableMellinHolo.lean`, namespace `TableMellinHolo`, slug `b728`; `import Mathlib`.
+               Pinned: Mk_integrable, Mk_hasDerivAt, iteratedDeriv_Mk, Mk_real.
+    Open.      none. No dependency. Next: B7.2.9, Landau's lemma for a nonnegative H.
+
 ### B7.3 The transfer on the table — OPEN
 
 `StmtRowsLower θ` for every `θ > 1/2`: the rows of every ladder from below at size `2^(rθ)`.

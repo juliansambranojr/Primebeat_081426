@@ -52,10 +52,25 @@ below with their outcome.
                 committed with its unit.
     ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
                 commit; built beside other builders, one `lake` process at a time, staging
-                only its own lines of shared files.
+                only its own lines of shared files. The block's Composes line quotes
+                `LSeries_vonMangoldt_eq_deriv_riemannZeta_div` bare; Mathlib declares it in
+                namespace `ArithmeticFunction`, and the module writes it qualified (builder,
+                unit 0635).
     DEPENDS     unit 0632 (`TablePiR.lz`, and `TablePiR.lz_le_one` for the abscissa),
                 committed in d1b7bf23.
     OUT         B7.2.6–B7.2.10.
+
+### 2026-11-28 · block B7.2.8 of `lean_stage3/design/table_side.md`: `Stage3/TableMellinHolo.lean`
+
+    DONE        `Stage3/TableMellinHolo.lean` with `Mk_integrable`, `Mk_hasDerivAt`,
+                `iteratedDeriv_Mk`, `Mk_real`: a Mellin transform integrable at σ₀ is holomorphic
+                on `re s > σ₀`, with its k-th derivative the k-th log moment; standard axioms,
+                committed with its unit.
+    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
+                commit; built beside other builders, one `lake` process at a time, staging
+                under `.git/stage-lock` only its own lines of shared files.
+    DEPENDS     nothing for this block (Mathlib only; LandauTaylor's proofs copied, not imported).
+    OUT         B7.2.9–B7.2.10.
 
 ### 2026-11-28 · block B7.2.7 of `lean_stage3/design/table_side.md`: `Stage3/TableHMellin.lean`
 
