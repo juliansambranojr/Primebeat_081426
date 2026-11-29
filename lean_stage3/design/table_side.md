@@ -1107,10 +1107,31 @@ gives `StmtLandauPi`. With B7.2.1, RH follows from the table's rows from below.
                theorem TableHMellin.H_mellin_integrable {C θ X : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) {s : ℂ}
                  (hs : 1 < s.re) :
                  IntegrableOn (fun y : ℝ => (H C θ y : ℂ) * (y : ℂ) ^ (-s - 1)) (Set.Ioi X)
-               TablePhi (B7.2.10): the statements of Z, Phi, H_aesm, H_aesm_ofReal, M_eq_Mk,
-                 R_differentiableOn, Eent_differentiable, Z_differentiable, Phi_differentiableOn,
-                 exp_Phi_of_integrable, zeta_ne_zero_of_integrable are B7.2.10's Theorems lines;
-                 the orchestrator replaces this entry with their text as built before the brief
+               (from `Stage3/TablePhi.lean`, unit 0640, namespace `TablePhi`)
+               def Z : ℂ → ℂ := Function.update (fun s => (s - 1) * riemannZeta s) 1 1
+               def Phi (C θ X : ℝ) (s : ℂ) : ℂ :=
+                 s * TableHMellin.M C θ X s - TableHMellin.R C θ X s + TableLiMellin.Eent s
+               theorem Z_differentiable : Differentiable ℂ Z
+               theorem H_aesm {C θ X : ℝ} (hX : 1 ≤ X) :
+                 AEStronglyMeasurable (TableHMellin.H C θ) (volume.restrict (Set.Ioi X))
+               theorem H_aesm_ofReal {C θ X : ℝ} (hX : 1 ≤ X) :
+                 AEStronglyMeasurable (fun y => (TableHMellin.H C θ y : ℂ)) (volume.restrict (Set.Ioi X))
+               theorem M_eq_Mk (C θ X : ℝ) (s : ℂ) :
+                 TableHMellin.M C θ X s = TableMellinHolo.Mk (TableHMellin.H C θ) X 0 s
+               theorem R_differentiableOn {C θ X : ℝ} (hX : 2 ≤ X) :
+                 DifferentiableOn ℂ (TableHMellin.R C θ X) {s : ℂ | θ < s.re}
+               theorem Eent_differentiable : Differentiable ℂ TableLiMellin.Eent
+               theorem Phi_differentiableOn {C θ X σ₀ : ℝ} (hX : 2 ≤ X) (hσ₀ : θ ≤ σ₀)
+                 (hint : ∀ σ : ℝ, σ₀ < σ →
+                   IntegrableOn (fun y => TableHMellin.H C θ y * y ^ (-σ - 1)) (Set.Ioi X)) :
+                 DifferentiableOn ℂ (Phi C θ X) {s : ℂ | σ₀ < s.re}
+               theorem exp_Phi_of_integrable {C θ X σ₀ : ℝ} (hX : 2 ≤ X) (hθ : θ < 1) (hσ₀ : θ ≤ σ₀)
+                 (hint : ∀ σ : ℝ, σ₀ < σ →
+                   IntegrableOn (fun y => TableHMellin.H C θ y * y ^ (-σ - 1)) (Set.Ioi X))
+                 {s : ℂ} (hs : σ₀ < s.re) : Complex.exp (Phi C θ X s) = Z s
+               theorem zeta_ne_zero_of_integrable {C θ X σ₀ : ℝ} (hX : 2 ≤ X) (hθ : θ < 1)
+                 (hσ₀ : θ ≤ σ₀) (hint : as exp_Phi_of_integrable) {s : ℂ} (hs : σ₀ < s.re)
+                 (hs1 : s ≠ 1) : riemannZeta s ≠ 0
                theorem TableMellinHolo.Mk_real (H : ℝ → ℝ) (X : ℝ) (hX : 0 ≤ X) (σ : ℝ) (k : ℕ) :
                  Mk H X k (σ : ℂ) = (-1) ^ k *
                    ((∫ y in Set.Ioi X, H y * Real.log y ^ k * y ^ (-σ - 1) : ℝ) : ℂ)
@@ -1121,7 +1142,7 @@ gives `StmtLandauPi`. With B7.2.1, RH follows from the table's rows from below.
                  (hr : 0 < r) (hF : DifferentiableOn ℂ F (Metric.ball (σc : ℂ) r))
                  (hFM : ∀ s ∈ Metric.ball (σc : ℂ) r, σc < s.re → F s = TableMellinHolo.Mk H X 0 s) :
                  ∃ σ : ℝ, σ < σc ∧ IntegrableOn (fun y : ℝ => H y * y ^ (-σ - 1)) (Set.Ioi X)
-                 (as B7.2.9 states it; the orchestrator re-quotes it as built before the brief)
+                 (`Stage3/TableLandauLemma.lean`, unit 0639; checked word for word against the build)
                theorem TablePiR.piRLower_of_piLower {θ : ℝ} (h : TableLower.StmtPiLower θ) :
                  ∃ C x₀ : ℝ, ∀ x : ℝ, x₀ ≤ x → -(C * x ^ θ) ≤ PiR x - Stage3.Li x
                def TableLandauPi.StmtLandauPi : Prop :=
