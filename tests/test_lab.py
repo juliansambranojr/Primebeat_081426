@@ -225,3 +225,28 @@ def test_precision_is_taken_from_the_prose_not_the_file():
     """0.0184 matches 0.018401; 0.018401 does not match 0.0184."""
     assert check_mod.matches(Decimal("0.0184"), {Decimal("0.018401")})
     assert not check_mod.matches(Decimal("0.0184009"), {Decimal("0.0184")})
+
+
+# --- the module entry point passes the exit code through --------------------
+#
+# `python3 -m lab` runs lab/__main__.py. It called `main()` and dropped the
+# return value, so `python3 -m lab check <unit>` exited 0 on a finding
+# (observed 2026-11-29). The tests above call `check_mod.run` in process and
+# could not see it; these run the module form as a shell would.
+
+def _module_exit(*argv):
+    import subprocess
+    return subprocess.run([sys.executable, "-m", "lab", *argv], cwd=ROOT,
+                          capture_output=True, text=True).returncode
+
+
+def test_module_form_exits_1_on_a_finding():
+    assert _module_exit("check", str(FAILING)) == 1
+
+
+def test_module_form_exits_2_on_an_unloadable_unit():
+    assert _module_exit("check", "no-such-unit-anywhere") == 2
+
+
+def test_module_form_exits_0_when_clean():
+    assert _module_exit("--version") == 0
