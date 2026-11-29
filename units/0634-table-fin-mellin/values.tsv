@@ -1,0 +1,24 @@
+key	value	source
+module_lines	163	wc -l lean_stage3/Stage3/TableFinMellin.lean
+theorems_proved	5	grep -c ^theorem lean_stage3/Stage3/TableFinMellin.lean
+defs	0	grep -c ^def lean_stage3/Stage3/TableFinMellin.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/TableFinMellin.lean
+pins	3	cpow_norm_le, finMellin_hasDerivAt, finMellin_differentiable
+errors_first	3	first lake build Stage3.TableFinMellin, lines error: Stage3/TableFinMellin.lean
+roots	1	the Pi negation -id from (hasDerivAt_id x).neg left (-id) x unreduced under ring (TRAPS row 153); the other two lines are pin cascades (TRAPS row 19)
+cascade_lines	2	the two #guard_msgs pins of finMellin_hasDerivAt and finMellin_differentiable, sorryAx from the failed proof
+builds	3	lake build Stage3.TableFinMellin three times: the first, the same file again to a log for the count, the fixed file; the package build and run/build.log replayed the third
+scratch_examples	15	examples in the scratchpad file, the LOOP.md § 2 pass
+scratch_fails	1	the derivative example failed at simp only [id], no progress, before its ring ran
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: the go for this slice, written before the build
+extra_theorems	1	re_abs_le_of_ball, the ball step the block Proof line describes, not in its Theorems line
+traps_hit	1	TRAPS.md row 19, the two pin cascades
+traps_added	1	TRAPS.md row 153
+jobs_module	8655	run/build.log, lake build Stage3.TableFinMellin
+jobs_package	9044	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	25	lean_stage3/LOOP.md version line at HEAD when the loop was read
+design	table_side.md#b725	B7.2.5 A Mellin integral over a finite range is entire
+loop_edits	0	no LOOP.md edit in this unit
