@@ -1329,3 +1329,8 @@ the second evaluation. In Alpoge the `m` lifts live inside the lattice, and `m·
 built from the table whose size is computed a second way, carrying `m` copies of a row's residual at an error flat
 in `m`, with `m` near `2^(r/2)`. Sized and ruled out as that object: depths, sub-cells, bases, the alias comb,
 differencing, Legendre's formula, a sum of squares of cells (informative only from above).
+Candidate 8, sized (2026-11-29): Weil's explicit formula on the stencil. `results/O37_weil_form_on_stencil_run1.log`
+balances it exactly on a stencil test function: the arithmetic side (primes, archimedean, H(0), H(1)) reads
+2644.06379905 and the spectral side over 200 zero pairs 2644.0608711. It is a second evaluation, and its second
+side is the zeros; it bounds a row's residual only given a bound on the zeros, which is what B7.3 is for. It is the
+identity B7.2 already uses through Landau. Ruled out as the flat-error evaluation.
