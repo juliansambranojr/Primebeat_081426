@@ -1,6 +1,6 @@
 # The design loop
 
-version: 16
+version: 17
 
 What LOOP.md is for the executor, this file is for the orchestrator. One
 worksheet block, from the sketch to a briefed agent to a checked unit.
@@ -154,6 +154,10 @@ With builders in parallel, the orchestrator commits the block and its PINS entry
 brief, when no builder has a staged index. Unit 0630: its pin sat in one added hunk with two
 other builders' pins, `git add -p` could not split it, and the builder staged its lines by
 writing index blobs by hand (`git hash-object`, `git update-index --cacheinfo`).
+The git index is shared, so every writer (builders and the orchestrator) stages and commits
+under a lock: `mkdir .git/stage-lock` in a wait loop, stage, commit, `rmdir .git/stage-lock`,
+also on failure. Unit 0633: the orchestrator's commit 4cd1d679 swept up the builder's staged
+unit under the orchestrator's message, and the builder had reset the orchestrator's lines out.
 
 Relay variant (LOOP.md § 4b, from unit 0352): the first paragraph of the
 brief ends with "under the relay of LOOP.md § 4b: stop after the first

@@ -411,9 +411,9 @@ then is B7.3.
                protected theorem Convex.isPreconnected (h : Convex ℝ s) : IsPreconnected s
     Module.    `Stage3/TableLiMellin.lean`, namespace `TableLiMellin`, slug `b724`; `import Mathlib`
                (as `Stage3/Abscissa.lean` does). Pinned: K_differentiable, hasDerivAt_J, J_eq.
-    Open.      none. No dependency. Next: B7.2.5, the Mellin form of `H`.
+    Open.      none. No dependency. Next: B7.2.5, a finite-range Mellin integral is entire.
 
-### B7.2.5 A Mellin integral over a finite range is entire — SKETCH
+### B7.2.5 A Mellin integral over a finite range is entire — PROVED (unit 0634: `TableFinMellin.cpow_norm_le`, `finMellin_hasDerivAt`, `finMellin_differentiable`, with `log_abs_le`, `re_abs_le_of_ball`)
 
     Objects.   For `f` bounded and measurable on `Ioc a b`, `0 < a`:
                `Fin f a b z = ∫_{(a,b]} f y · y^(−z)`. B7.2.7 uses it for `P₀` (f = PiR, the
