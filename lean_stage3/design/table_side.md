@@ -1273,3 +1273,18 @@ The second evaluation is what Alpoge's field `E` supplies; its table counterpart
    1.0694, 1.0807 at r = 16, 24, 32, 40, climbing toward Mertens' `2e^(−γ) = 1.1229`; the fractional parts carry
    `(main − phi)/2^(r/2)` = 0.3, 12.9, 215.3, 3171.5. That term is the main term's size: the loss is about
    `2^(r/2)/r`, a size failure, so Legendre's sum over all `d ∣ P(√x)` is ruled out as `Q_r`'s second evaluation.
+
+**Alpoge's second evaluation, read (2026-11-29, `New/Reduction/ShortAndEnough.lean`).**
+The structure is a space of source forms mapped to target forms by a Poincaré map and its translates under a
+finite group `Ḡ`, with theta lifts `Θ` and a seesaw identity (`New.UpperBound.Seesaw.SeesawIdentity`).
+- Theorem A: the ramified source forms are spanned by integral forms whose images have short lifts and small index.
+- Theorem B, `enough_forms` (line 399): a set `t` of translates with
+  `#t · dim(source) ≤ 5 · d_T · log(1 + 2b²)` spans at least `(1 − 4/b²)·d_T` of the target; the proof is a
+  near-isometry and second moment (`New.Spanning.SecondMoment.SpanningTheorem`).
+- The primes enter as divisibility: `gainExponent l = ⌊gain_l − allowedLoss_l⌋` at the non-split primes
+  `l < x₁` and the level `N`, and `invGainFactor = ∏ l^(−g_l)` rescales the forms; `log c_B` carries
+  `−∑ gain_l log l`, a prime sum, into the covolume.
+So the second evaluation counts short integral vectors in a lattice whose integrality is imposed prime by
+prime. The table's counterpart needs the same two parts: a lattice built from the table, and a divisibility
+at each prime `p` up to the far row. `ParityCell.prime_dvd_cell_prime_pow` is a divisibility at `p`; it comes
+from `(p^k choose j) ≡ 0 mod p` and holds for every `N`, so it carries no prime count by itself.
