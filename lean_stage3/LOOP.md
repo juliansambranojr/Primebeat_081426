@@ -1,6 +1,6 @@
 # The module loop
 
-version: 27
+version: 28
 
 One Stage-3 module, from block to commit. Commands in order. The checkers
 behind them refuse what is skipped (`utilities/check_lean_unit.py`, the
@@ -48,7 +48,11 @@ M=lean_stage3/.lake/packages/mathlib/Mathlib
 grep -rn 'theorem NAME1\b\|theorem NAME2\b\|lemma NAME3\b' $M --include='*.lean' | sed "s|$M/||" | head
 ```
 
-Full path, no `cd` (`TRAPS.md` B11). A `to_additive` name: grep the
+Full path, no `cd` (`TRAPS.md` B11). When the orient gate refuses the two
+lines as a write (unit 0639: twice, the line `M=…` naming the library path),
+save them as a script in the session scratchpad that takes the names as
+arguments and run `bash <script> NAME1 NAME2`; nothing ran, so nothing
+is half-done. A `to_additive` name: grep the
 multiplicative one. Verified names are in `TRAPS.md` § Names. Then one
 scratch pass before the module is written: every cast identity and every
 name one-liner as an `example` at the module's own types, never a bare

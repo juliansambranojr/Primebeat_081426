@@ -92,7 +92,11 @@ below with their outcome.
                 converges at some σ < σc; standard axioms, committed with its unit.
     ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
                 commit; built beside other builders, one `lake` process at a time, staging
-                under `.git/stage-lock` only its own lines of shared files.
+                under `.git/stage-lock` only its own lines of shared files. The block lists
+                P6 (`DifferentiableOn ℂ F`) on `iteratedDeriv_eq_Mk` and its proof never uses
+                it; the module drops it there (TRAPS row 20) and keeps it on `landau_extend`.
+                The block's Proof line names `integral_mul_left`; Mathlib at the pin has
+                `integral_const_mul` (builder, unit 0639).
     DEPENDS     B7.2.8 (`TableMellinHolo`) committed.
     OUT         B7.2.10.
 

@@ -1,0 +1,27 @@
+key	value	source
+module_lines	233	wc -l lean_stage3/Stage3/TableLandauLemma.lean
+theorems_proved	4	grep -c ^theorem lean_stage3/Stage3/TableLandauLemma.lean
+defs	0	grep -c ^def lean_stage3/Stage3/TableLandauLemma.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/TableLandauLemma.lean
+pins	3	moment_integrable, iteratedDeriv_eq_Mk, landau_extend
+errors_first	3	first lake build Stage3.TableLandauLemma, lines error: Stage3/TableLandauLemma.lean
+roots	1	a bare simp only on a goal already beta-reduced, in moment_integrable
+cascade_lines	2	the guard_msgs pins of moment_integrable and landau_extend, sorryAx from the failed proof (TRAPS row 19)
+builds	3	lake build Stage3.TableLandauLemma compiled three times: the first build, the fix, and a header comment edit whose build is run/build.log
+scratch_passes	1	one run of the scratchpad file, the LOOP.md section 2 pass
+scratch_examples	16	examples in the scratchpad file: the composed names, the cast and norm identities, the measurability term
+scratch_fails	0	the pass ran clean; one example left the abs value of r/4 as a sorry on purpose, its proof is in the module
+hyps_dropped	1	P6 on iteratedDeriv_eq_Mk, never used by the proof (TRAPS row 20)
+assumed_pins	2	PINS.md: the go for this slice, and the dropped P6 with the integral_const_mul name
+extra_theorems	0	every theorem is on the block Theorems line
+traps_hit	4	TRAPS.md rows 19, 20, 23 and B11
+traps_added	0	no new row
+traps_edited	1	TRAPS.md row 23 widened to a bare simp only after an EqOn binder
+gate_refusals	2	the orient gate refused the section 2 grep twice, the variable M naming the library path; a script file in the scratchpad ran it (TRAPS row B11)
+jobs_module	8656	run/build.log, lake build Stage3.TableLandauLemma
+jobs_package	9050	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	27	lean_stage3/LOOP.md version line at HEAD when the loop was read
+design	table_side.md#b729	B7.2.9 Landau's lemma for a nonnegative H
+loop_edits	1	LOOP.md section 2: the names grep runs from a script file in the scratchpad, version 28

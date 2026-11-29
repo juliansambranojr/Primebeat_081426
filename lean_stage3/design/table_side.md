@@ -752,7 +752,7 @@ Generic in `H`, so it needs nothing of the rung and B7.2.9 (Landau's lemma) quot
                Pinned: Mk_integrable, Mk_hasDerivAt, iteratedDeriv_Mk, Mk_real.
     Open.      none. No dependency. Next: B7.2.9, Landau's lemma for a nonnegative H.
 
-### B7.2.9 Landau's lemma for a nonnegative H — SKETCH
+### B7.2.9 Landau's lemma for a nonnegative H — PROVED (unit 0639: `TableLandauLemma.moment_integrable`, `iteratedDeriv_eq_Mk`, `landau_extend`, with `exp_series_pointwise`; `iteratedDeriv_eq_Mk` drops P6, unused (TRAPS row 20), and the block's `integral_mul_left` is `integral_const_mul`)
 
 If H ≥ 0, its Mellin integral converges right of σc, and the transform continues
 holomorphically to a disc around σc, then it converges somewhat left of σc. Generic in H;
