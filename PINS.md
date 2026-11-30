@@ -22,6 +22,16 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-30 · table_side.md B7.3c: Candidate 14, Chebyshev's factorial ratios, sized against T1-T4
+
+    DONE        Candidate 14 written after Candidate 13 in lean_stage3/design/table_side.md: where the residual
+                enters (T2), whether the main amounts match (T3), the error in m (T4); the
+                Diamond-Montgomery-Vorhauer filter stated with its source; queue item B2 receipt; a commit.
+    ASSUMED     Julian's overnight queue, item B2. The DMV paper (Math. Ann. 334, 2006) is not in the repo; its
+                statement is from my reading of the literature, and the entry says so. No run: sizing only.
+    DEPENDS     B7.3c (commit 8fbe5328); Candidate 11 (unit 0645) for the Chebyshev family.
+    OUT         Any Lean; a new unit; pushing.
+
 ### 2026-11-30 · Decision unit: how far Legendre's formula in the kernel reaches on the pi list
 
     DONE        A decision unit: the per-term build times of rows 24 and 25 (unit 0623's build outputs) sized per

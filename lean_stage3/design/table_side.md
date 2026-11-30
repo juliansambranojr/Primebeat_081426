@@ -1432,6 +1432,28 @@ at every size measured, so the share per variable is the one-variable share (uni
 of weights reaching it is Pritsker's open Problem 1.4 (unit 0675); a full answer gives the prime number theorem at most.
 Ruled out as B7.3's second evaluation.
 
+**Candidate 14, sized (2026-11-30; no run): Chebyshev's factorial ratios with weights, the form T3 asks for.** Not
+yet in the repo: a grep for Diamond, Erdős, Sylvester and "factorial ratio" in this file, `map/ALL.md` and `units/`
+found nothing. The integer side is `X_N = ∏_k ⌊N/k⌋!^(a_k)` with integer weights `a_k`, `Σ a_k/k = 0`. Legendre gives
+`log X_N = Σ_n Λ(n)·w(N/n)` with the step function `w(t) = Σ_k a_k ⌊t/k⌋`.
+- T2, where the residual enters. On the finite side: with `w = 1` on `[1, k₀)` and `w ≥ 0` past it, `ψ(N) − ψ(N/k₀)`
+  is at most `log X_N`, an upper bound on one row. The residual enters once, with no factor `m`: the structure is one
+  integer and has no copies.
+- T3, the main amounts. Stirling gives `log X_N = A·N + O(K·log N)` with `A = −Σ a_k·log k/k`; T3 needs `A` equal to the
+  row's main amount `1 − 1/k₀`. Chebyshev's weights `(1, −1, −1, −1, +1)` on `k = 1, 2, 3, 5, 30` reach
+  `A ≈ 0.921`. Weights with `A` as close to the main amount as wanted exist, but the known proof of that fact uses
+  the prime number theorem (Diamond and Erdős, 1980, from my reading; the paper is not in the repo).
+- T4. The positivity step drops every `n` with `w(N/n) > 0` past `k₀`, a loss of order `N` at each fixed set of
+  weights. It falls only as `A` comes near the main amount, so `E/m` is not `C·2^(rθ)` for any `θ < 1`.
+- The filter. Diamond, Montgomery and Vorhauer (Math. Ann. 334, 2006; from my reading, not in the repo) build a
+  Beurling system whose integer count is `κx + O(x^θ)` with `θ < 1` and whose primes oscillate by more than any
+  power saving. `log X_N`, `⌊N/k⌋` and `w ≥ 0` are Chebyshev identities and positivity; they hold in that system
+  too. So no choice of weights gives T4 at `θ < 1`.
+Ruled out by the filter. The filter also says what any candidate past Candidate 14 needs: a property of the integers
+that a Beurling system lacks. Alpoge's proof has one, the characters and the field (`primeRemainder` twists by
+`quadTwist ψ d`, `PrimeSums.lean` header). Candidate 13 has another, the additive structure of polynomials, and fails
+T3. The table's characters are the twisted table's (B8).
+
 ### B8 The twisted table, closed by the table's own Landau — BUILT (path 2)
 
 Path 1 is built: `analysis/2026-11-28/lean_rh/TwistedTable.lean` (commit 030f8086, standard axioms) proves
