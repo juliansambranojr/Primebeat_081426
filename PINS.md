@@ -22,6 +22,16 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-30 · Unit: the odd copies on the criterion's twisted count, character by character
+
+    DONE        A measurement unit holding twisted_copies.py and its row averages (twisted_summary.py), rerun under
+                `lab run`: the 16 characters of the twisted weight at q = 16, d = 7, each identity checked, far terms
+                per copy at rows 10-17; lab check passing; a commit.
+    ASSUMED     "Yes" takes the offer to log the run; q = 16, d = 7 as a small model of the criterion's form
+                (18480 | q leaves too few primes below 2^24); one unit; type measurement.
+    DEPENDS     Nothing.
+    OUT         Lean; pushing.
+
 ### 2026-11-30 · Decision unit: the criterion's input is the forward-and-back sum the odd copies amplify
 
     DONE        A decision unit: Alpoge's primeRemainder carries the weight 1/(s(1-s)) at each zero, the weight
