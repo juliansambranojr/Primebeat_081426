@@ -1,0 +1,11 @@
+# check_prose_source.py  2026-11-30T08:01:34Z
+# unit: 0669-lean-constant-in-the-copies
+# sources searched: 1211
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:41619
+  Source: session transcript, 2026-11-29
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:67445
+  # psi(y) = y - sum_rho y^rho/rho - log(2 pi) - (1/2) log(1 - y^-2). Test the constant: smooth part y...
+
+# 2 found, 0 missing

@@ -22,6 +22,15 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · Unit: the lean's source, log 2π in the smooth part of the far terms
+
+    DONE        A measurement unit holding lean_source.py, rerun under `lab run`: the far terms of the odd
+                copies with log 2π added to the smooth part, at rows ten and twelve; lab check passing; a commit.
+    ASSUMED     "log it" takes the offer to log lean_source.py; one unit; type measurement; "go" takes the next
+                piece named, the row-ten leftover lean, run after the commit.
+    DEPENDS     Nothing.
+    OUT         Lean; pushing.
+
 ### 2026-11-29 · Unit: Alpoge's move with table parts, the odd-multiplier copies of Chebyshev's identity
 
     DONE        A measurement unit holding odd_lifts.py and rate_units.py, rerun under `lab run`: the copies
