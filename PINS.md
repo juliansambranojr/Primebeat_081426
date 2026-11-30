@@ -22,6 +22,27 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-30 · Decision unit: how far Legendre's formula in the kernel reaches on the pi list
+
+    DONE        A decision unit: the per-term build times of rows 24 and 25 (unit 0623's build outputs) sized per
+                row and extrapolated; the row where Legendre's formula, one term per file, stops; what that leaves
+                of StmtPiData26; lab check passing; a commit; queue item A2 updated.
+    ASSUMED     Julian's overnight queue, item A2; growth per row read from two rows only; Meissel-Lehmer
+                (lean/MeisselLehmer.lean) proved but not built into a row, so not sized by measurement.
+    DEPENDS     Unit 0623.
+    OUT         Building row 26 (after the Census25 port, one lake at a time); pushing.
+
+### 2026-11-30 · Port: lean/Census25 into the kernel analysis/2026-11-28/lean_rh
+
+    DONE        The import closure of Census25 in lean/ (1862 modules) copied unchanged into
+                analysis/2026-11-28/lean_rh/census25/, a lean_lib "Census" with srcDir census25 and the closure as
+                roots; `lake build Census25` exit 0 on v4.37; each proof change recorded in PORT_TABLE.md; a commit;
+                queue item A1 marked DONE.
+    ASSUMED     Julian's overnight queue, item A1, and his 2026-11-29 port queue ("We can port that over at night");
+                module names kept, so imports stay unchanged.
+    DEPENDS     The kernel's Mathlib build (GRH's dependency) in place.
+    OUT         Statement changes; joining Census25 and TableClose in one module; pushing.
+
 ### 2026-11-30 · Design: B7.3c, the target for a table lattice in place of star_inequality
 
     DONE        table_side.md B7.3c after Candidate 12: T1-T4 read from star_inequality (MainInequality.lean:93),
