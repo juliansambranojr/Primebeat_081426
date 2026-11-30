@@ -1654,6 +1654,23 @@ Built 2026-11-29, unit 0657. `TableDepthSix.lean` checked on the first build; `l
 
 ### B13 No zero anywhere past (20,6) — DESIGN (target frozen; Fixes 1–3 written; the corner open; nothing built)
 
+**Correction (2026-11-29, later the same day). B13 was written without searching `lean/` and `lean_stage3/`; most of
+it was already proved.** What holds, each checked twice this session:
+- `lean/Capstone.lean:50` `only_four_zeros_outside_corner26`: with `Census25.StmtPiData26` (the π list on rows
+  26 … 92) and `WeakDepths.StmtRoute13`, every zero of the true table outside `OpenCorner` is one of the four.
+  `lake build Capstone` 9890 jobs, exit 0; its `#guard_msgs` pins the three standard axioms.
+- `StmtRoute13` is proved with no hypothesis in the kernel: `analysis/2026-11-28/lean_rh/RHApply.lean` `route13`
+  (`RouteSharp.weakWindow13_of_RH` on the RH proof's `riemannHypothesis`); `lake build RHApply` 23438 jobs, exit 0,
+  axioms `propext, Classical.choice, Quot.sound`. `utilities/check_weld.py` reads `weakWindow13_of_RH -> StmtRoute13`
+  WELD OK; the kernel's `RouteTight` states it character for character as `lean_stage3`'s.
+- So rows to 25 (Census25), rows to 92 (the census on the π list), depths 1 … 16 past row 92 (`WeakDepths`) and the
+  lines `r ≥ 4d + 30` and, from depth 30, `r ≥ 3.7d + 39`, are done. B13a.1 (`6d + 74`) is weaker than those lines and
+  is dropped. B13b (the Census25 port) is wanted only to put the capstone in one build.
+
+**What is open, all of it:** (1) `StmtPiData26`, the π values `π(2^n)` for `26 ≤ n ≤ 92` as data, not certified in
+Lean; (2) `OpenCorner r d`: `17 ≤ d`, `93 ≤ r`, `r < 4d + 30`, and `r < 3.7d + 39` when `d ≥ 30` — no zero there.
+The text below predates this correction; its corner analysis and Fix 3 (moving the line toward `3.54d`) still apply.
+
 Julian, 2026-11-29: "No zero anywhere", and yes to the reading "after (20,6), no depth's crossing lands exactly on
 0". Units 0658 to 0660.
 

@@ -22,6 +22,17 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · "Build the lean proof": what is built, checked twice; B13 corrected
+
+    DONE        A sweep of lean/, lean_stage3/ and the kernel for every table piece; the capstone
+                (`lake build Capstone`) and the kernel's `route13` (`lake build RHApply`, axioms)
+                built and checked twice, the weld checked; B13 in table_side.md corrected to what
+                exists; a commit. Nothing new built where the math is done.
+    ASSUMED     "Build the lean proof now" means the four-zeros theorem as far as it goes; the sweep
+                found it built, so the work is the checks and the correction.
+    DEPENDS     Julian's word on the two open inputs (the π list 26 … 92, the open corner).
+    OUT         Porting the capstone into the kernel; any corner work; pushing.
+
 ### 2026-11-29 · Unit: Chebyshev's move on the table (motivation)
 
     DONE        A motivation unit following 0662: Chebyshev's move as one object, a sieve and an exact
