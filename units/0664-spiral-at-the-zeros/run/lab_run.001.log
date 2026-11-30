@@ -1,0 +1,42 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-30T05:24:49Z
+== zeros
+  2_1    cell       0 smooth       1.92 zeros(60)      -0.08 recon       1.84  top(k,|amp|,angle): [(1, 6.99, 1.615), (7, 6.55, 1.575), (10, 6.5, 1.568)]
+  4_1    cell       0 smooth       0.98 zeros(60)      -0.68 recon       0.30  top(k,|amp|,angle): [(1, 0.76, 2.688), (2, 0.38, 4.444), (4, 0.3, 5.147)]
+  8_3    cell       0 smooth       2.05 zeros(60)      -3.45 recon      -1.40  top(k,|amp|,angle): [(1, 4.18, 3.893), (7, 1.54, 2.123), (2, 1.51, 0.815)]
+  20_6   cell       0 smooth     453.43 zeros(60)    -409.22 recon      44.22  top(k,|amp|,angle): [(1, 460.31, 1.654), (7, 178.25, 3.083), (10, 147.12, 0.611)]
+== near
+  13_5   cell       1 smooth      10.15 zeros(60)      -8.18 recon       1.97  top(k,|amp|,angle): [(1, 39.68, 2.321), (7, 15.14, 5.638), (10, 12.49, 4.129)]
+  15_4   cell      25 smooth      77.59 zeros(60)     -50.70 recon      26.89  top(k,|amp|,angle): [(1, 38.27, 3.24), (7, 14.35, 5.856), (2, 12.09, 2.665)]
+  17_5   cell      24 smooth     133.90 zeros(60)     -83.55 recon      50.34  top(k,|amp|,angle): [(1, 114.36, 3.83), (7, 43.58, 5.996), (10, 35.95, 3.9)]
+== neighbours
+  19_6   cell     343 smooth     235.56 zeros(60)     113.31 recon     348.87  top(k,|amp|,angle): [(1, 345.91, 4.42), (7, 133.97, 6.136), (10, 110.58, 3.81)]
+  21_6   cell    1713 smooth     874.00 zeros(60)     801.11 recon    1675.11  top(k,|amp|,angle): [(1, 614.7, 5.171), (7, 238.0, 0.03), (10, 196.44, 3.696)]
+  20_5   cell     623 smooth     945.44 zeros(60)    -290.74 recon     654.70  top(k,|amp|,angle): [(1, 267.58, 1.815), (7, 101.93, 3.121), (10, 84.08, 0.587)]
+  20_7   cell    -343 smooth     217.87 zeros(60)    -522.53 recon    -304.65  top(k,|amp|,angle): [(1, 792.34, 1.493), (7, 311.92, 3.045), (10, 257.6, 0.636)]
+  19_5   cell     623 smooth     492.01 zeros(60)     118.48 recon     610.49  top(k,|amp|,angle): [(1, 200.76, 4.581), (7, 76.49, 6.174), (10, 63.1, 3.786)]
+first-zero angle at 40 random cells (sorted): [0.05, 0.12, 0.18, 0.42, 0.5, 0.6, 1.09, 1.33, 1.39, 1.65, 2.38, 2.69, 2.91, 3.53, 3.65, 3.7, 4.02, 4.06, 4.07, 4.26, 4.61, 4.65, 4.66, 4.69, 4.71, 4.83, 4.87, 4.9, 4.99, 5.0, 5.12, 5.24, 5.36, 5.42, 5.62, 5.71, 5.81, 5.95, 6.2, 6.24]
+  2_1: first-zero angle 1.615  amp 6.99
+  4_1: first-zero angle 2.688  amp 0.76
+  8_3: first-zero angle 3.893  amp 4.18
+  20_6: first-zero angle 1.654  amp 460.31
+  13_5: first-zero angle 2.321  amp 39.68
+  15_4: first-zero angle 3.240  amp 38.27
+  17_5: first-zero angle 3.830  amp 114.36
+== zeros
+  (2,1) cell      0 smooth      0.34 family      0.27 rest    -0.32 recon      0.29 | family |F|  6958.13 angle 1.571 Re/smooth 0.773
+  (4,1) cell      0 smooth      1.02 family     -0.86 rest     0.24 recon      0.40 | family |F|     2.04 angle 4.277 Re/smooth -0.844
+  (8,3) cell      0 smooth      2.04 family     -4.47 rest     0.52 recon     -1.91 | family |F|     4.74 angle 2.805 Re/smooth -2.189
+  (20,6) cell      0 smooth    453.42 family   -389.38 rest    -3.76 recon     60.28 | family |F|   510.08 angle 2.439 Re/smooth -0.859
+== near_misses
+  (13,5) cell      1 smooth     10.15 family    -11.93 rest    -2.27 recon     -4.05 | family |F|    52.93 angle 1.798 Re/smooth -1.175
+  (15,4) cell     25 smooth     77.57 family    -54.30 rest     1.64 recon     24.91 | family |F|    55.93 angle 3.383 Re/smooth -0.7
+  (17,5) cell     24 smooth    133.89 family    -86.71 rest    -4.78 recon     42.39 | family |F|   149.72 angle 4.095 Re/smooth -0.648
+== neighbours
+  (19,6) cell    343 smooth    235.55 family     91.22 rest     8.99 recon    335.76 | family |F|   298.38 angle 5.023 Re/smooth 0.387
+  (21,6) cell   1713 smooth    873.99 family    731.11 rest   -12.97 recon   1592.13 | family |F|   854.04 angle 5.740 Re/smooth 0.837
+  (20,5) cell    623 smooth    945.41 family   -281.44 rest     2.60 recon    666.57 | family |F|   335.57 angle 2.566 Re/smooth -0.298
+  (20,7) cell   -343 smooth    217.87 family   -480.60 rest   -12.75 recon   -275.48 | family |F|   779.40 angle 2.235 Re/smooth -2.206
+family angle at 60 random cells: [0.15, 0.2, 0.23, 0.58, 0.61, 0.93, 0.98, 1.11, 1.12, 1.14, 1.37, 1.69, 1.83, 1.89, 1.96, 1.97, 2.02, 2.46, 2.48, 2.72, 2.79, 3.19, 3.27, 3.31, 3.33, 3.47, 3.55, 3.59, 3.72, 3.83, 3.9, 4.11, 4.11, 4.15, 4.17, 4.22, 4.25, 4.28, 4.29, 4.36, 4.36, 4.38, 4.41, 4.42, 4.61, 4.62, 4.69, 4.72, 4.84, 4.87, 5.01, 5.3, 5.53, 5.58, 5.59, 5.72, 5.8, 6.02, 6.12, 6.14]
+family Re/smooth at 60 random cells: [np.float64(-3937.54), np.float64(-704.91), np.float64(-184.33), np.float64(-47.05), np.float64(-45.7), np.float64(-38.47), np.float64(-11.23), np.float64(-8.27), np.float64(-5.73), np.float64(-5.16), np.float64(-4.47), np.float64(-0.79), np.float64(-0.46), np.float64(-0.2), np.float64(-0.14), np.float64(-0.11), np.float64(-0.1), np.float64(-0.06), np.float64(-0.05), np.float64(-0.05), np.float64(-0.02), np.float64(-0.01), np.float64(-0.01), np.float64(-0.0), np.float64(-0.0), np.float64(-0.0), np.float64(-0.0), np.float64(0.0), np.float64(-0.0), np.float64(-0.0), np.float64(-0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(-0.0), np.float64(0.0), np.float64(0.0), np.float64(-0.0), np.float64(-0.0), np.float64(-0.0), np.float64(0.0), np.float64(-0.0), np.float64(-0.0), np.float64(0.01), np.float64(0.01), np.float64(0.02), np.float64(0.03), np.float64(0.07), np.float64(0.08), np.float64(0.2), np.float64(0.97), np.float64(4.28), np.float64(10.2), np.float64(15.49), np.float64(102.46), np.float64(106.03), np.float64(292.43), np.float64(497.4), np.float64(614.93), np.float64(5330.65)]
+# exit 0 after 3.251s, ended 2026-11-30T05:24:52Z

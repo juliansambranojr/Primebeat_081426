@@ -22,6 +22,16 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · Unit: the spiral of the zeta zeros at the four zeros (measurement)
+
+    DONE        A unit following 0663 holding the two spiral runs (one zero at a time, 60 zeros; the
+                harmonic family of unit 0609, 2000 zeros) at the four zeros, three near misses and the
+                (20,6) neighbours, rerun under `lab run`, with values.tsv and `lab check` passing; a commit.
+    ASSUMED     "Yes" takes the one-line offer to log the two spiral runs; type measurement as unit 0662;
+                the π list is unit 0662's copy; the zeros are imported/twin_count/zeros1.txt, read in place.
+    DEPENDS     Nothing.
+    OUT         Sealing; any verdict or outcome; new runs beyond the two scripts; pushing.
+
 ### 2026-11-29 · "Build the lean proof": what is built, checked twice; B13 corrected
 
     DONE        A sweep of lean/, lean_stage3/ and the kernel for every table piece; the capstone
