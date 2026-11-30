@@ -22,6 +22,15 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-30 · Decision unit: the criterion's input is the forward-and-back sum the odd copies amplify
+
+    DONE        A decision unit: Alpoge's primeRemainder carries the weight 1/(s(1-s)) at each zero, the weight
+                of A(r) in unit 0670, so the criterion already takes a one-sided bound on that sum, twisted and on
+                real x; step 4's target stays StmtRowsUpper; lab check passing; a commit.
+    ASSUMED     "Yes" takes the offer to log the reading as a decision unit; no run.
+    DEPENDS     Nothing.
+    OUT         The odd copies on the twisted count (named, not run); Lean; pushing.
+
 ### 2026-11-30 · Unit: the far terms from the zeros, and Chebyshev's identity in rows
 
     DONE        A measurement unit holding far_from_zeros.py and identity_in_rows.py, rerun under `lab run`:
