@@ -22,6 +22,15 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · Unit: what Pascal's rule says about a zero in the corner
+
+    DONE        A measurement unit logging the scratch run: the rule holds for any rows (squares give
+                zero past depth 2); at each of the four zeros the two parents are equal and opposite;
+                the corner d < r < 6d+74 to row 92 split by the parents' signs. lab check; a commit.
+    ASSUMED     "Log it" is the go for this run only, as a measurement unit following 0660.
+    DEPENDS     The π list of unit 0643 (copied as in 0658, 0659).
+    OUT         Any new argument for the corner. Building B13. Pushing.
+
 ### 2026-11-29 · B13 design and the exploration's units: no zero anywhere past (20,6)
 
     DONE        Block B13 in `table_side.md`: the target frozen as Julian confirmed it (every zero

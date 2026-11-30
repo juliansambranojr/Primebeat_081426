@@ -1,0 +1,4 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-30T03:13:28Z
+{"rows_to": 92, "zeros": ["2_1", "4_1", "8_3", "20_6"], "zero_parents": {"2_1": {"left": 1, "below": -1}, "4_1": {"left": 1, "below": -1}, "8_3": {"left": 5, "below": -5}, "20_6": {"left": 343, "below": -343}}, "corner_cells": 4165, "corner_same_sign": 1294, "corner_differ": 2780, "corner_edge": 91, "differ_by_depth": {"1": 4, "3": 6, "6": 13, "10": 22, "15": 33}, "differ_max_per_depth": 59, "squares_rows_to": 29, "squares_nonzero_from_depth3": 0}
+# exit 0 after 0.024s, ended 2026-11-30T03:13:28Z
