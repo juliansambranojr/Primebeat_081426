@@ -1,0 +1,4 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-30T00:53:16Z
+{"cells": {"2_1": {"prime": 0, "composite": 1, "sum": 1, "power": 1, "identity": true}, "4_1": {"prime": 0, "composite": 4, "sum": 4, "power": 4, "identity": true}, "8_3": {"prime": 0, "composite": 16, "sum": 16, "power": 16, "identity": true}, "20_6": {"prime": 0, "composite": 8192, "sum": 8192, "power": 8192, "identity": true}, "21_6": {"prime": 1713, "composite": 14671, "sum": 16384, "power": 16384, "identity": true}, "30_10": {"prime": -23303, "composite": 547591, "sum": 524288, "power": 524288, "identity": true}}, "depth6_start_rows": {"-1": 0, "0": 0, "1": 1, "2": -5, "3": 11, "4": -15, "5": 18, "6": -24, "7": 31, "8": -31, "9": 25}, "depth6_rows_1_6_nonzero": true}
+# exit 0 after 0.022s, ended 2026-11-30T00:53:16Z

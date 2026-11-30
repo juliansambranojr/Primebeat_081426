@@ -1,0 +1,11 @@
+{
+ "loss_per_depth_relative": 3.0,
+ "loss_per_depth_sqrt": 3.4142,
+ "loss_per_depth_gamma1": 3.3569,
+ "slope_relative_under_rh": 4.17,
+ "slope_sqrt": 3.543,
+ "slope_gamma1": 3.494,
+ "slope_hw": 3.885,
+ "slope_band_toinfinity": 6,
+ "frontier_slope_unit0643_row92": 2.875
+}

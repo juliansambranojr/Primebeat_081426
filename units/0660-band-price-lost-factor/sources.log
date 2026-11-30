@@ -1,0 +1,20 @@
+# check_prose_source.py  2026-11-30T00:56:55Z
+# unit: 0660-band-price-lost-factor
+# sources searched: 1206
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:41619
+  Source: session transcript, 2026-11-29
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:56445
+  I'm saying yes to ""No zero past (20,6)" then means that after (20,6), no depth's crossing lands exa...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:56491
+  yes to this and the previous units a tests not logged while we explored this
+
+FOUND  session/239bcfc4-3f58-4a42-9d69-883380858005.jsonl:557
+  def EhighRel (r : ℤ) (n : ℕ) (ρ : ℝ) : ℝ :=
+
+FOUND  session/239bcfc4-3f58-4a42-9d69-883380858005.jsonl:1085
+  ρ * (2 : ℝ) ^ (r : ℝ) * (3 / 2) ^ n
+
+# 5 found, 0 missing

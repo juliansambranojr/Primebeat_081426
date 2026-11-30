@@ -22,6 +22,23 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · B13 design and the exploration's units: no zero anywhere past (20,6)
+
+    DONE        Block B13 in `table_side.md`: the target frozen as Julian confirmed it (every zero
+                of the π table, every depth, one of the four; read as no crossing landing on 0 after
+                (20,6)), split into rows to 92, past the frontier, before the frontier; breaks
+                written; nothing built. Units for the session's unlogged tests (the counterweight
+                at the four zeros, the depth-6 start rows, the signs by depth, the smooth table's
+                signs), and a decision unit for the lost factor in the band's price. lab check on
+                each; a commit.
+    ASSUMED     "yes to this and the previous units a tests not logged" is the go for B13, the
+                decision unit, and logging every test run in Python since unit 0657. Units 0643
+                (the frontier) and 0609 (the harmonics family) already hold part of it; the new
+                units cite them and repeat none of their keys.
+    DEPENDS     `lean/ToInfinity.lean` (the band, the census), `CONTEXT.md` (the pair identity),
+                units 0643, 0609.
+    OUT         Building any of B13. The overnight port queue (Census25, π(2^n) past 25). Pushing.
+
 ### 2026-11-29 · B12b: the (20,6) zero from the chain, depth 6 with no zero from row 80 on
 
     DONE        Block B12b in `table_side.md`, designed and broken before the build; built in the

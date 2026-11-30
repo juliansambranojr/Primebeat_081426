@@ -1,0 +1,20 @@
+# check_prose_source.py  2026-11-30T00:54:30Z
+# unit: 0658-counterweight-four-zeros
+# sources searched: 1206
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:41619
+  Source: session transcript, 2026-11-29
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:55822
+  But it wouldn't prove it's the only zero
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:56177
+  Yeah but are you looking at it with the composite table as the counterweight?
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:56491
+  yes to this and the previous units a tests not logged while we explored this
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:56926
+  def M(m): return 0 if m <= 0 else 2 ** (m - 1) - N(m)
+
+# 5 found, 0 missing

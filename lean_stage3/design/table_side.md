@@ -1639,8 +1639,9 @@ can be read from the chain. `Stage3/TableRoute.lean`, `cell_ne_zero_of_RH`: RH a
 - P4, parity. **Break 3:** the depth-6 cell is `Σ_{k ≤ 7} (−1)^k (7 choose k) π(2^(r−k))`, and every `(7 choose k)`
   is odd, so the cell is congruent mod 2 to the sum of eight values of `π(2^n)`. An odd cell is nonzero. The
   parities to row 93 come from the C route (unit 0626), with no Lean proof. Not built.
-**Break 4.** Rows below 7: the cell reads rows at or below 0, where `rowN` is 0, so those cells are 0 by the
-construction. The statement starts at row 7, as `Census25` does (`d < r`).
+**Break 4.** Rows below 7: the cell reads some rows at or below 0, where `rowN` is 0. Corrected 2026-11-29 (unit
+0658): rows 1 to 6 are not 0 (1, −5, 11, −15, 18, −24); rows 0 and below are 0, the table having no rows there. The
+statement starts at row 7, as `Census25` does (`d < r`).
 
 Pieces, in `analysis/2026-11-28/lean_rh/TableDepthSix.lean`:
 - B12b.1 `ne_zero_from_80`: `80 ≤ r → tableFrom rowN r 6 ≠ 0`, no hypothesis.
@@ -1650,3 +1651,49 @@ Pieces, in `analysis/2026-11-28/lean_rh/TableDepthSix.lean`:
 Built 2026-11-29, unit 0657. `TableDepthSix.lean` checked on the first build; `lake build Twisted` with
 `TableDepthSix` as a root exits 0. `ne_zero_from_80` and `only_zero_20` read the standard three axioms.
 `StmtDepthSixLow` stays a hypothesis: rows 7 to 25 are `lean/`'s (P2), rows 26 to 79 open (P3).
+
+### B13 No zero anywhere past (20,6) — DESIGN (target frozen; nothing built)
+
+Julian, 2026-11-29: "No zero anywhere", and yes to the reading "after (20,6), no depth's crossing lands exactly on
+0". Units 0658 to 0660.
+
+**Target.** For every `d ≥ 1` and `r > d`: `Construction.tableFrom rowN r d = 0 → (r, d) ∈ {(2,1), (4,1), (8,3),
+(20,6)}`, with no hypothesis, in the kernel. `lean/ToInfinity.lean` holds the same statement on `v4.28.0` with two
+inputs: the π list to row 92 (`StmtPiData`) and a relative-error bound past row 92 (`only_four_zeros`,
+`only_four_zeros_band`).
+
+**What the target reads.** The prime cell and the composite cell add to `2^(r−1−d)` at every cell (`CONTEXT.md`, the
+pair identity; unit 0658), so a zero is a cell where the composites carry the whole power of two. Along the rows,
+each depth swings in sign while the residual outweighs the halved main term, then turns positive; the smooth table
+does not swing (unit 0659). **Break 0, of the reading Julian confirmed:** the four zeros are not crossings. Each is
+a touch, a positive cell on both sides, after its depth's last negative row (unit 0659). The target is unchanged;
+in its reading, "no crossing lands on 0" becomes "no cell lands on 0, in a swing or in a touch".
+
+**Regions.** From unit 0660, slopes `r/d` with constants dropped.
+- R1, rows to 92, every depth. Finite.
+- R2, past row 92, past the square-root ceiling (`r/d` above about 3.54). A size route.
+- R3, past row 92, between the frontier (`r/d` about 2.9 at row 92, unit 0643) and the ceiling. Positive cells that
+  a ceiling bound does not reach.
+- R4, past row 92, before the frontier. The swing region; the residual outweighs the main term.
+
+**Paths.**
+- P1 (R1). `ToInfinity.census_zero` from the π list. Rows to 25 have no input (`Census25`); rows 26 to 92 need
+  `StmtPiData26`. **Break 1:** the π list past row 25 has no Lean proof, and Lean cannot sieve to `2^92`; it needs a
+  count whose output Lean checks. The overnight queue (Census25's port and π(2^n) past 25). Not built.
+- P2 (R2). RH in the kernel, the explicit formula's square-root bound (`Nonvanishing.error_bound`, `Ehigh`) at every
+  depth, the gate. **Break 2:** the kernel's gate is depth 6 from row 80 (`GateEval.gate_hyp_of_RH`); every depth
+  needs the bound with its constant uniform in `d`. **Break 3:** the gate's window condition `2d ≤ log 2·(r − d − 1)`
+  holds only from `r/d` about 3.885 (unit 0660), above the ceiling's 3.54; the main term's lower bound has to be
+  redone for the cells between. Open.
+- P3 (R3). **Break 4:** a ceiling of the triangle kind treats every zero at its worst factor; the cells here are
+  positive with the residual below the main term only through cancellation among the zeros. Size by the worst
+  factor fails here by construction. Open; needs the exact factor per zero, summed over the zeros (unit 0609's
+  family near the odd harmonics of `π/log 2`), or the route of P4.
+- P4 (R4). **Break 5:** the cells are large and swing; a zero is an exact landing on an integer, which no size bound
+  can exclude. The route is arithmetic. Candidates, each to be broken before any build: the composite
+  counterweight (a zero is the composite cell equal to `2^(r−1−d)`, and the composites of row `r` are fixed by the
+  primes of the rows to `r/2`, `runs.md` R10); parity by Lucas (`C(d,k)` odd exactly when the bits of `k` sit in
+  those of `d`, so the cell is congruent mod 2 to a sum of `π(2^n)` over those `k`). Open.
+
+**Pieces.** None until P2's breaks 2 and 3 and a route for P3 and P4 are written and broken. Unit 0660 records the
+decision.
