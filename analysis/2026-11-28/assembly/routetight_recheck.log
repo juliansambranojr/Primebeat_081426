@@ -1,0 +1,6 @@
+Stage3/RouteTight.lean:122:5: warning: Variable name `hc4n` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RECHECK EXIT 0 seconds 5

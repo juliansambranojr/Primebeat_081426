@@ -1,0 +1,8 @@
+Chain exit=0 seconds=19 errors=0 warnings=2
+PairIdentity exit=0 seconds=1 errors=0 warnings=0
+Census25 exit=0 seconds=5 errors=0 warnings=0
+WeakDepths exit=0 seconds=17 errors=0 warnings=0
+Capstone exit=0 seconds=7 errors=0 warnings=0
+Sat Nov 28 20:05:20 PST 2026
+Lean (version 4.28.0, arm64-apple-darwin24.6.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+RouteTight (lean_stage3) exit=0 seconds=5 errors=0; build of imports exit 0 in 55 s, mostly replayed; pin weakWindow13_of_RH: propext, Classical.choice, Quot.sound

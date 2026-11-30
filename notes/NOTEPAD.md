@@ -862,3 +862,4 @@ grep 'entry 1'                   # all lines pointing at notebook entry 1
 - [open]   2026-11-25  Decision (unit 0535): two IBPs close the off-diagonal only for theta < 1/6; IBP j times, j > (1+2theta)/(1-2theta), needs (4.3) for all j.
 - [open]   2026-11-25  Every order PROVED (unit 0536, `ApproxDerivAll`): V smooth in t, (4.3) for all j; ibp_iter for any j. Carries out decision 0535.
 - [open]   2026-11-25  Off-diagonal CLOSED (unit 0537, `OffDiagClose`): smooth windows to every order; StmtOffDiagAll for every theta < 1/2. Remaining in A: StmtDiag, StmtX, operator, unsmoothing.
+- [open]   2026-11-30  Branch `claude/corner-cloud` (pushed, not merged here) holds units 0640-0652 (corner bounds, parity, edge excess, preregs O100-O104); its numbers 0640-0649 are used here by other units (0640-table-phi ... 0649-principal-character-from-zeta). A merge needs those ten renumbered.
