@@ -22,6 +22,17 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-30 · Decision unit: adversaries under exact counts at the square-root spacing
+
+    DONE        A decision unit: at spacing 2^floor(r/2) in row r, a drift grid to row 24 (shares -0.07..0.07), a probe
+                of every window's forced prime count to row 20, a per-row greedy adversary and a per-window greedy
+                adversary, both directions, to rows 16, 20 and 22; the largest move of pi(2^r) from the real pi in
+                units of 2^(r/2); lab run; lab check; a commit on Julian's word.
+    ASSUMED     Julian, 2026-11-30: "The next real test is the per-window adversary, run as far past row 22 as the
+                cost allows." Real primes below 2^10. Greedy adversaries; lookahead to row R with smooth continuation.
+    DEPENDS     Unit 0681.
+    OUT         Rows past 24; a proof of the mechanism; a verdict.
+
 ### 2026-11-30 · Decision unit: fake primes held to exact counts finer than the square root
 
     DONE        A decision unit: exact counts at points 2^(floor(r/2)-k) apart in row r, k = 0..3; placements top,
