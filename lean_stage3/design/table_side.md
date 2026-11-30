@@ -1454,6 +1454,26 @@ that a Beurling system lacks. Alpoge's proof has one, the characters and the fie
 `quadTwist ψ d`, `PrimeSums.lean` header). Candidate 13 has another, the additive structure of polynomials, and fails
 T3. The table's characters are the twisted table's (B8).
 
+**Candidate 15, sized (2026-11-30; no run): the large sieve and Selberg's sieve.** Not yet in the repo: a grep for
+"large sieve", Brun, "parity problem", Vinogradov and Korobov in this file, `map/ALL.md`, `map/ROAD.md` and `units/`
+found nothing; Selberg appears only in unit 0585, as the Selberg class. The facts below are from my reading; no source
+is in the repo. The sieve uses the additive characters of the integers, a property a Beurling system lacks, so the
+filter under Candidate 14 does not apply.
+- T2, where the residual enters. The large sieve inequality (Montgomery–Vaughan) gives the Brun–Titchmarsh bound
+  `π(x + y) − π(x) ≤ 2y/log y`. On a row (`y = 2^(r−1)`) that is an upper bound on the row count. The residual enters
+  once, with no factor `m`.
+- T3, the main amounts. The bound is twice the row's main amount `2^(r−1)/((r−1)·log 2)`. Selberg's parity example
+  (the integers with an odd number of prime factors satisfy every sieve axiom the primes satisfy) shows that a sieve
+  with only its axioms cannot remove the factor 2, and cannot give a lower bound on the primes alone. T3 fails by the
+  factor 2.
+- T4. Averaged over moduli, the large sieve gives Bombieri–Vinogradov: the errors in progressions to moduli up to
+  `x^(1/2)` are small on average. The modulus 1, which is the table's row, gains nothing from the average; its error
+  is set by the zero-free region (de la Vallée Poussin, Vinogradov–Korobov), with no power saving.
+Ruled out: T3 fails by the parity factor 2, and T4 at the modulus 1 is the zero-free region. The candidates past
+Candidate 15 need the property and must also get past parity. Alpoge's proof does both, through the field. Every
+other method I know that gets past parity (Friedlander–Iwaniec, bilinear forms) gives counts of primes, not errors
+at square-root size.
+
 ### B8 The twisted table, closed by the table's own Landau — BUILT (path 2)
 
 Path 1 is built: `analysis/2026-11-28/lean_rh/TwistedTable.lean` (commit 030f8086, standard axioms) proves

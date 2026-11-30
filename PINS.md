@@ -22,6 +22,15 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-30 · table_side.md B7.3c: Candidate 15, the large sieve and Selberg's sieve, sized against T1-T4
+
+    DONE        Candidate 15 written after Candidate 14: T2, T3 (the parity factor), T4 (Bombieri-Vinogradov at
+                the modulus 1); queue item B2 receipt; the question on unit 0674 under "Questions for Julian"; a commit.
+    ASSUMED     Julian's overnight queue, item B2. No sieve source is in the repo; the facts are from my reading and
+                the entry says so. No run.
+    DEPENDS     Candidate 14 (the filter).
+    OUT         Any Lean; a new unit; pushing.
+
 ### 2026-11-30 · table_side.md B7.3c: Candidate 14, Chebyshev's factorial ratios, sized against T1-T4
 
     DONE        Candidate 14 written after Candidate 13 in lean_stage3/design/table_side.md: where the residual
