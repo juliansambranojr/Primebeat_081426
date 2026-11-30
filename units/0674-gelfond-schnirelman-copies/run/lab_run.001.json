@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0674-gelfond-schnirelman-copies",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "dfa14a2551546de5455733e301fae35b54912c51",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "448383b1f73e96d54a53d3d53d37d991ba615ee356b3488c661f36ac61f617ab",
+    "run_start": "2026-11-30T10:41:20Z",
+    "run_end": "2026-11-30T10:41:23Z",
+    "wall_s": 2.8662399589957204
+  }
+}

@@ -1,0 +1,13 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-30T10:41:20Z
+8 row -0.2149 T15 flat:0.024 step:-0.155 line:-0.151 | T63 flat:0.449 step:-0.051 line:0.031 | T127 flat:0.697 step:0.201 line:0.202
+9 row 0.3228 T15 flat:-0.283 step:0.278 line:0.084 | T63 flat:-0.747 step:0.116 line:-0.056 | T127 flat:-1.311 step:-0.183 line:-0.143
+10 row -0.0541 T15 flat:0.347 step:0.493 line:0.245 | T63 flat:0.726 step:0.117 line:0.073 | T127 flat:1.432 step:0.019 line:0.038
+11 row -0.1824 T15 flat:-0.238 step:-0.131 line:0.095 | T63 flat:-0.31 step:-0.129 line:-0.141 | T127 flat:-0.485 step:-0.136 line:-0.08
+12 row 0.2784 T15 flat:0.065 step:-0.127 line:-0.087 | T63 flat:-0.036 step:0.132 line:0.213 | T127 flat:-0.107 step:0.036 line:0.079
+13 row -0.2835 T15 flat:0.138 step:-0.117 line:0.11 | T63 flat:0.048 step:0.304 line:0.259 | T127 flat:-0.085 step:0.181 line:0.193
+14 row 0.3089 T15 flat:-0.055 step:-0.134 line:-0.109 | T63 flat:-0.37 step:-0.191 line:-0.075 | T127 flat:-0.399 step:-0.34 line:-0.253
+15 row -0.3071 T15 flat:0.038 step:-0.056 line:-0.227 | T63 flat:0.624 step:-0.552 line:-0.475 | T127 flat:1.258 step:-0.01 line:-0.132
+16 row -0.1505 T15 flat:-0.08 step:0.482 line:0.475 | T63 flat:-0.596 step:0.245 line:0.087 | T127 flat:-1.338 step:0.146 line:0.171
+17 row 0.2434 T15 flat:0.173 step:-0.132 line:-0.034 | T63 flat:0.621 step:0.208 line:0.254 | T127 flat:1.145 step:0.098 line:0.121
+# exit 0 after 0.450s, ended 2026-11-30T10:41:20Z

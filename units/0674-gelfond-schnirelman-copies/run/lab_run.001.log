@@ -1,0 +1,46 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-30T10:41:20Z
+{"m": 1, "N": 5, "log_D_total_degree": 10.2299, "m_psi_2N_plus_1": 10.2299, "sum_psi_scales": 10.2299, "ratio_to_sum_psi_scales": 1.0}
+{"m": 1, "N": 10, "log_D_total_degree": 19.2657, "m_psi_2N_plus_1": 19.2657, "sum_psi_scales": 19.2657, "ratio_to_sum_psi_scales": 1.0}
+{"m": 1, "N": 20, "log_D_total_degree": 39.9281, "m_psi_2N_plus_1": 39.9281, "sum_psi_scales": 39.9281, "ratio_to_sum_psi_scales": 1.0}
+{"m": 1, "N": 40, "log_D_total_degree": 80.5631, "m_psi_2N_plus_1": 80.5631, "sum_psi_scales": 80.5631, "ratio_to_sum_psi_scales": 1.0}
+{"m": 2, "N": 5, "log_D_total_degree": 14.3243, "m_psi_2N_plus_1": 20.4598, "sum_psi_scales": 14.3243, "ratio_to_sum_psi_scales": 1.0}
+{"m": 2, "N": 10, "log_D_total_degree": 28.8024, "m_psi_2N_plus_1": 38.5313, "sum_psi_scales": 29.4956, "ratio_to_sum_psi_scales": 0.9765}
+{"m": 2, "N": 20, "log_D_total_degree": 58.5006, "m_psi_2N_plus_1": 79.8562, "sum_psi_scales": 59.1938, "ratio_to_sum_psi_scales": 0.9883}
+{"m": 2, "N": 40, "log_D_total_degree": 118.6995, "m_psi_2N_plus_1": 161.1262, "sum_psi_scales": 120.4912, "ratio_to_sum_psi_scales": 0.9851}
+{"m": 3, "N": 5, "log_D_total_degree": 15.0174, "m_psi_2N_plus_1": 30.6897, "sum_psi_scales": 19.3741, "ratio_to_sum_psi_scales": 0.7751}
+{"m": 3, "N": 10, "log_D_total_degree": 34.8427, "m_psi_2N_plus_1": 57.797, "sum_psi_scales": 38.6713, "ratio_to_sum_psi_scales": 0.901}
+{"m": 3, "N": 20, "log_D_total_degree": 70.1969, "m_psi_2N_plus_1": 119.7844, "sum_psi_scales": 75.7498, "ratio_to_sum_psi_scales": 0.9267}
+{"m": 3, "N": 40, "log_D_total_degree": 143.8087, "m_psi_2N_plus_1": 241.6894, "sum_psi_scales": 150.0193, "ratio_to_sum_psi_scales": 0.9586}
+{"m": 4, "N": 5, "log_D_total_degree": 16.8092, "m_psi_2N_plus_1": 40.9196, "sum_psi_scales": 23.1118, "ratio_to_sum_psi_scales": 0.7273}
+{"m": 4, "N": 10, "log_D_total_degree": 38.937, "m_psi_2N_plus_1": 77.0626, "sum_psi_scales": 43.4588, "ratio_to_sum_psi_scales": 0.896}
+{"m": 4, "N": 20, "log_D_total_degree": 79.7336, "m_psi_2N_plus_1": 159.7125, "sum_psi_scales": 85.9797, "ratio_to_sum_psi_scales": 0.9274}
+{"m": 4, "N": 40, "log_D_total_degree": 161.2826, "m_psi_2N_plus_1": 322.2525, "sum_psi_scales": 169.2849, "ratio_to_sum_psi_scales": 0.9527}
+{"m": 8, "N": 5, "log_D_total_degree": 19.2941, "m_psi_2N_plus_1": 81.8393, "sum_psi_scales": 35.7023, "ratio_to_sum_psi_scales": 0.5404}
+{"m": 8, "N": 10, "log_D_total_degree": 45.5163, "m_psi_2N_plus_1": 154.1253, "sum_psi_scales": 62.6322, "ratio_to_sum_psi_scales": 0.7267}
+{"m": 8, "N": 20, "log_D_total_degree": 97.7003, "m_psi_2N_plus_1": 319.425, "sum_psi_scales": 116.4126, "ratio_to_sum_psi_scales": 0.8393}
+{"m": 8, "N": 40, "log_D_total_degree": 203.0265, "m_psi_2N_plus_1": 644.505, "sum_psi_scales": 225.9893, "ratio_to_sum_psi_scales": 0.8984}
+{"m": 1, "n": 1, "dim": 2, "lambda1": 2, "log_D_over_m": 1.791759, "per_variable_exponent": 1.098612, "psi_2n_plus_1": 1.791759, "share_of_psi": 0.613147, "lll_first": 2, "secs": 0.01}
+{"m": 1, "n": 2, "dim": 3, "lambda1": 2, "log_D_over_m": 4.094345, "per_variable_exponent": 3.401197, "psi_2n_plus_1": 4.094345, "share_of_psi": 0.830706, "lll_first": 2, "secs": 0.0}
+{"m": 1, "n": 3, "dim": 4, "lambda1": 2, "log_D_over_m": 6.040255, "per_variable_exponent": 5.347108, "psi_2n_plus_1": 6.040255, "share_of_psi": 0.885245, "lll_first": 2, "secs": 0.0}
+{"m": 1, "n": 4, "dim": 5, "lambda1": 4, "log_D_over_m": 7.832014, "per_variable_exponent": 6.44572, "psi_2n_plus_1": 7.832014, "share_of_psi": 0.822996, "lll_first": 4, "secs": 0.0}
+{"m": 1, "n": 5, "dim": 6, "lambda1": 4, "log_D_over_m": 10.229909, "per_variable_exponent": 8.843615, "psi_2n_plus_1": 10.229909, "share_of_psi": 0.864486, "lll_first": 4, "secs": 0.0}
+{"m": 1, "n": 6, "dim": 7, "lambda1": 12, "log_D_over_m": 12.794859, "per_variable_exponent": 10.309952, "psi_2n_plus_1": 12.794859, "share_of_psi": 0.805789, "lll_first": 12, "secs": 0.0}
+{"m": 1, "n": 7, "dim": 8, "lambda1": 2, "log_D_over_m": 12.794859, "per_variable_exponent": 12.101712, "psi_2n_plus_1": 12.794859, "share_of_psi": 0.945826, "lll_first": 2, "secs": 0.0}
+{"m": 1, "n": 8, "dim": 9, "lambda1": 12, "log_D_over_m": 16.321219, "per_variable_exponent": 13.836313, "psi_2n_plus_1": 16.321219, "share_of_psi": 0.84775, "lll_first": 12, "secs": 0.0}
+{"m": 1, "n": 9, "dim": 10, "lambda1": 32, "log_D_over_m": 19.265658, "per_variable_exponent": 15.799922, "psi_2n_plus_1": 19.265658, "share_of_psi": 0.820108, "lll_first": 32, "secs": 0.0}
+{"m": 1, "n": 10, "dim": 11, "lambda1": 8, "log_D_over_m": 19.265658, "per_variable_exponent": 17.186217, "psi_2n_plus_1": 19.265658, "share_of_psi": 0.892065, "lll_first": 8, "secs": 0.0}
+{"m": 1, "n": 11, "dim": 12, "lambda1": 28, "log_D_over_m": 22.401153, "per_variable_exponent": 19.068948, "psi_2n_plus_1": 22.401153, "share_of_psi": 0.851249, "lll_first": 28, "secs": 0.0}
+{"m": 1, "n": 12, "dim": 13, "lambda1": 20, "log_D_over_m": 24.01059, "per_variable_exponent": 21.014858, "psi_2n_plus_1": 24.01059, "share_of_psi": 0.875233, "lll_first": 20, "secs": 0.0}
+{"m": 2, "n": 1, "dim": 4, "lambda1": 4, "log_D_over_m": 1.791759, "per_variable_exponent": 1.098612, "psi_2n_plus_1": 1.791759, "share_of_psi": 0.613147, "lll_first": 4, "secs": 0.0}
+{"m": 2, "n": 2, "dim": 9, "lambda1": 4, "log_D_over_m": 4.094345, "per_variable_exponent": 3.401197, "psi_2n_plus_1": 4.094345, "share_of_psi": 0.830706, "lll_first": 4, "secs": 0.0}
+{"m": 2, "n": 3, "dim": 16, "lambda1": 4, "log_D_over_m": 6.040255, "per_variable_exponent": 5.347108, "psi_2n_plus_1": 6.040255, "share_of_psi": 0.885245, "lll_first": 4, "secs": 0.0}
+{"m": 2, "n": 4, "dim": 25, "lambda1": 16, "log_D_over_m": 7.832014, "per_variable_exponent": 6.44572, "psi_2n_plus_1": 7.832014, "share_of_psi": 0.822996, "lll_first": 16, "secs": 0.01}
+{"m": 2, "n": 5, "dim": 36, "lambda1": 16, "log_D_over_m": 10.229909, "per_variable_exponent": 8.843615, "psi_2n_plus_1": 10.229909, "share_of_psi": 0.864486, "lll_first": 16, "secs": 0.03}
+{"m": 2, "n": 6, "dim": 49, "lambda1": 144, "log_D_over_m": 12.794859, "per_variable_exponent": 10.309952, "psi_2n_plus_1": 12.794859, "share_of_psi": 0.805789, "lll_first": 144, "secs": 0.09}
+{"m": 3, "n": 1, "dim": 8, "lambda1": 8, "log_D_over_m": 1.791759, "per_variable_exponent": 1.098612, "psi_2n_plus_1": 1.791759, "share_of_psi": 0.613147, "lll_first": 8, "secs": 0.0}
+{"m": 3, "n": 2, "dim": 27, "lambda1": 8, "log_D_over_m": 4.094345, "per_variable_exponent": 3.401197, "psi_2n_plus_1": 4.094345, "share_of_psi": 0.830706, "lll_first": 8, "secs": 0.01}
+{"m": 3, "n": 3, "dim": 64, "lambda1": 8, "log_D_over_m": 6.040255, "per_variable_exponent": 5.347108, "psi_2n_plus_1": 6.040255, "share_of_psi": 0.885245, "lll_first": 8, "secs": 0.12}
+{"m": 4, "n": 1, "dim": 16, "lambda1": 16, "log_D_over_m": 1.791759, "per_variable_exponent": 1.098612, "psi_2n_plus_1": 1.791759, "share_of_psi": 0.613147, "lll_first": 16, "secs": 0.0}
+{"m": 4, "n": 2, "dim": 81, "lambda1": 16, "log_D_over_m": 4.094345, "per_variable_exponent": 3.401197, "psi_2n_plus_1": 4.094345, "share_of_psi": 0.830706, "lll_first": 16, "secs": 0.35}
+# exit 0 after 2.866s, ended 2026-11-30T10:41:23Z

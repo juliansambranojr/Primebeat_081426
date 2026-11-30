@@ -1,0 +1,7 @@
+{
+ "tZ01_lower": 0.4213,
+ "tZ01_upper": 0.4232,
+ "share_cap_one_variable": 0.8644,
+ "kitaoka_rank_bound": 43,
+ "largest_n_covered": 41
+}

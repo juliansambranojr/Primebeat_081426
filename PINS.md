@@ -22,6 +22,26 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-30 · Decision unit: the Gelfond-Schnirelman lattice in m variables; the copies gain nothing
+
+    DONE        A decision unit holding denom.py (the exact denominator, per-variable and total degree) and
+                gs_exact.py (exact shortest vectors by fpylll under Sage), rerun under `lab run`; lab check passing;
+                a commit. The decision: the copies route stays at the one-variable share; lost factor named.
+    ASSUMED     Julian's counter ("What's right about it") and "You named holes and just left them" take the
+                logging of the run; Kitaoka's tensor theorem as read in secondary sources (bound 43, not checked
+                in his book); the one-variable bound 0.4213 < t_Z[0,1] as Pritsker states it.
+    DEPENDS     Sage with fpylll at /usr/local/bin/sage.
+    OUT         Lean; pushing; m-variable sizes above dimension 81.
+
+### 2026-11-30 · Unit: signed weights on the odd copies
+
+    DONE        A measurement unit holding signed_copies.py, rerun under `lab run`: weights flat, step and line
+                (sum c_t t = 0) on the odd copies at rows 8-17; lab check passing; a commit.
+    ASSUMED     "You named holes and just left them" takes the logging of this scratch run; one unit; type
+                measurement.
+    DEPENDS     Unit 0670 (the forward wave t/(1-rho) per copy).
+    OUT         Lean; pushing.
+
 ### 2026-11-30 · Unit: the odd copies on the criterion's twisted count, character by character
 
     DONE        A measurement unit holding twisted_copies.py and its row averages (twisted_summary.py), rerun under
