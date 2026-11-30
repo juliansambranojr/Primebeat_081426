@@ -22,6 +22,15 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · Unit: Alpoge's move with table parts, the odd-multiplier copies of Chebyshev's identity
+
+    DONE        A measurement unit holding odd_lifts.py and rate_units.py, rerun under `lab run`: the copies
+                of row r from Chebyshev's identity at t·2^r, the far scales' errors per copy, and the same
+                errors over their own scale; lab check passing; a commit.
+    ASSUMED     "sure" takes the offer to log both scripts; one unit; type measurement.
+    DEPENDS     Nothing.
+    OUT         The lean's source (named as next, not run); Lean; pushing.
+
 ### 2026-11-29 · Decision unit: extrapolating past the data, Pascal against Chebyshev's identity
 
     DONE        A decision unit: Pascal's rule ties cells to rows and no row to another, so a bound on far

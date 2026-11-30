@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0668-odd-multiplier-copies",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "8c90f1ef0432fd122f71a8583ae9555c96230bb5",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "e48c387fb9f724df68341853c5f4e2b5e11819742fd474afbfc68da5d6a3a7e4",
+    "run_start": "2026-11-30T07:54:11Z",
+    "run_end": "2026-11-30T07:54:12Z",
+    "wall_s": 0.942546083999332
+  }
+}
