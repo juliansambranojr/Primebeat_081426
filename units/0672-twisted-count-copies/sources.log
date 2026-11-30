@@ -1,6 +1,6 @@
-# check_prose_source.py  2026-11-30T09:27:24Z
+# check_prose_source.py  2026-11-30T10:39:59Z
 # unit: 0672-twisted-count-copies
-# sources searched: 1211
+# sources searched: 1213
 
 FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:68466
   Source: session transcript, 2026-11-30
