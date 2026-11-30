@@ -22,6 +22,16 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · Decision unit: extrapolating past the data, Pascal against Chebyshev's identity
+
+    DONE        A decision unit: Pascal's rule ties cells to rows and no row to another, so a bound on far
+                rows reaches no near row through it; the tie across rows is Chebyshev's binomial identity,
+                whose dyadic terms are the table's rows and whose odd terms are the ladder points (unit 0645's
+                Candidate 11); lab check passing; a commit.
+    ASSUMED     "Yes" takes the last offer, to log this sizing; no run (the sizing is structural); type decision.
+    DEPENDS     Nothing.
+    OUT         The depth-10 check (offered, not answered); Lean; pushing.
+
 ### 2026-11-29 · Unit: the logged patterns under the two tests, the balance at (20,6), the corner
 
     DONE        A measurement unit holding pattern_tests.py, late_zero.py, balance.py and leads.py, rerun

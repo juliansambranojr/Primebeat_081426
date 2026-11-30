@@ -1,0 +1,20 @@
+# check_prose_source.py  2026-11-30T07:41:15Z
+# unit: 0667-extrapolate-pascal-vs-chebyshev
+# sources searched: 1211
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:41619
+  Source: session transcript, 2026-11-29
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:67041
+  If this is a rate of change why can't we just apply the rate to the rows we can see and extrapolate ...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:40659
+  theorem self_bound_resid (N : ℕ) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:40660
+  ∑ k ∈ Icc 1 N, (Chebyshev.psi ((N : ℝ) / (k : ℝ)) - (N : ℝ) / (k : ℝ))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:40807
+  = ∑ n ∈ Icc 1 N, Real.log (n : ℝ) - (N : ℝ) * ∑ k ∈ Icc 1 N, 1 / (k : ℝ) := by
+
+# 5 found, 0 missing
