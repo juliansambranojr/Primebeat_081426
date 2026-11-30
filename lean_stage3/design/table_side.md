@@ -1652,7 +1652,7 @@ Built 2026-11-29, unit 0657. `TableDepthSix.lean` checked on the first build; `l
 `TableDepthSix` as a root exits 0. `ne_zero_from_80` and `only_zero_20` read the standard three axioms.
 `StmtDepthSixLow` stays a hypothesis: rows 7 to 25 are `lean/`'s (P2), rows 26 to 79 open (P3).
 
-### B13 No zero anywhere past (20,6) — DESIGN (target frozen; nothing built)
+### B13 No zero anywhere past (20,6) — DESIGN (target frozen; Fixes 1–3 written; the corner open; nothing built)
 
 Julian, 2026-11-29: "No zero anywhere", and yes to the reading "after (20,6), no depth's crossing lands exactly on
 0". Units 0658 to 0660.
@@ -1676,24 +1676,70 @@ in its reading, "no crossing lands on 0" becomes "no cell lands on 0, in a swing
   a ceiling bound does not reach.
 - R4, past row 92, before the frontier. The swing region; the residual outweighs the main term.
 
-**Paths.**
-- P1 (R1). `ToInfinity.census_zero` from the π list. Rows to 25 have no input (`Census25`); rows 26 to 92 need
-  `StmtPiData26`. **Break 1:** the π list past row 25 has no Lean proof, and Lean cannot sieve to `2^92`; it needs a
-  count whose output Lean checks. The overnight queue (Census25's port and π(2^n) past 25). Not built.
-- P2 (R2). RH in the kernel, the explicit formula's square-root bound (`Nonvanishing.error_bound`, `Ehigh`) at every
-  depth, the gate. **Break 2:** the kernel's gate is depth 6 from row 80 (`GateEval.gate_hyp_of_RH`); every depth
-  needs the bound with its constant uniform in `d`. **Break 3:** the gate's window condition `2d ≤ log 2·(r − d − 1)`
-  holds only from `r/d` about 3.885 (unit 0660), above the ceiling's 3.54; the main term's lower bound has to be
-  redone for the cells between. Open.
-- P3 (R3). **Break 4:** a ceiling of the triangle kind treats every zero at its worst factor; the cells here are
-  positive with the residual below the main term only through cancellation among the zeros. Size by the worst
-  factor fails here by construction. Open; needs the exact factor per zero, summed over the zeros (unit 0609's
-  family near the odd harmonics of `π/log 2`), or the route of P4.
-- P4 (R4). **Break 5:** the cells are large and swing; a zero is an exact landing on an integer, which no size bound
-  can exclude. The route is arithmetic. Candidates, each to be broken before any build: the composite
-  counterweight (a zero is the composite cell equal to `2^(r−1−d)`, and the composites of row `r` are fixed by the
-  primes of the rows to `r/2`, `runs.md` R10); parity by Lucas (`C(d,k)` odd exactly when the bits of `k` sit in
-  those of `d`, so the cell is congruent mod 2 to a sum of `π(2^n)` over those `k`). Open.
+**Paths, first round** (2026-11-29, before the fixes below).
+- P1 (R1). `ToInfinity.census_zero` from the π list. **Break 1:** no Lean proof of the π list past row 25.
+- P2 (R2). **Break 2:** the kernel's gate is depth 6 from row 80. **Break 3:** the gate's window condition
+  `2d ≤ log 2·(r − d − 1)` holds only from `r/d` about 3.885.
+- P3 (R3). **Break 4:** a ceiling that takes each zero at its worst factor does not reach R3.
+- P4 (R4). **Break 5:** a zero in the swing region is an exact landing; no size bound excludes it.
 
-**Pieces.** None until P2's breaks 2 and 3 and a route for P3 and P4 are written and broken. Unit 0660 records the
-decision.
+**Fix 2 (P2), every depth in the kernel.** Read 2026-11-29. Every piece is already depth-general except the
+last inequality:
+- `RouteNum.relErrWindow_route_num` (RH, `x₀ = 2^36`, any `r`, any `n`, `x₀² ≤ 2^(r−n)`) gives the window bound with
+  `ρ = routeConst x₀ · (log 2 · r) · 2^(−(r−n)/2)`, and `GateEval.routeConst_le` gives `routeConst (2^36) ≤ 414`.
+- `TablePort/Interpolant.tableFrom_ne_zero_of_relErr_liRow` is the gate at any `d`, given `1 ≤ r − (d+1)`, the window
+  condition `2d ≤ log 2·(r − d − 1)` and `ρ < (log 2)^d/(2r·3^(d+1))`.
+- `RouteCell.cell_ne_zero_of_route` and `GateEval.gate_ineq` are the depth-6 instances.
+The open piece is the inequality `414·(log 2·r)·2^(−(r−d−1)/2) < (log 2)^d/(2r·3^(d+1))` at every `d`, with the
+window condition and `r ≥ d + 73` (from `x₀² ≤ 2^(r−d−1)`). Computed in Python: the least row that meets all three
+is 74 at depth 1, 80 at depth 6 (the depth-6 block's 80), 102 at 10, 157 at 20, 318 at 50, 582 at 100, 2651 at
+500; `r ≥ 6d + 74` meets them at every depth checked. So R2 in the kernel is `r ≥ 6d + 74`, every `d ≥ 1`, from
+RH with no other input. Piece B13a.1 below.
+
+**Fix 3 (P2, the main term), an exact form of the smooth cell.** The window condition comes from bounding the main
+term through derivatives. In its place: `1/t = ∫_0^∞ e^(−ut) du` for `t > 0`, and one backward step multiplies
+`e^(ct)` by `1 − e^(−c)`. With `a = log 2` and the smooth row `L(m) = ∫_{m−1}^{m} 2^t/t dt`, for `r ≥ d + 2`:
+
+    S(r,d) = ∫_0^a e^(sr) (1 − e^(−s))^(d+1) / s ds  +  (−1)^d ∫_0^∞ e^(−v(r−d−1)) (1 − e^(−v))^(d+1) / v dv.
+
+The first integral is positive and at least of the size `2^(r−d−1)/(a·r)` (the integrand near `s = a`, over a width
+`1/r`, with `(1 − e^(−s))^(d+1)` at least a constant times `2^(−(d+1))` there when `d + 1 ≤ r`). The second is at most
+`1/(r − d − 1)`, since `(1 − e^(−v))/v ≤ 1` and `(1 − e^(−v))^d ≤ 1`. Checked against the direct differences of
+`li` in Python at (20,6), (30,10), (36,12), (14,12) and (9,7), to the quadrature's precision; the second integral
+there is 2.3e-6, 2.1e-9, 4.2e-11, 0.025 and 0.047, each below its `1/(r − d − 1)`. So the smooth cell is positive at
+every `r ≥ d + 2`, which unit 0659 sees, and the window condition goes. With the square-root ceiling
+(`Nonvanishing.error_bound`) in place of the relative one, the size route reaches `r/d` about 3.54 (unit 0660). Piece
+B13a.2, after B13a.1; it moves the edge of R2 from `6d + 74` toward `3.54d` plus a constant.
+
+**Break 1, second round: the census cannot reach row 92 in Lean.** `lean/Census25` needed a few hundred generated
+modules for `π(2^25)`. A sieve to `2^92` is `2^67` times that; the combinatorial counts (Meissel–Lehmer and its
+descendants) cost about `x^(2/3)`, near `2^61` steps at `x = 2^92`; π(x) has no short certificate that I know of.
+These are estimates, not measured. **Fix 1:** R1 is no longer "rows to 92". With R2 at `r ≥ 6d + 74`, a cell needs
+the census only if it is in no region a proof reaches. R1 becomes Census25's rows to 25 (the overnight port) plus
+whatever the corner's route leaves; the π list past 25 is wanted only where that route fails.
+
+**The corner, after Fixes 1 to 3.** What is left is one set: the cells with `d < r < 6d + 74` (R3 and R4 together,
+and their rows to 92). On it the target asks for `|cell| ≥ 1`.
+- **Break 4, second round.** The residual cell is a sum over the zeros, each multiplied by its own factor
+  `|1 − 2^(−ρ)|^(d+1)`. The factors of the zeros come arbitrarily close to the worst one, `1 + 2^(−1/2)`, as `γ log 2`
+  comes close to odd multiples of `π`, and `Σ 1/|ρ|` diverges; so the exact factor per zero does not beat the worst
+  factor at every cell. Positivity in R3 is cancellation among the zeros. A mean-square bound over the rows would
+  give it at most cells, and the target needs every cell. Open.
+- **Break 5, second round.** The candidates written in the first round:
+  - The composite counterweight: a zero is the composite cell equal to `2^(r−1−d)`. That is the target rewritten; it
+    gives a route only with a property of the composite cell that the prime cell does not have. The sign-free count
+    (`runs.md` R10) holds for the rows, and the cell is a signed Pascal sum of them again. Open: find the property.
+  - Parity by Lucas: the cell is congruent mod 2 to a sum of `π(2^n)`. It needs the parities, which is the census
+    again, infinitely. Breaks as a route; stays as a check on single cells.
+- **What the corner needs.** At every corner cell, a lower bound on the sum over the zeros that RH does not give: no
+  exact cancellation down to the integer 0. The data (rows to 92, units 0643, 0659) has none past (20,6). I have no
+  route for it yet.
+
+**Pieces.**
+- B13a.1 `ne_zero_band`: RH, `1 ≤ d`, `6d + 74 ≤ r` ⊢ `tableFrom rowN r d ≠ 0`; from
+  `relErrWindow_route_num`, `routeConst_le`, `tableFrom_ne_zero_of_relErr_liRow` and the inequality of Fix 2 at every
+  `d`; and `RouteCell`'s conversion of the window (the two `StmtRelErrWindow`s, the integral as `liRow`) at depth `d`
+  instead of 6, which needs `r − k ≥ 1` on the window. With `rh_through_depth_six`, no hypothesis. Buildable now.
+- B13a.2 the exact smooth cell and the square-root ceiling (Fix 3). After B13a.1.
+- B13b the Census25 port (rows to 25). The overnight queue.
+- The corner: no piece until a route survives its breaks. Unit 0660 records the decision.
