@@ -1,0 +1,21 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-30T12:52:37Z
+{"bases": [2], "sub": 0, "policy": "smooth", "alpha": 0.0, "intervals": 20, "last_row": 20, "ratio_last": 0.9617, "resid_over_sqrt_last": -1.45, "broke": null, "reason": null}
+{"bases": [2], "sub": 0, "policy": "top", "alpha": 1.0, "intervals": 20, "last_row": 20, "ratio_last": 1.4402, "resid_over_sqrt_last": 16.63, "broke": null, "reason": null}
+{"bases": [2], "sub": 0, "policy": "bottom", "alpha": -1.0, "intervals": 20, "last_row": 20, "ratio_last": 0.6809, "resid_over_sqrt_last": -12.05, "broke": null, "reason": null}
+{"bases": [2], "sub": 1, "policy": "smooth", "alpha": 0.0, "intervals": 39, "last_row": 20, "ratio_last": 0.9868, "resid_over_sqrt_last": -0.5, "broke": null, "reason": null}
+{"bases": [2], "sub": 1, "policy": "top", "alpha": 1.0, "intervals": 39, "last_row": 20, "ratio_last": 1.2544, "resid_over_sqrt_last": 9.61, "broke": null, "reason": null}
+{"bases": [2], "sub": 1, "policy": "bottom", "alpha": -1.0, "intervals": 39, "last_row": 20, "ratio_last": 0.7857, "resid_over_sqrt_last": -8.1, "broke": null, "reason": null}
+{"bases": [2], "sub": 2, "policy": "smooth", "alpha": 0.0, "intervals": 75, "last_row": 20, "ratio_last": 0.9959, "resid_over_sqrt_last": -0.16, "broke": null, "reason": null}
+{"bases": [2], "sub": 2, "policy": "top", "alpha": 1.0, "intervals": 75, "last_row": 20, "ratio_last": 1.1053, "resid_over_sqrt_last": 3.98, "broke": null, "reason": null}
+{"bases": [2], "sub": 2, "policy": "bottom", "alpha": -1.0, "intervals": 75, "last_row": 20, "ratio_last": 0.8604, "resid_over_sqrt_last": -5.28, "broke": null, "reason": null}
+{"bases": [2], "sub": 3, "policy": "smooth", "alpha": 0.0, "intervals": 143, "last_row": 20, "ratio_last": 0.9986, "resid_over_sqrt_last": -0.05, "broke": null, "reason": null}
+{"bases": [2], "sub": 3, "policy": "top", "alpha": 1.0, "intervals": 143, "last_row": 20, "ratio_last": 1.0712, "resid_over_sqrt_last": 2.69, "broke": null, "reason": null}
+{"bases": [2], "sub": 3, "policy": "bottom", "alpha": -1.0, "intervals": 143, "last_row": 20, "ratio_last": 0.9383, "resid_over_sqrt_last": -2.33, "broke": null, "reason": null}
+{"bases": [2], "sub": 4, "policy": "smooth", "alpha": 0.0, "intervals": 271, "last_row": 20, "ratio_last": 0.9988, "resid_over_sqrt_last": -0.04, "broke": null, "reason": null}
+{"bases": [2], "sub": 4, "policy": "top", "alpha": 1.0, "intervals": 271, "last_row": 20, "ratio_last": 1.022, "resid_over_sqrt_last": 0.83, "broke": null, "reason": null}
+{"bases": [2], "sub": 4, "policy": "bottom", "alpha": -1.0, "intervals": 271, "last_row": 20, "ratio_last": 0.9675, "resid_over_sqrt_last": -1.23, "broke": null, "reason": null}
+{"bases": [2], "sub": 5, "policy": "smooth", "alpha": 0.0, "intervals": 511, "last_row": 20, "ratio_last": 0.9982, "resid_over_sqrt_last": -0.07, "broke": null, "reason": null}
+{"bases": [2], "sub": 5, "policy": "top", "alpha": 1.0, "intervals": 511, "last_row": 14, "ratio_last": 1.0147, "resid_over_sqrt_last": 0.1, "broke": true, "reason": "negative primes -10 in (31232, 31744]"}
+{"bases": [2], "sub": 5, "policy": "bottom", "alpha": -1.0, "intervals": 511, "last_row": 20, "ratio_last": 0.986, "resid_over_sqrt_last": -0.53, "broke": null, "reason": null}
+# exit 0 after 48.868s, ended 2026-11-30T12:53:26Z

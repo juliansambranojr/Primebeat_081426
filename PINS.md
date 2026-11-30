@@ -22,6 +22,46 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-30 · Decision unit: fake primes held to exact counts finer than the square root
+
+    DONE        A decision unit: exact counts at points 2^(floor(r/2)-k) apart in row r, k = 0..3; placements top,
+                bottom, smooth, one moved real prime, every real prime drifted a share toward an end; where each
+                breaks and the residual of the survivors; lab run; lab check; a commit on Julian's word.
+    ASSUMED     Julian, 2026-11-30, relayed: "Whether exactness, as opposed to accuracy, at points spaced finer than
+                √x kills the fakes." Real primes below 2^10. Structured adversaries only; rows to 20.
+    DEPENDS     Unit 0680; arXiv 2309.01567 Theorem 1.1 (read through a fetch agent).
+    OUT         A search for the strongest survivor; a proof; pushing.
+
+### 2026-11-30 · Decision unit: binary refinement, exact counts at 2^j equal parts of every row
+
+    DONE        A decision unit: fake primes held to floor(x) at 2^(r-1) + m 2^(r-1-j), j = 0..5; top, bottom and
+                smooth placements; the ratio to li row by row; lab run; lab check; a commit on Julian's word.
+    ASSUMED     Julian, 2026-11-30, relayed: "The matching test is a fake system held to exact counts down to
+                sub-level j." Rows to 20; five levels; two crude adversaries.
+    DEPENDS     Unit 0679.
+    OUT         The extrapolation in j as a claim; pushing.
+
+### 2026-11-30 · Decision unit: fake primes held to exact integer counts at the powers of several bases
+
+    DONE        A decision unit: fake prime systems as real numbers, every fake integer generated to 2^20 or
+                2^22, held to floor(x) at every power of the bases {2}, {2,3}, {2,3,5}, {2,3,5,7}; placements
+                smooth, top, bottom and tilted; where each breaks; the smooth residual row by row to 22; lab run;
+                lab check; a commit on Julian's word.
+    ASSUMED     Julian, 2026-11-30, relayed: "Make the fake system match exact counts at both 2^r and 3^s. Then
+                ask whether it can still break the square-root bound." Real primes below 2^10. Finite rows.
+    DEPENDS     Unit 0678.
+    OUT         A proof; bases past 7; a search over all placements; pushing.
+
+### 2026-11-30 · Decision unit: fake primes with the table's exact dyadic integer counts
+
+    DONE        A decision unit: fake (Beurling) prime systems on a log-2 lattice whose integers number exactly
+                2^(r-1) in every row; the prime count of each row is forced, the placement inside the row is free;
+                prime rows against li for four placements and three grid sizes; lab run; lab check passing; a commit.
+    ASSUMED     Julian, 2026-11-30, "Go ahead" on the question: is there a fake prime system with exact dyadic
+                integer counts whose primes break the square-root bound. Rows to 30; a finite run.
+    DEPENDS     The pair identity (CONTEXT.md); B7.3 and B8 in lean_stage3/design/table_side.md.
+    OUT         Any Lean; a proof that the top placement's ratio tends to 2 log 2; pushing.
+
 ### 2026-11-30 · Measurement unit: the weighted Gelfond-Schnirelman lattice, weight x^k, computed exactly
 
     DONE        Unit 0677: exact least values of int x^k P^2 over integer P (LLL plus enumeration, fpylll) for

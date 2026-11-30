@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0678-fake-primes-exact-dyadic-counts",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "210c1695811ad434266a5a767f68fc3c6b7c9f4f",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "66d944b0127723da242755c9345d71e93fb8b2c2f71f857e9e6e5b85ac552904",
+    "run_start": "2026-11-30T12:26:09Z",
+    "run_end": "2026-11-30T12:26:09Z",
+    "wall_s": 0.1934147080173716
+  }
+}

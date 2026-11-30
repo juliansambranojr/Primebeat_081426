@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0681-fake-primes-exact-below-sqrt",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "210c1695811ad434266a5a767f68fc3c6b7c9f4f",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "b534e2d95e3776f8083396ca24a3e9f3b84b1c4b5d09a0237842d44579da056f",
+    "run_start": "2026-11-30T12:54:31Z",
+    "run_end": "2026-11-30T12:54:44Z",
+    "wall_s": 13.530188375007128
+  }
+}

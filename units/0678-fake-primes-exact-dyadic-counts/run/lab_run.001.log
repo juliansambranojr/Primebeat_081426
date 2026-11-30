@@ -1,0 +1,9 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-30T12:26:09Z
+{"B": 16, "R": 30, "policy": "top", "last_row": 30, "broke": false, "ratio_last": 1.3657, "resid_over_sqrt_last": 292.45}
+{"B": 16, "R": 30, "policy": "bottom", "last_row": 30, "broke": false, "ratio_last": 0.7064, "resid_over_sqrt_last": -234.79}
+{"B": 16, "R": 30, "policy": "swing3", "last_row": 24, "broke": true, "negative_primes": -8108}
+{"B": 8, "R": 26, "policy": "smooth", "last_row": 26, "broke": false, "ratio_last": 1.0417, "resid_over_sqrt_last": 9.63}
+{"B": 16, "R": 26, "policy": "smooth", "last_row": 26, "broke": false, "ratio_last": 1.0222, "resid_over_sqrt_last": 5.13}
+{"B": 32, "R": 26, "policy": "smooth", "last_row": 26, "broke": false, "ratio_last": 0.9899, "resid_over_sqrt_last": -2.34}
+# exit 0 after 0.193s, ended 2026-11-30T12:26:09Z

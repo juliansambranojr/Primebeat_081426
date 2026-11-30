@@ -1,12 +1,12 @@
 ---
 id: 0677
 date: 2026-11-30
-type: measurement
-title: "Weighted Gelfond-Schnirelman with weight x^k, computed exactly: the loss is a fixed share of the window's primes at every weight, so it grows like the window and not like its square root; past k = 2n + 1 the denominator also carries primes of smaller scales"
+type: decision
+title: "Weighted Gelfond-Schnirelman with the one weight family x^k, on windows that are not table rows, computed exactly: the loss is a fixed share of the window's primes at every weight, so it grows like the window and not like its square root; past k = 2n + 1 the denominator also carries primes of smaller scales"
 refs: [none]
 supersedes: []
 follows: 0675
-context: step 3 of the Gelfond-Schnirelman plan (Pritsker's Problem 1.4, a sequence of weights reaching the full strength of psi) had only been read in unit 0675; Julian, 2026-11-30, "Did you actually compute or you read something?" and "I want real fucking work"; this unit computes the weighted lattice for itself; exploratory, no prereg, no verdict
+context: step 3 of the Gelfond-Schnirelman plan (Pritsker's Problem 1.4, a sequence of weights reaching the full strength of psi) had only been read in unit 0675; Julian, 2026-11-30, "Did you actually compute or you read something?" and "I want real fucking work"; this unit computes one weight family; it is not Problem 1.4, which is about all weight sequences; the PINS entry was written after `lab new`, against the rule; exploratory, no prereg, no verdict
 sealed: false
 ---
 
@@ -24,4 +24,6 @@ A larger weight costs more. At `n = 40` the share is `gs_weighted.n40_k40.loss_o
 
 Past `k = 2n + 1` the denominator carries primes of smaller scales. At `n = 20`, `k = 328` the window's primes give `gs_weighted.n20_k328.W` 40.9818 and the primes between `2n + 1` and the window give `gs_weighted.n20_k328.other` 62.8496. A bound on the window through the inequality needs those primes first: the circularity of `runs.md` R15 at a new place.
 
-Read as measured: on these sizes no weight `x^k` moves the loss toward zero against the window's primes, and none brings it near the square-root size the table needs. Problem 1.4 asks about all weights in the limit; this unit tests one family at finite sizes and settles neither. The verdict line is Julian's.
+**What it does not reach.** The windows `(k, k + 2n + 1]` are not the table's dyadic rows `(2^(r−1), 2^r]`, so nothing here is a statement about a row of the table. The weights are one family, `x^k`, on a coarse grid of `k`; Problem 1.4 asks about all weight sequences in the limit, and this unit settles neither.
+
+**Decision.** By the rule on lost factors in `CLAUDE.md`: the loss grows with `n` against the square root of the window's primes, so the weight family `x^k` fails at the size the table needs, and the route is stopped for this family. Other weight families stay untested. The verdict line is Julian's.

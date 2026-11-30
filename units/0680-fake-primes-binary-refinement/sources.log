@@ -1,0 +1,14 @@
+# check_prose_source.py  2026-11-30T12:54:22Z
+# unit: 0680-fake-primes-binary-refinement
+# sources searched: 1215
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:68466
+  Source: session transcript, 2026-11-30
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:79257
+  The matching test is a fake system held to exact counts down to sub-level j.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:79272
+  # spec "sub:j": binary refinement, exact counts at every 2^(r-1) + m*2^(r-1-j); else a comma list of...
+
+# 3 found, 0 missing

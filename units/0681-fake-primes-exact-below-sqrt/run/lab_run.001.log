@@ -1,0 +1,32 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-11-30T12:54:31Z
+{"policy": "real", "k": 0, "moved": null, "last_row": 20, "ratio_last": 0.9987, "resid_over_sqrt_last": -0.05, "broke": null, "reason": null} | 
+{"policy": "top", "k": 0, "moved": null, "last_row": 12, "ratio_last": 1.0008, "resid_over_sqrt_last": 0.0, "broke": true, "reason": "row 13: negative primes -2 in (4160, 4224]"} | 11:-0.07 12:0.00
+{"policy": "bottom", "k": 0, "moved": null, "last_row": 12, "ratio_last": 0.989, "resid_over_sqrt_last": -0.04, "broke": true, "reason": "row 13: negative primes -1 in (4608, 4672]"} | 11:-0.07 12:-0.04
+{"policy": "smooth", "k": 0, "moved": null, "last_row": 20, "ratio_last": 0.9994, "resid_over_sqrt_last": -0.02, "broke": null, "reason": null} | 11:-0.07 12:-0.03 13:-0.05 14:-0.02 15:-0.03 16:-0.06 17:-0.02 18:-0.05 19:0.00 20:-0.02
+{"policy": "top", "k": 1, "moved": null, "last_row": 11, "ratio_last": 0.9783, "resid_over_sqrt_last": -0.07, "broke": true, "reason": "row 12: negative primes -1 in (3968, 4000]"} | 11:-0.07
+{"policy": "bottom", "k": 1, "moved": null, "last_row": 12, "ratio_last": 0.989, "resid_over_sqrt_last": -0.04, "broke": true, "reason": "row 13: negative primes -4 in (4160, 4192]"} | 11:-0.07 12:-0.04
+{"policy": "smooth", "k": 1, "moved": null, "last_row": 12, "ratio_last": 0.9968, "resid_over_sqrt_last": -0.01, "broke": true, "reason": "row 13: negative primes -3 in (5120, 5152]"} | 11:-0.07 12:-0.01
+{"policy": "top", "k": 2, "moved": null, "last_row": 11, "ratio_last": 0.9783, "resid_over_sqrt_last": -0.07, "broke": true, "reason": "row 12: negative primes -1 in (3280, 3296]"} | 11:-0.07
+{"policy": "bottom", "k": 2, "moved": null, "last_row": 11, "ratio_last": 0.9783, "resid_over_sqrt_last": -0.07, "broke": true, "reason": "row 12: negative primes -1 in (3232, 3248]"} | 11:-0.07
+{"policy": "smooth", "k": 2, "moved": null, "last_row": 11, "ratio_last": 0.9783, "resid_over_sqrt_last": -0.07, "broke": true, "reason": "row 12: negative primes -1 in (3280, 3296]"} | 11:-0.07
+{"policy": "top", "k": 3, "moved": null, "last_row": 11, "ratio_last": 0.9783, "resid_over_sqrt_last": -0.07, "broke": true, "reason": "row 12: negative primes -1 in (3152, 3160]"} | 11:-0.07
+{"policy": "bottom", "k": 3, "moved": null, "last_row": 11, "ratio_last": 0.9783, "resid_over_sqrt_last": -0.07, "broke": true, "reason": "row 12: negative primes -1 in (3144, 3152]"} | 11:-0.07
+{"policy": "smooth", "k": 3, "moved": null, "last_row": 11, "ratio_last": 0.9783, "resid_over_sqrt_last": -0.07, "broke": true, "reason": "row 12: negative primes -1 in (3280, 3288]"} | 11:-0.07
+{"policy": "nudge", "k": 0, "moved": [1051.0, 1051.0, 1024.0, 1056.0], "last_row": 20, "ratio_last": 0.9987, "resid_over_sqrt_last": -0.05, "broke": null, "reason": null} | 11:-0.07 12:-0.01 13:-0.08 14:-0.00 15:-0.07 16:-0.04 17:-0.01 18:-0.05 19:0.01 20:-0.05
+{"policy": "nudge", "k": 0, "moved": [1051.0, 1053.5, 1024.0, 1056.0], "last_row": 20, "ratio_last": 0.9989, "resid_over_sqrt_last": -0.04, "broke": null, "reason": null} | 11:-0.07 12:-0.01 13:-0.08 14:-0.00 15:-0.07 16:-0.04 17:-0.00 18:-0.05 19:0.01 20:-0.04
+{"policy": "nudge", "k": 0, "moved": [1051.0, 1055.95, 1024.0, 1056.0], "last_row": 20, "ratio_last": 0.9987, "resid_over_sqrt_last": -0.05, "broke": null, "reason": null} | 11:-0.07 12:-0.01 13:-0.08 14:-0.00 15:-0.07 16:-0.04 17:-0.00 18:-0.05 19:0.01 20:-0.05
+{"policy": "drift", "k": 0, "moved": null, "last_row": 20, "ratio_last": 0.9996, "resid_over_sqrt_last": -0.01, "broke": null, "reason": null} | 11:-0.07 12:-0.03 13:-0.05 14:-0.02 15:-0.03 16:-0.05 17:-0.02 18:-0.02 19:-0.01 20:-0.01
+{"policy": "drift", "k": 0, "moved": null, "last_row": 16, "ratio_last": 0.9971, "resid_over_sqrt_last": -0.03, "broke": true, "reason": "row 17: negative primes -3 in (107776, 108032]"} | 11:-0.07 12:-0.03 13:-0.04 14:-0.00 15:-0.04 16:-0.03
+{"policy": "drift", "k": 0, "moved": null, "last_row": 12, "ratio_last": 0.9968, "resid_over_sqrt_last": -0.01, "broke": true, "reason": "row 13: negative primes -2 in (4160, 4224]"} | 11:-0.07 12:-0.01
+{"policy": "drift", "k": 0, "moved": null, "last_row": 16, "ratio_last": 0.9942, "resid_over_sqrt_last": -0.07, "broke": true, "reason": "row 17: negative primes -2 in (78336, 78592]"} | 11:-0.07 12:-0.03 13:-0.08 14:-0.02 15:-0.03 16:-0.07
+{"policy": "drift", "k": 0, "moved": null, "last_row": 12, "ratio_last": 0.989, "resid_over_sqrt_last": -0.04, "broke": true, "reason": "row 13: negative primes -1 in (4608, 4672]"} | 11:-0.07 12:-0.04
+{"policy": "nudge", "k": 1, "moved": [1039.0, 1039.0, 1024.0, 1040.0], "last_row": 20, "ratio_last": 0.9987, "resid_over_sqrt_last": -0.05, "broke": null, "reason": null} | 11:-0.07 12:-0.01 13:-0.08 14:-0.00 15:-0.07 16:-0.04 17:-0.01 18:-0.05 19:0.01 20:-0.05
+{"policy": "nudge", "k": 1, "moved": [1039.0, 1039.5, 1024.0, 1040.0], "last_row": 20, "ratio_last": 0.9988, "resid_over_sqrt_last": -0.04, "broke": null, "reason": null} | 11:-0.07 12:-0.01 13:-0.08 14:-0.00 15:-0.07 16:-0.04 17:-0.01 18:-0.05 19:0.01 20:-0.04
+{"policy": "nudge", "k": 1, "moved": [1039.0, 1039.99, 1024.0, 1040.0], "last_row": 20, "ratio_last": 0.9988, "resid_over_sqrt_last": -0.04, "broke": null, "reason": null} | 11:-0.07 12:-0.01 13:-0.08 14:-0.00 15:-0.07 16:-0.04 17:-0.01 18:-0.05 19:0.01 20:-0.04
+{"policy": "drift", "k": 1, "moved": null, "last_row": 12, "ratio_last": 0.9968, "resid_over_sqrt_last": -0.01, "broke": true, "reason": "row 13: negative primes -2 in (5120, 5152]"} | 11:-0.07 12:-0.01
+{"policy": "drift", "k": 1, "moved": null, "last_row": 12, "ratio_last": 0.9968, "resid_over_sqrt_last": -0.01, "broke": true, "reason": "row 13: negative primes -2 in (5120, 5152]"} | 11:-0.07 12:-0.01
+{"policy": "drift", "k": 1, "moved": null, "last_row": 12, "ratio_last": 1.0008, "resid_over_sqrt_last": 0.0, "broke": true, "reason": "row 13: negative primes -1 in (4384, 4416]"} | 11:-0.07 12:0.00
+{"policy": "drift", "k": 1, "moved": null, "last_row": 12, "ratio_last": 0.9968, "resid_over_sqrt_last": -0.01, "broke": true, "reason": "row 13: negative primes -3 in (5120, 5152]"} | 11:-0.07 12:-0.01
+{"policy": "drift", "k": 1, "moved": null, "last_row": 12, "ratio_last": 0.9929, "resid_over_sqrt_last": -0.03, "broke": true, "reason": "row 13: negative primes -4 in (4160, 4192]"} | 11:-0.07 12:-0.03
+# exit 0 after 13.530s, ended 2026-11-30T12:54:44Z

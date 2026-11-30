@@ -1,0 +1,14 @@
+# check_prose_source.py  2026-11-30T12:56:00Z
+# unit: 0681-fake-primes-exact-below-sqrt
+# sources searched: 1215
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:68466
+  Source: session transcript, 2026-11-30
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:79416
+  Whether exactness, as opposed to accuracy, at points spaced finer than √x kills the fakes.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:79419
+  # Fake primes held to floor(x) EXACTLY at points spaced s_r = 2^(floor(r/2) - k) apart inside row r ...
+
+# 3 found, 0 missing

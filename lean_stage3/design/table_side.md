@@ -1432,7 +1432,7 @@ at every size measured, so the share per variable is the one-variable share (uni
 of weights reaching it is Pritsker's open Problem 1.4 (unit 0675); a full answer gives the prime number theorem at most.
 Ruled out as B7.3's second evaluation.
 
-**Candidate 14, sized (2026-11-30; no run): Chebyshev's factorial ratios with weights, the form T3 asks for.** Not
+**Candidate 14, sized (2026-11-30; no run; written from recall, no source in the repo): Chebyshev's factorial ratios with weights, the form T3 asks for.** Not
 yet in the repo: a grep for Diamond, Erdős, Sylvester and "factorial ratio" in this file, `map/ALL.md` and `units/`
 found nothing. The integer side is `X_N = ∏_k ⌊N/k⌋!^(a_k)` with integer weights `a_k`, `Σ a_k/k = 0`. Legendre gives
 `log X_N = Σ_n Λ(n)·w(N/n)` with the step function `w(t) = Σ_k a_k ⌊t/k⌋`.
@@ -1440,8 +1440,8 @@ found nothing. The integer side is `X_N = ∏_k ⌊N/k⌋!^(a_k)` with integer w
   is at most `log X_N`, an upper bound on one row. The residual enters once, with no factor `m`: the structure is one
   integer and has no copies.
 - T3, the main amounts. Stirling gives `log X_N = A·N + O(K·log N)` with `A = −Σ a_k·log k/k`; T3 needs `A` equal to the
-  row's main amount `1 − 1/k₀`. Chebyshev's weights `(1, −1, −1, −1, +1)` on `k = 1, 2, 3, 5, 30` reach
-  `A ≈ 0.921`. Weights with `A` as close to the main amount as wanted exist, but the known proof of that fact uses
+  row's main amount `1 − 1/k₀`. Chebyshev's weights `(1, −1, −1, −1, +1)` on `k = 1, 2, 3, 5, 30` have `w = 1` on
+  `[1, 6)`, so the row's main amount is `5/6 ≈ 0.833`, and they give `A ≈ 0.921`: an overshoot of `0.088`. Weights with `A` as close to the main amount as wanted exist, but the known proof of that fact uses
   the prime number theorem (Diamond and Erdős, 1980, from my reading; the paper is not in the repo).
 - T4. The positivity step drops every `n` with `w(N/n) > 0` past `k₀`, a loss of order `N` at each fixed set of
   weights. It falls only as `A` comes near the main amount, so `E/m` is not `C·2^(rθ)` for any `θ < 1`.
@@ -1454,7 +1454,7 @@ that a Beurling system lacks. Alpoge's proof has one, the characters and the fie
 `quadTwist ψ d`, `PrimeSums.lean` header). Candidate 13 has another, the additive structure of polynomials, and fails
 T3. The table's characters are the twisted table's (B8).
 
-**Candidate 15, sized (2026-11-30; no run): the large sieve and Selberg's sieve.** Not yet in the repo: a grep for
+**Candidate 15, sized (2026-11-30; no run; written from recall, no source in the repo): the large sieve and Selberg's sieve.** Not yet in the repo: a grep for
 "large sieve", Brun, "parity problem", Vinogradov and Korobov in this file, `map/ALL.md`, `map/ROAD.md` and `units/`
 found nothing; Selberg appears only in unit 0585, as the Selberg class. The facts below are from my reading; no source
 is in the repo. The sieve uses the additive characters of the integers, a property a Beurling system lacks, so the
