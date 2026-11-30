@@ -1,0 +1,232 @@
+{
+ "8": {
+  "A": -0.0077,
+  "B": 0.1889,
+  "row_residual_over_h": -0.1668,
+  "15": {
+   "copies": 8,
+   "measured": 0.086,
+   "zeros_exact_W_2000": 0.066,
+   "approx_lamA_B": 0.156
+  },
+  "63": {
+   "copies": 32,
+   "measured": 0.366,
+   "zeros_exact_W_2000": 0.341,
+   "approx_lamA_B": 0.342
+  },
+  "127": {
+   "copies": 64,
+   "measured": 0.561,
+   "zeros_exact_W_2000": 0.577,
+   "approx_lamA_B": 0.59
+  }
+ },
+ "9": {
+  "A": 0.0134,
+  "B": -0.1894,
+  "row_residual_over_h": 0.2049,
+  "15": {
+   "copies": 8,
+   "measured": -0.222,
+   "zeros_exact_W_2000": -0.266,
+   "approx_lamA_B": -0.202
+  },
+  "63": {
+   "copies": 32,
+   "measured": -0.488,
+   "zeros_exact_W_2000": -0.52,
+   "approx_lamA_B": -0.523
+  },
+  "127": {
+   "copies": 64,
+   "measured": -0.915,
+   "zeros_exact_W_2000": -0.95,
+   "approx_lamA_B": -0.952
+  }
+ },
+ "10": {
+  "A": -0.0126,
+  "B": -0.0796,
+  "row_residual_over_h": 0.0908,
+  "15": {
+   "copies": 8,
+   "measured": 0.19,
+   "zeros_exact_W_2000": 0.131,
+   "approx_lamA_B": 0.061
+  },
+  "63": {
+   "copies": 32,
+   "measured": 0.38,
+   "zeros_exact_W_2000": 0.336,
+   "approx_lamA_B": 0.363
+  },
+  "127": {
+   "copies": 64,
+   "measured": 0.785,
+   "zeros_exact_W_2000": 0.746,
+   "approx_lamA_B": 0.767
+  }
+ },
+ "11": {
+  "A": 0.0007,
+  "B": 0.1256,
+  "row_residual_over_h": -0.1182,
+  "15": {
+   "copies": 8,
+   "measured": -0.103,
+   "zeros_exact_W_2000": -0.144,
+   "approx_lamA_B": 0.057
+  },
+  "63": {
+   "copies": 32,
+   "measured": -0.041,
+   "zeros_exact_W_2000": -0.063,
+   "approx_lamA_B": 0.04
+  },
+  "127": {
+   "copies": 64,
+   "measured": 0.07,
+   "zeros_exact_W_2000": 0.019,
+   "approx_lamA_B": 0.017
+  }
+ },
+ "12": {
+  "A": 0.0002,
+  "B": -0.1898,
+  "row_residual_over_h": 0.1949,
+  "15": {
+   "copies": 8,
+   "measured": -0.008,
+   "zeros_exact_W_2000": 0.002,
+   "approx_lamA_B": -0.096
+  },
+  "63": {
+   "copies": 32,
+   "measured": -0.065,
+   "zeros_exact_W_2000": -0.076,
+   "approx_lamA_B": -0.1
+  },
+  "127": {
+   "copies": 64,
+   "measured": -0.057,
+   "zeros_exact_W_2000": -0.097,
+   "approx_lamA_B": -0.106
+  }
+ },
+ "13": {
+  "A": 0.0036,
+  "B": 0.1465,
+  "row_residual_over_h": -0.1458,
+  "15": {
+   "copies": 8,
+   "measured": 0.132,
+   "zeros_exact_W_2000": 0.108,
+   "approx_lamA_B": 0.044
+  },
+  "63": {
+   "copies": 32,
+   "measured": 0.002,
+   "zeros_exact_W_2000": 0.014,
+   "approx_lamA_B": -0.042
+  },
+  "127": {
+   "copies": 64,
+   "measured": -0.125,
+   "zeros_exact_W_2000": -0.151,
+   "approx_lamA_B": -0.158
+  }
+ },
+ "14": {
+  "A": 0.0057,
+  "B": -0.2026,
+  "row_residual_over_h": 0.2059,
+  "15": {
+   "copies": 8,
+   "measured": 0.038,
+   "zeros_exact_W_2000": 0.02,
+   "approx_lamA_B": -0.147
+  },
+  "63": {
+   "copies": 32,
+   "measured": -0.368,
+   "zeros_exact_W_2000": -0.293,
+   "approx_lamA_B": -0.285
+  },
+  "127": {
+   "copies": 64,
+   "measured": -0.488,
+   "zeros_exact_W_2000": -0.452,
+   "approx_lamA_B": -0.469
+  }
+ },
+ "15": {
+  "A": -0.0143,
+  "B": 0.1609,
+  "row_residual_over_h": -0.1615,
+  "15": {
+   "copies": 8,
+   "measured": 0.066,
+   "zeros_exact_W_2000": 0.147,
+   "approx_lamA_B": 0.195
+  },
+  "63": {
+   "copies": 32,
+   "measured": 0.363,
+   "zeros_exact_W_2000": 0.454,
+   "approx_lamA_B": 0.539
+  },
+  "127": {
+   "copies": 64,
+   "measured": 0.913,
+   "zeros_exact_W_2000": 0.943,
+   "approx_lamA_B": 0.997
+  }
+ },
+ "16": {
+  "A": 0.0126,
+  "B": 0.2625,
+  "row_residual_over_h": -0.2647,
+  "15": {
+   "copies": 8,
+   "measured": -0.033,
+   "zeros_exact_W_2000": -0.018,
+   "approx_lamA_B": 0.031
+  },
+  "63": {
+   "copies": 32,
+   "measured": -0.339,
+   "zeros_exact_W_2000": -0.303,
+   "approx_lamA_B": -0.27
+  },
+  "127": {
+   "copies": 64,
+   "measured": -0.692,
+   "zeros_exact_W_2000": -0.666,
+   "approx_lamA_B": -0.672
+  }
+ },
+ "17": {
+  "A": -0.0091,
+  "B": -0.043,
+  "row_residual_over_h": 0.0562,
+  "15": {
+   "copies": 8,
+   "measured": 0.15,
+   "zeros_exact_W_2000": 0.103,
+   "approx_lamA_B": 0.051
+  },
+  "63": {
+   "copies": 32,
+   "measured": 0.382,
+   "zeros_exact_W_2000": 0.365,
+   "approx_lamA_B": 0.269
+  },
+  "127": {
+   "copies": 64,
+   "measured": 0.655,
+   "zeros_exact_W_2000": 0.653,
+   "approx_lamA_B": 0.56
+  }
+ }
+}

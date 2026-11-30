@@ -1,0 +1,292 @@
+{
+ "8": {
+  "A_D": -0.0101,
+  "B_D": 0.2154,
+  "row_residual_over_h": -0.2149,
+  "15": {
+   "copies": 8,
+   "mean_own_scale": 0.0026,
+   "measured": 0.024,
+   "zeros_exact_W_2000": -0.001,
+   "approx_lamA_B": 0.188,
+   "abs_per_copy": 3.069
+  },
+  "63": {
+   "copies": 32,
+   "mean_own_scale": 0.009,
+   "measured": 0.449,
+   "zeros_exact_W_2000": 0.428,
+   "approx_lamA_B": 0.429,
+   "abs_per_copy": 13.147
+  },
+  "127": {
+   "copies": 64,
+   "mean_own_scale": 0.0096,
+   "measured": 0.697,
+   "zeros_exact_W_2000": 0.706,
+   "approx_lamA_B": 0.751,
+   "abs_per_copy": 27.771
+  }
+ },
+ "9": {
+  "A_D": 0.0189,
+  "B_D": -0.3229,
+  "row_residual_over_h": 0.3228,
+  "15": {
+   "copies": 8,
+   "mean_own_scale": -0.0325,
+   "measured": -0.283,
+   "zeros_exact_W_2000": -0.313,
+   "approx_lamA_B": -0.312,
+   "abs_per_copy": 2.802
+  },
+  "63": {
+   "copies": 32,
+   "mean_own_scale": -0.0181,
+   "measured": -0.747,
+   "zeros_exact_W_2000": -0.76,
+   "approx_lamA_B": -0.765,
+   "abs_per_copy": 13.844
+  },
+  "127": {
+   "copies": 64,
+   "mean_own_scale": -0.0181,
+   "measured": -1.311,
+   "zeros_exact_W_2000": -1.357,
+   "approx_lamA_B": -1.369,
+   "abs_per_copy": 29.124
+  }
+ },
+ "10": {
+  "A_D": -0.0221,
+  "B_D": 0.0544,
+  "row_residual_over_h": -0.0541,
+  "15": {
+   "copies": 8,
+   "mean_own_scale": 0.0311,
+   "measured": 0.347,
+   "zeros_exact_W_2000": 0.319,
+   "approx_lamA_B": 0.204,
+   "abs_per_copy": 2.549
+  },
+  "63": {
+   "copies": 32,
+   "mean_own_scale": 0.0244,
+   "measured": 0.726,
+   "zeros_exact_W_2000": 0.704,
+   "approx_lamA_B": 0.733,
+   "abs_per_copy": 13.717
+  },
+  "127": {
+   "copies": 64,
+   "mean_own_scale": 0.0234,
+   "measured": 1.432,
+   "zeros_exact_W_2000": 1.417,
+   "approx_lamA_B": 1.44,
+   "abs_per_copy": 29.213
+  }
+ },
+ "11": {
+  "A_D": 0.0096,
+  "B_D": 0.1818,
+  "row_residual_over_h": -0.1824,
+  "15": {
+   "copies": 8,
+   "mean_own_scale": -0.0081,
+   "measured": -0.238,
+   "zeros_exact_W_2000": -0.237,
+   "approx_lamA_B": 0.014,
+   "abs_per_copy": 2.58
+  },
+  "63": {
+   "copies": 32,
+   "mean_own_scale": -0.009,
+   "measured": -0.31,
+   "zeros_exact_W_2000": -0.301,
+   "approx_lamA_B": -0.217,
+   "abs_per_copy": 13.922
+  },
+  "127": {
+   "copies": 64,
+   "mean_own_scale": -0.0089,
+   "measured": -0.485,
+   "zeros_exact_W_2000": -0.508,
+   "approx_lamA_B": -0.525,
+   "abs_per_copy": 29.396
+  }
+ },
+ "12": {
+  "A_D": -0.0003,
+  "B_D": -0.2786,
+  "row_residual_over_h": 0.2784,
+  "15": {
+   "copies": 8,
+   "mean_own_scale": -0.0084,
+   "measured": 0.065,
+   "zeros_exact_W_2000": 0.104,
+   "approx_lamA_B": -0.137,
+   "abs_per_copy": 2.007
+  },
+  "63": {
+   "copies": 32,
+   "mean_own_scale": -0.0023,
+   "measured": -0.036,
+   "zeros_exact_W_2000": -0.031,
+   "approx_lamA_B": -0.129,
+   "abs_per_copy": 12.883
+  },
+  "127": {
+   "copies": 64,
+   "mean_own_scale": -0.0005,
+   "measured": -0.107,
+   "zeros_exact_W_2000": -0.111,
+   "approx_lamA_B": -0.118,
+   "abs_per_copy": 27.262
+  }
+ },
+ "13": {
+  "A_D": 0.0035,
+  "B_D": 0.2806,
+  "row_residual_over_h": -0.2835,
+  "15": {
+   "copies": 8,
+   "mean_own_scale": 0.0126,
+   "measured": 0.138,
+   "zeros_exact_W_2000": 0.107,
+   "approx_lamA_B": 0.112,
+   "abs_per_copy": 2.185
+  },
+  "63": {
+   "copies": 32,
+   "mean_own_scale": 0.0003,
+   "measured": 0.048,
+   "zeros_exact_W_2000": 0.067,
+   "approx_lamA_B": 0.029,
+   "abs_per_copy": 13.25
+  },
+  "127": {
+   "copies": 64,
+   "mean_own_scale": -0.0019,
+   "measured": -0.085,
+   "zeros_exact_W_2000": -0.082,
+   "approx_lamA_B": -0.083,
+   "abs_per_copy": 28.211
+  }
+ },
+ "14": {
+  "A_D": 0.0032,
+  "B_D": -0.3061,
+  "row_residual_over_h": 0.3089,
+  "15": {
+   "copies": 8,
+   "mean_own_scale": -0.0094,
+   "measured": -0.055,
+   "zeros_exact_W_2000": -0.056,
+   "approx_lamA_B": -0.179,
+   "abs_per_copy": 2.524
+  },
+  "63": {
+   "copies": 32,
+   "mean_own_scale": -0.0079,
+   "measured": -0.37,
+   "zeros_exact_W_2000": -0.302,
+   "approx_lamA_B": -0.255,
+   "abs_per_copy": 13.63
+  },
+  "127": {
+   "copies": 64,
+   "mean_own_scale": -0.0051,
+   "measured": -0.399,
+   "zeros_exact_W_2000": -0.345,
+   "approx_lamA_B": -0.358,
+   "abs_per_copy": 29.081
+  }
+ },
+ "15": {
+  "A_D": -0.0184,
+  "B_D": 0.3042,
+  "row_residual_over_h": -0.3071,
+  "15": {
+   "copies": 8,
+   "mean_own_scale": 0.0104,
+   "measured": 0.038,
+   "zeros_exact_W_2000": 0.132,
+   "approx_lamA_B": 0.299,
+   "abs_per_copy": 2.386
+  },
+  "63": {
+   "copies": 32,
+   "mean_own_scale": 0.0167,
+   "measured": 0.624,
+   "zeros_exact_W_2000": 0.661,
+   "approx_lamA_B": 0.74,
+   "abs_per_copy": 12.694
+  },
+  "127": {
+   "copies": 64,
+   "mean_own_scale": 0.0171,
+   "measured": 1.258,
+   "zeros_exact_W_2000": 1.262,
+   "approx_lamA_B": 1.328,
+   "abs_per_copy": 27.368
+  }
+ },
+ "16": {
+  "A_D": 0.0227,
+  "B_D": 0.1487,
+  "row_residual_over_h": -0.1505,
+  "15": {
+   "copies": 8,
+   "mean_own_scale": -0.0102,
+   "measured": -0.08,
+   "zeros_exact_W_2000": -0.122,
+   "approx_lamA_B": -0.107,
+   "abs_per_copy": 2.535
+  },
+  "63": {
+   "copies": 32,
+   "mean_own_scale": -0.0217,
+   "measured": -0.596,
+   "zeros_exact_W_2000": -0.624,
+   "approx_lamA_B": -0.651,
+   "abs_per_copy": 13.225
+  },
+  "127": {
+   "copies": 64,
+   "mean_own_scale": -0.0226,
+   "measured": -1.338,
+   "zeros_exact_W_2000": -1.333,
+   "approx_lamA_B": -1.377,
+   "abs_per_copy": 27.81
+  }
+ },
+ "17": {
+  "A_D": -0.018,
+  "B_D": -0.2287,
+  "row_residual_over_h": 0.2434,
+  "15": {
+   "copies": 8,
+   "mean_own_scale": 0.0127,
+   "measured": 0.173,
+   "zeros_exact_W_2000": 0.116,
+   "approx_lamA_B": 0.029,
+   "abs_per_copy": 2.675
+  },
+  "63": {
+   "copies": 32,
+   "mean_own_scale": 0.0225,
+   "measured": 0.621,
+   "zeros_exact_W_2000": 0.579,
+   "approx_lamA_B": 0.461,
+   "abs_per_copy": 13.328
+  },
+  "127": {
+   "copies": 64,
+   "mean_own_scale": 0.0199,
+   "measured": 1.145,
+   "zeros_exact_W_2000": 1.124,
+   "approx_lamA_B": 1.035,
+   "abs_per_copy": 27.99
+  }
+ }
+}

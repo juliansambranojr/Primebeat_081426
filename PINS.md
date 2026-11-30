@@ -22,6 +22,15 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-30 · Unit: the far terms from the zeros, and Chebyshev's identity in rows
+
+    DONE        A measurement unit holding far_from_zeros.py and identity_in_rows.py, rerun under `lab run`:
+                the far terms' signed sum per copy against the zeros formula -lam*A(r) + B(r)/2 at rows 8-17,
+                and the same with every term a row; lab check passing; a commit.
+    ASSUMED     "Yes" takes the offer to log both scripts together; one unit; type measurement.
+    DEPENDS     Nothing.
+    OUT         Whether the criterion can take a bound on A(r) ("not yet"); Lean; pushing.
+
 ### 2026-11-29 · Unit: the lean's source, log 2π in the smooth part of the far terms
 
     DONE        A measurement unit holding lean_source.py, rerun under `lab run`: the far terms of the odd
