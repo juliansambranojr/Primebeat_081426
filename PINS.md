@@ -22,6 +22,15 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-30 · Design: B7.3c, the target for a table lattice in place of star_inequality
+
+    DONE        table_side.md B7.3c after Candidate 12: T1-T4 read from star_inequality (MainInequality.lean:93),
+                Theorem A (ShortAndEnough.lean:202), Theorem C (LongForms.lean:274); Candidate 13, Gelfond-Schnirelman,
+                sized from unit 0674 and unit 0675; a commit; queue item B1 marked DONE.
+    ASSUMED     Julian's overnight queue, item B1; the RH proof read at riemann-hypothesis-src as checked out.
+    DEPENDS     Unit 0674, unit 0675.
+    OUT         Lean; a new candidate (that is item B2).
+
 ### 2026-11-30 · Literature unit: Pritsker's Problem 1.4 and the Gelfond-Schnirelman ceiling since 2005
 
     DONE        A literature unit following unit 0674: what is known since 2005 about Pritsker's Problem 1.4 and the

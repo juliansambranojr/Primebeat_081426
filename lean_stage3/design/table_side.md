@@ -1401,6 +1401,37 @@ share the prime-square term's sign; with `li(y) − ½li(√y)` as the smooth pa
 absolute sum of 0.493 (units of `2^(r/2)`, row 28), so they cancel among themselves. The open object is a bound on
 the parts' residuals together, the one Candidate 11 reached.
 
+**B7.3c, the target in Alpoge's form, read from his proof (2026-11-30).** `star_inequality`
+(`New/Reduction/MainInequality.lean:93` in `riemann-hypothesis-src`) states `D.m * D.totalRemainder ≤ D.f * D.a * D.logB ^ 5`.
+Its proof bounds one covolume from both sides:
+- From above (Theorem A, `span_short_integralRamified_eq_top`, `ShortAndEnough.lean:202`): the integral source forms
+  whose lifts have `normSqAt ≤ exp(mainAmount − m·totalRemainder + f·a·log⁴ b)` span the source. The remainder enters
+  here, `m` times, through the norms of the lifts.
+- Theorem B (`enough_forms`) gives `n ≥ (1 − 4/b²)·targetDim` independent images, and Hadamard's bound
+  (`TwistedLattice.covolumeLe_of_normSqAt_le`) gives `covolume ≤ n·(mainAmount − m·rem + error)`.
+- From below (Theorem C, `integral_forms_long`, `LongForms.lean:274`): `targetDim·(mainAmount − 3·f·a·log⁴ b) ≤ c + 2δ`
+  for the covolume `c` and the index `δ` of any such family. The remainder does not enter.
+- With `n ≤ targetDim` and `mainAmount ≥ 0` (`mainAmount_nonneg`), the main amount cancels and `n·m·rem ≤ targetDim·error`.
+
+The target for the table, frozen here. A structure built from the table must give:
+- **T1.** A lattice with a lower bound on its covolume, `log covolume ≥ dim·(M − E)`, with no residual in it.
+- **T2.** A family of near-full rank in it whose vectors have `log norm² ≤ M − m·R + E`, where `R` is row `r`'s residual
+  on the side the chain needs (`StmtRowsLower`: from below, so `R = −(row residual)`).
+- **T3.** The same main amount `M` in T1 and T2, to leading order. Otherwise `M` does not cancel.
+- **T4.** The error `E` per dimension flat in `m`, with `m` large enough that `E/m ≤ C·2^(rθ)` for every `θ > 1/2`.
+
+Where the residual enters is the first question for any candidate. In Alpoge it enters only through T2, the norms of
+the lifts; T1 holds a height and no residual.
+
+**Candidate 13, sized (2026-11-30; unit 0674 and unit 0675): Gelfond-Schnirelman.** The integer polynomials of
+degree at most `n` in each of `m` variables, with Gram matrix the `m`-th tensor power of the Hilbert matrix. T1 holds
+exactly: the denominator is `lcm(1..2n+1)^m`, so every nonzero vector has `log norm² ≥ −m·ψ(2n+1)`. Here `ψ` enters
+through T1, the lower bound, and T2 has no residual: the reverse of Alpoge. T3 fails: the shortest vector is a product
+at every size measured, so the share per variable is the one-variable share (unit 0674), whose limit is at most
+0.85992 of `ψ` (unit 0675). Its weighted form stays below the full strength of `ψ` at every fixed weight, and a sequence
+of weights reaching it is Pritsker's open Problem 1.4 (unit 0675); a full answer gives the prime number theorem at most.
+Ruled out as B7.3's second evaluation.
+
 ### B8 The twisted table, closed by the table's own Landau — BUILT (path 2)
 
 Path 1 is built: `analysis/2026-11-28/lean_rh/TwistedTable.lean` (commit 030f8086, standard axioms) proves
