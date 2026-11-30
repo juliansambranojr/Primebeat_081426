@@ -1,0 +1,20 @@
+# check_prose_source.py  2026-11-30T04:25:30Z
+# unit: 0663-chebyshev-move-on-the-sieve
+# sources searched: 1211
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:41619
+  Source: session transcript, 2026-11-29
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:60244
+  So if we can find the pattern under the pattern that constrains the deep zero we might be able to sh...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:60269
+  So if we can put a ceiling on the pattern, then we can prove it's the only one.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:60284
+  Yes but they said it's another type of sieve and that exactly what our table is because it's countin...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:39881
+  theorem composite_cell_20_6 : tableFrom compRow 20 6 = 8192 := by decide
+
+# 5 found, 0 missing

@@ -22,6 +22,17 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · Unit: Chebyshev's move on the table (motivation)
+
+    DONE        A motivation unit following 0662: Chebyshev's move as one object, a sieve and an exact
+                size; on the table the sieve is the composite split (unit 0490) and the size the pair
+                identity; a zero is the sieve filling the whole power of two; "only one" is the sieve
+                never landing on it past (20,6); the open step is weighing the sieve's parts' residuals.
+                lab check; a commit.
+    ASSUMED     "Yes" is the go for the unit as proposed, with no new run and no numbers of its own.
+    DEPENDS     Units 0490, 0658, 0659, 0662; `lean_stage3/Stage3/CompositeSplit.lean`.
+    OUT         Any build or run; pushing.
+
 ### 2026-11-29 · Unit: the five pattern agents' scan of the table
 
     DONE        A measurement unit following 0661: the five agents' scripts and outputs copied into
