@@ -1,0 +1,25 @@
+{
+ "real_rms_over_h": 0.0217,
+ "poisson_sd_over_h": {
+  "10": 0.2749,
+  "20": 0.1921,
+  "40": 0.135,
+  "92": 0.0888
+ },
+ "poisson": {
+  "tables": 500,
+  "mean_zeros": 1.79,
+  "share_last_zero_ge_20": 0.002,
+  "max_last_zero_row": 20,
+  "zeros_past_row_20": 0,
+  "median_last_zero_row": 5.0
+ },
+ "matched": {
+  "tables": 500,
+  "mean_zeros": 6.0,
+  "share_last_zero_ge_20": 0.006,
+  "max_last_zero_row": 20,
+  "zeros_past_row_20": 0,
+  "median_last_zero_row": 9.0
+ }
+}

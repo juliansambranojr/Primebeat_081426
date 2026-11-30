@@ -22,6 +22,15 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · Unit: the logged patterns under the two tests, the balance at (20,6), the corner
+
+    DONE        A measurement unit holding pattern_tests.py, late_zero.py, balance.py and leads.py, rerun
+                under `lab run`, with the corner reading (ParityCell, Capstone.OpenCorner, unit 0626) in
+                prose; lab check passing; a commit.
+    ASSUMED     "Log it" takes every run since the two tests were named; one unit; type measurement.
+    DEPENDS     Nothing.
+    OUT         Lean; sealing; any verdict or outcome; pushing.
+
 ### 2026-11-29 · Decision unit: the composite split as step 4's second evaluation, sized
 
     DONE        A decision unit holding the sizing of `CompositeSplit.composites_no_signs` as the second

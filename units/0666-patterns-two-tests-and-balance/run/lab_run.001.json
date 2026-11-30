@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0666-patterns-two-tests-and-balance",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "0fb00b146b0c2c0294e7d1c10ecb8a5dec2fca7c",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "44dd9a725ec954c1a80e6b1cc0a1b9737e8000a468b56830d307d948bc828355",
+    "run_start": "2026-11-30T06:41:16Z",
+    "run_end": "2026-11-30T06:41:33Z",
+    "wall_s": 16.67355641699396
+  }
+}
