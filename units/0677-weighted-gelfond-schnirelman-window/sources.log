@@ -1,0 +1,20 @@
+# check_prose_source.py  2026-11-30T11:35:59Z
+# unit: 0677-weighted-gelfond-schnirelman-window
+# sources searched: 1214
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:68466
+  Source: session transcript, 2026-11-30
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:77008
+  Did you actually compute or you read something ? Cause does what you read apply to our table?
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:77181
+  No I want real fucking  work
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:77545
+  # The inequality reads W >= log D - log lambda1 - small - other: log lambda1 is the loss.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:77546
+  # RH strength would need the loss below a constant times sqrt(W); the prime number theorem, loss/W -...
+
+# 5 found, 0 missing

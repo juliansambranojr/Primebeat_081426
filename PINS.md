@@ -22,6 +22,17 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-30 · Measurement unit: the weighted Gelfond-Schnirelman lattice, weight x^k, computed exactly
+
+    DONE        Unit 0677: exact least values of int x^k P^2 over integer P (LLL plus enumeration, fpylll) for
+                n = 4 to 40 and eight weights; log D split by prime into the window's primes, small primes and
+                primes of other scales; the loss against the window and its square root; lab run reproduced byte
+                for byte; lab check passing; a commit; queue item C receipt.
+    ASSUMED     Julian, 2026-11-30: "Did you actually compute or you read something" and "I want real fucking
+                work". One weight family (x^k) at finite sizes; Problem 1.4 is about all weights in the limit.
+    DEPENDS     Unit 0674, unit 0675.
+    OUT         Other weight families; any Lean; pushing.
+
 ### 2026-11-30 · table_side.md B7.3c: Candidate 15, the large sieve and Selberg's sieve, sized against T1-T4
 
     DONE        Candidate 15 written after Candidate 14: T2, T3 (the parity factor), T4 (Bombieri-Vinogradov at
