@@ -1,0 +1,17 @@
+# check_prose_source.py  2026-11-30T11:06:18Z
+# unit: 0675-gelfond-schnirelman-literature
+# sources searched: 1214
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:68466
+  Source: session transcript, 2026-11-30
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:74887
+  The theory question. This is Pritsker's open Problem 1.4. It has been open since 2005.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:74893
+  Now set a fucking loop to get all of that done with 2min intervals.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:75142
+  # Pritsker, Canad. J. Math. 57 (2005), Corollary 1.2: one fixed weight gives int_1^x psi >= 0.99035 ...
+
+# 4 found, 0 missing

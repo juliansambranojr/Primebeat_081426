@@ -1,0 +1,29 @@
+{
+  "schema_version": "v1.0",
+  "unit": "units/0675-gelfond-schnirelman-literature",
+  "runnable": "run/run.sh",
+  "command": "/bin/sh -e run.sh",
+  "argv": [
+    "/bin/sh",
+    "-e",
+    "run.sh"
+  ],
+  "cwd": "run",
+  "status": "completed",
+  "exit_code": 0,
+  "environment": {
+    "lab_python": "v3.14.7",
+    "path_python3": "v3.14.7",
+    "shell": "/bin/sh",
+    "os": "Darwin v27.2.0 arm64",
+    "virtual_env": null,
+    "git_head": "1efad8d62fc66c545899e3ada60b8604af45259a",
+    "git_dirty": true
+  },
+  "meta": {
+    "runnable_sha256": "600ba7aca214f40a4fc8b3f57059e446398b724171d71eeae2cd8f20215e42f7",
+    "run_start": "2026-11-30T11:05:18Z",
+    "run_end": "2026-11-30T11:05:18Z",
+    "wall_s": 0.022095083026215434
+  }
+}

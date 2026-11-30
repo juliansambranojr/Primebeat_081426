@@ -22,6 +22,16 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-30 · Literature unit: Pritsker's Problem 1.4 and the Gelfond-Schnirelman ceiling since 2005
+
+    DONE        A literature unit following unit 0674: what is known since 2005 about Pritsker's Problem 1.4 and the
+                Gelfond-Schnirelman-Nair ceiling, with the cited constants in run/literature.py; lab check passing;
+                a commit; QUEUE item C1 marked DONE with the sha.
+    ASSUMED     Julian's overnight queue (notes/QUEUE_2026-11-30.md, item C1); sources read through web search and a
+                fetch of arXiv 2604.15157; Pritsker 2005 read in an earlier fetch this session.
+    DEPENDS     Unit 0674.
+    OUT         Lean; pushing; reading the cited 2013 and 2016 papers in full.
+
 ### 2026-11-30 · Decision unit: the Gelfond-Schnirelman lattice in m variables; the copies gain nothing
 
     DONE        A decision unit holding denom.py (the exact denominator, per-variable and total degree) and
