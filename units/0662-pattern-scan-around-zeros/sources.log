@@ -1,0 +1,17 @@
+# check_prose_source.py  2026-11-30T04:13:54Z
+# unit: 0662-pattern-scan-around-zeros
+# sources searched: 1211
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:41619
+  Source: session transcript, 2026-11-29
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:58935
+  Sure but it's not about after it's before to. Look, have you looked for any Fermat primes, twins, or...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:59026
+  All of them, and spawn agents to do this work. Only 2-3 patters each
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:59981
+  # Headline numbers of the five pattern agents' scan (run/agents/A..E, copied as produced).
+
+# 4 found, 0 missing

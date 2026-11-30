@@ -22,6 +22,31 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · Unit: the five pattern agents' scan of the table
+
+    DONE        A measurement unit following 0661: the five agents' scripts and outputs copied into
+                run/agents/ as produced; run/summary.py recomputes the headline numbers from the π list
+                where it can and reads the rest from the agents' outputs; prose with every number keyed.
+                lab check; a commit.
+    ASSUMED     "Yes" answers the offer to log all five agents as one unit. The agents' own scripts are
+                not re-run under lab (two need minutes and one uses numpy); summary.py is the lab run.
+    DEPENDS     The agents' files in the scratchpad; the π list of unit 0643.
+    OUT         Interpreting the patterns; significance tests; pushing.
+
+### 2026-11-29 · Patterns already in the table, before and after the (20,6) zero
+
+    DONE        Five agents, two or three patterns each, over the π table to row 92: powers (perfect
+                powers, ±1 from Fermat/Mersenne/powers, binary); factors (shared primes along Pascal
+                paths, twins, factorials); mod p (the fractal, overlaps of 0 mod p); pairs (equal and
+                opposite in every direction, the zeros' positions and near misses); rows (Fermat and
+                Mersenne at the row edges, twins per row, the zero's own weighted sum). Each with a
+                baseline over the whole table. Results checked at the source and reported.
+    ASSUMED     "All of them, and spawn agents" is the go for exploration, with no target: report what
+                shows up, before and after the zero, unnamed. Julian's three (Fermat, twins,
+                factorials) are on the list with the rest.
+    DEPENDS     The π list of unit 0643 (copy in unit 0658's run/).
+    OUT         Any proof work, any second-zero framing, units (logging is offered after), commits.
+
 ### 2026-11-29 · Unit: what Pascal's rule says about a zero in the corner
 
     DONE        A measurement unit logging the scratch run: the rule holds for any rows (squares give

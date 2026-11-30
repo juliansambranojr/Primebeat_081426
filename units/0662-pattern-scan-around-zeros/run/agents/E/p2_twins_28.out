@@ -1,0 +1,74 @@
+sieved to 2^28 = 268435456 in 0.9s (numpy segmented sieve; numpy 2.4.3)
+prime counts per row match pi_2pow.txt for rows 1..28: True
+twin pairs straddling a row edge 2^m (p=2^m-1, p+2=2^m+1, both prime), m=1..92: [2] -> [(3, 5)]
+(a pair (p,p+2) with p odd can straddle 2^m only as (2^m-1,2^m+1); checked for all m<=92 with is_prime)
+
+m | N(m) | twins(p in row m) | twins both in row | HL 2C2*int dt/ln^2t over (2^(m-1),2^m] | ratio | zeros reading row
+1 | 1 | 0 | 0 | nan | nan | (2,1)
+2 | 1 | 1 | 0 | 2.54 | 0.3940 | (2,1)
+3 | 2 | 1 | 1 | 1.75 | 0.5719 | (4,1)
+4 | 2 | 1 | 1 | 1.77 | 0.5642 | (4,1)
+5 | 5 | 2 | 2 | 2.14 | 0.9334 | (8,3)
+6 | 7 | 2 | 2 | 2.87 | 0.6967 | (8,3)
+7 | 13 | 3 | 3 | 4.11 | 0.7292 | (8,3)
+8 | 23 | 7 | 7 | 6.19 | 1.1316 | (8,3)
+9 | 43 | 7 | 7 | 9.64 | 0.7262 | 
+10 | 75 | 12 | 12 | 15.45 | 0.7769 | 
+11 | 137 | 26 | 26 | 25.30 | 1.0275 | 
+12 | 255 | 45 | 45 | 42.21 | 1.0660 | 
+13 | 464 | 70 | 70 | 71.49 | 0.9791 | 
+14 | 872 | 113 | 113 | 122.65 | 0.9214 | (20,6)
+15 | 1612 | 215 | 215 | 212.71 | 1.0108 | (20,6)
+16 | 3030 | 355 | 355 | 372.44 | 0.9532 | (20,6)
+17 | 5709 | 666 | 666 | 657.54 | 1.0129 | (20,6)
+18 | 10749 | 1153 | 1153 | 1169.42 | 0.9860 | (20,6)
+19 | 20390 | 2071 | 2071 | 2093.38 | 0.9893 | (20,6)
+20 | 38635 | 3785 | 3785 | 3769.29 | 1.0042 | (20,6)
+21 | 73586 | 6965 | 6965 | 6822.59 | 1.0209 | 
+22 | 140336 | 12495 | 12495 | 12407.94 | 1.0070 | 
+23 | 268216 | 22643 | 22643 | 22663.36 | 0.9991 | 
+24 | 513708 | 41608 | 41608 | 41558.51 | 1.0012 | 
+25 | 985818 | 76371 | 76371 | 76482.92 | 0.9985 | 
+26 | 1894120 | 140944 | 140944 | 141225.19 | 0.9980 | 
+27 | 3645744 | 261752 | 261752 | 261572.58 | 1.0007 | 
+28 | 7027290 | 484968 | 484968 | 485854.20 | 0.9982 | 
+
+twin table (p-row convention), rows 0..28: zero cells with 1<=d<r<=28: 7 -> [(3, 1), (4, 1), (6, 1), (9, 1), (4, 2), (5, 4), (8, 4)]
+  cells 1<=d<r<=28: both nonzero same sign 211, opposite sign 157, prime-table zeros 4, twin-table zeros 7
+  twin cells at the four prime zeros and their 8 neighbours (value; prime value):
+    (2, 1) (2,1)=1;0 (3,1)=0;1 (3,2)=-1;1
+    (4, 1) (3,1)=0;1 (3,2)=-1;1 (4,1)=0;0 (4,2)=0;-1 (5,1)=1;3 (5,2)=1;3
+    (8, 3) (7,2)=1;4 (7,3)=2;5 (7,4)=4;9 (8,2)=3;4 (8,3)=2;0 (8,4)=0;-5 (9,2)=-4;10 (9,3)=-7;6 (9,4)=-9;6
+    (20, 6) (19,5)=378;623 (19,6)=660;343 (19,7)=1158;87 (20,5)=-140;623 (20,6)=-518;0 (20,7)=-1178;-343 (21,5)=195;2336 (21,6)=335;1713 (21,7)=853;1713
+  depth d: last r with twin cell <=0 ; last r with prime cell <=0  (r<=28)
+   d=1: twin last<=0 r=9 (neg cells 0); prime last<=0 r=4 (neg cells 0)
+   d=2: twin last<=0 r=9 (neg cells 3); prime last<=0 r=6 (neg cells 2)
+   d=3: twin last<=0 r=16 (neg cells 4); prime last<=0 r=8 (neg cells 2)
+   d=4: twin last<=0 r=18 (neg cells 6); prime last<=0 r=10 (neg cells 3)
+   d=5: twin last<=0 r=22 (neg cells 9); prime last<=0 r=15 (neg cells 5)
+   d=6: twin last<=0 r=24 (neg cells 9); prime last<=0 r=20 (neg cells 5)
+   d=7: twin last<=0 r=27 (neg cells 10); prime last<=0 r=22 (neg cells 7)
+   d=8: twin last<=0 r=27 (neg cells 9); prime last<=0 r=24 (neg cells 8)
+   d=9: twin last<=0 r=27 (neg cells 9); prime last<=0 r=28 (neg cells 11)
+   d=10: twin last<=0 r=27 (neg cells 9); prime last<=0 r=28 (neg cells 9)
+  twin rows read by (20,6), rows 14..20: [113, 215, 355, 666, 1153, 2071, 3785]
+
+twin table (both-in-row convention), rows 0..28: zero cells with 1<=d<r<=28: 5 -> [(2, 1), (4, 1), (6, 1), (9, 1), (8, 4)]
+  cells 1<=d<r<=28: both nonzero same sign 217, opposite sign 154, prime-table zeros 4, twin-table zeros 5
+  twin cells at the four prime zeros and their 8 neighbours (value; prime value):
+    (2, 1) (2,1)=0;0 (3,1)=1;1 (3,2)=1;1
+    (4, 1) (3,1)=1;1 (3,2)=1;1 (4,1)=0;0 (4,2)=-1;-1 (5,1)=1;3 (5,2)=1;3
+    (8, 3) (7,2)=1;4 (7,3)=2;5 (7,4)=4;9 (8,2)=3;4 (8,3)=2;0 (8,4)=0;-5 (9,2)=-4;10 (9,3)=-7;6 (9,4)=-9;6
+    (20, 6) (19,5)=378;623 (19,6)=660;343 (19,7)=1158;87 (20,5)=-140;623 (20,6)=-518;0 (20,7)=-1178;-343 (21,5)=195;2336 (21,6)=335;1713 (21,7)=853;1713
+  depth d: last r with twin cell <=0 ; last r with prime cell <=0  (r<=28)
+   d=1: twin last<=0 r=9 (neg cells 0); prime last<=0 r=4 (neg cells 0)
+   d=2: twin last<=0 r=9 (neg cells 3); prime last<=0 r=6 (neg cells 2)
+   d=3: twin last<=0 r=16 (neg cells 5); prime last<=0 r=8 (neg cells 2)
+   d=4: twin last<=0 r=18 (neg cells 6); prime last<=0 r=10 (neg cells 3)
+   d=5: twin last<=0 r=22 (neg cells 9); prime last<=0 r=15 (neg cells 5)
+   d=6: twin last<=0 r=24 (neg cells 9); prime last<=0 r=20 (neg cells 5)
+   d=7: twin last<=0 r=27 (neg cells 10); prime last<=0 r=22 (neg cells 7)
+   d=8: twin last<=0 r=27 (neg cells 9); prime last<=0 r=24 (neg cells 8)
+   d=9: twin last<=0 r=27 (neg cells 10); prime last<=0 r=28 (neg cells 11)
+   d=10: twin last<=0 r=27 (neg cells 9); prime last<=0 r=28 (neg cells 9)
+  twin rows read by (20,6), rows 14..20: [113, 215, 355, 666, 1153, 2071, 3785]
