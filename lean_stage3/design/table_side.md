@@ -1391,6 +1391,16 @@ scales and nothing more, the circularity the comparison named. The band is a mea
 has the size the shape asks for and lacks a second evaluation of the other scales; the open object stays a bound on
 the other scales' residuals together.
 
+Candidate 12, sized (2026-11-29; unit 0665, exploratory, no prereg): the composite split as the second evaluation,
+Julian's Chebyshev move (unit 0663). `CompositeSplit.composites_no_signs` gives `π(N) = N − 1 − ∑_{p ≤ √N}(rough(N,p) − 1)`,
+and for `p³ > N` a part is `π(N/p) − π(p − 1)`, a prime count of a smaller scale; at `N = 2^28`, 1783 of the 1900
+parts are of that kind. Bounding each part's residual by `C·(N/p)^θ` loses `∑_{p ≤ √N} p^(−θ) ≈ N^((1−θ)/2)/log N`,
+35.03 at row 28 for `θ = ½`, growing like `2^(r/4)/r`: the induction through the split closes only at `θ = 1`,
+Chebyshev's strength. A size failure (CLAUDE.md), so ruled out part by part. Measured: the large parts' residuals
+share the prime-square term's sign; with `li(y) − ½li(√y)` as the smooth part their signed sum is −0.178 against an
+absolute sum of 0.493 (units of `2^(r/2)`, row 28), so they cancel among themselves. The open object is a bound on
+the parts' residuals together, the one Candidate 11 reached.
+
 ### B8 The twisted table, closed by the table's own Landau — BUILT (path 2)
 
 Path 1 is built: `analysis/2026-11-28/lean_rh/TwistedTable.lean` (commit 030f8086, standard axioms) proves

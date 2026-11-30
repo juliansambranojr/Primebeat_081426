@@ -22,6 +22,27 @@ below with their outcome.
 
 ## Current
 
+### 2026-11-29 · Decision unit: the composite split as step 4's second evaluation, sized
+
+    DONE        A decision unit holding the sizing of `CompositeSplit.composites_no_signs` as the second
+                evaluation of a row (rows 12 to 28, two smooth models), the lost factor named, and a
+                Candidate 12 entry in table_side.md B7.3; lab check passing; a commit.
+    ASSUMED     "Do some work" takes the sizing named in the message before it; the B14 pins above are
+                superseded by this, since B14's target broke on table_side.md:1255.
+    DEPENDS     Nothing.
+    OUT         Lean; a fix for the factor (named, not designed); pushing.
+
+### 2026-11-29 · B14 design: the (20,6) ceiling in place of star_inequality (step 4)
+
+    DONE        Block B14 in lean_stage3/design/table_side.md: the statement that replaces the call to
+                Alpoge's `star_inequality` in `TableNear.le_mul_rpow` (step 4, the bound on the rows) with a
+                fact from the table about why (20,6) is the last zero, proved with no RH; paths, breaks and
+                fixes run until the design settles; a commit. No Lean built.
+    ASSUMED     "Go" takes the plan just stated (design first, break it, then build); B14 is the next free
+                block number after B13; the target is step 4 of the chain in TableClose.rh_of_table_region.
+    DEPENDS     Julian's word before any Lean build.
+    OUT         The capstone, OpenCorner, the π list (RH→table direction); Lean; pushing.
+
 ### 2026-11-29 · Unit: the spiral of the zeta zeros at the four zeros (measurement)
 
     DONE        A unit following 0663 holding the two spiral runs (one zero at a time, 60 zeros; the
