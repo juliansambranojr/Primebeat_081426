@@ -1,0 +1,38 @@
+# check_prose_source.py  2026-12-01T23:37:36Z
+# unit: 0687-band-margin
+# sources searched: 1216
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:87567
+  Prove WobbleSqrt, the one open line of lean_stage3/design/table_to_proof.md, with no use of the Riem...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:87989
+  Let's try something different. Prove this in lean first
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88205
+  theorem signChange_of_margin {a b Fa Fb : ℝ} (hF : Fa * Fb < 0)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88206
+  (ha : |a - Fa| < |Fa|) (hb : |b - Fb| < |Fb|) : a * b < 0 := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88214
+  theorem rh_of_bandMargin (h : StmtBandMargin) : RiemannHypothesis := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88230
+  theorem wobbleSqrt_of_bandMargin (h : StmtBandMargin) : HalfSieve.WobbleSqrt :=
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88195
+  ∀ T : ℝ, ∃ T' : ℝ, T ≤ T' ∧ ∃ (k : ℕ) (t : Fin (k + 1) → ℝ) (F : ℝ → ℝ),
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88196
+  StrictMono t ∧ 0 < t 0 ∧ t (Fin.last k) ≤ T' ∧
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88197
+  (∀ i : Fin k, F (t i.castSucc) * F (t i.succ) < 0) ∧
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88198
+  (∀ j : Fin (k + 1), |lineRe (t j) - F (t j)| < |F (t j)|) ∧
+
+# 11 found, 0 missing

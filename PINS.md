@@ -22,6 +22,20 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-01 · Block T6, module BandMargin: the band margin gives the Riemann hypothesis
+
+    DONE        `lean_stage3/Stage3/BandMargin.lean`, block T6 of `lean_stage3/design/table_to_proof.md`:
+                `StmtBandMargin` (an approximant that changes sign between the points of a run, keeps the line
+                function inside its margin at every point, and has at least as many sign changes as zeros) gives
+                `RiemannHypothesis` and `HalfSieve.WobbleSqrt`; no sorry, axioms pinned; imported; the unit; the
+                checkers; a commit.
+    ASSUMED     Julian, 2026-12-01: "Let's try something different. Prove this in lean first". Read as the chain of
+                the candidate in the reply before it: the margin statement gives the target. The approximant is
+                any function `F`; the truncation with its rounding term, its remainder and the zero count are
+                hypotheses inside `StmtBandMargin`.
+    DEPENDS     Nothing from Julian.
+    OUT         `StmtBandMargin` itself, for any band; the Riemann-Siegel formula; the run of `band.py`.
+
 ### 2026-12-01 · Three units offered in this session: window positions, the aimed adversary, the split's parts sized
 
     DONE        Three units. (1) motivation: a hand derivation that the place of a prime inside a window of width

@@ -66,6 +66,36 @@ whole. In the sieve that is proved (T2); in the truncation it is measured for
 draft). Whether the two halves are one object is OPEN and is the next thing to
 write down: the wobble of T5 as the error of the truncation at its own band.
 
+### T6 The band margin gives the Riemann hypothesis — PROVED (unit 0687: `BandMargin.sign_of_margin`, `signChange_of_margin`, `rh_of_bandMargin`, `wobbleSqrt_of_bandMargin`; `StmtBandMargin` is a hypothesis of the last two)
+
+Written 2026-12-01 on Julian's "Prove this in lean first", after the candidate past "The one new link": the truncation
+of band `M` with its first rounding term, compared with ζ band by band (exploratory run, session scratchpad).
+
+    Objects.   `LineCount.allCount`, `LineCount.lineCount`, `Defect.defect`, `completedRiemannZeta`.
+               `lineRe t = (completedRiemannZeta (1/2 + t * I)).re`, the function whose sign changes
+               `LineCount.signChanges_le_line_count` counts. The connection to the table: `HalfSieve.WobbleSqrt`
+               through `HalfSieve.spiralLink_iff_wobble` and `SpiralLink.rh_iff_spiralLink`.
+    Sizes.     No bound is taken; no factor is lost. `|x − F| < |F|` squares to `x² < 2·x·F`, so `x·F > 0`.
+               By hand: `x = 3`, `F = 2`: `|3 − 2| = 1 < 2` and `3·2 = 6 > 0`; `x = −1`, `F = 2`: `|−3| = 3`, outside.
+    Regime.    M1: `F` changes sign between consecutive points.  M2: the margin at every point.
+               M3: `allCount T' ≤ k`.
+    Defs.      lineRe (t : ℝ) : ℝ := (completedRiemannZeta (1/2 + t * I)).re
+               StmtBandMargin : Prop := ∀ T : ℝ, ∃ T' : ℝ, T ≤ T' ∧ ∃ (k : ℕ) (t : Fin (k + 1) → ℝ) (F : ℝ → ℝ),
+                 StrictMono t ∧ 0 < t 0 ∧ t (Fin.last k) ≤ T' ∧
+                 (∀ i : Fin k, F (t i.castSucc) * F (t i.succ) < 0) ∧
+                 (∀ j : Fin (k + 1), |lineRe (t j) - F (t j)| < |F (t j)|) ∧ allCount T' ≤ (k : ℤ)
+    Theorems.  sign_of_margin — |x - F| < |F| — 0 < x * F
+               signChange_of_margin — Fa * Fb < 0, |a - Fa| < |Fa|, |b - Fb| < |Fb| — a * b < 0
+               rh_of_bandMargin — StmtBandMargin — RiemannHypothesis
+               wobbleSqrt_of_bandMargin — StmtBandMargin — HalfSieve.WobbleSqrt
+    Composes.  `LineCount.signChanges_le_line_count`, `LineCount.lineCount_le_allCount`, `Turing.defect_mono`,
+               `Defect.defect_nonneg`, `Defect.rh_iff_defect_zero`, `SpiralLink.rh_iff_spiralLink`,
+               `HalfSieve.spiralLink_iff_wobble`.
+    Module.    `lean_stage3/Stage3/BandMargin.lean`, namespace `BandMargin`, imports `Stage3.TuringCert`,
+               `Stage3.Defect`, `Stage3.HalfSieve`; slug `t6`; pinned `signChange_of_margin`, `rh_of_bandMargin`,
+               `wobbleSqrt_of_bandMargin`.
+    Open.      `StmtBandMargin`. It is a hypothesis of the module and is not proved.
+
 ## The answer
 
 The table reduces the Riemann hypothesis, with every step proved in Lean, to one
