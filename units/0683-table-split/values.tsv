@@ -1,0 +1,22 @@
+key	value	source
+module_lines	160	wc -l lean_stage3/Stage3/TableSplit.lean
+theorems_proved	5	grep -c ^theorem lean_stage3/Stage3/TableSplit.lean
+defs	2	grep -c ^def lean_stage3/Stage3/TableSplit.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/TableSplit.lean
+pins	4	card_bigPairs, card_nonsmooth, split, split_sqrt
+errors_first	2	first lake build Stage3.TableSplit, lines error: Stage3/TableSplit.lean
+roots	1	a doc comment placed before open Classical in, at two declarations
+builds	2	lake build Stage3.TableSplit twice; the package build and run/build.log replayed it
+scratch_passes	2	two runs of the scratchpad file ScratchTableSplit.lean, the whole proof
+scratch_fails	1	the first pass: Nat.sqrt_le' states the square as a power; Nat.sqrt_le is the product form
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: which identity the request names, and its form without subtraction
+extra_theorems	0	the 5 theorems are the block Theorems lines
+traps_added	1	row 157, a doc comment before open Classical in
+jobs_module	8655	run/build.log, lake build Stage3.TableSplit
+jobs_package	9054	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	30	lean_stage3/LOOP.md version line
+design	table_side.md#b74	B7.4 The integers up to n, split by largest prime factor
+loop_edits	0	the retrospective edit is the TRAPS row; LOOP.md is unchanged by this unit

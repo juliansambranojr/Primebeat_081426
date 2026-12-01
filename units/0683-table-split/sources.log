@@ -1,0 +1,50 @@
+# check_prose_source.py  2026-12-01T21:54:37Z
+# unit: 0683-table-split
+# sources searched: 1215
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:81836
+  Isn’t exactness exactly what this table is?
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83230
+  theorem card_bigPairs (n s : ℕ) (hs : s * s ≤ n) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83231
+  #(bigPairs n s) + s * Nat.primeCounting s = ∑ m ∈ Icc 1 s, Nat.primeCounting (n / m) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83243
+  theorem card_nonsmooth (n s : ℕ) (hn : n < (s + 1) * (s + 1)) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83244
+  #(bigPairs n s) = #{k ∈ Icc 2 n | ¬ ∀ p : ℕ, p.Prime → p ∣ k → p ≤ s} := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83287
+  theorem split (n s : ℕ) (hn1 : 1 ≤ n) (hs : s * s ≤ n) (hn : n < (s + 1) * (s + 1)) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83289
+  = 1 + (∑ m ∈ Icc 1 s, Nat.primeCounting (n / m)) + smoothCount n s := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83299
+  theorem split_sqrt (n : ℕ) (hn1 : 1 ≤ n) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83300
+  n + Nat.sqrt n * Nat.primeCounting (Nat.sqrt n)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83301
+  = 1 + (∑ m ∈ Icc 1 (Nat.sqrt n), Nat.primeCounting (n / m)) + smoothCount n (Nat.sqrt n) :=
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83209
+  def smoothCount (n s : ℕ) : ℕ :=
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83210
+  #{k ∈ Icc 2 n | ∀ p : ℕ, p.Prime → p ∣ k → p ≤ s}
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83212
+  def bigPairs (n s : ℕ) : Finset (Σ _ : ℕ, ℕ) :=
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83213
+  (Icc 1 s).sigma (fun m => {p ∈ Ioc s (n / m) | p.Prime})
+
+# 15 found, 0 missing

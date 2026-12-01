@@ -22,6 +22,17 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-01 · Block B7.4, module TableSplit: the integers up to n split by largest prime factor
+
+    DONE        `lean_stage3/Stage3/TableSplit.lean`, block B7.4 of `lean_stage3/design/table_side.md`: for
+                s·s ≤ n < (s+1)·(s+1) and 1 ≤ n, n + s·π(s) = 1 + Σ_{m ≤ s} π(n / m) + smoothCount n s, in ℕ, no
+                sorry, axioms pinned; imported in `Stage3.lean`; the unit with its build log; the checkers; a commit.
+    ASSUMED     Julian, 2026-12-01: "Write the lean proof". Read as the identity checked on the real primes in this
+                session (the split of the integers up to x by largest prime factor). Stated without subtraction,
+                with s·π(s) moved to the left side. I ran the loop myself as builder and foreman.
+    DEPENDS     Nothing from Julian.
+    OUT         The sizes of the parts (measured in the scratchpad, unlogged); a bound on any part; step 4 itself.
+
 ### 2026-11-30 · Decision unit: adversaries under exact counts at the square-root spacing
 
     DONE        A decision unit: at spacing 2^floor(r/2) in row r, a drift grid to row 24 (shares -0.07..0.07), a probe

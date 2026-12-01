@@ -144,6 +144,7 @@ import Stage3.TableHMellin
 import Stage3.TablePhi
 import Stage3.TableLandauLemma
 import Stage3.TableLandauClose
+import Stage3.TableSplit
 import Stage3.AliasClass
 import Stage3.LadderFading
 import Stage3.LadderMean

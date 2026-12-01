@@ -1474,6 +1474,35 @@ Candidate 15 need the property and must also get past parity. Alpoge's proof doe
 other method I know that gets past parity (Friedlander–Iwaniec, bilinear forms) gives counts of primes, not errors
 at square-root size.
 
+### B7.4 The integers up to n, split by largest prime factor — PROVED (unit 0683: `TableSplit.card_primes_Ioc`, `card_bigPairs`, `card_nonsmooth`, `split`, `split_sqrt`)
+
+Written 2026-12-01 on Julian's "Write the lean proof". The table's exactness at every integer, as one identity in ℕ.
+
+    Objects.   `Nat.primeCounting` (π), `Nat.sqrt`. `smoothCount n s`: the integers `2 ≤ k ≤ n` whose prime
+               factors are all `≤ s`. `bigPairs n s`: the pairs `(m, p)`, `1 ≤ m ≤ s`, `p` prime, `s < p ≤ n / m`.
+               The connection to the table: `π(n / m)` is the table's count at the point `n / m`.
+    Sizes.     An identity in ℕ; no bound, so no factor is lost. An integer `k ≤ n < (s+1)²` has at most one
+               prime factor above `s` with multiplicity, since two multiply to at least `(s+1)²`. So the
+               integers `2..n` are the smooth ones and the products `m·p`, each product from one pair.
+               By hand at `n = 10`, `s = 3`: `10 + 3·π(3) = 10 + 6 = 16`; `π(10) + π(5) + π(3) = 4 + 3 + 2 = 9`;
+               the smooth integers are 2, 3, 4, 6, 8, 9, six of them; `1 + 9 + 6 = 16`.
+    Regime.    S0: 1 ≤ n.  S1: s·s ≤ n.  S2: n < (s+1)·(s+1).
+    Defs.      smoothCount (n s : ℕ) : ℕ := #{k ∈ Icc 2 n | ∀ p : ℕ, p.Prime → p ∣ k → p ≤ s}
+               bigPairs (n s : ℕ) : Finset (Σ _ : ℕ, ℕ) := (Icc 1 s).sigma (fun m => {p ∈ Ioc s (n / m) | p.Prime})
+    Theorems.  card_primes_Ioc — a ≤ b — #{p ∈ Ioc a b | p.Prime} + Nat.primeCounting a = Nat.primeCounting b
+               card_bigPairs — S1 — #(bigPairs n s) + s * Nat.primeCounting s = ∑ m ∈ Icc 1 s, Nat.primeCounting (n / m)
+               card_nonsmooth — S2 — #(bigPairs n s) = #{k ∈ Icc 2 n | ¬ ∀ p : ℕ, p.Prime → p ∣ k → p ≤ s}
+               split — S0, S1, S2 — n + s * Nat.primeCounting s
+                 = 1 + (∑ m ∈ Icc 1 s, Nat.primeCounting (n / m)) + smoothCount n s
+               split_sqrt — S0 — `split` at `s = Nat.sqrt n`
+    Composes.  `Nat.count_eq_card_filter_range`, `Finset.card_sigma`, `Finset.card_bij`,
+               `Finset.card_filter_add_card_filter_not`, `Nat.card_Icc`, `Nat.Prime.dvd_mul`,
+               `Nat.prime_dvd_prime_iff_eq`, `Nat.le_div_iff_mul_le`, `Nat.sqrt_le`, `Nat.lt_succ_sqrt`.
+    Module.    `lean_stage3/Stage3/TableSplit.lean`, namespace `TableSplit`, imports `Mathlib`; slug `b74`;
+               pinned `card_bigPairs`, `card_nonsmooth`, `split`, `split_sqrt`.
+    Open.      The size of the signed sum `Σ_{2 ≤ m ≤ s} (π(n / m) − main)` against `√n`, and the smooth count
+               written through the primes up to `s`.
+
 ### B8 The twisted table, closed by the table's own Landau — BUILT (path 2)
 
 Path 1 is built: `analysis/2026-11-28/lean_rh/TwistedTable.lean` (commit 030f8086, standard axioms) proves
