@@ -1,4 +1,13 @@
-⚠ [8670/8901] Replayed Stage3.PerronKernel
+ℹ [8677/8696] Replayed PrimeNumberTheoremAnd.MediumPNT
+info: PrimeNumberTheoremAnd/MediumPNT.lean:4282:0: 'MediumPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8678/8696] Replayed PrimeNumberTheoremAnd.StrongPNT
+warning: PrimeNumberTheoremAnd/StrongPNT.lean:2860:8: declaration uses `sorry`
+warning: PrimeNumberTheoremAnd/StrongPNT.lean:3268:6: declaration uses `sorry`
+warning: PrimeNumberTheoremAnd/StrongPNT.lean:3358:6: declaration uses `sorry`
+⚠ [8721/8901] Replayed PrimeNumberTheoremAnd.Wiener
+warning: PrimeNumberTheoremAnd/Wiener.lean:323:8: declaration uses `sorry`
+warning: PrimeNumberTheoremAnd/Wiener.lean:342:8: declaration uses `sorry`
+⚠ [8725/8901] Replayed Stage3.PerronKernel
 warning: Stage3/PerronKernel.lean:114:30: This simp argument is unused:
   mul_one
 
@@ -101,13 +110,7 @@ Hint: Omit it from the simp argument list.
   simp only [ArithmeticFunction.map_zero, zero_mul,̵ ̵n̵o̵r̵m̵_̵z̵e̵r̵o̵]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-ℹ [8681/8901] Replayed PrimeNumberTheoremAnd.MediumPNT
-info: PrimeNumberTheoremAnd/MediumPNT.lean:4282:0: 'MediumPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [8682/8901] Replayed PrimeNumberTheoremAnd.StrongPNT
-warning: PrimeNumberTheoremAnd/StrongPNT.lean:2860:8: declaration uses `sorry`
-warning: PrimeNumberTheoremAnd/StrongPNT.lean:3268:6: declaration uses `sorry`
-warning: PrimeNumberTheoremAnd/StrongPNT.lean:3358:6: declaration uses `sorry`
-⚠ [8718/8901] Replayed Stage3.Assembly
+⚠ [8732/8901] Replayed Stage3.Assembly
 warning: Stage3/Assembly.lean:184:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -162,7 +165,7 @@ warning: Stage3/Assembly.lean:445:5: Variable name `hb₃` is not explicitly ref
 The binding can be removed (if unused) or named `_` (if used implicitly).
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [8720/8901] Replayed Stage3.ContourShift
+⚠ [8733/8901] Replayed Stage3.ContourShift
 warning: Stage3/ContourShift.lean:110:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -224,7 +227,7 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [8723/8901] Replayed Stage3.ArgIdentity
+⚠ [8735/8901] Replayed Stage3.ArgIdentity
 warning: Stage3/ArgIdentity.lean:1281:52: This simp argument is unused:
   Complex.mul_im
 
@@ -264,7 +267,7 @@ Hint: Omit it from the simp argument list.
   ̲  ̲ ̲ ̲Complex.mul_im, Complex.I_re, C̵o̵m̵p̵l̵e̵x̵.̵I̵_̵i̵m̵,̵ ̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵]̵C̲o̲m̲p̲l̲e̲x̲.̲I̲_̲i̲m̲]̲ at him
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [8734/8901] Replayed Stage3.ZetaGrowth
+⚠ [8740/8901] Replayed Stage3.ZetaGrowth
 warning: Stage3/ZetaGrowth.lean:787:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -272,7 +275,7 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [8735/8901] Replayed Stage3.EdgeBound
+⚠ [8741/8901] Replayed Stage3.EdgeBound
 warning: Stage3/EdgeBound.lean:410:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -301,7 +304,7 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [8736/8901] Replayed Stage3.BoxBounds
+⚠ [8742/8901] Replayed Stage3.BoxBounds
 warning: Stage3/BoxBounds.lean:118:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -309,7 +312,7 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [8738/8901] Replayed Stage3.LowEdge
+⚠ [8744/8901] Replayed Stage3.LowEdge
 warning: Stage3/LowEdge.lean:408:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -317,7 +320,7 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [8739/8901] Replayed Stage3.EdgeNum
+⚠ [8745/8901] Replayed Stage3.EdgeNum
 warning: Stage3/EdgeNum.lean:396:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -332,7 +335,7 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [8740/8901] Replayed Stage3.Glue
+⚠ [8746/8901] Replayed Stage3.Glue
 warning: Stage3/Glue.lean:148:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -374,7 +377,7 @@ info: Stage3/Glue.lean:864:8: Try this:
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-⚠ [8742/8901] Replayed Stage3.GlueFloor
+⚠ [8748/8901] Replayed Stage3.GlueFloor
 warning: Stage3/GlueFloor.lean:180:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -388,7 +391,7 @@ info: Stage3/GlueFloor.lean:345:8: Try this:
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-⚠ [8743/8901] Replayed Stage3.GlueNum
+⚠ [8749/8901] Replayed Stage3.GlueNum
 warning: Stage3/GlueNum.lean:229:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -430,7 +433,7 @@ info: Stage3/GlueNum.lean:948:8: Try this:
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-⚠ [8747/8901] Replayed Stage3.TablePort.Chain
+⚠ [8752/8901] Replayed Stage3.TablePort.Chain
 warning: Stage3/TablePort/Chain.lean:548:15: Variable name `hm` is not explicitly referenced.
 
 The binding can be removed (if unused) or named `_` (if used implicitly).
@@ -441,7 +444,7 @@ warning: Stage3/TablePort/Chain.lean:548:28: Variable name `hn` is not explicitl
 The binding can be removed (if unused) or named `_` (if used implicitly).
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [8757/8901] Replayed Stage3.LineBound
+⚠ [8762/8901] Replayed Stage3.LineBound
 warning: Stage3/LineBound.lean:798:10: This simp argument is unused:
   Complex.ext_iff
 
@@ -505,7 +508,7 @@ warning: Stage3/LineBound.lean:2298:38: Variable name `hT` is not explicitly ref
 The binding can be removed (if unused) or named `_` (if used implicitly).
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [8758/8901] Replayed Stage3.VonKochScaffold
+⚠ [8763/8901] Replayed Stage3.VonKochScaffold
 warning: Stage3/VonKochScaffold.lean:616:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -516,7 +519,7 @@ macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
 warning: Stage3/VonKochScaffold.lean:631:6: 'push_cast' tactic does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [8776/8901] Replayed Stage3.Abscissa
+⚠ [8780/8901] Replayed Stage3.Abscissa
 warning: Stage3/Abscissa.lean:166:5: Variable name `hK` is not explicitly referenced.
 
 The binding can be removed (if unused) or named `_` (if used implicitly).
@@ -529,7 +532,7 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [8777/8901] Replayed Stage3.ThetaLine
+⚠ [8781/8901] Replayed Stage3.ThetaLine
 warning: Stage3/ThetaLine.lean:188:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -549,7 +552,7 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [8778/8901] Replayed Stage3.ThetaPull
+⚠ [8782/8901] Replayed Stage3.ThetaPull
 warning: Stage3/ThetaPull.lean:279:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -557,7 +560,7 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [8779/8901] Replayed Stage3.ThetaPsi
+⚠ [8783/8901] Replayed Stage3.ThetaPsi
 warning: Stage3/ThetaPsi.lean:244:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -577,7 +580,7 @@ warning: Stage3/ThetaPsi.lean:422:36: Variable name `hθhi` is not explicitly re
 The binding can be removed (if unused) or named `_` (if used implicitly).
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [8784/8901] Replayed Stage3.RouteGate
+⚠ [8788/8901] Replayed Stage3.RouteGate
 warning: Stage3/RouteGate.lean:49:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -585,7 +588,7 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [8785/8901] Replayed Stage3.RouteNum
+⚠ [8789/8901] Replayed Stage3.RouteNum
 warning: Stage3/RouteNum.lean:251:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -593,7 +596,7 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [8788/8901] Replayed Stage3.TablePort.ZerosStencil
+⚠ [8791/8901] Replayed Stage3.TablePort.ZerosStencil
 warning: Stage3/TablePort/ZerosStencil.lean:236:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -616,7 +619,7 @@ Hint: Omit it from the simp argument list.
   ̵ ̵ ̵ ̵ ̵← Nat.support_factorization, Finsupp.mem_support_iff]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [8790/8901] Replayed Stage3.TablePort.RelativeGate
+⚠ [8793/8901] Replayed Stage3.TablePort.RelativeGate
 warning: Stage3/TablePort/RelativeGate.lean:153:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -624,22 +627,19 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [8819/8901] Replayed PrimeNumberTheoremAnd.Wiener
-warning: PrimeNumberTheoremAnd/Wiener.lean:323:8: declaration uses `sorry`
-warning: PrimeNumberTheoremAnd/Wiener.lean:342:8: declaration uses `sorry`
-⚠ [8830/8901] Replayed Stage3.SdiagLeadAd
+⚠ [8816/8901] Replayed Stage3.WeilBackground
+warning: Stage3/WeilBackground.lean:144:2: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8821/8901] Replayed Stage3.SpiralLink
+warning: Stage3/SpiralLink.lean:122:4: The namespace `SpiralLink` is duplicated in the declaration `SpiralLink.SpiralLink`.
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+⚠ [8867/8901] Replayed Stage3.SdiagLeadAd
 warning: Stage3/SdiagLeadAd.lean:72:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
 warning: Stage3/SdiagLeadAd.lean:75:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-⚠ [8861/8901] Replayed Stage3.WeilBackground
-warning: Stage3/WeilBackground.lean:144:2: 'push_cast' tactic does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [8866/8901] Replayed Stage3.SpiralLink
-warning: Stage3/SpiralLink.lean:122:4: The namespace `SpiralLink` is duplicated in the declaration `SpiralLink.SpiralLink`.
-
-Note: This linter can be disabled with `set_option linter.dupNamespace false`
 Build completed successfully (8901 jobs).

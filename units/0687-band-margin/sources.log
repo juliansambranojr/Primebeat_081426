@@ -1,4 +1,4 @@
-# check_prose_source.py  2026-12-01T23:37:36Z
+# check_prose_source.py  2026-12-01T23:43:18Z
 # unit: 0687-band-margin
 # sources searched: 1216
 
@@ -10,6 +10,9 @@ FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:87567
 
 FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:87989
   Let's try something different. Prove this in lean first
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88593
+  And it connects to our work in the table
 
 FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88205
   theorem signChange_of_margin {a b Fa Fb : ℝ} (hF : Fa * Fb < 0)
@@ -23,6 +26,12 @@ FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88214
 FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88230
   theorem wobbleSqrt_of_bandMargin (h : StmtBandMargin) : HalfSieve.WobbleSqrt :=
 
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88602
+  theorem cellsSqrt_of_bandMargin (h : StmtBandMargin) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88603
+  ∃ (C : ℝ) (r₀ : ℤ), CellResidual.CellsSqrt C r₀ :=
+
 FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88195
   ∀ T : ℝ, ∃ T' : ℝ, T ≤ T' ∧ ∃ (k : ℕ) (t : Fin (k + 1) → ℝ) (F : ℝ → ℝ),
 
@@ -35,4 +44,4 @@ FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88197
 FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88198
   (∀ j : Fin (k + 1), |lineRe (t j) - F (t j)| < |F (t j)|) ∧
 
-# 11 found, 0 missing
+# 14 found, 0 missing

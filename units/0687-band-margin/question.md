@@ -23,6 +23,15 @@ theorem rh_of_bandMargin (h : StmtBandMargin) : RiemannHypothesis := by
 theorem wobbleSqrt_of_bandMargin (h : StmtBandMargin) : HalfSieve.WobbleSqrt :=
 ```
 
+Then:
+
+> And it connects to our work in the table
+
+```
+theorem cellsSqrt_of_bandMargin (h : StmtBandMargin) :
+    ∃ (C : ℝ) (r₀ : ℤ), CellResidual.CellsSqrt C r₀ :=
+```
+
 And the statement they take:
 
 ```

@@ -66,7 +66,7 @@ whole. In the sieve that is proved (T2); in the truncation it is measured for
 draft). Whether the two halves are one object is OPEN and is the next thing to
 write down: the wobble of T5 as the error of the truncation at its own band.
 
-### T6 The band margin gives the Riemann hypothesis — PROVED (unit 0687: `BandMargin.sign_of_margin`, `signChange_of_margin`, `rh_of_bandMargin`, `wobbleSqrt_of_bandMargin`; `StmtBandMargin` is a hypothesis of the last two)
+### T6 The band margin gives the Riemann hypothesis — PROVED (unit 0687: `BandMargin.sign_of_margin`, `signChange_of_margin`, `rh_of_bandMargin`, `wobbleSqrt_of_bandMargin`, `cellsSqrt_of_bandMargin`; `StmtBandMargin` is a hypothesis of the last three)
 
 Written 2026-12-01 on Julian's "Prove this in lean first", after the candidate past "The one new link": the truncation
 of band `M` with its first rounding term, compared with ζ band by band (exploratory run, session scratchpad).
@@ -88,12 +88,13 @@ of band `M` with its first rounding term, compared with ζ band by band (explora
                signChange_of_margin — Fa * Fb < 0, |a - Fa| < |Fa|, |b - Fb| < |Fb| — a * b < 0
                rh_of_bandMargin — StmtBandMargin — RiemannHypothesis
                wobbleSqrt_of_bandMargin — StmtBandMargin — HalfSieve.WobbleSqrt
+               cellsSqrt_of_bandMargin — StmtBandMargin — ∃ (C : ℝ) (r₀ : ℤ), CellResidual.CellsSqrt C r₀
     Composes.  `LineCount.signChanges_le_line_count`, `LineCount.lineCount_le_allCount`, `Turing.defect_mono`,
                `Defect.defect_nonneg`, `Defect.rh_iff_defect_zero`, `SpiralLink.rh_iff_spiralLink`,
-               `HalfSieve.spiralLink_iff_wobble`.
+               `HalfSieve.spiralLink_iff_wobble`, `CellResidual.cells_of_RH`.
     Module.    `lean_stage3/Stage3/BandMargin.lean`, namespace `BandMargin`, imports `Stage3.TuringCert`,
                `Stage3.Defect`, `Stage3.HalfSieve`; slug `t6`; pinned `signChange_of_margin`, `rh_of_bandMargin`,
-               `wobbleSqrt_of_bandMargin`.
+               `wobbleSqrt_of_bandMargin`, `cellsSqrt_of_bandMargin`.
     Open.      `StmtBandMargin`. It is a hypothesis of the module and is not proved.
 
 ## The answer

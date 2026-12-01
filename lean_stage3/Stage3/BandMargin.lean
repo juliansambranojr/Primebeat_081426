@@ -11,6 +11,7 @@ Block T6 of `lean_stage3/design/table_to_proof.md`, design slug
   signChange_of_margin      Fa · Fb < 0, |a − Fa| < |Fa|, |b − Fb| < |Fb| ⊢ a · b < 0
   rh_of_bandMargin          StmtBandMargin ⊢ RiemannHypothesis
   wobbleSqrt_of_bandMargin  StmtBandMargin ⊢ HalfSieve.WobbleSqrt
+  cellsSqrt_of_bandMargin   StmtBandMargin ⊢ ∃ C r₀, CellResidual.CellsSqrt C r₀
 
 The sizes. No bound is taken; nothing is lost. Inside the margin the line function has the approximant's sign, so
 each sign change of `F` is a sign change of the line function and gives a zero on the line
@@ -22,13 +23,14 @@ that function, its remainder and the count are not in this module, and `StmtBand
 
 What the next slice needs: `StmtBandMargin` itself, band by band.
 
-Pinned: signChange_of_margin, rh_of_bandMargin, wobbleSqrt_of_bandMargin.
+Pinned: signChange_of_margin, rh_of_bandMargin, wobbleSqrt_of_bandMargin, cellsSqrt_of_bandMargin.
 
 Axioms: every pinned statement pins to [propext, Classical.choice, Quot.sound].
 -/
 import Stage3.TuringCert
 import Stage3.Defect
 import Stage3.HalfSieve
+import Stage3.CellResidual
 
 namespace BandMargin
 
@@ -86,6 +88,12 @@ theorem rh_of_bandMargin (h : StmtBandMargin) : RiemannHypothesis := by
 theorem wobbleSqrt_of_bandMargin (h : StmtBandMargin) : HalfSieve.WobbleSqrt :=
   HalfSieve.spiralLink_iff_wobble.mp (SpiralLink.rh_iff_spiralLink.mp (rh_of_bandMargin h))
 
+/-- **The band margin gives the table's cells at square-root size**, the statement `T0` of
+`table_to_proof.md` (`CellResidual.RH_iff_cells`). -/
+theorem cellsSqrt_of_bandMargin (h : StmtBandMargin) :
+    ∃ (C : ℝ) (r₀ : ℤ), CellResidual.CellsSqrt C r₀ :=
+  CellResidual.cells_of_RH (rh_of_bandMargin h)
+
 /-- info: 'BandMargin.signChange_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
 #print axioms signChange_of_margin
@@ -97,6 +105,11 @@ theorem wobbleSqrt_of_bandMargin (h : StmtBandMargin) : HalfSieve.WobbleSqrt :=
 /-- info: 'BandMargin.wobbleSqrt_of_bandMargin' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
 #print axioms wobbleSqrt_of_bandMargin
+
+
+/-- info: 'BandMargin.cellsSqrt_of_bandMargin' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms cellsSqrt_of_bandMargin
 
 end
 
