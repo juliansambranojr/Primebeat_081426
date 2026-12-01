@@ -1,0 +1,26 @@
+# check_prose_source.py  2026-12-01T22:13:05Z
+# unit: 0685-aimed-adversary-sqrt-spacing
+# sources searched: 1215
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:82171
+  The next piece of work is the push that changes direction, and nobody has tried it yet, including me...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83899
+  Write the units you offered before and we will come back to this
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:82292
+  # Aimed adversary with repair. Same placement rule as aim.py. When a later window's forced count is ...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:82293
+  # windows that have a product m*p inside it (m a system integer) are returned to the smooth placemen...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:82294
+  # whole system is rebuilt. If a negative window has no aimed source, the aimed windows of the latest...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:82295
+  # Stops when the system is feasible to row Rtot. Reports pi(2^Rt) against the smooth baseline (phima...
+
+# 7 found, 0 missing

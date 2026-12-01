@@ -1,0 +1,32 @@
+# check_prose_source.py  2026-12-01T22:03:28Z
+# unit: 0686-split-parts-sized
+# sources searched: 1215
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:82524
+  Write the forced count at x as an exact sum over m of the counts in the unit windows that hold x/m.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:82525
+  Check that identity on the real table rows, with the real primes. It needs no fake system.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83899
+  Write the units you offered before and we will come back to this
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:82532
+  # The exact split of the integers up to x by largest prime factor, on the real primes, x = 2^r.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:82533
+  #   floor(x) = 1 + [pi(x) - pi(sqrt x)] + A(x) + B(x)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:82534
+  #   A(x) = sum_{2 <= m <= sqrt x} [pi(x/m) - pi(sqrt x)]   composites m*p with p > sqrt x (then m < ...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:82535
+  #   B(x) = Psi(x, sqrt x) - 1                              integers n >= 2 whose prime factors are a...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:82536
+  # B is computed independently (a sieve of log sums) up to r = RB; the identity is then checked as in...
+
+# 9 found, 0 missing

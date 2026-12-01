@@ -22,6 +22,20 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-01 · Three units offered in this session: window positions, the aimed adversary, the split's parts sized
+
+    DONE        Three units. (1) motivation: a hand derivation that the place of a prime inside a window of width
+                sqrt(p) does not change the zeros right of the line 1/2; no run. (2) decision: the aimed adversary
+                `aim2.py` at target rows 14 to 22, both directions, with the hand count x^(1/(2 - alpha)); lab run.
+                (3) decision: the parts of the split of unit 0683 sized on the real primes to row 28 (`hyper.py`),
+                the term-by-term loss named; lab run. lab check on each; one commit.
+    ASSUMED     Julian, 2026-12-01: "Write the units you offered before and we will come back to this". Read as the
+                three offers to log made in this session. The fix of the PINS line of unit 0681 was offered as a fix
+                and is left as it is. All three are exploratory: no prereg, no verdict.
+    DEPENDS     Units 0682 and 0683.
+    OUT         New runs beyond the ones already made in the scratchpad; rows past 22 for the adversary and past 28
+                for the split; any bound; the verdict lines.
+
 ### 2026-12-01 · Block B7.4, module TableSplit: the integers up to n split by largest prime factor
 
     DONE        `lean_stage3/Stage3/TableSplit.lean`, block B7.4 of `lean_stage3/design/table_side.md`: for

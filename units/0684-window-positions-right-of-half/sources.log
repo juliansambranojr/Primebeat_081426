@@ -1,0 +1,11 @@
+# check_prose_source.py  2026-12-01T22:02:31Z
+# unit: 0684-window-positions-right-of-half
+# sources searched: 1215
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:79419
+  # Fake primes held to floor(x) EXACTLY at points spaced s_r = 2^(floor(r/2) - k) apart inside row r ...
+
+# 2 found, 0 missing
