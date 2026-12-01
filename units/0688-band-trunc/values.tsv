@@ -1,0 +1,22 @@
+key	value	source
+module_lines	122	wc -l lean_stage3/Stage3/BandTrunc.lean
+theorems_proved	4	grep -c ^theorem lean_stage3/Stage3/BandTrunc.lean
+defs	9	grep -c ^def lean_stage3/Stage3/BandTrunc.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/BandTrunc.lean
+pins	2	bandHi_eq_bandLo_succ, signChanges_of_marginAt
+errors_first	0	first lake build Stage3.BandTrunc, lines error: Stage3/BandTrunc.lean
+roots	0	no error on the first build
+builds	1	the first compile; the package build and run/build.log replayed it
+scratch_passes	1	one run of the scratchpad file ScratchBandTrunc.lean, the whole module, clean
+scratch_fails	0	the one pass ran clean
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: the Gamma factor in bandF, the sign's parity, Lean's division in c0
+extra_theorems	0	the 4 theorems are the block Theorems lines
+traps_added	0	no first-build error, no new class
+jobs_module	8902	run/build.log, lake build Stage3.BandTrunc
+jobs_package	9056	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	30	lean_stage3/LOOP.md version line
+design	table_to_proof.md#t7	T7 The named F and the margin of one band
+loop_edits	0	no first-build error; LOOP.md is unchanged by this unit

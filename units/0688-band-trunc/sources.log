@@ -1,0 +1,65 @@
+# check_prose_source.py  2026-12-01T23:56:37Z
+# unit: 0688-band-trunc
+# sources searched: 1216
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88688
+  Prove StmtBandMargin for one named F, with no use of the Riemann hypothesis.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88696
+  Define F in Lean: the truncation of band M with its first rounding term.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88697
+  Then state the margin for one band as a Lean statement in the tree's objects.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88872
+  theorem bandHi_eq_bandLo_succ (M : ℕ) : bandHi M = bandLo (M + 1) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88877
+  theorem signChanges_of_marginAt {M : ℕ} (h : StmtBandMarginAt M) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88858
+  ∃ (k : ℕ) (t : Fin (k + 1) → ℝ), StrictMono t ∧ bandLo M < t 0 ∧ t (Fin.last k) ≤ bandHi M ∧
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88879
+  (∀ i : Fin k, (completedRiemannZeta (1 / 2 + t i.castSucc * I)).re *
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88880
+  (completedRiemannZeta (1 / 2 + t i.succ * I)).re < 0) ∧
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88881
+  allCount (bandHi M) - allCount (bandLo M) ≤ (k : ℤ) ∧ (k : ℤ) ≤ lineCount (bandHi M) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88842
+  def mainSum (M : ℕ) (t : ℝ) : ℝ :=
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88843
+  2 * ∑ n ∈ Icc 1 M, (n : ℝ) ^ (-(1 / 2 : ℝ)) * Real.cos (Stage3.phaseTheta t - t * Real.log n)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88850
+  def roundTerm (M : ℕ) (t : ℝ) : ℝ :=
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88851
+  (-1 : ℝ) ^ (M + 1) * (t / (2 * Real.pi)) ^ (-(1 / 4 : ℝ)) * c0 (roundP M t)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88855
+  def bandF (M : ℕ) (t : ℝ) : ℝ := ‖Gammaℝ (1 / 2 + t * I)‖ * zTrunc M t
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88857
+  def StmtBandMarginAt (M : ℕ) : Prop :=
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88858
+  ∃ (k : ℕ) (t : Fin (k + 1) → ℝ), StrictMono t ∧ bandLo M < t 0 ∧ t (Fin.last k) ≤ bandHi M ∧
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88859
+  (∀ i : Fin k, bandF M (t i.castSucc) * bandF M (t i.succ) < 0) ∧
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88860
+  (∀ j : Fin (k + 1), |BandMargin.lineRe (t j) - bandF M (t j)| < |bandF M (t j)|) ∧
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88861
+  allCount (bandHi M) - allCount (bandLo M) ≤ (k : ℤ)
+
+# 20 found, 0 missing

@@ -22,6 +22,19 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-01 · Block T7, module BandTrunc: the named F and the margin of one band
+
+    DONE        `lean_stage3/Stage3/BandTrunc.lean`, block T7 of `lean_stage3/design/table_to_proof.md`: the
+                truncation of band M with its first rounding term as `bandF M`, in the tree's `phaseTheta` and
+                `Gammaℝ`; `StmtBandMarginAt M`, the margin of one band; `signChanges_of_marginAt`; no sorry, axioms
+                pinned; imported; the unit; the checkers; a commit.
+    ASSUMED     Julian, 2026-12-01: "Define F in Lean: the truncation of band M with its first rounding term. Then
+                state the margin for one band as a Lean statement in the tree's objects." `bandF` carries the factor
+                `‖Gammaℝ (1/2 + t i)‖` so that it is compared with `lineRe`. The sign is `(-1)^(M+1)`, the parity of
+                `M - 1`. `c0` uses Lean's division, so it is 0 at the two points where its denominator vanishes.
+    DEPENDS     Nothing from Julian.
+    OUT         A proof of `StmtBandMarginAt M` for any M; the identity `Λ = ‖Gammaℝ‖·Z`; the band-relative count.
+
 ### 2026-12-01 · Block T6, module BandMargin: the band margin gives the Riemann hypothesis
 
     DONE        `lean_stage3/Stage3/BandMargin.lean`, block T6 of `lean_stage3/design/table_to_proof.md`:

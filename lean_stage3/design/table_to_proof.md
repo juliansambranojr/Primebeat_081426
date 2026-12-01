@@ -97,6 +97,42 @@ of band `M` with its first rounding term, compared with ζ band by band (explora
                `wobbleSqrt_of_bandMargin`, `cellsSqrt_of_bandMargin`.
     Open.      `StmtBandMargin`. It is a hypothesis of the module and is not proved.
 
+### T7 The named F and the margin of one band — PROVED (unit 0688: `BandTrunc.bandLo_nonneg`, `bandLo_le_bandHi`, `bandHi_eq_bandLo_succ`, `signChanges_of_marginAt`; `StmtBandMarginAt` is a statement, proved for no band)
+
+Written 2026-12-01 on Julian's target "Prove StmtBandMargin for one named F". Read first, as he asked: unit 0554
+ran Gram's law and Rosser's rule with mpmath's `siegelz` to height 1420 and holds no formula; unit 0577 and
+`heatflow.md` name the Riemann–Siegel sum as the moving sediment, a term entering at each `t = 2πn²`, and hold no
+formula; `stencil.md` S14 holds the same run and Conrey's identity through the Riemann–Siegel integral, with no
+truncation of `Z`. None defines the truncation in Lean.
+
+    Objects.   `Stage3.phaseTheta` (the continuous phase, `Stirling.lean`), `Complex.Gammaℝ`, `BandMargin.lineRe`,
+               `LineCount.allCount`, `LineCount.lineCount`. The connection to the statement the rung targets:
+               `BandMargin.StmtBandMargin` takes any `F`; `bandF M` is the `F` named here, band by band.
+    Sizes.     Definitions and one composition; no bound. Measured, exploratory (`band.py 8 c0`, session scratchpad):
+               in bands 1 to 8 `zTrunc` has zeta's zero count in every band and the least margin at an extremum is
+               158.785. By hand: `bandLo 1 = 2π = 6.283`, `bandHi 1 = 8π = 25.133 = bandLo 2`.
+    Regime.    B1: the run lies in `(bandLo M, bandHi M]`.  B2: `bandF M` changes sign between consecutive points.
+               B3: the margin at every point.  B4: the band's zero count is at most `k`.
+    Defs.      bandLo (M : ℕ) : ℝ := 2 * Real.pi * (M : ℝ) ^ 2
+               bandHi (M : ℕ) : ℝ := 2 * Real.pi * ((M : ℝ) + 1) ^ 2
+               mainSum (M : ℕ) (t : ℝ) : ℝ := 2 * ∑ n ∈ Icc 1 M, (n : ℝ) ^ (-(1 / 2 : ℝ)) * Real.cos (Stage3.phaseTheta t - t * Real.log n)
+               roundP (M : ℕ) (t : ℝ) : ℝ := Real.sqrt (t / (2 * Real.pi)) - M
+               c0 (p : ℝ) : ℝ := Real.cos (2 * Real.pi * (p ^ 2 - p - 1 / 16)) / Real.cos (2 * Real.pi * p)
+               roundTerm (M : ℕ) (t : ℝ) : ℝ := (-1 : ℝ) ^ (M + 1) * (t / (2 * Real.pi)) ^ (-(1 / 4 : ℝ)) * c0 (roundP M t)
+               zTrunc (M : ℕ) (t : ℝ) : ℝ := mainSum M t + roundTerm M t
+               bandF (M : ℕ) (t : ℝ) : ℝ := ‖Gammaℝ (1 / 2 + t * I)‖ * zTrunc M t
+               StmtBandMarginAt (M : ℕ) : Prop := the run of B1 to B4, as in the module
+    Theorems.  bandLo_nonneg — (none) — 0 ≤ bandLo M
+               bandLo_le_bandHi — (none) — bandLo M ≤ bandHi M
+               bandHi_eq_bandLo_succ — (none) — bandHi M = bandLo (M + 1)
+               signChanges_of_marginAt — StmtBandMarginAt M — the run with the sign changes of
+                 `(completedRiemannZeta (1 / 2 + t * I)).re`, the band's count `≤ k`, and `(k : ℤ) ≤ lineCount (bandHi M)`
+    Composes.  `BandMargin.signChange_of_margin`, `LineCount.signChanges_le_line_count`.
+    Module.    `lean_stage3/Stage3/BandTrunc.lean`, namespace `BandTrunc`, imports `Stage3.BandMargin`; slug `t7`;
+               pinned `bandHi_eq_bandLo_succ`, `signChanges_of_marginAt`.
+    Open.      `StmtBandMarginAt M` for any `M`; and the band-relative count, the sign changes of a band against the
+               zeros on the line with height above `bandLo M`, which adds the bands up to `StmtBandMargin`.
+
 ## The answer
 
 The table reduces the Riemann hypothesis, with every step proved in Lean, to one
