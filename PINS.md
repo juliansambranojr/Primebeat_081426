@@ -22,6 +22,16 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-01 · Block T14, module BandTop: the top term at the bottom of its band
+
+    DONE        `lean_stage3/Stage3/BandTop.lean`, block T14 of `lean_stage3/design/table_to_proof.md`: at the bottom of
+                band M the term n = M of the main sum has cosine (−1)^M·cos(π/8 − E), |E| ≤ 1/(2π·M²); joined with
+                the rounding term; `zTrunc` at the band's bottom split; no sorry, axioms pinned; the unit; a commit.
+    ASSUMED     Julian, 2026-12-01: "Ok can we commit scratchbandtop and is everything committed?" The open goal at
+                the bottom end is recorded as OPEN in the block and is not a theorem.
+    DEPENDS     Nothing from Julian.
+    OUT         The main sum over n ≤ M − 1 at 2π·M²; the top of the band; the extrema.
+
 ### 2026-12-01 · The second move out of the scratchpad: blocks T11 to T13 and the rules counted
 
     DONE        Three modules through the loop: `Stage3/BandAligned.lean` (block T11), `Stage3/BandPoints.lean` (block

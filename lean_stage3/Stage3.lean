@@ -153,6 +153,7 @@ import Stage3.BandExtrema
 import Stage3.BandAligned
 import Stage3.BandPoints
 import Stage3.BandEnds
+import Stage3.BandTop
 import Stage3.AliasClass
 import Stage3.LadderFading
 import Stage3.LadderMean
