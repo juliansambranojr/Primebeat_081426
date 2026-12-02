@@ -22,6 +22,17 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-01 · Block T15, module BandLow: the main sum at the bottom of its band, and the join of the ends
+
+    DONE        `lean_stage3/Stage3/BandLow.lean`, block T15 of `lean_stage3/design/table_to_proof.md`: at the bottom of
+                band M the term n = M − k has cosine (−1)^(M+k)·cos(π/8 − E − lowR M k); `zTrunc` there as a sum with
+                alternating signs; the top end of band M joined to the bottom end of band M+1; no sorry, axioms
+                pinned; the unit; a commit.
+    ASSUMED     Julian, 2026-12-01: "Work on these next plase", on the four open items. The goals at both ends stay
+                OPEN in the block and are no theorems.
+    DEPENDS     Nothing from Julian.
+    OUT         The sum with alternating signs itself; the extrema; the bound on Z(t) − zTrunc M t.
+
 ### 2026-12-01 · Block T14, module BandTop: the top term at the bottom of its band
 
     DONE        `lean_stage3/Stage3/BandTop.lean`, block T14 of `lean_stage3/design/table_to_proof.md`: at the bottom of

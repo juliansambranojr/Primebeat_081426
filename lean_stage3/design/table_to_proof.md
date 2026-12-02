@@ -254,6 +254,29 @@ truncation of `Z`. None defines the truncation in Lean.
                Mistake kept: unit 0700 first said the number left has "known sign and size". Only the size was
                proved then. Julian named it; `bracket_pos` proves the sign.
 
+### T15 The main sum at the bottom of its band, term by term, and the join of the two ends — PROVED as far as it goes (unit 0701: `BandLow.phase_bandLo`, `ends_join`, `low_term_cos`, `lowR_zero`, `lowR_nonneg`, `zTrunc_bandLo_alt`)
+
+    Objects.   `Stage3.phaseTheta`, `BandTrunc.zTrunc`, `mainSum`, `bandLo`, `bandHi`, and the new `BandLow.lowR`.
+    Sizes.     `|E| ≤ 1/bandLo M`, the same `E` for every term. `lowR M k` starts at `2π·k³/(3M)`.
+               `ends_join` loses nothing that grows with `M`: its bound is `2·(M+1)^(−1/2)/(2π·(M+1)²)`.
+    Regime.    1 ≤ M; k < M. `ends_join` holds for every M.
+    Defs.      `lowR M k = bandLo M·(−log(1 − k/M) − k/M − (k/M)²/2)`.
+    Theorems.  the six named above, statements as in the module header.
+    Composes.  `BandTop.cos_phaseTheta_sub`, `BandTop.im_stirMain3`, `BandTop.log_one_sub_bounds`,
+               `BandTop.abs_sig3_le`, `BandTop.zTrunc_bandLo_split`, `StirlingSeries.im_logG_ball`,
+               `BandEnds.zTrunc_bandHi_eq`, `BandEnds.zTrunc_bandLo_eq`, `BandTrunc.bandHi_eq_bandLo_succ`,
+               `Real.abs_cos_sub_cos_le`, `Real.cos_sub_nat_mul_two_pi`, `Real.cos_add_nat_mul_pi`,
+               `Finset.sum_Ico_reflect`, `Real.hasSum_pow_div_log_of_abs_lt_one`.
+    Module.    `lean_stage3/Stage3/BandLow.lean`, namespace `BandLow`, imports `Stage3.BandTop`; slug `t15`;
+               pinned `phase_bandLo`, `ends_join`, `low_term_cos`, `zTrunc_bandLo_alt`.
+    Open.      `0 < |zTrunc M (bandLo M)|`: the sum over `k < M` of `(−1)^k·(M − k)^(−1/2)·cos(π/8 − E − lowR M k)`.
+               The top end of band `M`: it follows from the bottom end of band `M+1` only where that one is above
+               the bound of `ends_join`.
+               The extrema (`hgoal` of `BandExtrema.zTrunc_pos_of_tails`): no step in this block.
+               The other half of the margin: the tree holds `ZetaEM.zeta_eq_em` (a sum to any `N` with
+               Euler–Maclaurin terms) and `ApproxShift.approxFE` (a product of two zetas); a grep of `map/ALL.md`
+               found no formula for zeta with a sum of length `M` at height `2π·M²`. No step in this block.
+
 ## The answer
 
 The table reduces the Riemann hypothesis, with every step proved in Lean, to one

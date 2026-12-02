@@ -1,0 +1,25 @@
+key	value	source
+module_lines	246	wc -l lean_stage3/Stage3/BandLow.lean
+theorems_proved	6	grep -c ^theorem lean_stage3/Stage3/BandLow.lean
+defs	1	lowR
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/BandLow.lean
+pins	4	phase_bandLo, ends_join, low_term_cos, zTrunc_bandLo_alt
+errors_first	0	first lake build Stage3.BandLow in the tree, lines error: Stage3/BandLow.lean
+roots	0	no error on the first build in the tree
+builds	2	the first compile in the tree, then one more after the def line was split for the checker; run/build.log replayed the second
+scratch_passes	2	runs 3 and 5 of the scratchpad file ScratchBandSum.lean ended with no error
+scratch_fails	3	run 1: the script did not write the file; run 2: omega at the parity step; run 4: a draft of lowR_nonneg
+open_goals	2	0 < |zTrunc M (bandLo M)| and the top end of band M, recorded as OPEN in the block
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: the goals at both ends stay open and are no theorems
+extra_theorems	0	the 6 theorems are the block Theorems lines
+traps_added	0	no first-build error in the tree
+jobs_module	8913	run/build.log, lake build Stage3.BandLow
+jobs_package	9064	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	30	lean_stage3/LOOP.md version line
+design	table_to_proof.md#t15	T15 The main sum at the bottom of its band
+loop_edits	0	LOOP.md is unchanged by this unit
+items_stepped	2	the bottom end and the top end
+items_unstepped	2	the extrema and the bound on Z(t) − zTrunc M t

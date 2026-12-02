@@ -1,0 +1,65 @@
+# check_prose_source.py  2026-12-02T08:01:20Z
+# unit: 0701-band-low
+# sources searched: 1216
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95452
+  Work on these next plase
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95050
+  * At the bottom end: the main sum over n from 1 to M − 1 at the height 2π·M².
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95051
+  * At the top end: no step past the closed form of the rounding term.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95052
+  * At the extrema: hgoal, in BandExtrema.lean.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95053
+  * The other half of the margin, the bound on Z(t) − zTrunc M t, has no step yet.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95623
+  theorem phase_bandLo (M : ℕ) (hM : 1 ≤ M) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95624
+  ∃ E : ℝ, |E| ≤ 1 / bandLo M ∧ ∀ x : ℝ,
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95625
+  Real.cos (Stage3.phaseTheta (bandLo M) - x)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95626
+  = Real.cos (bandLo M * Real.log M - Real.pi * (M : ℝ) ^ 2 - Real.pi / 8 + E - x) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95638
+  |zTrunc (M + 1) (bandLo (M + 1)) - zTrunc M (bandHi M)|
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95639
+  ≤ 2 * ((M : ℝ) + 1) ^ (-(1 / 2 : ℝ)) / bandLo (M + 1) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95666
+  theorem low_term_cos (M : ℕ) (hM : 1 ≤ M) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95667
+  ∃ E : ℝ, |E| ≤ 1 / bandLo M ∧ ∀ k : ℕ, k < M →
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95668
+  Real.cos (Stage3.phaseTheta (bandLo M) - bandLo M * Real.log ((M - k : ℕ) : ℝ))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95669
+  = (-1 : ℝ) ^ (M + k) * Real.cos (Real.pi / 8 - E - lowR M k) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95856
+  theorem zTrunc_bandLo_alt (M : ℕ) (hM : 1 ≤ M) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95859
+  = (-1 : ℝ) ^ M * (2 * ∑ k ∈ Finset.range M, (-1 : ℝ) ^ k * ((M - k : ℕ) : ℝ) ^ (-(1 / 2 : ℝ))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95669
+  * Real.cos (Real.pi / 8 - E - lowR M k)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95861
+  - (M : ℝ) ^ (-(1 / 2 : ℝ)) * Real.cos (Real.pi / 8)) := by
+
+# 20 found, 0 missing
