@@ -16,6 +16,7 @@ sealed: false
 
 - `removed/TableHyperbola.lean.txt`: Chebyshev's identity with the hyperbola cut, and the bound that follows with no hypothesis. Julian stopped it as a side item offered in place of the target. Chebyshev's identity was already in the tree as `SelfBound.self_bound_resid`. Its block, its import line and its PINS entry were reverted before any commit.
 - `removed/TableRows.lean.txt`: `StmtRowsLower θ` for every `θ` above one half, proved in the kernel `analysis/2026-11-28/lean_rh` from the kernel's own `TableClose.rh_of_table_region` through `CellResidual.cells_of_RH`. It is circular: it takes the Riemann hypothesis and gives the rows, a direction the tree already held, and the kernel's Riemann hypothesis still makes one call to Alpoge's proof, `D.primeRemainder_le` in `TableNear.lean`. I reported it as the statement Julian had named.
+- `removed/aim_first_version.py.txt`: the first aimed adversary, with no repair step. Its scan broke at a single window in most runs; `aim2.py` of unit 0685 replaced it.
 
 **Repeated what the files held.** I did not reread the design files after the compaction.
 
