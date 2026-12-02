@@ -276,6 +276,19 @@ truncation of `Z`. None defines the truncation in Lean.
                The other half of the margin: the tree holds `ZetaEM.zeta_eq_em` (a sum to any `N` with
                Euler–Maclaurin terms) and `ApproxShift.approxFE` (a product of two zetas); a grep of `map/ALL.md`
                found no formula for zeta with a sum of length `M` at height `2π·M²`. No step in this block.
+    Sources.   Opened 2026-12-02, for item 3 (the bottom end), before any proof.
+               Elkies, Math 259, "Exponential sums III: the van der Corput inequalities"
+               (people.math.harvard.edu/~elkies/M259.06/vdc.pdf, text read with pdftotext). It states three
+               inequalities for `S = Σ_{n=1..N} e(f(n))`. I (Kuzmin): `f'` monotonic and continuous with
+               `‖f'(x)‖ > λ1` on `[1, N]` gives `S ≪ 1/λ1`. II: `cλ2 < f'' < Cλ2` gives
+               `S ≪ N·λ2^(1/2) + λ2^(−1/2)`. III: `cλ3 < f''' < Cλ3` gives `S ≪ N·λ3^(1/6) + N^(1/2)·λ3^(−1/6)`.
+               Each is an upper bound with an unnamed constant. The notes state no lower bound for a sum.
+               Item 3 needs a lower bound on the sum of `zTrunc_bandLo_alt`. No opened source gives one.
+               Not opened: Titchmarsh ch. 5, Graham–Kolesnik ch. 2. Not confirmed: arXiv 2610.03728 (the fetch
+               gave its abstract only; an agent's summary of the rest is no reading).
+               Support and limit, from unit 0699 (`ends_nomask_M8.json`, key `zTrunc_at_bandLo`): the value at the
+               bottom of bands 1 to 8 reads −0.92641, 0.15904, −0.23301, 2.20993, −0.83671, −3.87404, 4.08952,
+               0.62769. A run, eight bands, no bound.
 
 ## The answer
 
