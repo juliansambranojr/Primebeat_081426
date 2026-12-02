@@ -1,0 +1,564 @@
+                                            AN EXPLICIT VAN DER CORPUT ESTIMATE FOR ζ(1/2 + it)
+
+                                                                               GHAITH A. HIARY
+
+
+
+
+arXiv:1507.01261v4 [math.NT] 7 Oct 2015
+                                                   Abstract. An explicit estimate for the Riemann zeta function on the critical
+                                                   line is derived using the van der Corput method. An explicit van der Corput
+                                                   lemma is presented.
+
+
+
+
+                                                                              1. Introduction
+                                             The Riemann zeta function is defined for s = σ + it by
+                                                                            X∞
+                                          (1)                       ζ(s) :=     n−s ,     σ > 1.
+                                                                                  n=1
+                                          It can be analytically continued everywhere except for a simple pole at s = 1. A
+                                          well-known problem in number theory is to bound the growth rate of zeta on the
+                                          critical line σ = 1/2. This problem has led to deep ideas in the theory of exponential
+                                          sums. In particular, the method of exponent pairs (see [6], [14, page 116]), and the
+                                          Bombieri-Iwaniec method [1, 2].
+                                             Since |ζ(σ + it)| = |ζ(σ − it)|, we can suppose that t ≥ 0. Starting with the series
+                                          (1), it follows by the Euler-Maclaurin formula that ζ(1/2 + it) ≪ t1/2 for large
+                                          enough t. This can be improved substantially by appealing to the Riemann–Siegel
+                                          formula, which gives ζ(1/2 + it) ≪ t1/4 . The Weyl-Hardy-Littlewood method (see
+                                          [14, section 5.3]) detects a certain amount of cancellation in the main sum of the
+                                          Riemann–Siegel formula, further improving the bound to ζ(1/2+it)  √    ≪ t1/6 log3/2 t.
+                                          The van der Corput method (e.g. [16, 15]) removes an extra log t factor, which
+                                          sharpens the estimate to
+                                          (2)                               ζ(1/2 + it) ≪ t1/6 log t.
+                                              The exponent 1/6 in estimate (2) is hard to improve. The sharpest result so far
+                                          is due to Huxley [9], who proved that ζ(1/2 + it) ≪ t32/205 logγ t for some constant
+                                          γ. Note 32/205 = 0.15609 . . .. (See also the recent result in [3].) Assuming the
+                                          Riemann hypothesis, one can show that ζ(1/2 + it) ≪ exp(A log t/ log log t) for
+                                          some constant A; see [14, §14.4]. Hence, ζ(1/2 + it) is conjectured to grow slower
+                                          than any fixed power of t.
+                                              In this article, we obtain an explicit bound of the van der Corput type (2). That
+                                          is, we compute constants C1 and C2 such that |ζ(1/2 + it)| ≤ C1 t1/6 log t for t ≥ C2 .
+                                          This is part of our work in progress about subconvexity bounds for zeta. We are
+                                          also motivated by the following computational considerations where the simplicity
+                                          of an explicit van der Corput estimate is particularly attractive.
+
+                                             2010 Mathematics Subject Classification. Primary 11Y05.
+                                             Key words and phrases. Van der Corput estimate, exponential sums, Riemann zeta function.
+                                             Preparation of this material is partially supported by the National Science Foundation under
+                                          agreements No. DMS-1406190.
+                                                                                        1
+2                                           G.A. HIARY
+
+
+   Specifically, in numerical tests of the growth rate of ζ(1/2 + it), it is necessary
+to have explicit bounds. For one usually cannot distinguish a small power of t from
+a logarithm or a subexponential factor unless t is prohibitively large. An explicit
+bound offers an unconditional measure against which one can compare large values
+of |ζ(1/2 + it)| found by special numerical searches, such as those in [7].
+   Another motivation comes from the algorithms in [8] which employ a Taylor ex-
+pansion to express zeta as a sum of low degree exponential sums and their deriva-
+tives. The size of the remainder term in these algorithms is bounded by the highest
+order derivative used and the maximal size of a certain subdivision of the main sum
+of zeta. In this context, an improved and simple method to obtain an explicit bound
+is of value as it enables reducing the number of derivatives needed to guarantee a
+given error tolerance. This in turn will improve the running time appreciably.
+   Explicit bounds for zeta were obtained by Cheng and Graham [4], and recently
+by Platt and Trudgian [12] who proved that
+(3)                  |ζ(1/2 + it)| ≤ 0.732t1/6 log t,         (t ≥ 2).
+We improve the leading constant in (3) by 14%.
+Theorem 1.1. If 0 ≤ t ≤ 3, then |ζ(1/2 + it)| ≤ 1.461. If t ≥ 3, then
+(4)                           |ζ(1/2 + it)| ≤ 0.63 t1/6 log t.
+   A numerical computation reveals that maxt≥3 |ζ(1/2 + it)|/t1/6 log t > 0.507.
+So, a priori, the leading constant in (4) cannot be reduced below 0.507 without an
+additional assumption on the size of t. In fact, if one employs the Riemann–Siegel–
+Lehman bound |ζ(1/2 + it)| ≤ 4(t/(2π)1/4 − 2.08 from Lemma 2.3 for any range of
+t at all, then the leading constant cannot break 0.541, as a numerical computation
+shows that
+                                4(t/(2π)1/4 − 2.08
+(5)                         min                     > 0.541.
+                            t≥3       t1/6 log t
+   Our proof of Theorem 1.1 uses a subdivision of the Riemann–Siegel main sum
+different than [4, 12], giving rise to a simpler optimization problem. In particular,
+we divide the main sum into short pieces of length ≈ t1/3 (which appears to be a
+new, and natural, subdivision; c.f. Weyl’s method in [14, Section 5.3] which divides
+the main sum into pieces of length . t1/6 ). This subdivision enables better control
+of the oscillations in each piece via Lemma 1.2 since the range of f ′′′ (x) for us will
+be more restricted.
+Lemma 1.2. Let f (x) be a real-valued function with three continuous derivatives
+                                                               1                 λ
+on [N + 1, N + L]. Suppose there are W > 1 and λ ≥ 1 such that W ≤ |f ′′′ (x)| ≤ W
+for N + 1 ≤ x ≤ N + L. If η > 0, then
+                   N
+                   X +L                2
+(6)                        e2πif (n)       ≤ (LW −1/3 + η)(αL + βW 2/3 ),
+                  n=N +1
+
+where
+                              1 64λ p               λη    λ
+             α := α(W, λ, η) =  +      η + W −1/3 + 1/3 + 2/3 ,
+                              η   75               W     W
+(7)
+                            64 1     3
+             β := β(W, η) =   √ +        .
+                            15 η W 1/3
+                       AN EXPLICIT VAN DER CORPUT ESTIMATE                          3
+
+
+Remarks. Lemma 1.2 is proved in §3. This lemma is an explicit version of the
+process AB in the method of exponent pairs. The condition W > 1 in the lemma
+can be relaxed to W > 2/π. The number η will be chosen of size ≈ 1 in our
+application, Theorem 1.1.
+   The proof of Theorem 1.1 completely overlooks cancellation among the ≈ t1/6
+pieces where Lemma 1.2 is applied. This is the main source of inefficiency in our
+proof. As far as we know, there is no definitive mechanism to take advantage of this
+cancellation. Instead, one works with longer pieces, and tries to prove cancellation
+within each one.
+   Of course, the bound (4) is asymptotically far from the truth. And even for
+moderately large values of t, this bound is still probably a substantial overestimate.
+Evidence for this comes from computations by J. W. Bober and the author, some of
+which are summarized in [7]. In these computations, several hundred large values of
+zeta were recorded by computing ζ(1/2 + it) at certain special points. The largest
+value found this way was
+(8)                          |ζ(1/2 + iT0 )| = 16244.86526 . . . ,
+where T0 = 39246764589894309155251169284104.050622 . . ., so T0 ≈ 3.9×1031. (To
+our knowledge, (8) is the largest value of zeta computed so far.) In comparison,
+the bound (4) gives |ζ(1/2 + iT0 )| ≤ 8448744, which is about 521 times larger
+than (8). Alternatively, one can use the van der Corput bound (20) directly. This
+gives a bound that is about 507 times larger than our computed value. It should be
+stressed, though, that (8) was found by searching a thin set of special points, not by
+an exhaustive search, and so only provides a lower bound for maxt∈[0,T0 ] |ζ(1/2+it)|.
+
+                               2. Proof of Theorem 1.1
+  For the remainder of the paper, we set
+(9)                           c0 := 0.63,           t0 := 9.3 × 107 .
+
+Proof. We consider t over three ranges. In the range 0 ≤ t ≤ 200, we use the
+computational bound from Lemma 2.2. In the intermediate range 200 ≤ t ≤ t0 we
+use the Riemann–Siegel–Lehman bound supplied by Lemma 2.3. And in the last
+range t ≥ t0 we use the van der Corput bound supplied by Lemma 2.4.         
+
+   To handle the intermediate and last ranges of t, we rely on Lemma 2.1, which is
+consequence of the Riemann–Siegel formula. This lemma requires t ≥ 200, which
+is the reason we treat the initial range t ∈ [0, 200] separately.
+                                      p
+Lemma 2.1. If t ≥ 200 and n1 = ⌊ t/(2π)⌋, then
+                                                   n
+                                                   X1
+
+(10)                    |ζ(1/2 + it)| ≤ 2|               n−1/2+it | + R(t).
+                                                   n=1
+                      −1/4              −3/4
+where R(t) := 1.48t          + 0.127t          .
+Proof. The lemma gives a small improvement on [12, Lemma 3]. The improvement
+is that the inequality for R(t) is tighter if t ≥ 200. The lemma is stated separately
+for emphasis, as it is an essential first step in all that follows.
+4                                            G.A. HIARY
+
+
+   We apply the triangle inequality to the Riemann–Siegel formula in [5, page 9] to
+obtain
+                            n1                         1/4
+                           X   cos(t log n − θ(t))     2π
+(11)    |ζ(1/2 + it)| ≤ 2              √           +β         + |R0 (t)|,
+                           n=1
+                                         n              t
+            p
+where n1 = ⌊ t/2π⌋, |R0 (t)| < 0.127t−3/4 for t ≥ 200, and
+                                              cos π2 (z 2 + 3/4)
+(12)                           β = max                           .
+                                        0≤z≤1       cos πz
+By [5, page 65], we have β < 0.93 (more precisely, β = cos(π/8)). The lemma now
+follows from the inequality β(2π)1/4 < 1.48, and using
+           n1                          n1                      n1
+          X   cos(t log n − θ(t))   1 X   eit log n−iθ(t)   1 X   eiθ(t)−it log n
+                      √           ≤             √         +            √
+          n=1
+                        n           2 n=1          n        2 n=1        n
+(13)                                         n1
+                                             X
+                                         =         n−1/2+it .
+                                             n=1
+                                                                                         
+   In choosing the cutoff point for the intermediate range, we computed an approx-
+imation, call it t1 , for the largest t ≥ 200 such that the Riemann–Siegel–Lehman
+bound (16) beats the van der Corput bound (20). This gave t1 ≈ t0 . To decide
+the leading constant in Theorem 1.1, we computed an approximation, call it c1 , for
+the smallest c > 0 such that the Riemann–Siegel–Lehman bound evaluated at t1 is
+                1/6
+smaller than ct1 log t1 . This gave c1 ≈ c0 .
+   The computational bound in Lemma 2.2 was verified using interval arithmetic,
+which is also the method used in [12].
+Lemma 2.2 (Computational bound). If 0 ≤ t ≤ 3, then |ζ(1/2 + it)| ≤ 1.461. If
+3 ≤ t ≤ 200, then |ζ(1/2 + it)| ≤ c0 t1/6 log t.
+Proof. We implemented the Euler-Maclaurin formula (see [11, 13]) using interval
+arithmetic. We remark that a substantial loss is incurred in the upper bound (and
+computational speed) due to the use of interval arithmetic, but this loss is still
+tolerable for our purposes.
+   We used a main sum of length ⌈2t⌉ terms in the Euler-Maclaurin formula with
+a single correction term. Given an interval [a0 , b0 ], our program computed an
+enveloping interval Iout = [a1 , b1 ] such that {|ζ(1/2 + it)| : t ∈ [a, b]} ⊂ Iout . Hence,
+(14)                        max |ζ(1/2 + it)| ≤ max |t| = b1 .
+                          t∈[a0 ,b0 ]                    t∈Iout
+
+With this in mind, we partitioned the interval [3, 200] into consecutive subintervals
+Iq := [q/Q, (q + 1)/Q], where q = 3Q, . . . , 200Q − 1 and Q = 27 . For each Iq , our
+program returned an enveloping interval Iq,out which we used in (14) to verify that
+                                 maxt∈Iq |ζ(1/2 + it)|
+(15)                                                   ≤ c0 .
+                                  (q/Q)1/6 log(q/Q)
+The estimate (15) held for all relevant q, in fact, with a smaller constant of 0.595.
+   To verify the bound |ζ(1/2 + it)| ≤ 1.461 for t ∈ [0, 3], one could prove that
+|ζ(1/2 + it)|, 0 ≤ t ≤ 3, attains its maximum at t = 0. However, this seemed
+unduly complicated. Instead, we fell back on our interval arithmetic program after
+                      AN EXPLICIT VAN DER CORPUT ESTIMATE                             5
+
+
+modifying some its parameters. Specifically, we used the Euler-Maclaurin formula
+with a main sum of ⌈60(t + 1)⌉ terms, which is much longer than before. We kept
+a single correction term, and also used a finer partition with Q = 214 . The longer
+main sum for 0 ≤ t ≤ 3 ensured that the error in the the Euler-Maclaurin formula
+was sufficiently small. Given this, we were able to verify the claimed bound.    
+
+Lemma 2.3 (Riemann–Siegel–Lehman bound). If t ≥ 200, then
+                                               4t1/4
+(16)                        |ζ(1/2 + it)| ≤           − 2.08.
+                                              (2π)1/4
+In particular, for 200 ≤ t ≤ t0 , we have |ζ(1/2 + it)| ≤ c0 t1/6 log t.
+Proof. This lemma gives a small improvement on the Lehman bound in [10, Lemma
+2]. The improvement is in the term −2.08, which is significant if t is not too large.
+   We start with the bound furnished by the Riemann–Siegel Lemma 2.1. To bound
+the main sum there, we employ the estimate
+                       n1               5        Z n1
+                      X   eit log n    X    1           1
+                    2       √       ≤2     √ +2        √ dx
+                      n=1
+                               n       n=1
+                                             n     5      x
+(17)                                    5
+                                       X 1       √         √
+                                    =2     √ + 4 n1 − 4 5.
+                                       n=1
+                                             n
+                  p
+Note that n1 = ⌊ t/(2π)⌋ ≥ 5 for t ≥ 200, so the integration step in (17) makes
+                       P5              √
+sense. Also, we have 2 n=1 n−1/2 − 4 5 < −2.48. To bound the remainder term
+R(t) in the Riemann–Siegel Lemma 2.1, we employ the estimate
+(18)        R(t) ≤ 1.48(200)−1/4 + 0.127(200)−3/4 < 0.4,              (t ≥ 200).
+The first part of the lemma now follows on substituting (17) and (18) back into
+                       √            1/4
+(10), and noting that n1 ≤ t/2π          .
+   To prove the second part of the lemma, we use Mathematica to verify that there
+is no solution to the equation
+                   4t1/4
+(19)                      − 2.08 = c0 t1/6 log t,      (200 ≤ t ≤ t0 ),
+                  (2π)1/4
+and that the l.h.s of the equation is smaller than the r.h.s. at t = 200, and therefore
+throughout the range t ∈ [200, t0 ].                                                 
+
+Lemma 2.4 (Van der Corput bound). If t ≥ t0 , then
+(20)                   |ζ(1/2 + it)| ≤ a1 t1/6 log t + a2 t1/6 + a3
+where a1 := 0.6058490462530, a2 := 0.5743984045897, and a3 := −2.884626766806.
+In particular, for t ≥ t0 , we have |ζ(1/2 + it)| ≤ c0 t1/6 log t.
+Proof. We plan to divide the main sum in the Riemann–Siegel Lemma 2.1 into
+pieces of length ≈ t1/3 , then apply the van der Corput Lemma 1.2 to each
+                                                                       p piece.
+To this end, let K = ⌈t1/3 ⌉ and R = ⌊n1 /K⌋, where, as before, n1 = ⌊ t/2π⌋.
+Here, K is the length of each piece (except possibly the last one, which can be
+shorter), and R + 1 is the total number of pieces.
+6                                               G.A. HIARY
+
+
+  The remainder term R(t) := 1.48t−1/4 + 0.127t−3/4 in the Riemann–Siegel
+Lemma 2.1 satisfies R ≤ R(t0 ) for t ≥ t0 . Thus, carrying out the aforementioned
+subdivision, and using the triangle inequality, we obtain
+                                     r0X
+                                       K−1            R−1             (r+1)K−1
+                                                  1   X                 X        eit log n
+              |ζ(1/2 + it)| ≤2                   √ +2                              √
+                                       n=1
+                                                   n  r=r
+                                                                                      n
+                                                                       n=rK
+(21)                                                              0
+                                          n1          it log n
+                                         X        e
+                                  +2                  √          + R(t0 ).
+                                                          n
+                                          RK
+Here, we trivially estimated the part of the main sum with n < r0 K, where r0 is a
+positive integer to be chosen later. Also, we used R > 0, which is due to t ≥ t0 .
+                                                            1/3
+   To bound the first sum in (21), we note that r0 K ≥ ⌈r0 t0 ⌉. So, proceeding as
+in (17), we obtain
+                               r0X
+                                 K−1
+                                        1   p
+(22)                       2           √ ≤ 4 r0 K + I(r0 , t0 ),
+                               n=1
+                                         n
+where
+                                           1/3
+                                       ⌈r0 t0
+                                           X⌉−1 1   q
+(23)                I(r0 , t0 ) := 2           √ − 4 ⌈r0 t1/3
+                                                          0 ⌉ − 1.
+                                           n=1
+                                                 n
+To bound the remaining sums in (21), we use partial summation [14, (5.2.1)]. Put
+together, if we let
+                                R            ∆−1
+                                X      1     X
+(24)                  S := 2         √   max     eit log(rK+k) ,
+                                r=r0  rK ∆≤K k=0
+then we obtain
+                                        p
+(25)               |ζ(1/2 + it)| ≤ S + 4 r0 K + I(r0 , t0 ) + R(t0 ).
+   In order to bound the inner sum of S, we employ the van der Corput Lemma 1.2.
+Setting
+                              t
+(26)              f (x) :=       log(rK + x),  (0 ≤ x ≤ ∆ − 1),
+                             2π
+then
+                                      t
+(27)               f ′′′ (x) =             ,  (0 ≤ x ≤ ∆ − 1).
+                                π(rK + x)3
+So, on defining
+                             π(r + 1)3 K 3                  (r + 1)3
+(28)              W := Wr =                  ,    λ := λr =          ,
+                                     t                         r3
+and noting that ∆ ≤ K, we obtain
+                        1                  λ
+(29)                      ≤ |f ′′′ (y)| ≤     ,   (0 ≤ y ≤ K).
+                       W                  W
+We apply Lemma 1.2 with L = K, αr := α(Wr , λr , η), βr := β(Wr , η), and with
+η > 0 to be chosen later. This yields
+                R         q
+               X      1                −1/3                  1/3       2/3
+(30)     S≤2        √      αr K 2 Wr        + ηαr K + βr KWr + ηβr Wr .
+               r=r0   rK
+                       AN EXPLICIT VAN DER CORPUT ESTIMATE                           7
+
+                     −1/3       Kt1/3
+We factor out K 2 Wr        = π1/3 (r+1)
+                                         from under the square-root. This gives
+                                               s
+                                            R
+                                     2t1/6 X        Br
+(31)                          S ≤ 1/6                     ,
+                                     π     r=r
+                                                 r(r + 1)
+                                                  0
+
+where
+                                            1/3       2/3
+                             ηαr Wr     βr Wr                   ηβr Wr
+(32)                Br := αr +        +                     +          .
+                                 K         K                     K2
+           1/3             1/6
+                               √
+Since K < t + 1 and R ≤ t / 2π, we have
+                                      √ 3
+                    3       −1/3 3     tρ                           1      1 
+(33)   Wr ≤ π(R + 1) (1 + t     ) ≤ 3/2 √ ,                 ρ := 1 +     1 + 1/3 .
+                                    2     π                          R      t
+In addition, K ≥ t1/3 , so put together we obtain
+                                ηαr ρ        βr ρ2      ηβr ρ3
+(34)               Br ≤ αr + √             + 1/3 + 3/2 √ 1/6 .
+                                  1/6
+                               2π t   1/6    2π      2      πt
+At this point, we make several observations. First, Wr is monotonically increasing
+in r, and λr is monotonically decreasing in r. Hence, by the definitions of αr and
+βr , we see that they monotonically decrease with r. So αr ≤ αr0 and βr ≤ βr0 for
+r ≥ r0 . Second, we fix η = η0 := (75/64)2/3, which is to help balance the leading
+two terms in the formula for αr in (7). Third, if we define
+                                 &p                   '
+                                      t0 /(2π) − 1
+(35)                       R0 :=        1/3
+                                                   −1 ,
+                                       t0 + 1
+then R ≥ R0 , and therefore
+                                         1       1 
+(36)                        ρ ≤ ρ0 := 1 +      1 + 1/3 .
+                                          R0      t         0
+Assembling these estimates into (31), and using
+                              R
+                              X      1              R
+(37)                              p         ≤ log        ,
+                             r=r0  r(r + 1)       r0 − 1
+together with the inequality t ≥ t0 to bound the denominators in (34) from below,
+we obtain
+                    s
+              2t1/6           η0 αr0 ρ0    βr ρ2       η0 βr0 ρ30      R
+(38)     S ≤ 1/6 αr0 + √              1/6
+                                          + 01/30 +       √ 1/6 log r − 1 .
+              π                  1/6
+                              2π t      0
+                                           2π       2 3/2   πt      0
+                                                                     0
+
+We substitute (38) back into (25), use the inequality Wr0 ≥ π(r0 + 1)3 to simplify
+the bounds for αr0 and βr0 , and choose r0 = 5 which is suggested by numerical
+experimentation. Then, we combine the resulting expression with the bounds
+                p          q
+                                     −1/3
+                                                              √
+(39)           4 r0 K ≤ 4 r0 (1 + t0 )t1/6 ,        R ≤ t1/6 / 2π,
+and numerically evaluate the resulting constants using Mathematica. On comple-
+tion, this yields the first part of the lemma.
+   To prove the second part of the lemma, denote the r.h.s. of (20) by (∗), and
+consider the equation (∗) = c0 t1/6 log t. Using Mathematica, we find that there is
+no solution t ≥ t0 to this equation, and that (∗) is smaller than the c0 t1/6 log t at
+t = t0 , and therefore for all t ≥ t0 .                                             
+8                                           G.A. HIARY
+
+
+Remarks. The reason we restrict t ≥ t0 in Lemma 2.4 is that the Riemann–Siegel–
+Lehman bound from Lemma 2.3 is tighter for t < t0 . So we may as well take t ≥ t0 ,
+which gives marginally better constants.
+
+                                      3. Proof of Lemma 1.2
+Proof. We use the Weyl-van der Corput Lemma in [4, Lemma 5], but in the more
+precise form presented at the bottom of page 1273. Also, we incorporate a refine-
+ment pointed out by Platt and Trudgian in [12, Lemma 2] that allows writing the
+leading term in (40) as L + M − 1 instead of L + M . Put together, if M is a positive
+integer, then
+              N +L                2                       M
+              X                                   L   2 X     m ′      
+(40)                  e2πif (n)       ≤(L + M − 1)   +       1−   |Sm (L)| ,
+                                                   M   M m=1    M
+             n=N +1
+
+where
+                                          NX
+                                           +L−m
+                              ′
+(41)                         Sm (L) :=              e2πi(f (r+m)−f (r)) .
+                                           r=N +1
+                                                                              ′
+Henceforth, we may assume that m < L and L > 1. Otherwise, the sum Sm            is
+empty, and so it does not contribute to the upper bound in (40).
+     Let g(x) := f (x + m) − f (x), where N + 1 ≤ x ≤ N + L − m. Then, g ′′ (x) =
+f (x + m) − f ′′ (x). Therefore, by the mean-value theorem, g ′′ (x) = mf ′′′ (ξ ∗ )
+  ′′
+
+for some ξ ∗ ∈ (x, x + m). Since we assumed that 1 ≤ m < L and L > 1 then
+(x, x + m) ⊂ [N + 1, N + L]. So, given our bound on f ′′′ , we deduce that
+               m                 mλ
+(42)              ≤ |g ′′ (x)| ≤    ,     (N + 1 ≤ x ≤ N + L − m).
+              W                  W
+                                                          ′
+Applying the van der Corput Lemma in [4, Lemma 3] to Sm     (L) thus yields
+                                 p                    p
+                  ′           8λL m/W       3λLm 8 W/m
+(43)            |Sm (L)| ≤                +       +          + 3.
+                                  5          W          5
+We substitute (43) into (40), then execute the summation over m using the esti-
+mates that appear after [4, Lemma 7]; namely,
+          M                                  M                   √
+          X         m √         4M 3/2      X        m 1        4 M
+(44)           1−           m≤          ,         1−      √    ≤       ,
+         m=1
+                    M              15        m=1
+                                                      M     m       3
+as well as the Euler-Maclaurin summation estimates
+                  M                     M 
+                 X        m M          X         m    M2
+(45)                  1−       <    ,         1−     m<    .
+                 m=1
+                          M       2     m=1
+                                                  M     6
+From this, we conclude that
+              M                                     √
+             X      m ′         32λLM 3/2 λLM 2   32 W M   3M
+(46)             1−   |Sm (L)| ≤     √    +      +        +    .
+             m=1
+                    M              75 W     2W        15     2
+In particular, substituting (46) back into (40), we obtain
+    N +L                                          r                 r     !
+     X             2                   L     64λL    M     λLM   64   W
+          e2πif (n) ≤ (L + M − 1)         +             +      +        +3 .
+                                       M      75     W      W    15 M
+    n=N +1
+                             AN EXPLICIT VAN DER CORPUT ESTIMATE                               9
+
+
+We choose M = ⌈ηW 1/3 ⌉ for some free parameter η > 0 that can be optimized
+(usually, η will be around 1). This choice is in order to balance the first two terms
+on the r.h.s. as they typically dominate in our application. So, now, appealing to
+the inequality ηW 1/3 ≤ M ≤ ηW 1/3 + 1, we deduce that
+             N +L
+                                                             r
+             X
+                     2πif (n)
+                              2
+                                        1/3
+                                             L         64λL ηW 1/3 + 1
+                   e            ≤(L + ηW )           +
+            n=N +1
+                                              ηW 1/3     75         W
+(47)                                                    s
+                                    λL(ηW 1/3 + 1) 64       W         
+                                  +                +              + 3  .
+                                         W           15 ηW 1/3
+
+We factor out LW −1/3 from the first three terms in the second bracket, and W 1/3
+from the last two terms. This gives
+    N +L                2
+    X                                         L  1 64λ p
+            e2πif (n)       ≤(L + ηW 1/3 )           +    η + W −1/3
+   n=N +1
+                                             W 1/3 η   75
+                                  λ(η + W −1/3 )            1/3    1/3
+                                                                         64
+                                                                                   −1/3
+                                                                                        
+                              +                    + (L + ηW     )W        √  + 3W        .
+                                      W 1/3                              15 η
+Last, the lemma follows on recalling the definitions of α and β in (7).                       
+
+                                             References
+ 1. E. Bombieri and H. Iwaniec, On the order of ζ( 12 + it), Ann. Scuola Norm. Sup. Pisa Cl. Sci.
+    (4) 13 (1986), no. 3, 449–472. MR 881101 (88i:11054a)
+ 2.         , Some mean-value theorems for exponential sums, Ann. Scuola Norm. Sup. Pisa Cl.
+    Sci. (4) 13 (1986), no. 3, 473–486. MR 881101 (88i:11054a)
+ 3. J. Bourgain, Decoupling, exponential sums and the Riemann zeta function, arXiv:1408.5794
+    (2014).
+ 4. Yuanyou F. Cheng and Sidney W. Graham, Explicit estimates for the Riemann zeta function,
+    Rocky Mountain J. Math. 34 (2004), no. 4, 1261–1280. MR 2095256 (2005f:11179)
+ 5. W. Gabcke, Neue herleitung und explicite restabschätzung der Riemann-Siegel-formel., Ph.D.
+    thesis, Göttingen, 1979.
+ 6. S. W. Graham and G. Kolesnik, van der Corput’s method of exponential sums, London Math-
+    ematical Society Lecture Note Series, vol. 126, Cambridge University Press, Cambridge, 1991.
+    MR 1145488 (92k:11082)
+ 7. G. A. Hiary, https://people.math.osu.edu/hiary.1/fastmethods.html.
+ 8. Ghaith Ayesh Hiary, Fast methods to compute the Riemann zeta function, Ann. of Math. (2)
+    174 (2011), no. 2, 891–946. MR 2831110 (2012g:11154)
+ 9. M. N. Huxley, Exponential sums and the Riemann zeta function. V, Proc. London Math. Soc.
+    (3) 90 (2005), no. 1, 1–41. MR 2107036 (2005h:11180)
+10. R. Sherman Lehman, On the distribution of zeros of the Riemann zeta-function, Proc. London
+    Math. Soc. (3) 20 (1970), 303–320. MR 0258768 (41 #3414)
+11. A. M. Odlyzko and A. Schönhage, Fast algorithms for multiple evaluations of the Riemann
+    zeta function, Trans. Amer. Math. Soc. 309 (1988), no. 2, 797–809. MR 961614 (89j:11083)
+12. D. J. Platt and T. S. Trudgian, An improved explicit bound on |ζ( 21 + it)|, J. Number Theory
+    147 (2015), 842–851. MR 3276357
+13. Michael Rubinstein, Computational methods and experiments in analytic number theory, Re-
+    cent perspectives in random matrix theory and number theory, London Math. Soc. Lecture
+    Note Ser., vol. 322, Cambridge Univ. Press, Cambridge, 2005, pp. 425–506. MR 2166470
+    (2006d:11153)
+14. E. C. Titchmarsh, The theory of the Riemann zeta-function, second ed., The Clarendon Press
+    Oxford University Press, New York, 1986, Edited and with a preface by D. R. Heath-Brown.
+    MR 882550 (88c:11049)
+15. J. G. van der Corput, Neue zahlentheoretische abschätzungen, M. Z. 29 (1929), 397–426.
+10                                       G.A. HIARY
+
+
+16. J. G. van der Corput and J.F. Koksma, Sur l’ordre de grandeur de la fonction ζ(s) de Riemann
+    dans la bande critique, Annales de Toulouse (3) 22 (1930), 1–39.
+
+   Department of Mathematics, The Ohio State University, 231 West 18th Ave, Colum-
+bus, OH 43210.
+   E-mail address: hiaryg@gmail.com
+

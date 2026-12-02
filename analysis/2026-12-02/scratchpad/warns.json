@@ -1,0 +1,2264 @@
+[
+{
+"file": "PrimeNumberTheoremAnd/Backlund/ZeroCountCrude.lean",
+"line": 69,
+"col": 37,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/Backlund/ZeroCountCrude.lean",
+"line": 144,
+"col": 25,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/Backlund/ZeroCountCrude.lean",
+"line": 466,
+"col": 25,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/Backlund/ZeroCountCrude.lean",
+"line": 654,
+"col": 29,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/Backlund/ZeroCountCrude.lean",
+"line": 748,
+"col": 29,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/Backlund/ZeroCountCrude.lean",
+"line": 989,
+"col": 60,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/Backlund/ZeroCountCrude.lean",
+"line": 1008,
+"col": 60,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 108,
+"col": 41,
+"msg": "`ENat.map_coe` has been deprecated: Use `ENat.map_natCast` instead\n\nHint: Replace the deprecated name:\n  ENat.map_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 153,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 155,
+"col": 2,
+"msg": "Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 248,
+"col": 41,
+"msg": "`ENat.map_coe` has been deprecated: Use `ENat.map_natCast` instead\n\nHint: Replace the deprecated name:\n  ENat.map_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 355,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 400,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 591,
+"col": 6,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 605,
+"col": 6,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 619,
+"col": 6,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 635,
+"col": 6,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 714,
+"col": 6,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 745,
+"col": 6,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 775,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 777,
+"col": 2,
+"msg": "Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 797,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 1066,
+"col": 6,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 1222,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 1223,
+"col": 4,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 1226,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 1317,
+"col": 2,
+"msg": "Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 1580,
+"col": 8,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 1582,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 1710,
+"col": 6,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 1758,
+"col": 6,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 1942,
+"col": 17,
+"msg": "`ENat.map_coe` has been deprecated: Use `ENat.map_natCast` instead\n\nHint: Replace the deprecated name:\n  ENat.map_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 1970,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 1972,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 1974,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 2105,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 2107,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 2131,
+"col": 4,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 2133,
+"col": 4,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 2182,
+"col": 6,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 2236,
+"col": 8,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 2238,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/KadiriZeroCounting.lean",
+"line": 2255,
+"col": 6,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/Mertens.lean",
+"line": 1234,
+"col": 15,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/ZetaDefinitions.lean",
+"line": 29,
+"col": 33,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/IEANTN/ZetaDefinitions.lean",
+"line": 38,
+"col": 48,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorComplement.lean",
+"line": 375,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorConvergence.lean",
+"line": 46,
+"col": 2,
+"msg": "Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorConvergence.lean",
+"line": 48,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorConvergence.lean",
+"line": 85,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorConvergence.lean",
+"line": 306,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorFiber.lean",
+"line": 100,
+"col": 4,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorPartialProductFactor.lean",
+"line": 46,
+"col": 10,
+"msg": "This simp argument is unused:\n  analyticOrderAt_eq_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean",
+"line": 242,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean",
+"line": 341,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean",
+"line": 431,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean",
+"line": 434,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean",
+"line": 509,
+"col": 4,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/Mathlib/Topology/MetricSpace/Annulus.lean",
+"line": 8,
+"col": 0,
+"msg": "'Mathlib.Data.Nat.SuccPred' has been deprecated: please replace this import by\n\nimport Mathlib.Order.SuccPred.Nat"
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 214,
+"col": 34,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 234,
+"col": 13,
+"msg": "`enorm_mul` has been deprecated: Use `eNorm_mul` instead\n\nHint: Replace the deprecated name:\n  e̵n̵o̵r̵m̵_̵m̵u̵l̵e̲N̲o̲r̲m̲_̲m̲u̲l̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 234,
+"col": 24,
+"msg": "`enorm_eq_nnnorm` has been deprecated: Use `eNorm_eq_nnNorm` instead\n\nHint: Replace the deprecated name:\n  e̵n̵o̵r̵m̵_̵e̵q̵_̵n̵n̵n̵o̵r̵m̵e̲N̲o̲r̲m̲_̲e̲q̲_̲n̲n̲N̲o̲r̲m̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 234,
+"col": 41,
+"msg": "`nnnorm_div` has been deprecated: Use `nnNorm_div` instead\n\nHint: Replace the deprecated name:\n  nnn̵N̲orm_div"
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 236,
+"col": 15,
+"msg": "`Complex.nnnorm_real` has been deprecated: Use `Complex.nnNorm_real` instead\n\nHint: Replace the deprecated name:\n  nnn̵N̲orm_real"
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 256,
+"col": 17,
+"msg": "`enorm_eq_nnnorm` has been deprecated: Use `eNorm_eq_nnNorm` instead\n\nHint: Replace the deprecated name:\n  e̵n̵o̵r̵m̵_̵e̵q̵_̵n̵n̵n̵o̵r̵m̵e̲N̲o̲r̲m̲_̲e̲q̲_̲n̲n̲N̲o̲r̲m̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 257,
+"col": 12,
+"msg": "`MeasureTheory.hasFiniteIntegral_iff_enorm` has been deprecated: Use `MeasureTheory.hasFiniteIntegral_iff_eNorm` instead\n\nHint: Replace the deprecated name:\n  M̵e̵a̵s̵u̵r̵e̵T̵h̵e̵o̵r̵y̵.̵h̵a̵s̵F̵i̵n̵i̵t̵e̵I̵n̵t̵e̵g̵r̵a̵l̵_̵i̵f̵f̵_̵e̵n̵o̵r̵m̵h̲a̲s̲F̲i̲n̲i̲t̲e̲I̲n̲t̲e̲g̲r̲a̲l̲_̲i̲f̲f̲_̲e̲N̲o̲r̲m̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 335,
+"col": 15,
+"msg": "`Complex.mul_cpow_ofReal_nonneg` has been deprecated: Use `Complex.ofReal_mul_cpow` instead\n\nNote: The updated constant has a different type:\n  ∀ {a : ℝ}, 0 ≤ a → ∀ (b r : ℂ), (↑a * b) ^ r = ↑a ^ r * b ^ r\ninstead of\n  ∀ {a b : ℝ}, 0 ≤ a → 0 ≤ b → ∀ (r : ℂ), (↑a * ↑b) ^ r = ↑a ^ r * ↑b ^ r"
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 412,
+"col": 10,
+"msg": "`mul_lt_one_of_nonneg_of_lt_one_left` has been deprecated: No replacement, use constituent lemmas from proof."
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 1674,
+"col": 14,
+"msg": "`Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 1680,
+"col": 32,
+"msg": "`Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead\n\nHint: Replace the deprecated name:\n  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 1681,
+"col": 12,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 3123,
+"col": 15,
+"msg": "`ContinuousOn.nnnorm` has been deprecated: Use `ContinuousOn.nnNorm` instead\n\nHint: Replace the deprecated name:\n  ContinuousOn.nnn̵N̲orm"
+},
+{
+"file": "PrimeNumberTheoremAnd/MediumPNT.lean",
+"line": 3633,
+"col": 6,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/MellinCalculus.lean",
+"line": 429,
+"col": 8,
+"msg": "`Complex.mul_cpow_ofReal_nonneg` has been deprecated: Use `Complex.ofReal_mul_cpow` instead\n\nNote: The updated constant has a different type:\n  ∀ {a : ℝ}, 0 ≤ a → ∀ (b r : ℂ), (↑a * b) ^ r = ↑a ^ r * b ^ r\ninstead of\n  ∀ {a b : ℝ}, 0 ≤ a → 0 ≤ b → ∀ (r : ℂ), (↑a * ↑b) ^ r = ↑a ^ r * ↑b ^ r"
+},
+{
+"file": "PrimeNumberTheoremAnd/MellinCalculus.lean",
+"line": 832,
+"col": 15,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/MellinCalculus.lean",
+"line": 1008,
+"col": 80,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/MellinCalculus.lean",
+"line": 1283,
+"col": 40,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/MellinCalculus.lean",
+"line": 1465,
+"col": 23,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/RectangleArgumentPrinciple.lean",
+"line": 155,
+"col": 6,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean",
+"line": 549,
+"col": 6,
+"msg": "`push Not` made no progress on the goal"
+},
+{
+"file": "PrimeNumberTheoremAnd/ResidueCalcOnRectangles.lean",
+"line": 552,
+"col": 6,
+"msg": "`push Not` made no progress on the goal"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 82,
+"col": 25,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 211,
+"col": 15,
+"msg": "Unused tactic linter: `<;>` can be replaced with `;`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 211,
+"col": 15,
+"msg": "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 303,
+"col": 12,
+"msg": "`enorm_eq_iff_norm_eq` has been deprecated: Use `eNorm_eq_iff_norm_eq` instead\n\nHint: Replace the deprecated name:\n  en̵N̲orm_eq_iff_norm_eq"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 303,
+"col": 46,
+"msg": "`ENorm.enorm` has been deprecated: Use `ENorm.eNorm` instead\n\nHint: Replace the deprecated name:\n  e̵n̵o̵r̵m̵e̲N̲o̲r̲m̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 361,
+"col": 9,
+"msg": "`Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead\n\nHint: Replace the deprecated name:\n  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 518,
+"col": 14,
+"msg": "`dif_pos` has been deprecated: Use `dite_eq_left` instead\n\nHint: Replace the deprecated name:\n  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 526,
+"col": 14,
+"msg": "`dif_neg` has been deprecated: Use `dite_eq_right` instead\n\nHint: Replace the deprecated name:\n  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 633,
+"col": 10,
+"msg": "`Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead\n\nHint: Replace the deprecated name:\n  n̵o̵t̵M̵e̵m̵_̵s̵e̵t̵O̵f̵_̵i̵f̵f̵n̲o̲t̲M̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲i̲f̲f̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 676,
+"col": 48,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 723,
+"col": 10,
+"msg": "`Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead\n\nHint: Replace the deprecated name:\n  n̵o̵t̵M̵e̵m̵_̵s̵e̵t̵O̵f̵_̵i̵f̵f̵n̲o̲t̲M̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲i̲f̲f̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 822,
+"col": 48,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1109,
+"col": 27,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1195,
+"col": 33,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1219,
+"col": 24,
+"msg": "`nnnorm_prod` has been deprecated: Use `nnNorm_prod` instead\n\nHint: Replace the deprecated name:\n  nnn̵N̲orm_prod"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1220,
+"col": 12,
+"msg": "`Filter.Tendsto.nnnorm` has been deprecated: Use `Filter.Tendsto.nnNorm` instead\n\nHint: Replace the deprecated name:\n  n̵n̵n̵o̵r̵m̵n̲n̲N̲o̲r̲m̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1255,
+"col": 6,
+"msg": "`nnnorm_div` has been deprecated: Use `nnNorm_div` instead\n\nHint: Replace the deprecated name:\n  nnn̵N̲orm_div"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1256,
+"col": 17,
+"msg": "`nnnorm_pos` has been deprecated: Use `nnNorm_pos` instead\n\nHint: Replace the deprecated name:\n  nnn̵N̲orm_pos"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1261,
+"col": 13,
+"msg": "`nnnorm_inv` has been deprecated: Use `nnNorm_inv` instead\n\nHint: Replace the deprecated name:\n  nnn̵N̲orm_inv"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1264,
+"col": 10,
+"msg": "`nnnorm_mul` has been deprecated: Use `nnNorm_mul` instead\n\nHint: Replace the deprecated name:\n  nnn̵N̲orm_mul"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1400,
+"col": 64,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1542,
+"col": 8,
+"msg": "`coe_nnnorm` has been deprecated: Use `coe_nnNorm` instead\n\nHint: Replace the deprecated name:\n  coe_nnn̵N̲orm"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1542,
+"col": 20,
+"msg": "`coe_nnnorm` has been deprecated: Use `coe_nnNorm` instead\n\nHint: Replace the deprecated name:\n  coe_nnn̵N̲orm"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1593,
+"col": 19,
+"msg": "`toReal_coe_nnnorm` has been deprecated: Use `toReal_coe_nnNorm` instead\n\nHint: Replace the deprecated name:\n  toReal_coe_nnn̵N̲orm"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1593,
+"col": 78,
+"msg": "`nnnorm_div` has been deprecated: Use `nnNorm_div` instead\n\nHint: Replace the deprecated name:\n  nnn̵N̲orm_div"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1595,
+"col": 19,
+"msg": "`coe_nnnorm` has been deprecated: Use `coe_nnNorm` instead\n\nHint: Replace the deprecated name:\n  coe_nnn̵N̲orm"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1600,
+"col": 8,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1614,
+"col": 14,
+"msg": "`div_left_inj'` has been deprecated: Use `div_left_inj₀` instead\n\nHint: Replace the deprecated name:\n  div_left_inj'̵₀̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1620,
+"col": 14,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1625,
+"col": 14,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1641,
+"col": 35,
+"msg": "`coe_nnnorm` has been deprecated: Use `coe_nnNorm` instead\n\nHint: Replace the deprecated name:\n  coe_nnn̵N̲orm"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1780,
+"col": 85,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1796,
+"col": 66,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1800,
+"col": 66,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1872,
+"col": 25,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1961,
+"col": 34,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1972,
+"col": 48,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 1998,
+"col": 26,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2000,
+"col": 26,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2014,
+"col": 50,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2464,
+"col": 85,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2488,
+"col": 66,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2492,
+"col": 66,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2528,
+"col": 25,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2646,
+"col": 43,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2673,
+"col": 15,
+"msg": "`nnnorm_div` has been deprecated: Use `nnNorm_div` instead\n\nHint: Replace the deprecated name:\n  nnn̵N̲orm_div"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2686,
+"col": 50,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2691,
+"col": 50,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2699,
+"col": 50,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2707,
+"col": 47,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2865,
+"col": 8,
+"msg": "declaration uses `sorry`"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 3036,
+"col": 8,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 3273,
+"col": 6,
+"msg": "declaration uses `sorry`"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 3363,
+"col": 6,
+"msg": "declaration uses `sorry`"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 782,
+"col": 11,
+"msg": "Unused tactic linter: `any_goals` can be replaced with `all_goals`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 826,
+"col": 73,
+"msg": "Variable name `σpos` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _σpos\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 1074,
+"col": 6,
+"msg": "`Asymptotics.IsBigO_def` has been deprecated: Use `Asymptotics.isBigO_iff_isBigOWith` instead\n\nHint: Replace the deprecated name:\n  A̵s̵y̵m̵p̵t̵o̵t̵i̵c̵s̵.̵I̵s̵B̵i̵g̵O̵_̵d̵e̵f̵i̲s̲B̲i̲g̲O̲_̲i̲f̲f̲_̲i̲s̲B̲i̲g̲O̲W̲i̲t̲h̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 1078,
+"col": 13,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 1172,
+"col": 13,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 1321,
+"col": 13,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 1335,
+"col": 32,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 1341,
+"col": 56,
+"msg": "`Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  p̵r̵e̵i̵m̵a̵g̵e̵_̵s̵e̵t̵O̵f̵_̵e̵q̵p̲r̲e̲i̲m̲a̲g̲e̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 1351,
+"col": 56,
+"msg": "`Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  p̵r̵e̵i̵m̵a̵g̵e̵_̵s̵e̵t̵O̵f̵_̵e̵q̵p̲r̲e̲i̲m̲a̲g̲e̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 1355,
+"col": 17,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 1371,
+"col": 54,
+"msg": "`Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  p̵r̵e̵i̵m̵a̵g̵e̵_̵s̵e̵t̵O̵f̵_̵e̵q̵p̲r̲e̲i̲m̲a̲g̲e̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 1403,
+"col": 22,
+"msg": "`Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead\n\nHint: Replace the deprecated name:\n  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 1415,
+"col": 15,
+"msg": "`Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead\n\nHint: Replace the deprecated name:\n  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 1415,
+"col": 59,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 1431,
+"col": 15,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 2193,
+"col": 19,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 2195,
+"col": 45,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 2198,
+"col": 28,
+"msg": "`Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead\n\nHint: Replace the deprecated name:\n  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 2202,
+"col": 28,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 2279,
+"col": 44,
+"msg": "`push Not` made no progress on the goal"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 2286,
+"col": 15,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 2292,
+"col": 20,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 2491,
+"col": 6,
+"msg": "Unused tactic linter: `any_goals` can be replaced with `all_goals`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 2510,
+"col": 13,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 2537,
+"col": 4,
+"msg": "`push Not` made no progress on the goal"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 2593,
+"col": 6,
+"msg": "`push Not` made no progress on the goal"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 2635,
+"col": 4,
+"msg": "`push Not` made no progress on the goal"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 2647,
+"col": 8,
+"msg": "`push Not` made no progress on the goal"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 3485,
+"col": 17,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 3497,
+"col": 41,
+"msg": "`ENNReal.addLECancellable_iff_ne` has been deprecated: Use `ENNReal.addLECancellable_iff_ne_top` instead\n\nHint: Replace the deprecated name:\n  ENNReal.addLECancellable_iff_ne_̲t̲o̲p̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 3540,
+"col": 17,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "PrimeNumberTheoremAnd/ZetaBounds.lean",
+"line": 3551,
+"col": 41,
+"msg": "`ENNReal.addLECancellable_iff_ne` has been deprecated: Use `ENNReal.addLECancellable_iff_ne_top` instead\n\nHint: Replace the deprecated name:\n  ENNReal.addLECancellable_iff_ne_̲t̲o̲p̲"
+},
+{
+"file": "Stage3/Abscissa.lean",
+"line": 166,
+"col": 5,
+"msg": "Variable name `hK` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hK\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/Abscissa.lean",
+"line": 240,
+"col": 4,
+"msg": "Unused tactic linter: there are no goals left for `try ring`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/Abscissa.lean",
+"line": 279,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ArgCount.lean",
+"line": 108,
+"col": 60,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/ArgCount.lean",
+"line": 125,
+"col": 60,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/ArgCount.lean",
+"line": 152,
+"col": 62,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/ArgCount.lean",
+"line": 160,
+"col": 64,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/ArgIdentity.lean",
+"line": 235,
+"col": 15,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/ArgIdentity.lean",
+"line": 463,
+"col": 26,
+"msg": "`ENat.map_coe` has been deprecated: Use `ENat.map_natCast` instead\n\nHint: Replace the deprecated name:\n  ENat.map_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲"
+},
+{
+"file": "Stage3/ArgIdentity.lean",
+"line": 463,
+"col": 26,
+"msg": "This simp argument is unused:\n  ENat.map_coe\n\nHint: Omit it from the simp argument list.\n  [apply] simp at h\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "Stage3/ArgIdentity.lean",
+"line": 486,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "Stage3/ArgIdentity.lean",
+"line": 568,
+"col": 14,
+"msg": "`ENat.map_coe` has been deprecated: Use `ENat.map_natCast` instead\n\nHint: Replace the deprecated name:\n  ENat.map_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲"
+},
+{
+"file": "Stage3/ArgIdentity.lean",
+"line": 1287,
+"col": 52,
+"msg": "This simp argument is unused:\n  Complex.mul_im\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Complex.add_re, Complex.add_im, Complex.sub_re, Complex.sub_im, Complex.neg_re, Complex.neg_im,\n    Complex.mul_re, Complex.I_re, Complex.I_im, Complex.log_im]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "Stage3/ArgIdentity.lean",
+"line": 1328,
+"col": 6,
+"msg": "Variable name `z` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _z\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/ArgIdentity.lean",
+"line": 1361,
+"col": 15,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/ArgIdentity.lean",
+"line": 1414,
+"col": 8,
+"msg": "This simp argument is unused:\n  Complex.ofReal_im\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Complex.add_re, Complex.div_re, Complex.neg_re, Complex.ofReal_re, Complex.normSq_ofNat,\n    Complex.re_ofNat, Complex.im_ofNat]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "Stage3/ArgIdentity.lean",
+"line": 1426,
+"col": 45,
+"msg": "This simp argument is unused:\n  Complex.smul_im\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Complex.sub_im, Complex.add_im, Complex.zero_im, smul_eq_mul, Complex.mul_im, Complex.I_re,\n    Complex.I_im, Complex.mul_re] at him\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "Stage3/ArgIdentity.lean",
+"line": 1427,
+"col": 61,
+"msg": "This simp argument is unused:\n  Complex.mul_re\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Complex.sub_im, Complex.add_im, Complex.smul_im, Complex.zero_im, smul_eq_mul, Complex.mul_im,\n    Complex.I_re, Complex.I_im] at him\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 62,
+"col": 2,
+"msg": "Unused tactic linter: `all_goals` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 125,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 171,
+"col": 10,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 184,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 188,
+"col": 14,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 235,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 242,
+"col": 12,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 273,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 310,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 399,
+"col": 5,
+"msg": "Variable name `hx0` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hx0\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 418,
+"col": 5,
+"msg": "Variable name `hb₁` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hb₁\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 418,
+"col": 20,
+"msg": "Variable name `hb₂` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hb₂\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 418,
+"col": 35,
+"msg": "Variable name `hb₃` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hb₃\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 421,
+"col": 5,
+"msg": "Variable name `hK2` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hK2\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 444,
+"col": 35,
+"msg": "Variable name `hb₁` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hb₁\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 444,
+"col": 50,
+"msg": "Variable name `hb₂` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hb₂\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/Assembly.lean",
+"line": 445,
+"col": 5,
+"msg": "Variable name `hb₃` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hb₃\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/AssemblyFloor.lean",
+"line": 124,
+"col": 8,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/BoxBounds.lean",
+"line": 56,
+"col": 4,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/BoxBounds.lean",
+"line": 118,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 110,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 208,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 215,
+"col": 17,
+"msg": "`dif_pos` has been deprecated: Use `dite_eq_left` instead\n\nHint: Replace the deprecated name:\n  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 220,
+"col": 17,
+"msg": "`dif_pos` has been deprecated: Use `dite_eq_left` instead\n\nHint: Replace the deprecated name:\n  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 287,
+"col": 6,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 301,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 309,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 315,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 445,
+"col": 21,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 451,
+"col": 21,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 472,
+"col": 19,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 491,
+"col": 19,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 497,
+"col": 13,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 503,
+"col": 11,
+"msg": "`HasFPowerSeriesAt.has_fpower_series_dslope_fslope` has been deprecated: Use `HasFPowerSeriesAt.dslope_fslope` instead\n\nHint: Replace the deprecated name:\n  h̵a̵s̵_̵f̵p̵o̵w̵e̵r̵_̵s̵e̵r̵i̵e̵s̵_̵dslope_fslope"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 618,
+"col": 33,
+"msg": "Variable name `hz` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hz\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 626,
+"col": 5,
+"msg": "`ENat.coe_toNat` has been deprecated: Use `ENat.natCast_toNat` instead\n\nHint: Replace the deprecated name:\n  E̵N̵a̵t̵.̵c̵o̵e̵_̵t̵o̵N̵a̵t̵E̲N̲a̲t̲.̲n̲a̲t̲C̲a̲s̲t̲_̲t̲o̲N̲a̲t̲"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 885,
+"col": 10,
+"msg": "`ENat.map_coe` has been deprecated: Use `ENat.map_natCast` instead\n\nHint: Replace the deprecated name:\n  ENat.map_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 897,
+"col": 8,
+"msg": "`ENat.map_coe` has been deprecated: Use `ENat.map_natCast` instead\n\nHint: Replace the deprecated name:\n  ENat.map_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 920,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 983,
+"col": 7,
+"msg": "`ENat.coe_toNat` has been deprecated: Use `ENat.natCast_toNat` instead\n\nHint: Replace the deprecated name:\n  E̵N̵a̵t̵.̵c̵o̵e̵_̵t̵o̵N̵a̵t̵E̲N̲a̲t̲.̲n̲a̲t̲C̲a̲s̲t̲_̲t̲o̲N̲a̲t̲"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 1061,
+"col": 11,
+"msg": "`ENat.coe_toNat` has been deprecated: Use `ENat.natCast_toNat` instead\n\nHint: Replace the deprecated name:\n  E̵N̵a̵t̵.̵c̵o̵e̵_̵t̵o̵N̵a̵t̵E̲N̲a̲t̲.̲n̲a̲t̲C̲a̲s̲t̲_̲t̲o̲N̲a̲t̲"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 1260,
+"col": 6,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 1264,
+"col": 6,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 1419,
+"col": 15,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/ContourShift.lean",
+"line": 1419,
+"col": 27,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/EdgeBound.lean",
+"line": 410,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/EdgeBound.lean",
+"line": 413,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/EdgeBound.lean",
+"line": 494,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/EdgeBound.lean",
+"line": 636,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/EdgeNum.lean",
+"line": 396,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/EdgeNum.lean",
+"line": 538,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/Glue.lean",
+"line": 148,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/Glue.lean",
+"line": 220,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/Glue.lean",
+"line": 317,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/Glue.lean",
+"line": 377,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/Glue.lean",
+"line": 633,
+"col": 6,
+"msg": "Unused tactic linter: there are no goals left for `try norm_num`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/Glue.lean",
+"line": 699,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/GlueFloor.lean",
+"line": 114,
+"col": 6,
+"msg": "Unused tactic linter: there are no goals left for `try norm_num`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/GlueFloor.lean",
+"line": 180,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/GlueNum.lean",
+"line": 229,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/GlueNum.lean",
+"line": 301,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/GlueNum.lean",
+"line": 401,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/GlueNum.lean",
+"line": 462,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/GlueNum.lean",
+"line": 717,
+"col": 6,
+"msg": "Unused tactic linter: there are no goals left for `try norm_num`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/GlueNum.lean",
+"line": 783,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/JensenCount.lean",
+"line": 381,
+"col": 29,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/JensenCount.lean",
+"line": 382,
+"col": 29,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/JensenCount.lean",
+"line": 393,
+"col": 29,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/JensenCount.lean",
+"line": 394,
+"col": 29,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/JensenCount.lean",
+"line": 413,
+"col": 29,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/JensenCount.lean",
+"line": 462,
+"col": 29,
+"msg": "`dif_pos` has been deprecated: Use `dite_eq_left` instead\n\nHint: Replace the deprecated name:\n  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/LandauCriterion.lean",
+"line": 159,
+"col": 17,
+"msg": "`Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead\n\nHint: Replace the deprecated name:\n  Real.exp_natC̲a̲s̲t̲_mul"
+},
+{
+"file": "Stage3/LandauCriterion.lean",
+"line": 163,
+"col": 17,
+"msg": "`Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead\n\nHint: Replace the deprecated name:\n  Real.exp_natC̲a̲s̲t̲_mul"
+},
+{
+"file": "Stage3/LandauKernel.lean",
+"line": 122,
+"col": 2,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/LandauKernel.lean",
+"line": 157,
+"col": 4,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/LandauMellin.lean",
+"line": 125,
+"col": 2,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/LandauMellin.lean",
+"line": 193,
+"col": 8,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/LandauMellinG.lean",
+"line": 140,
+"col": 2,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/LandauMellinG.lean",
+"line": 215,
+"col": 2,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/LandauMellinG.lean",
+"line": 263,
+"col": 2,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/LandauPoleDisc.lean",
+"line": 89,
+"col": 17,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/LandauPoleDisc.lean",
+"line": 107,
+"col": 15,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/LandauPoleLocal.lean",
+"line": 122,
+"col": 4,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/LandauPoleLocal.lean",
+"line": 154,
+"col": 2,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/LandauPoleSub.lean",
+"line": 56,
+"col": 53,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/LandauPoleSub.lean",
+"line": 70,
+"col": 19,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/LandauPoleSub.lean",
+"line": 76,
+"col": 19,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/LandauPoleSub.lean",
+"line": 96,
+"col": 17,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/LandauTrig.lean",
+"line": 137,
+"col": 27,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/LandauTrig.lean",
+"line": 148,
+"col": 15,
+"msg": "`if_true` has been deprecated: Use `ite_true` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲"
+},
+{
+"file": "Stage3/LandauTrig.lean",
+"line": 163,
+"col": 15,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/LandauTrig.lean",
+"line": 215,
+"col": 4,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/LandauZeroSide.lean",
+"line": 176,
+"col": 4,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/LineBound.lean",
+"line": 125,
+"col": 4,
+"msg": "Unused tactic linter: there are no goals left for `try ring`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/LineBound.lean",
+"line": 798,
+"col": 10,
+"msg": "This simp argument is unused:\n  Complex.ext_iff\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "Stage3/LineBound.lean",
+"line": 820,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/LineBound.lean",
+"line": 941,
+"col": 30,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/LineBound.lean",
+"line": 1260,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/LineBound.lean",
+"line": 1381,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/LineBound.lean",
+"line": 1705,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/LineBound.lean",
+"line": 1951,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/LineBound.lean",
+"line": 2079,
+"col": 34,
+"msg": "Variable name `hT` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hT\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/LineBound.lean",
+"line": 2173,
+"col": 14,
+"msg": "`Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead\n\nHint: Replace the deprecated name:\n  Real.exp_natC̲a̲s̲t̲_mul"
+},
+{
+"file": "Stage3/LineBound.lean",
+"line": 2298,
+"col": 38,
+"msg": "Variable name `hT` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hT\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/LowEdge.lean",
+"line": 408,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 101,
+"col": 17,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 114,
+"col": 30,
+"msg": "This simp argument is unused:\n  mul_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Complex.sub_re, Complex.add_re, Complex.ofReal_re, Complex.mul_re, Complex.I_re, Complex.ofReal_im,\n    Complex.I_im, Complex.sub_im, Complex.add_im, Complex.mul_im, mul_zero, zero_mul, sub_zero, zero_sub,\n    zero_add] at hvan\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 304,
+"col": 45,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 320,
+"col": 32,
+"msg": "This simp argument is unused:\n  mul_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Complex.sub_re, Complex.add_re, Complex.ofReal_re, Complex.mul_re, Complex.I_re, Complex.ofReal_im,\n    Complex.I_im, Complex.sub_im, Complex.add_im, Complex.mul_im, mul_zero, zero_mul, sub_zero, zero_sub,\n    zero_add] at hvan\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 417,
+"col": 11,
+"msg": "`HasFPowerSeriesAt.has_fpower_series_dslope_fslope` has been deprecated: Use `HasFPowerSeriesAt.dslope_fslope` instead\n\nHint: Replace the deprecated name:\n  HasFPowerSeriesAt.h̵a̵s̵_̵f̵p̵o̵w̵e̵r̵_̵s̵e̵r̵i̵e̵s̵_̵dslope_fslope"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 467,
+"col": 45,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 492,
+"col": 64,
+"msg": "This simp argument is unused:\n  mul_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Complex.sub_re, Complex.add_re, Complex.neg_re, Complex.ofReal_re, Complex.mul_re, Complex.I_re,\n    Complex.ofReal_im, Complex.I_im, Complex.sub_im, Complex.add_im, Complex.neg_im, Complex.mul_im, mul_zero, zero_mul,\n    sub_zero, zero_sub, zero_add] at hR\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 493,
+"col": 16,
+"msg": "This simp argument is unused:\n  zero_sub\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Complex.sub_re, Complex.add_re, Complex.neg_re, Complex.ofReal_re, Complex.mul_re, Complex.I_re,\n    Complex.ofReal_im, Complex.I_im, Complex.sub_im, Complex.add_im, Complex.neg_im, Complex.mul_im, mul_zero, mul_one,\n    zero_mul, sub_zero, zero_add] at hR\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 604,
+"col": 6,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 606,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 613,
+"col": 6,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 616,
+"col": 8,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 673,
+"col": 8,
+"msg": "Unused tactic linter: there are no goals left for `try ring`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 687,
+"col": 8,
+"msg": "Unused tactic linter: there are no goals left for `try ring`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 782,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 786,
+"col": 47,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 799,
+"col": 6,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 836,
+"col": 6,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 878,
+"col": 12,
+"msg": "Unused tactic linter: there are no goals left for `try ring`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1136,
+"col": 10,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1158,
+"col": 10,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1168,
+"col": 10,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1170,
+"col": 10,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1255,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1282,
+"col": 10,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1285,
+"col": 10,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1307,
+"col": 10,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1367,
+"col": 10,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1480,
+"col": 8,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1657,
+"col": 56,
+"msg": "This simp argument is unused:\n  norm_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [ArithmeticFunction.map_zero, zero_mul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1669,
+"col": 23,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1680,
+"col": 14,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1706,
+"col": 16,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1725,
+"col": 10,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1730,
+"col": 16,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1766,
+"col": 10,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1769,
+"col": 8,
+"msg": "Unused tactic linter: there are no goals left for `try positivity`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1789,
+"col": 14,
+"msg": "Unused tactic linter: there are no goals left for `try ring`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1790,
+"col": 10,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1797,
+"col": 8,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1826,
+"col": 8,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1854,
+"col": 16,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1916,
+"col": 12,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1916,
+"col": 45,
+"msg": "`if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1917,
+"col": 12,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1918,
+"col": 10,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 1925,
+"col": 8,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 2046,
+"col": 23,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 2088,
+"col": 17,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 2165,
+"col": 16,
+"msg": "`if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 2263,
+"col": 6,
+"msg": "Unused tactic linter: there are no goals left for `try positivity`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/PerronKernel.lean",
+"line": 2283,
+"col": 14,
+"msg": "Unused tactic linter: there are no goals left for `try ring`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/ReZetaCount.lean",
+"line": 365,
+"col": 24,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/ReZetaCount.lean",
+"line": 367,
+"col": 43,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/ReZetaCount.lean",
+"line": 388,
+"col": 58,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/ReZetaCount.lean",
+"line": 429,
+"col": 29,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/RealSegment.lean",
+"line": 125,
+"col": 2,
+"msg": "Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`"
+},
+{
+"file": "Stage3/RouteGate.lean",
+"line": 49,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/RouteNum.lean",
+"line": 251,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/RouteSharp.lean",
+"line": 51,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/RouteTight.lean",
+"line": 122,
+"col": 5,
+"msg": "Variable name `hc4n` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hc4n\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/RowLeaves.lean",
+"line": 66,
+"col": 4,
+"msg": "Unused tactic linter: `try` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+},
+{
+"file": "Stage3/Stirling2.lean",
+"line": 516,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ThetaLine.lean",
+"line": 61,
+"col": 22,
+"msg": "Variable name `hθhi` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hθhi\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/ThetaLine.lean",
+"line": 188,
+"col": 6,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ThetaLine.lean",
+"line": 368,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ThetaPsi.lean",
+"line": 244,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ThetaPsi.lean",
+"line": 299,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ThetaPsi.lean",
+"line": 422,
+"col": 36,
+"msg": "Variable name `hθhi` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hθhi\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+},
+{
+"file": "Stage3/ThetaPull.lean",
+"line": 279,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "Stage3/ZetaGrowth.lean",
+"line": 395,
+"col": 23,
+"msg": "`Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲"
+},
+{
+"file": "Stage3/ZetaGrowth.lean",
+"line": 395,
+"col": 23,
+"msg": "This simp argument is unused:\n  Set.mem_setOf_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp [stripRegion]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "Stage3/ZetaGrowth.lean",
+"line": 402,
+"col": 8,
+"msg": "`Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲"
+},
+{
+"file": "Stage3/ZetaGrowth.lean",
+"line": 405,
+"col": 8,
+"msg": "`Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲"
+},
+{
+"file": "Stage3/ZetaGrowth.lean",
+"line": 408,
+"col": 8,
+"msg": "`Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead\n\nHint: Replace the deprecated name:\n  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲"
+},
+{
+"file": "Stage3/ZetaGrowth.lean",
+"line": 787,
+"col": 4,
+"msg": "`push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```"
+},
+{
+"file": "src/Lib/DiscreteSeries/Bruhat/BigCell.lean",
+"line": 429,
+"col": 27,
+"msg": "This simp argument is unused:\n  ← Subgroup.coe_inv\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [orbitPoint, inv_inv]\n\nNote: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/GramMatrix.lean",
+"line": 76,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.fockPairing_toPoly_nablaBasis_eq_mulVec`:\n  [(τ : Φ) → DecidableEq (n τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/GramMatrix.lean",
+"line": 334,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.GL.star_weylEval`:\n  [(τ : Φ) → DecidableEq (n τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/SchurMatrix.lean",
+"line": 539,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.schur_map`:\n  [(τ : Φ) → DecidableEq (n' τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/SchurMatrix.lean",
+"line": 577,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.schur_mul_right`:\n  [(τ : Φ) → DecidableEq (n' τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/SchurMatrix.lean",
+"line": 600,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.schur_apply_eq_prod`:\n  [(τ : Φ) → DecidableEq (n' τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/SchurMatrix.lean",
+"line": 758,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.schur_mulVec_weylEval`:\n  [(τ : Φ) → DecidableEq (n' τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/WeylKernel.lean",
+"line": 407,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.map_toPoly`:\n  [(τ : Φ) → DecidableEq (n τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/WeylKernel.lean",
+"line": 501,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.GL.vecMul_schur_eq_iff`:\n  [(τ : Φ) → DecidableEq (n' τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/General/Algebra/PerfectAlgebras.lean",
+"line": 344,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.Variety.exists_eq_of_blowup_glue_eq`:\n  [ThePrime p]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [ThePrime p] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/New/UpperBound/Size/ShortColumns.lean",
+"line": 204,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.norm_weylEval_le_one_of_integral`:\n  [DecidableEq n]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq n] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+}
+]

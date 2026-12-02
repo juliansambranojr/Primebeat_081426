@@ -1,0 +1,15 @@
+{
+ "real": {
+  "pp_share": 0.0121,
+  "even_share": 0.5048,
+  "balance_cells": 89
+ },
+ "matched": {
+  "pp_mean": 0.0087,
+  "pp_sd": 0.002,
+  "pp_share_below_real": 0.94,
+  "even_mean": 0.502,
+  "even_sd": 0.0134,
+  "even_share_below_real": 0.54
+ }
+}

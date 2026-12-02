@@ -1,0 +1,19 @@
+p=2 REAL: zero frac 0.5002; corners with zero-triangle side>=2,3,4,5: [510, 127, 26, 1]; rows with >=3 leading zeros: 18; max leading zeros 7; longest constant run of N mod p 8
+   leading-zero length per row r=2..92: [1, 0, 1, 0, 1, 2, 3, 4, 5, 6, 7, 0, 1, 2, 3, 0, 1, 0, 0, 0, 1, 2, 3, 4, 5, 6, 7, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 2, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 0, 0, 1, 0, 1, 2, 3, 0, 0, 0, 1, 2, 3, 0, 0, 0, 0, 0, 1, 2, 0, 1, 0, 0, 0, 0, 1, 0, 1, 2, 3, 4, 0, 0, 0, 0, 1, 2, 3]
+p=2 RANDOM N iid uniform mod p (200 trials): zero frac mean 0.4991 sd 0.0078; side>=2,3,4,5 means [495.5, 116.3, 26.8, 5.8] sd [46.1, 28.7, 14.6, 6.6]; rows>=3 lead mean 11.39; max lead mean 5.91; longest run mean 6.91
+   real zero frac rank among random: 106 of 200 below
+p=3 REAL: zero frac 0.3325; corners with zero-triangle side>=2,3,4,5: [142, 15, 1, 0]; rows with >=3 leading zeros: 3; max leading zeros 4; longest constant run of N mod p 5
+p=3 RANDOM N iid uniform mod p (200 trials): zero frac mean 0.3329 sd 0.0068; side>=2,3,4,5 means [147.4, 15.3, 1.5, 0.1] sd [20.9, 7.7, 2.3, 0.5]; rows>=3 lead mean 3.20; max lead mean 3.77; longest run mean 4.76
+   real zero frac rank among random: 94 of 200 below
+p=5 REAL: zero frac 0.1897; corners with zero-triangle side>=2,3,4,5: [17, 0, 0, 0]; rows with >=3 leading zeros: 0; max leading zeros 2; longest constant run of N mod p 3
+p=5 RANDOM N iid uniform mod p (200 trials): zero frac mean 0.1997 sd 0.0066; side>=2,3,4,5 means [31.1, 0.9, 0.0, 0] sd [8.4, 1.4, 0.1, 0.0]; rows>=3 lead mean 0.65; max lead mean 2.52; longest run mean 3.52
+   real zero frac rank among random: 16 of 200 below
+p=7 REAL: zero frac 0.1364; corners with zero-triangle side>=2,3,4,5: [8, 0, 0, 0]; rows with >=3 leading zeros: 0; max leading zeros 2; longest constant run of N mod p 3
+p=7 RANDOM N iid uniform mod p (200 trials): zero frac mean 0.1423 sd 0.0056; side>=2,3,4,5 means [11.4, 0.2, 0, 0] sd [4.7, 0.5, 0.0, 0.0]; rows>=3 lead mean 0.26; max lead mean 2.00; longest run mean 3.00
+   real zero frac rank among random: 26 of 200 below
+p=11 REAL: zero frac 0.0848; corners with zero-triangle side>=2,3,4,5: [0, 0, 0, 0]; rows with >=3 leading zeros: 0; max leading zeros 2; longest constant run of N mod p 3
+p=11 RANDOM N iid uniform mod p (200 trials): zero frac mean 0.0912 sd 0.0045; side>=2,3,4,5 means [3.3, 0.0, 0, 0] sd [2.2, 0.1, 0.0, 0.0]; rows>=3 lead mean 0.04; max lead mean 1.56; longest run mean 2.56
+   real zero frac rank among random: 12 of 200 below
+p=13 REAL: zero frac 0.0784; corners with zero-triangle side>=2,3,4,5: [0, 0, 0, 0]; rows with >=3 leading zeros: 0; max leading zeros 1; longest constant run of N mod p 2
+p=13 RANDOM N iid uniform mod p (200 trials): zero frac mean 0.0770 sd 0.0044; side>=2,3,4,5 means [1.9, 0.0, 0, 0] sd [1.5, 0.1, 0.0, 0.0]; rows>=3 lead mean 0.07; max lead mean 1.50; longest run mean 2.50
+   real zero frac rank among random: 116 of 200 below

@@ -1,0 +1,1 @@
+{"policy": "drift", "k": 0, "moved": null, "last_row": 16, "ratio_last": 0.9971, "resid_over_sqrt_last": -0.03, "broke": true, "reason": "row 17: negative primes -2 in (107776, 108032]"} | 11:-0.07 12:-0.03 13:-0.04 14:-0.01 15:-0.04 16:-0.03

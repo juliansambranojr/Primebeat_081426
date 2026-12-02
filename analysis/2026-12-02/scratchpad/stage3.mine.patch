@@ -1,0 +1,12 @@
+diff --git a/lean_stage3/Stage3.lean b/lean_stage3/Stage3.lean
+index e598fbc5..61fd1cb9 100644
+--- a/lean_stage3/Stage3.lean
++++ b/lean_stage3/Stage3.lean
+@@ -200,6 +201,7 @@ import Stage3.Target
+ import Stage3.TargetTransfer
+ import Stage3.WindowsOfRH
+ import Stage3.PsiLogSaving
++import Stage3.PsiTail
+ import Stage3.ResidueRoute
+ import Stage3.LadderAssembly
+ import Stage3.ReachRoute

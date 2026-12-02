@@ -1,0 +1,1 @@
+### B7.2.7 The Mellin form of H, step 1 — PROVED (unit 0638: `TableHMellin.PiR_mellin_integrable`, `H_mellin_integrable`, `mellin_H`, with `PiR_nonneg`, `PiR_le`, `PiR_measurable`, `rpow_mellin`, `H_nonneg`; the last step closes by `linear_combination` against `s * s⁻¹ = 1`, and the block's `integral_mul_left` is `integral_const_mul`)

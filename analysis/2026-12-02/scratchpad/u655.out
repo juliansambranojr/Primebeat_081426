@@ -1,0 +1,36 @@
+RECORD     units/0655-nonvanishing-cone/run/lab_run.001.json  (started)
+cone of DirichletCharacter.LFunction_ne_zero_of_one_le_re: 181 constants; by package root: [(TableZeta, 1),
+ (PrimeNumberTheoremAnd, 8),
+ (TableClose, 4),
+ (TableRegion, 1),
+ (Lib, 42),
+ (Mathlib, 19),
+ (TableCriterion, 2),
+ (New, 80),
+ (TauCeti, 16),
+ (TableNear, 8)]
+DirichletCharacter.LFunction_ne_zero_of_one_le_re used directly by 10: [New.norm_mul_mollifier_sub_le,
+ TableCriterion.nonvanishing_of_rows',
+ ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux',
+ New.eventually_rpow_lt_thetaTailIntegral,
+ DirichletCharacter.completedLFunction_ne_zero_of_one_le_re,
+ ArithmeticFunction.vonMangoldt.continuousOn_LFunctionResidueClassAux,
+ New.entireL_ne_zero,
+ riemannZeta_ne_zero_of_one_le_re,
+ New.LSeriesHasSum_mul_vonMangoldt,
+ ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux]
+DirichletCharacter.LFunction_ne_zero_of_re_eq_one used directly by 1: [DirichletCharacter.LFunction_ne_zero_of_one_le_re]
+riemannZeta_ne_zero_of_one_le_re used directly by 5: [ZetaInvBound1,
+ ZetaInvBound2,
+ ZetaNoZerosInBox,
+ LogDerivZetaHolcLargeT,
+ TableZeta.principal_bound]
+DirichletCharacter.LFunction_apply_one_ne_zero used directly by 0: []
+DirichletCharacter.norm_LFunction_product_ge_one used directly by 1: [_private.Mathlib.NumberTheory.LSeries.Nonvanishing.0.DirichletCharacter.LFunction_ne_zero_of_not_quadratic_or_ne_one]
+DirichletCharacter.norm_LSeries_product_ge_one used directly by 2: [norm_zeta_product_ge_one,
+ DirichletCharacter.norm_LFunction_product_ge_one]
+ 
+LOG        units/0655-nonvanishing-cone/run/lab_run.001.log
+RECORD     units/0655-nonvanishing-cone/run/lab_run.001.json  (completed, exit 0)
+units/0655-nonvanishing-cone: exit 0 after 568.503s; values.tsv regenerated, 62 key(s)
+PORTING    PORTING.md exists; when done porting, run `lab port-log` to record what you learned

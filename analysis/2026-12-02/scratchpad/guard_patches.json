@@ -1,0 +1,14 @@
+[
+ {
+  "file": "census25/Zeros.lean",
+  "line": 250,
+  "old": "'Zeros.pair_shares_diagonal' depends on axioms: [propext, Quot.sound]",
+  "new": "'Zeros.pair_shares_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ {
+  "file": "census25/DepthSix.lean",
+  "line": 140,
+  "old": "'DepthSix.depth6_only_zero' depends on axioms: [propext]",
+  "new": "'DepthSix.depth6_only_zero' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ }
+]

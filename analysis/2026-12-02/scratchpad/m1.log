@@ -1,0 +1,156 @@
+PrimeNumberTheoremAnd/MediumPNT.lean:214:34: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/MediumPNT.lean:234:13: warning: `enorm_mul` has been deprecated: Use `eNorm_mul` instead
+
+Hint: Replace the deprecated name:
+  e̵n̵o̵r̵m̵_̵m̵u̵l̵e̲N̲o̲r̲m̲_̲m̲u̲l̲
+PrimeNumberTheoremAnd/MediumPNT.lean:234:24: warning: `enorm_eq_nnnorm` has been deprecated: Use `eNorm_eq_nnNorm` instead
+
+Hint: Replace the deprecated name:
+  e̵n̵o̵r̵m̵_̵e̵q̵_̵n̵n̵n̵o̵r̵m̵e̲N̲o̲r̲m̲_̲e̲q̲_̲n̲n̲N̲o̲r̲m̲
+PrimeNumberTheoremAnd/MediumPNT.lean:234:41: warning: `nnnorm_div` has been deprecated: Use `nnNorm_div` instead
+
+Hint: Replace the deprecated name:
+  nnn̵N̲orm_div
+PrimeNumberTheoremAnd/MediumPNT.lean:236:15: warning: `Complex.nnnorm_real` has been deprecated: Use `Complex.nnNorm_real` instead
+
+Hint: Replace the deprecated name:
+  nnn̵N̲orm_real
+PrimeNumberTheoremAnd/MediumPNT.lean:256:17: warning: `enorm_eq_nnnorm` has been deprecated: Use `eNorm_eq_nnNorm` instead
+
+Hint: Replace the deprecated name:
+  e̵n̵o̵r̵m̵_̵e̵q̵_̵n̵n̵n̵o̵r̵m̵e̲N̲o̲r̲m̲_̲e̲q̲_̲n̲n̲N̲o̲r̲m̲
+PrimeNumberTheoremAnd/MediumPNT.lean:257:12: warning: `MeasureTheory.hasFiniteIntegral_iff_enorm` has been deprecated: Use `MeasureTheory.hasFiniteIntegral_iff_eNorm` instead
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵T̵h̵e̵o̵r̵y̵.̵h̵a̵s̵F̵i̵n̵i̵t̵e̵I̵n̵t̵e̵g̵r̵a̵l̵_̵i̵f̵f̵_̵e̵n̵o̵r̵m̵h̲a̲s̲F̲i̲n̲i̲t̲e̲I̲n̲t̲e̲g̲r̲a̲l̲_̲i̲f̲f̲_̲e̲N̲o̲r̲m̲
+PrimeNumberTheoremAnd/MediumPNT.lean:335:15: warning: `Complex.mul_cpow_ofReal_nonneg` has been deprecated: Use `Complex.ofReal_mul_cpow` instead
+
+Note: The updated constant has a different type:
+  ∀ {a : ℝ}, 0 ≤ a → ∀ (b r : ℂ), (↑a * b) ^ r = ↑a ^ r * b ^ r
+instead of
+  ∀ {a b : ℝ}, 0 ≤ a → 0 ≤ b → ∀ (r : ℂ), (↑a * ↑b) ^ r = ↑a ^ r * ↑b ^ r
+PrimeNumberTheoremAnd/MediumPNT.lean:412:10: warning: `mul_lt_one_of_nonneg_of_lt_one_left` has been deprecated: No replacement, use constituent lemmas from proof.
+PrimeNumberTheoremAnd/MediumPNT.lean:1674:14: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+PrimeNumberTheoremAnd/MediumPNT.lean:1680:32: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+PrimeNumberTheoremAnd/MediumPNT.lean:1681:12: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/MediumPNT.lean:2369:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+PrimeNumberTheoremAnd/MediumPNT.lean:2879:6: error: `fun_prop` was unable to prove `ContinuousOn
+  (fun t => { cauchy := ε.cauchy * (1 * (√(normSq (↑σ₁ + ↑t * I))).cauchy * (√(normSq (↑σ₁ + ↑t * I))).cauchy) })
+  (uIcc (-T) (-3))`
+
+Issues:
+  No theorems found for `Real.ofCauchy` in order to prove `Continuous fun t0 => { cauchy := t0 }`
+  No theorems found for `Real.ofCauchy` in order to prove `ContinuousOn (fun t0 => { cauchy := t0 }) ?t`
+  No theorems found for `Real.ofCauchy` in order to prove `ContinuousOn
+  (fun t => { cauchy := ε.cauchy * (1 * (√(normSq (↑σ₁ + ↑t * I))).cauchy * (√(normSq (↑σ₁ + ↑t * I))).cauchy) })
+  (uIcc (-T) (-3))`
+PrimeNumberTheoremAnd/MediumPNT.lean:2880:4: error: unsolved goals
+case refine_3
+SmoothingF : ℝ → ℝ
+suppSmoothingF : support SmoothingF ⊆ Icc (1 / 2) 2
+ContDiffSmoothingF : ContDiff ℝ 1 SmoothingF
+A Cζ : ℝ
+hCζ : LogDerivZetaHasBound A Cζ
+Cζpos : 0 < Cζ
+hA : A ∈ Ioc 0 (1 / 2)
+CM : ℝ
+CMpos : 0 < CM
+CMhyp :
+  ∀ (σ₁ : ℝ),
+    0 < σ₁ →
+      ∀ (s : ℂ),
+        σ₁ ≤ s.re →
+          s.re ≤ 2 → ∀ (ε : ℝ), 0 < ε → ε < 1 → ‖𝓜 (fun x => ↑(Smooth1 SmoothingF ε x)) s‖ ≤ CM * (ε * ‖s‖ ^ 2)⁻¹
+Cint : ℝ
+Cintpos : 0 < Cint
+Cinthyp : ∀ T > 3, ∫ (x : ℝ) in Ioo 3 T, Real.log x ^ 9 / x ^ 2 < Cint
+this✝² : Cint * CM > 0
+this✝¹ : Cint * CM * Cζ > 0
+X : ℝ
+Xgt3 : 3 < X
+ε : ℝ
+εgt0 : 0 < ε
+εlt1 : ε < 1
+T : ℝ
+Tgt3 : 3 < T
+σ₁ : ℝ := 1 - A / Real.log T ^ 9
+Xpos : 0 < X
+Tgt3' : -T < -3
+t_bounds : ∀ t ∈ Ioo (-T) (-3), 3 < |t| ∧ |t| < T
+logt9gt1_bounds : ∀ t ∈ Icc (-T) (-3), Real.log |t| ^ 9 > 1
+Aoverlogt9gtAoverlogT9_bounds : ∀ (t : ℝ), 3 < |t| ∧ |t| < T → A / Real.log |t| ^ 9 > A / Real.log T ^ 9
+AoverlogT9in0half : A / Real.log T ^ 9 ∈ Ioo 0 (1 / 2)
+σ₁lt1 : σ₁ < 1
+σ₁pos : 0 < σ₁
+quotient_bound : ∀ t ∈ Ioo (-T) (-3), Real.log |t| ^ 9 / (σ₁ ^ 2 + t ^ 2) ≤ Real.log |t| ^ 9 / t ^ 2
+MellinBound : ∀ (t : ℝ), ‖𝓜 (fun x => ↑(Smooth1 SmoothingF ε x)) (↑σ₁ + ↑t * I)‖ ≤ CM * (ε * ‖↑σ₁ + ↑t * I‖ ^ 2)⁻¹
+logzetabnd : ∀ (t : ℝ), 3 < |t| ∧ |t| < T → ‖ζ' (↑σ₁ + ↑t * I) / ζ (↑σ₁ + ↑t * I)‖ ≤ Cζ * Real.log |t| ^ 9
+f : ℂ → ℂ :=
+  fun t =>
+    -ζ' (↑σ₁ + t * I) / ζ (↑σ₁ + t * I) * 𝓜 (fun x => ↑(Smooth1 SmoothingF ε x)) (↑σ₁ + t * I) * ↑X ^ (↑σ₁ + t * I)
+g : ℝ → ℝ := fun t => Cζ * CM * Real.log |t| ^ 9 / (ε * ‖↑σ₁ + ↑t * I‖ ^ 2) * X ^ σ₁
+bound_integral : ∀ t ∈ Ioo (-T) (-3), ‖f ↑t‖ ≤ g t
+int_with_f :
+  ∫ (t : ℝ) in -T..-3,
+      -ζ' (↑σ₁ + ↑t * I) / ζ (↑σ₁ + ↑t * I) * 𝓜 (fun x => ↑(Smooth1 SmoothingF ε x)) (↑σ₁ + ↑t * I) *
+        ↑X ^ (↑σ₁ + ↑t * I) =
+    ∫ (t : ℝ) in -T..-3, f ↑t
+this✝ : ‖1 / (2 * ↑π * I)‖ * ‖∫ (t : ℝ) in -T..-3, f ↑t‖ ≤ ‖∫ (t : ℝ) in -T..-3, f ↑t‖
+ne_zero_of_mem_uIcc : ∀ x ∈ uIcc (-T) (-3), x ≠ 0
+cont1 : ContinuousOn (fun t => Real.log |t| ^ 9) (uIcc (-T) (-3))
+x : ℝ
+hx : x ∈ uIcc (-T) (-3)
+this : 0 < σ₁ ^ 2 + x ^ 2
+⊢ ¬{ cauchy := 1 * (√(σ₁ ^ 2 + x ^ 2)).cauchy * (√(σ₁ ^ 2 + x ^ 2)).cauchy } = 0
+PrimeNumberTheoremAnd/MediumPNT.lean:2883:17: warning: This simp argument is unused:
+  Complex.sq_norm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [normSq_add_mul_I, ne_eq, this.ne', not_false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PrimeNumberTheoremAnd/MediumPNT.lean:2883:59: warning: This simp argument is unused:
+  this.ne'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.sq_norm, normSq_add_mul_I, ne_eq, not_false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PrimeNumberTheoremAnd/MediumPNT.lean:2883:69: warning: This simp argument is unused:
+  not_false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.sq_norm, normSq_add_mul_I, ne_eq, this.ne']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PrimeNumberTheoremAnd/MediumPNT.lean:3120:15: warning: `ContinuousOn.nnnorm` has been deprecated: Use `ContinuousOn.nnNorm` instead
+
+Hint: Replace the deprecated name:
+  ContinuousOn.nnn̵N̲orm
+PrimeNumberTheoremAnd/MediumPNT.lean:3401:2: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+PrimeNumberTheoremAnd/MediumPNT.lean:3630:6: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'MediumPNT' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+lake env lean -DmaxHeartbeats=4000000 PrimeNumberTheoremAnd/MediumPNT.lean  297.89s user 46.00s system 254% cpu 2:15.28 total

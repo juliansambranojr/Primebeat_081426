@@ -1,0 +1,27 @@
+RECORD     units/0679-fake-primes-several-bases/run/lab_run.001.json  (started)
+{"bases": [2], "policy": "smooth", "alpha": 0.0, "intervals": 20, "last_row": 20, "ratio_last": 0.9617, "resid_over_sqrt_last": -1.45, "broke": null, "reason": null}
+{"bases": [2], "policy": "top", "alpha": 1.0, "intervals": 20, "last_row": 20, "ratio_last": 1.4402, "resid_over_sqrt_last": 16.63, "broke": null, "reason": null}
+{"bases": [2], "policy": "bottom", "alpha": -1.0, "intervals": 20, "last_row": 20, "ratio_last": 0.6809, "resid_over_sqrt_last": -12.05, "broke": null, "reason": null}
+{"bases": [2, 3], "policy": "smooth", "alpha": 0.0, "intervals": 32, "last_row": 20, "ratio_last": 0.9506, "resid_over_sqrt_last": -1.87, "broke": null, "reason": null}
+{"bases": [2, 3], "policy": "top", "alpha": 1.0, "intervals": 32, "last_row": 15, "ratio_last": 1.4092, "resid_over_sqrt_last": 3.67, "broke": true, "reason": "negative primes -727 in (59049, 65536]"}
+{"bases": [2, 3], "policy": "bottom", "alpha": -1.0, "intervals": 32, "last_row": 11, "ratio_last": 0.9783, "resid_over_sqrt_last": -0.07, "broke": true, "reason": "negative primes -108 in (2048, 2187]"}
+{"bases": [2, 3, 5], "policy": "smooth", "alpha": 0.0, "intervals": 40, "last_row": 20, "ratio_last": 0.9828, "resid_over_sqrt_last": -0.65, "broke": null, "reason": null}
+{"bases": [2, 3, 5], "policy": "top", "alpha": 1.0, "intervals": 40, "last_row": 13, "ratio_last": 1.2425, "resid_over_sqrt_last": 1.26, "broke": true, "reason": "negative primes -202 in (15625, 16384]"}
+{"bases": [2, 3, 5], "policy": "bottom", "alpha": -1.0, "intervals": 40, "last_row": 11, "ratio_last": 0.9783, "resid_over_sqrt_last": -0.07, "broke": true, "reason": "negative primes -108 in (2048, 2187]"}
+{"bases": [2, 3, 5, 7], "policy": "smooth", "alpha": 0.0, "intervals": 47, "last_row": 20, "ratio_last": 0.9843, "resid_over_sqrt_last": -0.59, "broke": null, "reason": null}
+{"bases": [2, 3, 5, 7], "policy": "top", "alpha": 1.0, "intervals": 47, "last_row": 13, "ratio_last": 1.1512, "resid_over_sqrt_last": 0.79, "broke": true, "reason": "negative primes -159 in (15625, 16384]"}
+{"bases": [2, 3, 5, 7], "policy": "bottom", "alpha": -1.0, "intervals": 47, "last_row": 11, "ratio_last": 0.9783, "resid_over_sqrt_last": -0.07, "broke": true, "reason": "negative primes -108 in (2048, 2187]"}
+{"bases": [2], "policy": "tilt", "alpha": 0.25, "intervals": 20, "last_row": 20, "ratio_last": 0.9809, "resid_over_sqrt_last": -0.72, "broke": null, "reason": null}
+{"bases": [2, 3], "policy": "tilt", "alpha": 0.25, "intervals": 32, "last_row": 19, "ratio_last": 1.0763, "resid_over_sqrt_last": 2.15, "broke": true, "reason": "negative primes -692 in (524288, 531441]"}
+{"bases": [2], "policy": "tilt", "alpha": 0.1, "intervals": 20, "last_row": 20, "ratio_last": 0.9648, "resid_over_sqrt_last": -1.33, "broke": null, "reason": null}
+{"bases": [2, 3], "policy": "tilt", "alpha": 0.1, "intervals": 32, "last_row": 20, "ratio_last": 0.9391, "resid_over_sqrt_last": -2.3, "broke": null, "reason": null}
+{"bases": [2], "policy": "tilt", "alpha": -0.02, "intervals": 20, "last_row": 20, "ratio_last": 0.9481, "resid_over_sqrt_last": -1.96, "broke": null, "reason": null}
+{"bases": [2, 3], "policy": "tilt", "alpha": -0.02, "intervals": 32, "last_row": 19, "ratio_last": 1.0086, "resid_over_sqrt_last": 0.24, "broke": true, "reason": "negative primes -88 in (524288, 531441]"}
+{"bases": [2], "policy": "tilt", "alpha": -0.25, "intervals": 20, "last_row": 20, "ratio_last": 0.8243, "resid_over_sqrt_last": -6.64, "broke": null, "reason": null}
+{"bases": [2, 3], "policy": "tilt", "alpha": -0.25, "intervals": 32, "last_row": 11, "ratio_last": 0.9783, "resid_over_sqrt_last": -0.07, "broke": true, "reason": "negative primes -18 in (2048, 2187]"}
+{"bases": [2], "policy": "smooth", "alpha": 0.0, "intervals": 22, "last_row": 22, "ratio_last": 0.9626, "resid_over_sqrt_last": -2.57, "broke": null, "reason": null}
+{"bases": [2, 3, 5, 7], "policy": "smooth", "alpha": 0.0, "intervals": 51, "last_row": 22, "ratio_last": 0.9916, "resid_over_sqrt_last": -0.57, "broke": null, "reason": null}
+LOG        units/0679-fake-primes-several-bases/run/lab_run.001.log
+RECORD     units/0679-fake-primes-several-bases/run/lab_run.001.json  (completed, exit 0)
+units/0679-fake-primes-several-bases: exit 0 after 47.496s; values.tsv regenerated, 1357 key(s)
+PORTING    PORTING.md exists; when done porting, run `lab port-log` to record what you learned

@@ -1,0 +1,86 @@
+[
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 2865,
+"col": 8,
+"msg": "declaration uses `sorry`"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 3273,
+"col": 6,
+"msg": "declaration uses `sorry`"
+},
+{
+"file": "PrimeNumberTheoremAnd/StrongPNT.lean",
+"line": 3363,
+"col": 6,
+"msg": "declaration uses `sorry`"
+},
+{
+"file": "src/Lib/DiscreteSeries/Bruhat/BigCell.lean",
+"line": 429,
+"col": 27,
+"msg": "This simp argument is unused:\n  ← Subgroup.coe_inv\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [orbitPoint, inv_inv]\n\nNote: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/GramMatrix.lean",
+"line": 76,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.fockPairing_toPoly_nablaBasis_eq_mulVec`:\n  [(τ : Φ) → DecidableEq (n τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/GramMatrix.lean",
+"line": 334,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.GL.star_weylEval`:\n  [(τ : Φ) → DecidableEq (n τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/SchurMatrix.lean",
+"line": 539,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.schur_map`:\n  [(τ : Φ) → DecidableEq (n' τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/SchurMatrix.lean",
+"line": 577,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.schur_mul_right`:\n  [(τ : Φ) → DecidableEq (n' τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/SchurMatrix.lean",
+"line": 600,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.schur_apply_eq_prod`:\n  [(τ : Φ) → DecidableEq (n' τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/SchurMatrix.lean",
+"line": 758,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.schur_mulVec_weylEval`:\n  [(τ : Φ) → DecidableEq (n' τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/WeylKernel.lean",
+"line": 407,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.map_toPoly`:\n  [(τ : Φ) → DecidableEq (n τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/GLn/SchurModule/WeylKernel.lean",
+"line": 501,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.GL.vecMul_schur_eq_iff`:\n  [(τ : Φ) → DecidableEq (n' τ)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [(τ : Φ) → DecidableEq (n' τ)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/Lib/General/Algebra/PerfectAlgebras.lean",
+"line": 344,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.Variety.exists_eq_of_blowup_glue_eq`:\n  [ThePrime p]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [ThePrime p] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+},
+{
+"file": "src/New/UpperBound/Size/ShortColumns.lean",
+"line": 204,
+"col": 0,
+"msg": "automatically included section variable(s) unused in theorem `New.norm_weylEval_le_one_of_integral`:\n  [DecidableEq n]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq n] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+}
+]

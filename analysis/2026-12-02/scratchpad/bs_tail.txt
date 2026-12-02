@@ -1,0 +1,71 @@
+  · intro x
+    rw [← htd, cos_phaseTheta_sub]
+    have hG : (Stirling.logG (zz t)).im = (stirMain 3 (zz t)).im + ε := by rw [hεd]; ring
+    congr 1
+    rw [hG, him, hEd]
+    linear_combination (t / 2) * hlog - ht2
+
+/-- The top end of band `M` and the bottom end of band `M+1` are the same height; the two truncations
+differ there by at most `2·(M+1)^(−1/2)/bandLo (M+1)`. -/
+theorem ends_join (M : ℕ) :
+    |zTrunc (M + 1) (bandLo (M + 1)) - zTrunc M (bandHi M)|
+      ≤ 2 * ((M : ℝ) + 1) ^ (-(1 / 2 : ℝ)) / bandLo (M + 1) := by
+  obtain ⟨E, hE, h⟩ := zTrunc_bandLo_split M
+  have h2 := BandEnds.zTrunc_bandHi_eq M
+  have hm : mainSum M (bandHi M) = 2 * ∑ n ∈ Finset.Icc 1 M, (n : ℝ) ^ (-(1 / 2 : ℝ))
+      * Real.cos (Stage3.phaseTheta (bandLo (M + 1)) - bandLo (M + 1) * Real.log n) := by
+    rw [bandHi_eq_bandLo_succ]; rfl
+  have hw : (0 : ℝ) ≤ ((M : ℝ) + 1) ^ (-(1 / 2 : ℝ)) := by positivity
+  have hd : zTrunc (M + 1) (bandLo (M + 1)) - zTrunc M (bandHi M)
+      = (-1 : ℝ) ^ (M + 1) * ((M : ℝ) + 1) ^ (-(1 / 2 : ℝ))
+        * (2 * (Real.cos (Real.pi / 8 - E) - Real.cos (Real.pi / 8))) := by
+    rw [h, h2, hm]; push_cast; ring
+  have hc := Real.abs_cos_sub_cos_le (Real.pi / 8 - E) (Real.pi / 8)
+  have hc' : |Real.cos (Real.pi / 8 - E) - Real.cos (Real.pi / 8)| ≤ 1 / bandLo (M + 1) := by
+    refine hc.trans ?_
+    have : Real.pi / 8 - E - Real.pi / 8 = -E := by ring
+    rw [this, abs_neg]; exact hE
+  rw [hd, abs_mul, abs_mul, abs_pow, abs_neg, abs_one, one_pow, one_mul, abs_of_nonneg hw, abs_mul,
+    abs_of_pos (by norm_num : (0 : ℝ) < 2)]
+  calc ((M : ℝ) + 1) ^ (-(1 / 2 : ℝ)) * (2 * |Real.cos (Real.pi / 8 - E) - Real.cos (Real.pi / 8)|)
+      ≤ ((M : ℝ) + 1) ^ (-(1 / 2 : ℝ)) * (2 * (1 / bandLo (M + 1))) := by gcongr
+    _ = 2 * ((M : ℝ) + 1) ^ (-(1 / 2 : ℝ)) / bandLo (M + 1) := by ring
+
+/-- The remainder of the logarithm after its first two terms, times the height. -/
+noncomputable def lowR (M k : ℕ) : ℝ :=
+  bandLo M * (-Real.log (1 - (k : ℝ) / M) - (k : ℝ) / M - ((k : ℝ) / M) ^ 2 / 2)
+
+/-- **The term `n = M − k` of the main sum at the bottom of band `M`.** One `E` for every `k < M`. -/
+theorem low_term_cos (M : ℕ) (hM : 1 ≤ M) :
+    ∃ E : ℝ, |E| ≤ 1 / bandLo M ∧ ∀ k : ℕ, k < M →
+      Real.cos (Stage3.phaseTheta (bandLo M) - bandLo M * Real.log ((M - k : ℕ) : ℝ))
+        = (-1 : ℝ) ^ (M + k) * Real.cos (Real.pi / 8 - E - lowR M k) := by
+  obtain ⟨E, hE, h⟩ := phase_bandLo M hM
+  refine ⟨E, hE, fun k hk => ?_⟩
+  have hM0 : (0 : ℝ) < M := by exact_mod_cast hM
+  have hkM : (k : ℝ) < M := by exact_mod_cast hk
+  have hcast : ((M - k : ℕ) : ℝ) = (M : ℝ) * (1 - (k : ℝ) / M) := by
+    rw [Nat.cast_sub hk.le]; field_simp
+  have h1 : (0 : ℝ) < 1 - (k : ℝ) / M := by
+    rw [sub_pos, div_lt_one hM0]; exact hkM
+  have hlog : Real.log ((M - k : ℕ) : ℝ) = Real.log M + Real.log (1 - (k : ℝ) / M) := by
+    rw [hcast, Real.log_mul hM0.ne' h1.ne']
+  have harg : bandLo M * Real.log M - Real.pi * (M : ℝ) ^ 2 - Real.pi / 8 + E
+        - bandLo M * Real.log ((M - k : ℕ) : ℝ)
+      = -(Real.pi / 8 - E - lowR M k) + ((2 * M * k + k ^ 2 + M ^ 2 : ℕ) : ℝ) * Real.pi
+        - ((M ^ 2 : ℕ) : ℝ) * (2 * Real.pi) := by
+    rw [hlog]; unfold lowR bandLo; push_cast; field_simp; ring
+  rw [h, harg, Real.cos_sub_nat_mul_two_pi, Real.cos_add_nat_mul_pi, Real.cos_neg]
+  congr 1
+  rw [neg_one_pow_eq_pow_mod_two (n := 2 * M * k + k ^ 2 + M ^ 2), neg_one_pow_eq_pow_mod_two (n := M + k)]
+  congr 1
+  have : (2 * M * k + k ^ 2 + M ^ 2) % 2 = (k * k + M * M) % 2 := by
+    rw [pow_two, pow_two]; omega
+  rw [this, Nat.add_mod, Nat.mul_mod k k, Nat.mul_mod M M, Nat.add_mod M k]
+  rcases Nat.mod_two_eq_zero_or_one M with a | a <;> rcases Nat.mod_two_eq_zero_or_one k with b | b <;>
+    simp [a, b]
+
+end BandTop
+#print axioms BandTop.phase_bandLo
+#print axioms BandTop.ends_join
+#print axioms BandTop.low_term_cos

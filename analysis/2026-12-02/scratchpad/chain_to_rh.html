@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two chains to RH</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1f1e1c;--mut:#6b6a65;--ours:#e1f5ee;--oursb:#1d9e75;--oursf:#085041;--his:#f1efe8;--hisb:#b4b2a9;--hisf:#444441;--rep:#1d9e75;--call:#ba7517;--same:#888780;--gap:#fcebeb;--gapb:#e24b4a;--gapf:#791f1f}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1c1a;--fg:#ecebe6;--mut:#a3a29c;--ours:#0b3a2f;--oursf:#c9f0e1;--his:#2c2c2a;--hisb:#5f5e5a;--hisf:#e0ded6;--gap:#3d1414;--gapf:#f7c1c1;--call:#ef9f27}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:13px/1.45 -apple-system,system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:14px 8px 40px}
+h1{font-size:17px;font-weight:600;margin:0 8px 4px}
+.sub{color:var(--mut);font-size:12px;margin:0 8px 10px}
+.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;margin:0 8px 12px}
+.legend span{white-space:nowrap}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 46px minmax(0,1fr);align-items:stretch;margin-bottom:6px}
+.hd{font-weight:600;font-size:13px;padding:0 4px 4px}
+.stage{grid-column:1/4;font-size:11.5px;font-weight:600;color:var(--mut);margin:10px 4px 4px;letter-spacing:.02em}
+.c{border-radius:10px;padding:7px 8px;font-size:12px;overflow-wrap:anywhere}
+.ours{background:var(--ours);border:1px solid var(--oursb);color:var(--oursf)}
+.his{background:var(--his);border:1px solid var(--hisb);color:var(--hisf)}
+.none{border:1px dashed var(--hisb);color:var(--mut);border-radius:10px;padding:7px 8px;font-size:12px}
+code{font:11.5px ui-monospace,Menlo,monospace;font-weight:600}
+.n{display:block;margin-top:2px;font-size:11.5px;opacity:.85}
+.rel{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10.5px;font-weight:600;text-align:center;line-height:1.15}
+.rel i{font-style:normal;font-size:17px;line-height:1}
+.rep{color:var(--rep)}.call{color:var(--call)}.same{color:var(--same)}
+.gap{background:var(--gap);border:1.5px dashed var(--gapb);color:var(--gapf);border-radius:10px;padding:9px 10px;margin:14px 0 6px;font-size:12.5px}
+</style></head><body><main>
+<h1>Two chains to RH, theorem to theorem</h1>
+<p class="sub">Each row pairs our theorem with the one of Alpoge's it stands in for. Top to bottom is what feeds what.</p>
+<div class="legend">
+<span class="rep"><b>⇄ replaces</b> ours stands in for his</span>
+<span class="call"><b>← calls</b> ours uses his</span>
+<span class="same"><b>= same</b> both use it</span>
+</div>
+
+<div class="row"><div class="hd">Ours (from the table)</div><div></div><div class="hd">Alpoge's</div></div>
+
+<div class="row"><div class="stage">1 · THE ROWS</div></div>
+<div class="row">
+<div class="c ours"><code>TwistedTable.cell</code><span class="n">our rows at a·2^r, each prime weighted by a character</span></div>
+<div class="rel call"><i>←</i>calls</div>
+<div class="c his"><code>primeRemainder</code><span class="n">his remainder at every real x; our cell reads it on the rows</span></div>
+</div>
+
+<div class="row"><div class="stage">2 · ZERO-FREE REGION</div></div>
+<div class="row">
+<div class="c ours"><code>TableRegion.product_ge_one</code><span class="n">3-4-1 product from the table's weights</span></div>
+<div class="rel rep"><i>⇄</i>replaces</div>
+<div class="c his"><code>norm_LSeries_product_ge_one</code><span class="n">Mathlib's 3-4-1 product</span></div>
+</div>
+<div class="row">
+<div class="c ours"><code>TableRegion.region</code><span class="n">his five lemmas copied, on our product</span></div>
+<div class="rel rep"><i>⇄</i>replaces</div>
+<div class="c his"><code>eventually_norm_logDeriv_entireL_le</code><span class="n">his zero-free region</span></div>
+</div>
+<div class="row">
+<div class="c ours"><code>TableZeta.principal_bound</code><span class="n">principal characters, from ζ by PNT+</span></div>
+<div class="rel rep"><i>⇄</i>replaces</div>
+<div class="c his"><code>eventually_norm_logDeriv_entireL_le</code><span class="n">same region, principal case</span></div>
+</div>
+
+<div class="row"><div class="stage">3 · FAR ROWS</div></div>
+<div class="row">
+<div class="c ours"><code>TableClose.abs_primeRemainder_le</code><span class="n">his proof, fed our region</span></div>
+<div class="rel call"><i>←</i>calls</div>
+<div class="c his"><code>eventually_abs_le_inv_pow_of_transform</code><span class="n">his Tauberian theorem</span></div>
+</div>
+<div class="row">
+<div class="c ours"><code>TableClose.far_rows</code><span class="n">the far bound read on rows of 2^r</span></div>
+<div class="rel rep"><i>⇄</i>replaces</div>
+<div class="c his"><code>eventually_abs_primeRemainder_le</code><span class="n">his prime number theorem</span></div>
+</div>
+
+<div class="row"><div class="stage">4 · BOUND ON THE ROWS</div></div>
+<div class="row">
+<div class="c ours"><code>TableNear.le_mul_rpow</code><span class="n">near rows from far rows</span></div>
+<div class="rel call"><i>←</i>calls</div>
+<div class="c his"><code>star_inequality</code><span class="n">his main inequality</span></div>
+</div>
+<div class="row">
+<div class="c ours"><code>TableNear.rowsUpper_of_far_rows</code><span class="n">one-sided bound on every row</span></div>
+<div class="rel rep"><i>⇄</i>replaces</div>
+<div class="c his"><code>eventually_primeRemainder_le_mul_rpow</code><span class="n">his one-sided bound</span></div>
+</div>
+
+<div class="row"><div class="stage">5 · CRITERION</div></div>
+<div class="row">
+<div class="c ours"><code>TablePolar.landau</code><span class="n">the table's Landau lemma (landau_extend)</span></div>
+<div class="rel rep"><i>⇄</i>replaces</div>
+<div class="c his"><code>IsPolar.landau</code><span class="n">his Landau lemma</span></div>
+</div>
+<div class="row">
+<div class="c ours"><code>TableCriterion.LFunction_ne_zero</code><span class="n">his criterion, with our Landau</span></div>
+<div class="rel rep"><i>⇄</i>replaces</div>
+<div class="c his"><code>LFunction_ne_zero_of_primeRemainder_le</code><span class="n">his criterion</span></div>
+</div>
+<div class="row">
+<div class="c ours"><code>TableCriterion.nonvanishing_of_rows'</code><span class="n">no L-zero right of ½, from the rows</span></div>
+<div class="rel rep"><i>⇄</i>replaces</div>
+<div class="c his"><code>grh</code><span class="n">no L-zero right of ½</span></div>
+</div>
+<div class="row">
+<div class="c ours"><code>LFunction_ne_zero_of_one_le_re</code><span class="n">Mathlib, L ≠ 0 on re s ≥ 1</span></div>
+<div class="rel same"><i>=</i>same</div>
+<div class="c his"><code>LFunction_ne_zero_of_one_le_re</code><span class="n">Mathlib, L ≠ 0 on re s ≥ 1</span></div>
+</div>
+
+<div class="row"><div class="stage">6 · RH</div></div>
+<div class="row">
+<div class="c ours"><code>New.zeta_zeros_on_line</code><span class="n">his last step</span></div>
+<div class="rel same"><i>=</i>same</div>
+<div class="c his"><code>New.zeta_zeros_on_line</code><span class="n">GRH form to RH</span></div>
+</div>
+<div class="row">
+<div class="c ours"><code>TableClose.rh_of_table_region</code><span class="n">RH. Standard axioms, 0 sorry</span></div>
+<div class="rel rep"><i>⇄</i>replaces</div>
+<div class="c his"><code>riemannHypothesis</code><span class="n">RH, Main.lean:9</span></div>
+</div>
+
+<div class="row"><div class="stage">THE FOUR ZEROS</div></div>
+<div class="row">
+<div class="c ours"><code>Census25.only_four_zeros_le25</code><span class="n">(2,1), (4,1), (8,3), (20,6), to row 25, no input</span></div>
+<div class="rel same"><i>·</i></div>
+<div class="none">nothing in his chain</div>
+</div>
+
+<div class="gap"><b>The gap.</b> No arrow runs from the four zeros into step 4. Step 4, the bound on the rows, calls his <code>star_inequality</code>. That call is the one the zeros would have to replace. B7.3 in table_side.md.</div>
+</main></body></html>

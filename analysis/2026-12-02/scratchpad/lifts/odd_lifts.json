@@ -1,0 +1,122 @@
+{
+ "10": {
+  "row_residual_over_h": 0.0333,
+  "by_T": {
+   "1": {
+    "lam": 1,
+    "rest_over_lam_h": -50.383,
+    "far_over_lam_h": 0.0
+   },
+   "3": {
+    "lam": 2,
+    "rest_over_lam_h": -100.845,
+    "far_over_lam_h": -0.054
+   },
+   "7": {
+    "lam": 4,
+    "rest_over_lam_h": -201.777,
+    "far_over_lam_h": 0.247
+   },
+   "15": {
+    "lam": 8,
+    "rest_over_lam_h": -403.651,
+    "far_over_lam_h": -0.212
+   },
+   "31": {
+    "lam": 16,
+    "rest_over_lam_h": -807.407,
+    "far_over_lam_h": -0.612
+   },
+   "63": {
+    "lam": 32,
+    "rest_over_lam_h": -1614.931,
+    "far_over_lam_h": -1.4
+   },
+   "127": {
+    "lam": 64,
+    "rest_over_lam_h": -3229.989,
+    "far_over_lam_h": -2.833
+   }
+  }
+ },
+ "11": {
+  "row_residual_over_h": -0.1588,
+  "by_T": {
+   "1": {
+    "lam": 1,
+    "rest_over_lam_h": -71.124,
+    "far_over_lam_h": 0.0
+   },
+   "3": {
+    "lam": 2,
+    "rest_over_lam_h": -142.495,
+    "far_over_lam_h": 0.024
+   },
+   "7": {
+    "lam": 4,
+    "rest_over_lam_h": -285.241,
+    "far_over_lam_h": -0.01
+   },
+   "15": {
+    "lam": 8,
+    "rest_over_lam_h": -570.741,
+    "far_over_lam_h": -0.388
+   },
+   "31": {
+    "lam": 16,
+    "rest_over_lam_h": -1141.746,
+    "far_over_lam_h": -0.652
+   },
+   "63": {
+    "lam": 32,
+    "rest_over_lam_h": -2283.765,
+    "far_over_lam_h": -1.3
+   },
+   "127": {
+    "lam": 64,
+    "rest_over_lam_h": -4567.81,
+    "far_over_lam_h": -2.488
+   }
+  }
+ },
+ "12": {
+  "row_residual_over_h": 0.1661,
+  "by_T": {
+   "1": {
+    "lam": 1,
+    "rest_over_lam_h": -101.036,
+    "far_over_lam_h": 0.0
+   },
+   "3": {
+    "lam": 2,
+    "rest_over_lam_h": -201.974,
+    "far_over_lam_h": -0.124
+   },
+   "7": {
+    "lam": 4,
+    "rest_over_lam_h": -403.853,
+    "far_over_lam_h": -0.038
+   },
+   "15": {
+    "lam": 8,
+    "rest_over_lam_h": -807.615,
+    "far_over_lam_h": -0.209
+   },
+   "31": {
+    "lam": 16,
+    "rest_over_lam_h": -1615.144,
+    "far_over_lam_h": -0.413
+   },
+   "63": {
+    "lam": 32,
+    "rest_over_lam_h": -3230.208,
+    "far_over_lam_h": -0.955
+   },
+   "127": {
+    "lam": 64,
+    "rest_over_lam_h": -6460.34,
+    "far_over_lam_h": -1.866
+   }
+  }
+ }
+}

@@ -1,0 +1,519 @@
+PrimeNumberTheoremAnd/StrongPNT.lean:82:25: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:175:69: error: linarith failed to find a contradiction
+case ha.refine_1
+M r r' R : ℝ
+f : ℂ → ℂ
+z : ℂ
+Mpos : 0 < M
+pos_r : 0 < r
+r_lt_r' : r < r'
+r'_lt_R : r' < R
+analytic_f : AnalyticOn ℂ f (Metric.ball 0 R)
+f_zero_at_zero : f 0 = 0
+re_f_le_M : ∀ z ∈ Metric.ball 0 R, (f z).re ≤ M
+z_in_r : z ∈ Metric.closedBall 0 r
+z' : ℂ
+hz' : z' ∈ Metric.sphere 0 r'
+this : ‖(z' - z)⁻¹ ^ 2‖ ≤ 1 / (r' - r) ^ 2
+a✝ : { cauchy := ↑2 * M.cauchy } < 0
+⊢ False
+failed
+PrimeNumberTheoremAnd/StrongPNT.lean:175:69: error: linarith failed to find a contradiction
+case ha.refine_3
+M r r' R : ℝ
+f : ℂ → ℂ
+z : ℂ
+Mpos : 0 < M
+pos_r : 0 < r
+r_lt_r' : r < r'
+r'_lt_R : r' < R
+analytic_f : AnalyticOn ℂ f (Metric.ball 0 R)
+f_zero_at_zero : f 0 = 0
+re_f_le_M : ∀ z ∈ Metric.ball 0 R, (f z).re ≤ M
+z_in_r : z ∈ Metric.closedBall 0 r
+z' : ℂ
+hz' : z' ∈ Metric.sphere 0 r'
+this : ‖(z' - z)⁻¹ ^ 2‖ ≤ 1 / (r' - r) ^ 2
+a✝ : { cauchy := R.cauchy + -r'.cauchy } < 0
+⊢ False
+failed
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+PrimeNumberTheoremAnd/StrongPNT.lean:208:43: error: unsolved goals
+M r R : ℝ
+f : ℂ → ℂ
+z : ℂ
+Mpos : 0 < M
+rpos : 0 < r
+hyp_r : r < R
+analytic_f : AnalyticOn ℂ f (Metric.ball 0 R)
+zeroAtZero : f 0 = 0
+realPartBounded : ∀ z ∈ Metric.ball 0 R, (f z).re ≤ M
+hyp_z : z ∈ Metric.closedBall 0 r
+⊢ R * r ^ 4 * (R * r ^ 2 * 3 - R ^ 2 * r * 3 + R ^ 3 - r ^ 3)⁻¹ * 4 +
+              R ^ 2 * r ^ 3 * (R * r ^ 2 * 3 - R ^ 2 * r * 3 + R ^ 3 - r ^ 3)⁻¹ * 8 -
+            R ^ 3 * r ^ 2 * (R * r ^ 2 * 3 - R ^ 2 * r * 3 + R ^ 3 - r ^ 3)⁻¹ * 8 -
+          R ^ 4 * r * (R * r ^ 2 * 3 - R ^ 2 * r * 3 + R ^ 3 - r ^ 3)⁻¹ * 4 +
+        R ^ 5 * (R * r ^ 2 * 3 - R ^ 2 * r * 3 + R ^ 3 - r ^ 3)⁻¹ * 4 -
+      r ^ 5 * (R * r ^ 2 * 3 - R ^ 2 * r * 3 + R ^ 3 - r ^ 3)⁻¹ * 4 =
+    R * r * 8 + R ^ 2 * 4 + r ^ 2 * 4
+PrimeNumberTheoremAnd/StrongPNT.lean:300:12: warning: `enorm_eq_iff_norm_eq` has been deprecated: Use `eNorm_eq_iff_norm_eq` instead
+
+Hint: Replace the deprecated name:
+  en̵N̲orm_eq_iff_norm_eq
+PrimeNumberTheoremAnd/StrongPNT.lean:300:46: warning: `ENorm.enorm` has been deprecated: Use `ENorm.eNorm` instead
+
+Hint: Replace the deprecated name:
+  e̵n̵o̵r̵m̵e̲N̲o̲r̲m̲
+PrimeNumberTheoremAnd/StrongPNT.lean:358:9: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+PrimeNumberTheoremAnd/StrongPNT.lean:515:14: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+PrimeNumberTheoremAnd/StrongPNT.lean:523:14: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+PrimeNumberTheoremAnd/StrongPNT.lean:630:10: warning: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+
+Hint: Replace the deprecated name:
+  n̵o̵t̵M̵e̵m̵_̵s̵e̵t̵O̵f̵_̵i̵f̵f̵n̲o̲t̲M̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲i̲f̲f̲
+PrimeNumberTheoremAnd/StrongPNT.lean:669:2: error: failed to synthesize
+  MulLeftMono ℝ
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+PrimeNumberTheoremAnd/StrongPNT.lean:720:10: warning: `Set.notMem_setOf_iff` has been deprecated: Use `Set.notMem_ofPred_iff` instead
+
+Hint: Replace the deprecated name:
+  n̵o̵t̵M̵e̵m̵_̵s̵e̵t̵O̵f̵_̵i̵f̵f̵n̲o̲t̲M̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲i̲f̲f̲
+PrimeNumberTheoremAnd/StrongPNT.lean:819:48: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:885:6: error: failed to synthesize
+  MulLeftMono ℝ
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+PrimeNumberTheoremAnd/StrongPNT.lean:1106:27: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1179:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  logDeriv f z +
+    logDeriv (fun x => ∏ i ∈ rFiniteZeros.toFinset, (↑R - x * (starRingEnd ℂ) i / ↑R) ^ analyticOrderNatAt f i) z
+in the target expression
+  logDeriv
+      (fun z =>
+        if z ∈ SetOfZeros r f then
+          (ZeroFactor f z / ∏ ρ ∈ ⋯.toFinset \ {z}, (z - ρ) ^ analyticOrderNatAt f ρ) *
+            ∏ ρ ∈ ⋯.toFinset, (↑R - z * (starRingEnd ℂ) ρ / ↑R) ^ analyticOrderNatAt f ρ
+        else
+          (f z / ∏ ρ ∈ ⋯.toFinset, (z - ρ) ^ analyticOrderNatAt f ρ) *
+            ∏ ρ ∈ ⋯.toFinset, (↑R - z * (starRingEnd ℂ) ρ / ↑R) ^ analyticOrderNatAt f ρ)
+      z =
+    logDeriv f z +
+        logDeriv (∏ i ∈ rFiniteZeros.toFinset, fun w => (↑R - w * (starRingEnd ℂ) i / ↑R) ^ analyticOrderNatAt f i) z -
+      logDeriv (∏ i ∈ rFiniteZeros.toFinset, fun w => (w - i) ^ analyticOrderNatAt f i) z
+
+B r' r R' R : ℝ
+f : ℂ → ℂ
+z : ℂ
+one_lt_B : 1 < B
+r'_pos : 0 < r'
+r'_lt_r : r' < r
+r_lt_one : r < 1
+r_lt_R' : r < R'
+R'_lt_R : R' < R
+R_lt_one : R < 1
+hfAnalytic : AnalyticOnNhd ℂ f (Metric.closedBall 0 1)
+hf0_eq_one : f 0 = 1
+finiteZeros : (SetOfZeros 1 f).Finite
+fz_bound : ∀ (z : ℂ), ‖z‖ ≤ R → ‖f z‖ ≤ B
+hz : z ∈ Metric.closedBall 0 r' \ SetOfZeros R' f
+r'_lt_one : r' < 1
+r_pos : 0 < r
+R'_pos : 0 < R'
+R_pos : 0 < R
+r_lt_R : r < R
+r'_lt_R : r' < R
+rFiniteZeros : (SetOfZeros r f).Finite
+zNotInZeros : z ∉ SetOfZeros r f
+z_norm : ‖z‖ ≤ r'
+ρ_mem : ∀ ρ ∈ rFiniteZeros.toFinset, ‖ρ‖ ≤ r ∧ f ρ = 0
+ρ_ne_zero : ∀ ρ ∈ rFiniteZeros.toFinset, ρ ≠ 0
+blaschke_sub_ne : ∀ ρ ∈ rFiniteZeros.toFinset, ↑R - z * (starRingEnd ℂ) ρ / ↑R ≠ 0
+fz_ne : f z ≠ 0
+blaschke_prod_ne : ∀ ρ ∈ rFiniteZeros.toFinset, (↑R - z * (starRingEnd ℂ) ρ / ↑R) ^ analyticOrderNatAt f ρ ≠ 0
+hDiff_blaschke :
+  ∀ ρ ∈ rFiniteZeros.toFinset,
+    DifferentiableAt ℂ (fun w => (↑R - w * (starRingEnd ℂ) ρ / ↑R) ^ analyticOrderNatAt f ρ) z
+hDiff_sub : ∀ ρ ∈ rFiniteZeros.toFinset, DifferentiableAt ℂ (fun w => (w - ρ) ^ analyticOrderNatAt f ρ) z
+hpos : 0 < R ^ 2 / R' - R'
+LfBound :
+  ‖deriv (JBlaschke r'_pos r'_lt_r r_pos r_lt_R R_lt_one hfAnalytic hf0_eq_one finiteZeros) z‖ ≤
+    16 * Real.log B * r ^ 2 / (r - r') ^ 3
+zerosBound : ↑(∑ ρ ∈ ⋯.toFinset, analyticOrderNatAt f ρ) ≤ 1 / Real.log (R / R') * Real.log B
+h4 : BlaschkeB r R f z = f z * ∏ ρ ∈ ⋯.toFinset, ((↑R - z * (starRingEnd ℂ) ρ / ↑R) / (z - ρ)) ^ analyticOrderNatAt f ρ
+sum1 :
+  ∑ ρ ∈ ⋯.toFinset, logDeriv (fun z => (↑R - z * (starRingEnd ℂ) ρ / ↑R) ^ analyticOrderNatAt f ρ) z =
+    ∑ ρ ∈ ⋯.toFinset, ↑(analyticOrderNatAt f ρ) / (z - ↑R ^ 2 / (starRingEnd ℂ) ρ)
+sum2 :
+  ∑ ρ ∈ ⋯.toFinset, logDeriv (fun z => (z - ρ) ^ analyticOrderNatAt f ρ) z =
+    ∑ ρ ∈ ⋯.toFinset, ↑(analyticOrderNatAt f ρ) / (z - ρ)
+⊢ logDeriv
+      (fun z =>
+        if z ∈ SetOfZeros r f then
+          (ZeroFactor f z / ∏ ρ ∈ ⋯.toFinset \ {z}, (z - ρ) ^ analyticOrderNatAt f ρ) *
+            ∏ ρ ∈ ⋯.toFinset, (↑R - z * (starRingEnd ℂ) ρ / ↑R) ^ analyticOrderNatAt f ρ
+        else
+          (f z / ∏ ρ ∈ ⋯.toFinset, (z - ρ) ^ analyticOrderNatAt f ρ) *
+            ∏ ρ ∈ ⋯.toFinset, (↑R - z * (starRingEnd ℂ) ρ / ↑R) ^ analyticOrderNatAt f ρ)
+      z =
+    logDeriv f z +
+        logDeriv (∏ i ∈ rFiniteZeros.toFinset, fun w => (↑R - w * (starRingEnd ℂ) i / ↑R) ^ analyticOrderNatAt f i) z -
+      logDeriv (∏ i ∈ rFiniteZeros.toFinset, fun w => (w - i) ^ analyticOrderNatAt f i) z
+PrimeNumberTheoremAnd/StrongPNT.lean:1216:24: warning: `nnnorm_prod` has been deprecated: Use `nnNorm_prod` instead
+
+Hint: Replace the deprecated name:
+  nnn̵N̲orm_prod
+PrimeNumberTheoremAnd/StrongPNT.lean:1217:12: warning: `Filter.Tendsto.nnnorm` has been deprecated: Use `Filter.Tendsto.nnNorm` instead
+
+Hint: Replace the deprecated name:
+  n̵n̵n̵o̵r̵m̵n̲n̲N̲o̲r̲m̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1252:6: warning: `nnnorm_div` has been deprecated: Use `nnNorm_div` instead
+
+Hint: Replace the deprecated name:
+  nnn̵N̲orm_div
+PrimeNumberTheoremAnd/StrongPNT.lean:1253:17: warning: `nnnorm_pos` has been deprecated: Use `nnNorm_pos` instead
+
+Hint: Replace the deprecated name:
+  nnn̵N̲orm_pos
+PrimeNumberTheoremAnd/StrongPNT.lean:1258:13: warning: `nnnorm_inv` has been deprecated: Use `nnNorm_inv` instead
+
+Hint: Replace the deprecated name:
+  nnn̵N̲orm_inv
+PrimeNumberTheoremAnd/StrongPNT.lean:1261:10: warning: `nnnorm_mul` has been deprecated: Use `nnNorm_mul` instead
+
+Hint: Replace the deprecated name:
+  nnn̵N̲orm_mul
+PrimeNumberTheoremAnd/StrongPNT.lean:1397:64: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1539:8: warning: `coe_nnnorm` has been deprecated: Use `coe_nnNorm` instead
+
+Hint: Replace the deprecated name:
+  coe_nnn̵N̲orm
+PrimeNumberTheoremAnd/StrongPNT.lean:1539:20: warning: `coe_nnnorm` has been deprecated: Use `coe_nnNorm` instead
+
+Hint: Replace the deprecated name:
+  coe_nnn̵N̲orm
+PrimeNumberTheoremAnd/StrongPNT.lean:1590:19: warning: `toReal_coe_nnnorm` has been deprecated: Use `toReal_coe_nnNorm` instead
+
+Hint: Replace the deprecated name:
+  toReal_coe_nnn̵N̲orm
+PrimeNumberTheoremAnd/StrongPNT.lean:1590:78: warning: `nnnorm_div` has been deprecated: Use `nnNorm_div` instead
+
+Hint: Replace the deprecated name:
+  nnn̵N̲orm_div
+PrimeNumberTheoremAnd/StrongPNT.lean:1592:19: warning: `coe_nnnorm` has been deprecated: Use `coe_nnNorm` instead
+
+Hint: Replace the deprecated name:
+  coe_nnn̵N̲orm
+PrimeNumberTheoremAnd/StrongPNT.lean:1597:8: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1611:14: warning: `div_left_inj'` has been deprecated: Use `div_left_inj₀` instead
+
+Hint: Replace the deprecated name:
+  div_left_inj'̵₀̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1617:14: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1622:14: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1638:35: warning: `coe_nnnorm` has been deprecated: Use `coe_nnNorm` instead
+
+Hint: Replace the deprecated name:
+  coe_nnn̵N̲orm
+PrimeNumberTheoremAnd/StrongPNT.lean:1777:85: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1793:66: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1797:66: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1869:25: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1958:34: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1969:48: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1995:26: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:1997:26: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:2011:50: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:2069:57: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  TopologicalSpace (CauSeq.Completion.Cauchy abs)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+PrimeNumberTheoremAnd/StrongPNT.lean:2070:30: error: Application type mismatch: The argument
+  hδ
+has type
+  δ ∈ Icc r 1
+but is expected to have type
+  -((ζ' (1 + ↑δ)).1.cauchy *
+            ((ζ (1 + ↑δ)).1.cauchy *
+                ((ζ (1 + ↑δ)).1.cauchy * (ζ (1 + ↑δ)).1.cauchy + (ζ (1 + ↑δ)).2.cauchy * (ζ (1 + ↑δ)).2.cauchy)⁻¹ +
+              -(-(ζ (1 + ↑δ)).2.cauchy * 0)) +
+          -((ζ' (1 + ↑δ)).2.cauchy *
+              ((ζ (1 + ↑δ)).1.cauchy * 0 +
+                -(ζ (1 + ↑δ)).2.cauchy *
+                  ((ζ (1 + ↑δ)).1.cauchy * (ζ (1 + ↑δ)).1.cauchy + (ζ (1 + ↑δ)).2.cauchy * (ζ (1 + ↑δ)).2.cauchy)⁻¹))) +
+      -(1 * δ.cauchy⁻¹) ∈
+    Icc ?m.451 ?m.452
+in the application
+  mem_image_of_mem ofCauchy hδ
+PrimeNumberTheoremAnd/StrongPNT.lean:2146:88: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+PrimeNumberTheoremAnd/StrongPNT.lean:2156:4: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+PrimeNumberTheoremAnd/StrongPNT.lean:2127:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+PrimeNumberTheoremAnd/StrongPNT.lean:2211:8: error: (kernel) unknown constant 'ZeroWindowFinite'
+PrimeNumberTheoremAnd/StrongPNT.lean:2460:85: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:2484:66: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:2488:66: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:2524:25: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:2642:43: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:2665:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ‖ζ (3 / 2 + I * ↑t)‖⁻¹ ≤ ‖ζ ?m.1138‖ / ‖ζ ?m.1145‖
+in the target expression
+  { cauchy := (√(normSq (ζ (3 / 2 + I * ↑t)))).cauchy⁻¹ } ≤ ‖ζ (3 / 2)‖ / ‖ζ 3‖
+
+C : ℝ
+Cpos : C > 0
+SumBoundII :
+  ∀ (t : ℝ),
+    |t| ≥ 2 →
+      ∀ (z : ℂ),
+        t = z.im →
+          z.re ∈ Icc (1 - DeltaT t / 3) (3 / 2) →
+            ∀ (finiteZeros : (ZeroWindow t).Finite),
+              ‖ζ' z / ζ z - ∑ ρ ∈ finiteZeros.toFinset, ↑(analyticOrderNatAt ζ ρ) / (z - ρ)‖ ≤ C * Real.log |t|
+d : ℝ := ‖13 * ζ (3 / 2) / (3 * ζ 3)‖
+hd : d = ‖13 * ζ (3 / 2) / (3 * ζ 3)‖
+d_gt_one : 1 < d
+D : ℝ := (1 + Real.log d / Real.log 3) / Real.log (10 / 9)
+hD : D = (1 + Real.log d / Real.log 3) / Real.log (10 / 9)
+Dpos : D > 0
+t : ℝ
+ht : 3 ≤ |t|
+σ : ℝ
+hσ : σ ∈ Icc (1 - E / 3 / Real.log |t|) (3 / 2)
+r : ℝ := 3 / 4
+rwr : r = 3 / 4
+R : ℝ := 5 / 6
+rwR : R = 5 / 6
+R_over_r : R / r = 10 / 9
+r_pos : 0 < r
+r_lt_one : r < 1
+r_lt_R : r < R
+R_lt_one : R < 1
+B : ℝ := d * |t|
+hB : B = d * |t|
+g : ℂ → ℂ := fun z => ζ (z + 3 / 2 + I * ↑t)
+hg : g = fun z => ζ (z + 3 / 2 + I * ↑t)
+f : ℂ → ℂ := fun z => g z / ζ (3 / 2 + I * ↑t)
+hf : f = fun z => g z / ζ (3 / 2 + I * ↑t)
+fAnalytic : AnalyticOnNhd ℂ f (Metric.closedBall 0 1)
+zetaThreeHalfNonzero : ¬ζ (3 / 2 + I * ↑t) = 0
+f0_1 : f 0 = 1
+finiteSetOf0s : (SetOfZeros 1 f).Finite
+rFinite0s : (SetOfZeros r f).Finite
+finite0s : (ZeroWindow t).Finite
+z : ℂ
+hz : ‖z‖ ≤ R
+⊢ { cauchy := (√(normSq (ζ (3 / 2 + I * ↑t)))).cauchy⁻¹ } ≤ ‖ζ (3 / 2)‖ / ‖ζ 3‖
+PrimeNumberTheoremAnd/StrongPNT.lean:2665:91: error: unsolved goals
+C : ℝ
+Cpos : C > 0
+SumBoundII :
+  ∀ (t : ℝ),
+    |t| ≥ 2 →
+      ∀ (z : ℂ),
+        t = z.im →
+          z.re ∈ Icc (1 - DeltaT t / 3) (3 / 2) →
+            ∀ (finiteZeros : (ZeroWindow t).Finite),
+              ‖ζ' z / ζ z - ∑ ρ ∈ finiteZeros.toFinset, ↑(analyticOrderNatAt ζ ρ) / (z - ρ)‖ ≤ C * Real.log |t|
+d : ℝ := ‖13 * ζ (3 / 2) / (3 * ζ 3)‖
+hd : d = ‖13 * ζ (3 / 2) / (3 * ζ 3)‖
+d_gt_one : 1 < d
+D : ℝ := (1 + Real.log d / Real.log 3) / Real.log (10 / 9)
+hD : D = (1 + Real.log d / Real.log 3) / Real.log (10 / 9)
+Dpos : D > 0
+t : ℝ
+ht : 3 ≤ |t|
+σ : ℝ
+hσ : σ ∈ Icc (1 - E / 3 / Real.log |t|) (3 / 2)
+r : ℝ := 3 / 4
+rwr : r = 3 / 4
+R : ℝ := 5 / 6
+rwR : R = 5 / 6
+R_over_r : R / r = 10 / 9
+r_pos : 0 < r
+r_lt_one : r < 1
+r_lt_R : r < R
+R_lt_one : R < 1
+B : ℝ := d * |t|
+hB : B = d * |t|
+g : ℂ → ℂ := fun z => ζ (z + 3 / 2 + I * ↑t)
+hg : g = fun z => ζ (z + 3 / 2 + I * ↑t)
+f : ℂ → ℂ := fun z => g z / ζ (3 / 2 + I * ↑t)
+hf : f = fun z => g z / ζ (3 / 2 + I * ↑t)
+fAnalytic : AnalyticOnNhd ℂ f (Metric.closedBall 0 1)
+zetaThreeHalfNonzero : ¬ζ (3 / 2 + I * ↑t) = 0
+f0_1 : f 0 = 1
+finiteSetOf0s : (SetOfZeros 1 f).Finite
+rFinite0s : (SetOfZeros r f).Finite
+finite0s : (ZeroWindow t).Finite
+z : ℂ
+hz : ‖z‖ ≤ R
+⊢ 1 < re ?m.1138
+PrimeNumberTheoremAnd/StrongPNT.lean:2666:59: error: unsolved goals
+C : ℝ
+Cpos : C > 0
+SumBoundII :
+  ∀ (t : ℝ),
+    |t| ≥ 2 →
+      ∀ (z : ℂ),
+        t = z.im →
+          z.re ∈ Icc (1 - DeltaT t / 3) (3 / 2) →
+            ∀ (finiteZeros : (ZeroWindow t).Finite),
+              ‖ζ' z / ζ z - ∑ ρ ∈ finiteZeros.toFinset, ↑(analyticOrderNatAt ζ ρ) / (z - ρ)‖ ≤ C * Real.log |t|
+d : ℝ := ‖13 * ζ (3 / 2) / (3 * ζ 3)‖
+hd : d = ‖13 * ζ (3 / 2) / (3 * ζ 3)‖
+d_gt_one : 1 < d
+D : ℝ := (1 + Real.log d / Real.log 3) / Real.log (10 / 9)
+hD : D = (1 + Real.log d / Real.log 3) / Real.log (10 / 9)
+Dpos : D > 0
+t : ℝ
+ht : 3 ≤ |t|
+σ : ℝ
+hσ : σ ∈ Icc (1 - E / 3 / Real.log |t|) (3 / 2)
+r : ℝ := 3 / 4
+rwr : r = 3 / 4
+R : ℝ := 5 / 6
+rwR : R = 5 / 6
+R_over_r : R / r = 10 / 9
+r_pos : 0 < r
+r_lt_one : r < 1
+r_lt_R : r < R
+R_lt_one : R < 1
+B : ℝ := d * |t|
+hB : B = d * |t|
+g : ℂ → ℂ := fun z => ζ (z + 3 / 2 + I * ↑t)
+hg : g = fun z => ζ (z + 3 / 2 + I * ↑t)
+f : ℂ → ℂ := fun z => g z / ζ (3 / 2 + I * ↑t)
+hf : f = fun z => g z / ζ (3 / 2 + I * ↑t)
+fAnalytic : AnalyticOnNhd ℂ f (Metric.closedBall 0 1)
+zetaThreeHalfNonzero : ¬ζ (3 / 2 + I * ↑t) = 0
+f0_1 : f 0 = 1
+finiteSetOf0s : (SetOfZeros 1 f).Finite
+rFinite0s : (SetOfZeros r f).Finite
+finite0s : (ZeroWindow t).Finite
+z : ℂ
+hz : ‖z‖ ≤ R
+⊢ 1 < re ?m.1145
+PrimeNumberTheoremAnd/StrongPNT.lean:2681:50: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:2686:50: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:2694:50: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:2702:47: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/StrongPNT.lean:2595:6: error: (kernel) unknown constant 'ZeroWindowFinite'
+PrimeNumberTheoremAnd/StrongPNT.lean:2837:48: error: (kernel) deep recursion detected, use `set_option maxRecDepth <num>` to increase the limit
+PrimeNumberTheoremAnd/StrongPNT.lean:2860:8: warning: declaration uses `sorry`
+PrimeNumberTheoremAnd/StrongPNT.lean:2966:24: error: Application type mismatch: The argument
+  Measurable.pow_const measurable_id ?m.1114
+has type
+  Measurable fun x => id x ^ ?m.1114
+but is expected to have type
+  Measurable fun t => { cauchy := 1 * t.cauchy * t.cauchy }
+in the application
+  Measurable.inv (Measurable.pow_const measurable_id ?m.1114)
+PrimeNumberTheoremAnd/StrongPNT.lean:3031:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+PrimeNumberTheoremAnd/StrongPNT.lean:3020:44: error: (kernel) deep recursion detected, use `set_option maxRecDepth <num>` to increase the limit
+PrimeNumberTheoremAnd/StrongPNT.lean:3268:6: warning: declaration uses `sorry`
+PrimeNumberTheoremAnd/StrongPNT.lean:3358:6: warning: declaration uses `sorry`
+lake env lean -DmaxHeartbeats=4000000 PrimeNumberTheoremAnd/StrongPNT.lean  141.58s user 7.96s system 132% cpu 1:53.25 total

@@ -1,0 +1,40 @@
+```
+✖ [8783/8783] Building Stage3.TableLogZeta (27s)
+error: Stage3/TableLogZeta.lean:101:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (fun n => ↑(TablePiR.lz n)) 1
+in the target expression
+  Tendsto (fun x => L (fun n => ↑(TablePiR.lz n)) ↑x) atTop (𝓝 ↑(TablePiR.lz 1))
+
+s : ℂ
+hs : 1 < s.re
+F : ℂ → ℂ := fun z => riemannZeta z * cexp (-L (fun n => ↑(TablePiR.lz n)) z)
+hU : IsOpen {z | 1 < z.re}
+hdiff : DifferentiableOn ℂ F {z | 1 < z.re}
+hderiv : Set.EqOn (deriv F) 0 {z | 1 < z.re}
+c : ℂ
+hc : ∀ x ∈ {z | 1 < z.re}, F x = c
+habsTop : (LSeries.abscissaOfAbsConv fun n => ↑(TablePiR.lz n)) < ⊤
+hL : Tendsto (fun x => L (fun n => ↑(TablePiR.lz n)) ↑x) atTop (𝓝 ↑(TablePiR.lz 1))
+hlz1 : (fun n => ↑(TablePiR.lz n)) 1 = 0
+⊢ riemannZeta s * cexp (-L (fun n => ↑(TablePiR.lz n)) s) = 1
+error: Stage3/TableLogZeta.lean:129:55: unexpected token 'L'; expected identifier
+error: Stage3/TableLogZeta.lean:127:78: unsolved goals
+s : ℂ
+hs : 1 < s.re
+h : riemannZeta s * cexp (-L (fun n => ↑(TablePiR.lz n)) s) = 1
+a✝ : ℂ
+⊢ cexp a✝ = riemannZeta s
+info: Stage3/TableLogZeta.lean:140:0: 'TableLogZeta.zeta_mul_exp_eq_one' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Stage3/TableLogZeta.lean:139:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'TableLogZeta.zeta_mul_exp_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'TableLogZeta.zeta_mul_exp_eq_one' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: Stage3/TableLogZeta.lean:144:0: 'TableLogZeta.exp_LSeries_lz' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Stage3/TableLogZeta.lean:143:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'TableLogZeta.exp_LSeries_lz' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'TableLogZeta.exp_LSeries_lz' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Lean exited with code 1
+Some required targets logged failures:
+- Stage3.TableLogZeta
+error: build failed

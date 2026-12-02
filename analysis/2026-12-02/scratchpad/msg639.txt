@@ -1,0 +1,3 @@
+TableLandauLemma.lean: Landau's lemma for a nonnegative H, the Mellin integral converges at some σ < σc when the transform continues holomorphically to a disc around σc, generic in H, block B7.2.9; unit 0639 logged. table_side.md B7.2.9 marked PROVED, TRAPS row 23 widened (a bare simp only after an EqOn binder), LOOP v28 (the names grep from a scratchpad script when the gate refuses it)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

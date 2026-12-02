@@ -1,0 +1,63 @@
+RECORD     units/0677-weighted-gelfond-schnirelman-window/run/lab_run.001.json  (started)
+{"k": 0, "n": 4, "lambda1": 4, "log_D": 7.832, "W": 7.832, "small": 0, "other": 0, "loss": 1.3863, "loss_over_W": 0.177, "loss_over_sqrt_W": 0.4954, "share_of_log_D": 0.823}
+{"k": 1, "n": 4, "lambda1": 1, "log_D": 7.832, "W": 7.832, "small": 0, "other": 0, "loss": 0.0, "loss_over_W": 0.0, "loss_over_sqrt_W": 0.0, "share_of_log_D": 1.0}
+{"k": 2, "n": 4, "lambda1": 4, "log_D": 10.2299, "W": 8.1505, "small": 2.0794, "other": 0, "loss": 1.3863, "loss_over_W": 0.17009, "loss_over_sqrt_W": 0.4856, "share_of_log_D": 0.86449}
+{"k": 4, "n": 4, "lambda1": 12, "log_D": 12.7949, "W": 8.5182, "small": 4.2767, "other": 0, "loss": 2.4849, "loss_over_W": 0.29172, "loss_over_sqrt_W": 0.8514, "share_of_log_D": 0.80579}
+{"k": 9, "n": 4, "lambda1": 13, "log_D": 16.3212, "W": 7.7961, "small": 8.5252, "other": 0, "loss": 2.5649, "loss_over_W": 0.32901, "loss_over_sqrt_W": 0.9186, "share_of_log_D": 0.84285}
+{"k": 18, "n": 4, "lambda1": 56, "log_D": 21.5828, "W": 6.0799, "small": 10.5401, "other": 4.9628, "loss": 4.0254, "loss_over_W": 0.66207, "loss_over_sqrt_W": 1.6325, "share_of_log_D": 0.81349}
+{"k": 36, "n": 4, "lambda1": 56, "log_D": 26.825, "W": 11.0857, "small": 7.832, "other": 7.9073, "loss": 4.0254, "loss_over_W": 0.36311, "loss_over_sqrt_W": 1.209, "share_of_log_D": 0.84994}
+{"k": 72, "n": 4, "lambda1": 56, "log_D": 32.5099, "W": 8.6599, "small": 12.3318, "other": 11.5182, "loss": 4.0254, "loss_over_W": 0.46483, "loss_over_sqrt_W": 1.3679, "share_of_log_D": 0.87618}
+{"k": 0, "n": 8, "lambda1": 12, "log_D": 16.3212, "W": 16.3212, "small": 0, "other": 0, "loss": 2.4849, "loss_over_W": 0.15225, "loss_over_sqrt_W": 0.6151, "share_of_log_D": 0.84775}
+{"k": 2, "n": 8, "lambda1": 32, "log_D": 19.2657, "W": 16.4931, "small": 2.7726, "other": 0, "loss": 3.4657, "loss_over_W": 0.21013, "loss_over_sqrt_W": 0.8534, "share_of_log_D": 0.82011}
+{"k": 4, "n": 8, "lambda1": 8, "log_D": 19.2657, "W": 14.2958, "small": 4.9698, "other": 0, "loss": 2.0794, "loss_over_W": 0.14546, "loss_over_sqrt_W": 0.55, "share_of_log_D": 0.89206}
+{"k": 8, "n": 8, "lambda1": 20, "log_D": 24.0106, "W": 13.876, "small": 10.1346, "other": 0, "loss": 2.9957, "loss_over_W": 0.21589, "loss_over_sqrt_W": 0.8042, "share_of_log_D": 0.87523}
+{"k": 17, "n": 8, "lambda1": 361, "log_D": 32.6036, "W": 12.8812, "small": 19.7224, "other": 0, "loss": 5.8889, "loss_over_W": 0.45717, "loss_over_sqrt_W": 1.6408, "share_of_log_D": 0.81938}
+{"k": 34, "n": 8, "lambda1": 1144, "log_D": 40.8923, "W": 14.9358, "small": 19.8766, "other": 6.0799, "loss": 7.0423, "loss_over_W": 0.4715, "loss_over_sqrt_W": 1.8222, "share_of_log_D": 0.82778}
+{"k": 68, "n": 8, "lambda1": 2288, "log_D": 50.8737, "W": 17.3414, "small": 20.1279, "other": 13.4044, "loss": 7.7354, "loss_over_W": 0.44607, "loss_over_sqrt_W": 1.8576, "share_of_log_D": 0.84795}
+{"k": 136, "n": 8, "lambda1": 80080, "log_D": 65.2137, "W": 19.8757, "small": 19.8766, "other": 25.4614, "loss": 11.2908, "loss_over_W": 0.56807, "loss_over_sqrt_W": 2.5326, "share_of_log_D": 0.82686}
+{"k": 0, "n": 12, "lambda1": 20, "log_D": 24.0106, "W": 24.0106, "small": 0, "other": 0, "loss": 2.9957, "loss_over_W": 0.12477, "loss_over_sqrt_W": 0.6114, "share_of_log_D": 0.87523}
+{"k": 3, "n": 12, "lambda1": 5, "log_D": 25.1092, "W": 19.0408, "small": 6.0684, "other": 0, "loss": 1.6094, "loss_over_W": 0.08453, "loss_over_sqrt_W": 0.3688, "share_of_log_D": 0.9359}
+{"k": 6, "n": 12, "lambda1": 380, "log_D": 31.9105, "W": 22.6232, "small": 9.2873, "other": 0, "loss": 5.9402, "loss_over_W": 0.26257, "loss_over_sqrt_W": 1.2489, "share_of_log_D": 0.81385}
+{"k": 12, "n": 12, "lambda1": 168, "log_D": 36.2146, "W": 21.8903, "small": 14.3243, "other": 0, "loss": 5.124, "loss_over_W": 0.23407, "loss_over_sqrt_W": 1.0952, "share_of_log_D": 0.85851}
+{"k": 25, "n": 12, "lambda1": 19652, "log_D": 49.4854, "W": 21.7371, "small": 27.7483, "other": 0, "loss": 9.8859, "loss_over_W": 0.4548, "loss_over_sqrt_W": 2.1204, "share_of_log_D": 0.80023}
+{"k": 50, "n": 12, "lambda1": 151696, "log_D": 61.8242, "W": 24.9165, "small": 26.4955, "other": 10.4122, "loss": 11.9296, "loss_over_W": 0.47878, "loss_over_sqrt_W": 2.3899, "share_of_log_D": 0.80704}
+{"k": 100, "n": 12, "lambda1": 4827900, "log_D": 78.7424, "W": 23.3414, "small": 29.1165, "other": 26.2845, "loss": 15.3899, "loss_over_W": 0.65934, "loss_over_sqrt_W": 3.1855, "share_of_log_D": 0.80455}
+{"k": 200, "n": 12, "lambda1": 38456, "log_D": 89.7905, "W": 10.759, "small": 25.8023, "other": 53.2291, "loss": 10.5573, "loss_over_W": 0.98125, "loss_over_sqrt_W": 3.2186, "share_of_log_D": 0.88242}
+{"k": 0, "n": 16, "lambda1": 124, "log_D": 32.6036, "W": 32.6036, "small": 0, "other": 0, "loss": 4.8203, "loss_over_W": 0.14784, "loss_over_sqrt_W": 0.8442, "share_of_log_D": 0.85216}
+{"k": 4, "n": 16, "lambda1": 168, "log_D": 36.2146, "W": 29.453, "small": 6.7616, "other": 0, "loss": 5.124, "loss_over_W": 0.17397, "loss_over_sqrt_W": 0.9442, "share_of_log_D": 0.85851}
+{"k": 8, "n": 16, "lambda1": 212, "log_D": 39.9281, "W": 28.0018, "small": 11.9264, "other": 0, "loss": 5.3566, "loss_over_W": 0.19129, "loss_over_sqrt_W": 1.0123, "share_of_log_D": 0.86584}
+{"k": 16, "n": 16, "lambda1": 3128, "log_D": 49.4854, "W": 30.6503, "small": 18.8351, "other": 0, "loss": 8.0481, "loss_over_W": 0.26258, "loss_over_sqrt_W": 1.4537, "share_of_log_D": 0.83736}
+{"k": 33, "n": 16, "lambda1": 28104, "log_D": 62.3372, "W": 27.0945, "small": 35.2427, "other": 0, "loss": 10.2437, "loss_over_W": 0.37807, "loss_over_sqrt_W": 1.968, "share_of_log_D": 0.83567}
+{"k": 66, "n": 16, "lambda1": 4797000, "log_D": 81.1935, "W": 30.6095, "small": 35.6482, "other": 14.9358, "loss": 15.3835, "loss_over_W": 0.50257, "loss_over_sqrt_W": 2.7805, "share_of_log_D": 0.81053}
+{"k": 132, "n": 16, "lambda1": 1338350, "log_D": 97.946, "W": 30.0257, "small": 35.6482, "other": 32.2722, "loss": 14.1069, "loss_over_W": 0.46983, "loss_over_sqrt_W": 2.5745, "share_of_log_D": 0.85597}
+{"k": 264, "n": 16, "lambda1": 43008160, "log_D": 122.0657, "W": 33.7848, "small": 37.3828, "other": 50.8981, "loss": 17.5769, "loss_over_W": 0.52026, "loss_over_sqrt_W": 3.024, "share_of_log_D": 0.856}
+{"k": 0, "n": 20, "lambda1": 212, "log_D": 39.9281, "W": 39.9281, "small": 0, "other": 0, "loss": 5.3566, "loss_over_W": 0.13416, "loss_over_sqrt_W": 0.8477, "share_of_log_D": 0.86584}
+{"k": 5, "n": 20, "lambda1": 135, "log_D": 43.6893, "W": 33.7089, "small": 9.9804, "other": 0, "loss": 4.9053, "loss_over_W": 0.14552, "loss_over_sqrt_W": 0.8449, "share_of_log_D": 0.88772}
+{"k": 10, "n": 20, "lambda1": 396, "log_D": 49.4854, "W": 35.6131, "small": 13.8723, "other": 0, "loss": 5.9814, "loss_over_W": 0.16796, "loss_over_sqrt_W": 1.0023, "share_of_log_D": 0.87913}
+{"k": 20, "n": 20, "lambda1": 14216, "log_D": 61.6441, "W": 37.0313, "small": 24.6128, "other": 0, "loss": 9.5621, "loss_over_W": 0.25822, "loss_over_sqrt_W": 1.5713, "share_of_log_D": 0.84488}
+{"k": 41, "n": 20, "lambda1": 6017493, "log_D": 80.5631, "W": 36.8973, "small": 43.6658, "other": 0, "loss": 15.6102, "loss_over_W": 0.42307, "loss_over_sqrt_W": 2.5699, "share_of_log_D": 0.80624}
+{"k": 82, "n": 20, "lambda1": 138283560, "log_D": 100.8656, "W": 36.8236, "small": 44.2719, "other": 19.7701, "loss": 18.7448, "loss_over_W": 0.50904, "loss_over_sqrt_W": 3.089, "share_of_log_D": 0.81416}
+{"k": 164, "n": 20, "lambda1": 1046587032, "log_D": 124.9825, "W": 41.7486, "small": 45.1321, "other": 38.1018, "loss": 20.7688, "loss_over_W": 0.49747, "loss_over_sqrt_W": 3.2143, "share_of_log_D": 0.83383}
+{"k": 328, "n": 20, "lambda1": 167605604400, "log_D": 155.5586, "W": 40.9818, "small": 51.7272, "other": 62.8496, "loss": 25.8449, "loss_over_W": 0.63064, "loss_over_sqrt_W": 4.0372, "share_of_log_D": 0.83386}
+{"k": 0, "n": 24, "lambda1": 3128, "log_D": 49.4854, "W": 49.4854, "small": 0, "other": 0, "loss": 8.0481, "loss_over_W": 0.16264, "loss_over_sqrt_W": 1.1441, "share_of_log_D": 0.83736}
+{"k": 6, "n": 24, "lambda1": 712, "log_D": 53.4557, "W": 43.4752, "small": 9.9804, "other": 0, "loss": 6.5681, "loss_over_W": 0.15108, "loss_over_sqrt_W": 0.9961, "share_of_log_D": 0.87713}
+{"k": 12, "n": 24, "lambda1": 14216, "log_D": 61.6441, "W": 45.3739, "small": 16.2702, "other": 0, "loss": 9.5621, "loss_over_W": 0.21074, "loss_over_sqrt_W": 1.4196, "share_of_log_D": 0.84488}
+{"k": 24, "n": 24, "lambda1": 345784, "log_D": 75.0951, "W": 46.6537, "small": 28.4414, "other": 0, "loss": 12.7536, "loss_over_W": 0.27337, "loss_over_sqrt_W": 1.8672, "share_of_log_D": 0.83017}
+{"k": 49, "n": 24, "lambda1": 11997832, "log_D": 94.0453, "W": 42.7682, "small": 51.2771, "other": 0, "loss": 16.3002, "loss_over_W": 0.38113, "loss_over_sqrt_W": 2.4925, "share_of_log_D": 0.82668}
+{"k": 98, "n": 24, "lambda1": 48045981036, "log_D": 122.7108, "W": 42.9153, "small": 54.879, "other": 24.9165, "loss": 24.5954, "loss_over_W": 0.57312, "loss_over_sqrt_W": 3.7545, "share_of_log_D": 0.79957}
+{"k": 0, "n": 32, "lambda1": 1008, "log_D": 62.3372, "W": 62.3372, "small": 0, "other": 0, "loss": 6.9157, "loss_over_W": 0.11094, "loss_over_sqrt_W": 0.8759, "share_of_log_D": 0.88906}
+{"k": 8, "n": 32, "lambda1": 345784, "log_D": 75.0951, "W": 60.5296, "small": 14.5654, "other": 0, "loss": 12.7536, "loss_over_W": 0.2107, "loss_over_sqrt_W": 1.6393, "share_of_log_D": 0.83017}
+{"k": 16, "n": 32, "lambda1": 101300, "log_D": 80.5631, "W": 59.9363, "small": 20.6269, "other": 0, "loss": 11.5258, "loss_over_W": 0.1923, "loss_over_sqrt_W": 1.4888, "share_of_log_D": 0.85693}
+{"k": 32, "n": 32, "lambda1": 59128, "log_D": 94.0453, "W": 57.704, "small": 36.3413, "other": 0, "loss": 10.9875, "loss_over_W": 0.19041, "loss_over_sqrt_W": 1.4464, "share_of_log_D": 0.88317}
+{"k": 65, "n": 32, "lambda1": 18970906480, "log_D": 126.9314, "W": 58.7951, "small": 68.1363, "other": 0, "loss": 23.6662, "loss_over_W": 0.40252, "loss_over_sqrt_W": 3.0864, "share_of_log_D": 0.81355}
+{"k": 130, "n": 32, "lambda1": 102206833614760, "log_D": 162.6833, "W": 66.073, "small": 66.0008, "other": 30.6095, "loss": 32.258, "loss_over_W": 0.48822, "loss_over_sqrt_W": 3.9685, "share_of_log_D": 0.80171}
+{"k": 0, "n": 40, "lambda1": 101300, "log_D": 80.5631, "W": 80.5631, "small": 0, "other": 0, "loss": 11.5258, "loss_over_W": 0.14307, "loss_over_sqrt_W": 1.2841, "share_of_log_D": 0.85693}
+{"k": 10, "n": 40, "lambda1": 141776, "log_D": 89.4706, "W": 73.8066, "small": 15.664, "other": 0, "loss": 11.862, "loss_over_W": 0.16072, "loss_over_sqrt_W": 1.3807, "share_of_log_D": 0.86742}
+{"k": 20, "n": 40, "lambda1": 219200, "log_D": 98.6604, "W": 72.2559, "small": 26.4045, "other": 0, "loss": 12.2977, "loss_over_W": 0.1702, "loss_over_sqrt_W": 1.4467, "share_of_log_D": 0.87535}
+{"k": 40, "n": 40, "lambda1": 11280084, "log_D": 119.7846, "W": 77.4345, "small": 42.3501, "other": 0, "loss": 16.2385, "loss_over_W": 0.20971, "loss_over_sqrt_W": 1.8454, "share_of_log_D": 0.86444}
+{"k": 81, "n": 40, "lambda1": 1128361426527, "log_D": 156.7385, "W": 71.4749, "small": 85.2636, "other": 0, "loss": 27.7518, "loss_over_W": 0.38827, "loss_over_sqrt_W": 3.2826, "share_of_log_D": 0.82294}
+{"k": 162, "n": 40, "lambda1": 70080546633134440448, "log_D": 208.3206, "W": 84.8724, "small": 86.6246, "other": 36.8236, "loss": 45.6962, "loss_over_W": 0.53841, "loss_over_sqrt_W": 4.9602, "share_of_log_D": 0.78064}
+LOG        units/0677-weighted-gelfond-schnirelman-window/run/lab_run.001.log
+RECORD     units/0677-weighted-gelfond-schnirelman-window/run/lab_run.001.json  (completed, exit 0)
+units/0677-weighted-gelfond-schnirelman-window: exit 0 after 2.271s; values.tsv regenerated, 677 key(s)
+PORTING    PORTING.md exists; when done porting, run `lab port-log` to record what you learned

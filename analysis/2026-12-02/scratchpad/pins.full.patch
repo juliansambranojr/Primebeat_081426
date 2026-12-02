@@ -1,0 +1,40 @@
+diff --git a/PINS.md b/PINS.md
+index 36f83c41..e56c4849 100644
+--- a/PINS.md
++++ b/PINS.md
+@@ -47,0 +48,11 @@ below with their outcome.
++### 2026-11-28 · block B7.2.4 of `lean_stage3/design/table_side.md`: `Stage3/TableLiMellin.lean`
++
++    DONE        `Stage3/TableLiMellin.lean` with `K_differentiable`, `hasDerivAt_J`, `J_eq`:
++                `J s = ∫_{(2,∞)} y^(−s)/log y` equals an entire function minus `log(s − 1)` on
++                `re s > 1`; standard axioms, committed with its unit.
++    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
++                commit; built beside other builders, one `lake` process at a time, staging
++                only its own `import` line of `Stage3.lean` and its own hunks of shared files.
++    DEPENDS     nothing for this block (Mathlib only).
++    OUT         B7.2.5–B7.2.8.
++
+@@ -58,0 +70,23 @@ below with their outcome.
++### 2026-11-28 · block B7.2.2 of `lean_stage3/design/table_side.md`: `Stage3/TablePiR.lean`
++
++    DONE        `Stage3/TablePiR.lean` with `pi_le_PiR`, `piRLower_of_piLower`, `mellin_PiR`:
++                Riemann's count is above π, takes the table's lower bound, and its Mellin
++                transform is L(Λ/log, s)/s; standard axioms, committed with its unit.
++    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
++                commit; built beside other builders, one `lake` process at a time, staging
++                only its own `import` line of `Stage3.lean`.
++    DEPENDS     unit 0629 (`TableLower.StmtPiLower`), committed in c4bffd25.
++    OUT         B7.2.3 (exp L(lz, s) = ζ(s)) and the rest of the B7.2 rung.
++
++### 2026-11-28 · block B6.2b of `lean_stage3/design/target_logsaving.md`: `Stage3/PsiTail.lean`
++
++    DONE        `Stage3/PsiTail.lean` with `integral_logTail`, `E_div_integrableOn_of_saving`,
++                `G_eq_of_integrable`, `r_le_of_saving`: under the ψ log saving, E/t² is
++                integrable, G = c₀y + r, and |r y| ≤ y(log y)^(−B)/B; standard axioms,
++                committed with its unit.
++    ASSUMED     Julian's "run the loop until we are done" is the go for this slice and its
++                commit; built beside B7.1, one `lake` process at a time, staging only its
++                own `import` line of `Stage3.lean`.
++    DEPENDS     unit 0628 (`PsiLogSaving.StmtPsiLogSaving`), committed in 66e29cd7.
++    OUT         B6.2c (c₀ = 0) and B6.2d (the leaf): later blocks.
++

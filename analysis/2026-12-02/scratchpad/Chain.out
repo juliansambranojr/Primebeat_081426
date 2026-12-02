@@ -1,0 +1,6 @@
+Chain.lean:548:15: warning: unused variable `hm`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Chain.lean:548:28: warning: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

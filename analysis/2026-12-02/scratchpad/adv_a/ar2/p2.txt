@@ -1,0 +1,2490 @@
+                                               HIGH PRECISION COMPUTATION OF RIEMANN’S ZETA
+                                                FUNCTION BY THE RIEMANN-SIEGEL FORMULA, II.
+
+                                                                              J. ARIAS DE REYNA
+
+                                              Abstract. (This is only a first preliminary version, any suggestions about it will be
+                                              welcome.) In this paper it is shown how to compute Riemann’s zeta function ζ(s)
+                                              (and Riemann-Siegel Z(t)) at any point s ∈ C with a prescribed error ε applying the
+
+
+
+
+arXiv:2201.00342v1 [math.NT] 2 Jan 2022
+                                              Riemann-Siegel formula as described in my paper High Precision . . . I, Math of Comp.
+                                              80 (2011) 995–1009.
+                                                 This includes the study of how many terms to compute and to what precision to get
+                                              the desired result. All possible errors are considered, even those inherent to the use of
+                                              floating point representation of the numbers.
+                                                 The result has been used to implement the computation. The programs have been
+                                              included in mpmath, a public library in Python for the computation of special functions.
+                                              Hence they are included also in Sage.
+
+
+
+
+                                                                                   Contents
+                                          1. Introduction.                                                                                 2
+                                          2. Multiple Precision Floating Point Arithmetic.                                                 3
+                                          2.1. Representable numbers.                                                                      3
+                                          2.2. Rounding.                                                                                   3
+                                          2.3. Working Precision and Elementary Operations.                                                4
+                                          2.4. Notation ηk .                                                                               5
+                                          2.5. Complex Numbers.                                                                            6
+                                          2.6. Problem with the definition of the product.                                                 8
+                                          2.7. Turing notation.                                                                            9
+                                          2.8. Well implemented functions.                                                                 9
+                                          2.9. Simple Bounds.                                                                              9
+                                          3. The Riemann-Siegel procedure.                                                                 9
+                                          3.1. End of Computation.                                                                         9
+                                          3.2. Number of terms in the Riemann-Siegel Correction.                                          11
+                                          3.3. What precision
+                                                           PN may we get?                                                                 12
+                                          3.4. How to get n=1 an + O∗ (ε).                                                                13
+                                          3.5. Computing the Riemann-Siegel sum.                                                          14
+                                          3.6. Computing term[k].                                                                         15
+                                          3.7. Computing a(1 + η1 ).                                                                      15
+                                                                         (k)
+                                          3.8. Computing the quotients tj /ak + O∗ (ε4 ).                                                 16
+                                                                           (k)
+                                          3.9. Computing tcoef[k,j] = tj + O∗ (δk ).                                                      18
+                                          3.10. Technical Lemmas.                                                                         21
+                                          3.11. Computing F (m) (p). Reduction to a polynomial.                                           21
+                                          3.12. Computing the derivatives of a polynomial.                                                22
+
+                                          Date: January 4, 2022, 88-RiemannSiegel-v3.tex.
+                                                                                         1
+2                                     ARIAS DE REYNA
+
+    3.13. Computing Fp[m].                                                               25
+    3.14. Computing the coefficients c[2n] = c2n + O∗ (δ2k ).                            26
+    3.15. A Convolution.                                                                 28
+    3.16. Computing P1 (n) + O∗ (2−2n ε6 /6) and P2 (n) + O∗ (2−2n ε6 /6).               30
+                      (n)
+    3.17. Computing dk + O∗ (γn,k ).                                                     31
+    3.18. The sum of zeta.                                                               37
+    3.19. Computing S3 = (−1)N −1 Ua−σ + O∗ (ε8 ).                                       38
+    3.20. Computation of Z(t).                                                           39
+    3.21. Computing ζ(s).                                                                40
+    3.22. Computing Z(w) for complex w.                                                  42
+    References                                                                           43
+
+
+
+
+                                     1. Introduction.
+   In [1] we give explicit bounds for the rest of the Riemann Siegel expansion. The
+Riemann Siegel expansion allow us to compute ζ(s) to a given precision (almost any
+point and almost any precision). I set out to implement this calculation. Given s 6= 1
+and ǫ > 0 the task is to compute a such that |ζ(s) − a| < ε. This is a very complicated
+project. We have to answer many questions: Is this calculation possible? How many
+terms of the Riemann Siegel development will be necessary? How can we calculate these
+terms? How to take into account all the errors in the necessary operations?
+   Knuth [6, Section 4.2.2 Accuracy of Floating Point Arithmetic, p. 229] observes: Many
+serious mathematicians have attempted to analyze a sequence of floating point opera-
+tions rigorously, but have found the task so formidable that they have tried to be content
+with plausibility arguments instead. But in modern times, libraries for arbitrary-precision
+floating-point arithmetic have appeared such as mpmath [5]. At any moment in the com-
+putation we can increase the number of digits in which we operate, so that the result has
+the desired approximation.
+   This is not the first implementation. Notable is the one by Jerry B. Keiper in Math-
+ematica. This computes zeta at any point and to a given precision, but it is not docu-
+mented. Comparison with our implementation shows that it is very reliable. In fact we
+use it as a check of our computations. Many implementations are based on the explicit
+bounds given by W. Gabcke, but they are limite to the critical line.
+   This paper was written for my use in the implementation for mpmath. This is free and
+open source and included in Sage [8]. Its publication would require many checks, and
+proofs that are not included. For example the Technical lemmas in Section 3.10 are only
+checked by means of convincing plots. If not a human readable proof I expect they will
+be able to be proved by means of the Maximal slope principle as described in [3].
+   I would like to add that for the first time I proof the limits of the Riemann Siegel
+development. For example it is shown that for t ∈ R we can compute ζ( 21 + it) with any
+error greater than e−2t/π , see Section 3.3.
+   At that time (October 2009) it was clear that the implementation gave correct values.
+But at the same time I knew that this work was not ready for publication. Its subject,
+its length, that I had not sufficiently tested each formula, and that some inequalities were
+not proven (although as I said I do not think these proofs are a real problem), all this
+                         HIGH PRECISION COMPUTATION OF ZETA                             3
+
+made me abandon the purpose of publishing it, its objective, was completed with the
+publication of my implementation for the computation of zeta.
+  Nevertheless, I put references in my code to this paper. Since this code is open some
+people ask me for a copy of this paper. So, without any revision I put it on arXiv now. I
+would be grateful to anyone who has any comments to communicate them to me in order
+to improve this paper.
+  I do not want to end this introduction without mentioning the problem detected in
+the usual implementation of the product of complex numbers. See Section 2.6 where I
+indicate what a good definition should fulfill.
+
+              2. Multiple Precision Floating Point Arithmetic.
+   We will describe an idealized system of Multiple Precision Floating Point Arithmetic
+( MPFP ). In practice the program described here has been implemented in Python using
+the mpmath library for MPFP.
+
+2.1. Representable numbers. Dyadic numbers are those of the form ± m · 2e where
+m ∈ N and e ∈ Z. Representable numbers are dyadic numbers and 0.
+   We assume that the system has an internal representation for each representable num-
+ber. This is clearly not true, but we will assume that in practice the numbers appearing
+in a given computation are implementable on the computer. Therefore we do not consider
+overflow on exponents and/or mantissa.
+   Any dyadic number x = ± A · 2E can be put in a unique way in a normalized form
+± m · 2e where m is odd. If 2d−1 ≤ m < 2d , the dyadic expansion of m has d digits and
+we say that d =: bc(x) (bit count of x). So
+(1)                                  m < 2 bc(x) ≤ 2m.
+
+2.2. Rounding. Given a dyadic number x and a natural number d we define the rounded
+version of x, denoted by ◦(x, d) ( or ◦d (x) ):
+  To define it we observe that given m and 2f with f ∈ N, by a modified division
+algorithm, there exists a representation
+(2)                          m = q · 2f ± r,      0 ≤ r ≤ 2f −1 .
+This representation is unique, except when r = 2f −1 in which case there are two. To get
+a unique representation we “round to even”, that is we take the only representation with
+q even.
+  Then we can define the rounded version x′ = ◦(x, d). We define x′ = x if bc(x) ≤ d.
+In the other case we assume that x = ± m · 2e is the normalized representation of x, and
+take the unique representation (2) with
+(3)                  m = q · 2bc(x)−d ± r      and 0 ≤ r ≤ 2bc(x)−d−1 .
+In this case we define
+(4)                               ◦ (x, d) = ± q · 2bc(x)−d+e
+where the sign is the same as that of x.
+  When x = 0 we define ◦(x, d) = 0.
+  We always have the important relation
+(5)                      ◦ (x, d) = x(1 + η1 )     with |η1 | ≤ 2−d .
+4                                           ARIAS DE REYNA
+
+When either x = 0 or bc(x) ≤ d this is trivial. In the other case we have
+
+    |x − ◦(x.d)| = |m · 2e − q · 2bc(x)−d+e | =
+                         |(q · 2bc(x)−d ± r) · 2e − q · 2bc(x)−d+e | = |r · 2e | ≤
+                                                             ≤ 2bc(x)−d−1 2e ≤ 2m · 2e−d−1 = |x|2−d
+which is equivalent to (5).
+
+  The “round to even” of x to d bits ◦(x, d) can be seen as the truncation of the dyadic
+expansion of x. If x = ± m · 2e and we expand m in base 2
+                                     m = ε1 ε2 · · · εd εd+1 · · · εbc(x)
+then
+                         q = ε1 ε2 · · · εd or q = ε1 ε2 · · · εd + 1.
+The 1 has to be included if εd+1 = 1, except in the case that all the other digits εj for
+j ≥ d + 1 are equal to 0 and εd = 0.
+  It is easy to extend the definition of ◦(x, d) to the case of an arbitrary real x, not
+necessarily a dyadic number. The relation (5) is also true in this more general setting.
+2.3. Working Precision and Elementary Operations. In an MPFP system there is
+a variable ( mp.prec in mpmath ) that we can set equal to any natural number ≥ 1. The
+value d of this variable is called working precision. The system works as a floating point
+system with precision equal to d.
+  When we operate with representable numbers x and y the result is as if we operate
+with ◦d (x) and ◦d (y). So if we put
+                     z = x + y,       z = x - y,         z = x * y,         z = x / y
+the computer will put in z the representable numbers
+    z = ◦d (◦d (x) + ◦d (y)),    z = ◦d (◦d (x) − ◦d (y)),
+                                                   z = ◦d (◦d (x) · ◦d (y)),    z = ◦d (◦d (x)/ ◦d (y)).
+This is in accord with the IEEE standard requirement that the result of addition, sub-
+traction, multiplication and division must be computed exactly, and then rounded to the
+nearest floating-point number ( using round to even ).
+  ( Observe that in the case of division, in general, ◦d (x)/ ◦d (y) is not dyadic, but we
+have defined ◦d (x) even for any real number x. )
+  The elementary operations are performed in two steps: first the numbers x and y are
+rounded and then the operation is performed. Since the first rounding step introduces
+truncation errors we shall introduce in our algorithms fictitious steps to take account of
+these truncation errors.
+  So we shall put instead of z = x + y
+                                mp.prec=d
+(6)                             x1 = round(x,d); y1 = round(y,d)
+                                z = x1 + y1 .
+We will also use x1=round(x) understanding that, if not explicit, d is the actual value of
+the working precision.
+                         HIGH PRECISION COMPUTATION OF ZETA                                5
+
+  We shall say that x is rounded if bc(x) ≤ d where d is the working precision. So x is
+rounded if and only if x = ◦d (x).
+  By (5) IEEE standard requirement implies the following Proposition.
+Proposition 1. Let x and y be rounded real numbers. Then there exist real numbers η1
+such that
+                 x ⊕ y = (x + y)(1 + η1 ),                              |η1 | ≤ 2−d
+                 x ⊖ y = (x − y)(1 + η1 ),                              |η1 | ≤ 2−d
+                 x ⊗ y = xy(1 + η1 ),                                   |η1 | ≤ 2−d ,
+and if y 6= 0
+                            x
+(7)                 x⊘y =     (1 + η1 ),                             |η1 | ≤ 2−d ,
+                            y
+2.4. Notation ηk . Due to (5) in the study of the computation errors there will frequently
+appear products of the form
+                          k
+                          Y
+(8)              1 + ηk =   (1 + ξj )         where for each j,         |ξj | ≤ 2−d .
+                           j=1
+
+We will always use the notation 1 + ηk to denote such a product of k factors. So, two
+instances of ηk do not represent the same number, even when they are part of the same
+formula. This poses no problem since we are only interested in the bound of the absolute
+value of these η numbers.
+   So, with this notation we have the following very useful relation
+(9)                              (1 + ηr )(1 + ηs ) = (1 + ηr+s ).
+  The following Lemma ( an expanded version of one given by Wilkinson [9, p. 19] ) gives
+us an adequate bound for ηr .
+Lemma 2. Let r and d be natural numbers such that r · 2−d ≤ 0.1. Assume that for some
+complex numbers ξj we have
+                       Yr
+              1 + ηr =     (1 + ξj )  with |ξj | ≤ 2−d for 1 ≤ j ≤ r.
+                          j=1
+
+Then we will have
+(10)                                  |ηr | ≤ 1.06 · r · 2−d .
+Proof. First we assume that ξj > 0 for each j. Then ηr > 0. Putting x = 2−d , since
+ r
+    rj
+ j
+     ≤ j! , we have
+                             r  
+                r
+                           X     r j                rx r 2 x2          r n−1xn−1 
+   ηr ≤ (1 + x) − 1 = rx +           x ≤ rx + rx         +        +···              ≤
+                            j=2
+                                 j                   2!      3!             n!
+                             erx − 1             e0.1 − 1 
+                    ≤ rx 1 +            ≤ rx 1 +                ≤ rx · 1.0525855 ≤ 1.06 r x.
+                                 2                      2
+Now in the general case we have
+                                Y r                     X
+                           ηr =     (1 + ξj ) − 1 =             ξJ
+                                   j=1                  J⊂{1,2,...,r}
+6                                                      ARIAS DE REYNA
+
+whereQthe sum extends over all non-empty subsets J ⊂ {1, 2, . . . , r}, and we define
+ξJ = j∈J ξj .
+  Therefore
+                               X             r
+                                             Y
+                     |ηr | ≤         |ξJ | =   (1 + |ξj |) − 1.
+                                                J⊂{1,2,...,r}       j=1
+                  −d
+Since |ξj | ≤ 2            for all j the conditions of the previous case are satisfied so that as before
+we get
+                                                        |ηr | ≤ 1.06 r x.                               
+   For example, with the notations here introduced, the code in (6) corresponds with the
+following bounds
+                       x1 = x(1 + η1 ),            y1 = y(1 + η1 ),           z = (x1 + y1 )(1 + η1 )
+so that z = x(1 + η2 ) + y(1 + η2 ). Observe that this is not equal to z = (x + y)(1 + η2 ),
+since η2 is a different constant in each case.
+Lemma 3. A factor of the form (1 + η1 )−1 can be written as (1 + η2 ).
+Proof. Define ξ by 1 + ξ = (1 + η1 )−1/2 ( the value given by Newton series ). We must
+show that |ξ| ≤ 2−d .
+  By definition
+                                      X ∞        
+                                             −1/2 n
+                                 ξ=                 η1
+                                       n=1
+                                               n
+so that
+              ∞ 
+              X                                 X∞             
+                 −1/2                                     n −1/2
+      |ξ| ≤                          2   −dn
+                                               =     (−1)         2−dn = (1 − 2−d )−1/2 − 1 < 2−d .     
+              n=1
+                              n                  n=1
+                                                             n
+
+Lemma 4. Let d′ > d ≥ 1. Let A = (1 + ηn′ ) be a factor associated to the working
+precision d′ . If we change the working precision to d, then A−1 = (1 + ηn ) where ηn is
+relative to the new working precision.
+Proof. We know that A = (1 + η1′ ) · · · (1 + η1′ ). It is clear that we only need to consider
+the case n = 1. Let us define ξ such that (1 + ξ) = (1 + η1′ )−1 . Then
+                                                                      η1′       |η1′ |
+                                  |ξ| = |(1 + η1′ )−1 − 1| =                ≤            .
+                                                                    1 + η1′   1 − |η1′ |
+                       ′
+Since |η1′ | ≤ 2−d ≤ 2−1 we get
+                                                                          ′
+                                               |ξ| ≤ 2|η1′ | ≤ 2 × 2−d ≤ 2−d .
+                                                                                                        
+
+2.5. Complex Numbers. In an MPFP system a representable complex number a is
+given by a pair of representable real numbers a = x + iy. ( Here the symbol + is not an
+operation but a convenient way of representing the pair. )
+   We define ◦d (a) := ◦d (x) + i ◦d (y).
+Proposition 5. Let a be a complex number. Then if a′ = ◦d (a), we have a′ = a(1 + η1 ),
+where η1 denotes a complex number with |η1 | ≤ 2−d .
+                          HIGH PRECISION COMPUTATION OF ZETA                                 7
+
+Proof. We may assume that a 6= 0 ( if a = 0 then also its truncation is 0 and the claim is
+trivial ).
+   Let a = x + iy and a′ = ◦d (a) = x′ + iy ′ . Then there exist real numbers ε and δ with
+|ε| ≤ 2−d and |δ| ≤ 2−d such that x′ = x(1 + ε) and y ′ = y(1 + δ). Then we will have
+             ′     ′    ′
+                                                        εx + iδy 
+            a = x + iy = x + iy + εx + iδy = a 1 +                  = a(1 + η1 )
+                                                          x + iy
+and
+                       εx + iδy   (ε2 x2 + δ 2 y 2 )1/2   2−d (x2 + y 2)1/2
+             |η1 | =            =                       ≤                   ≤ 2−d .          
+                        x + iy      (x2 + y 2 )1/2         (x2 + y 2 )1/2
+  In the sequel we will use ⊕, ⊖, ⊗ and ⊘ to denote the operations performed in the
+MPFP system. For complex numbers these operations are defined in terms of operations
+on real numbers in the following way:
+  (x + iy) ⊕ (u + iv) := x ⊕ u + iy ⊕ v,  (x + iy) ⊖ (u + iv) := x ⊖ u + iy ⊖ v,
+                                                        
+            (x + iy) ⊗ (u + iv) := (x ⊗ u) ⊖ (y ⊗ v) + i (x ⊗ v) ⊕ (y ⊗ u) ,
+                        (x + iy) ⊘ (u + iv) = ((x + iy) ⊗ (u − iv)) ⊘ ((u ⊗ u) ⊕ (v ⊗ v)).
+Proposition 6. Let a and b be rounded complex numbers. Then there exist complex
+numbers η1 such that
+(11)             a ⊕ b = (a + b)(1 + η1 ),                           |η1 | ≤ 2−d
+(12)             a ⊖ b = (a − b)(1 + η1 ),                          |η1 | ≤ 2−d .
+Proof. Since the two assertions are similar we only prove the first one. If a + b = 0 there
+is nothing to prove, since in this case a ⊕ b = 0.
+   Let a = x + iy and b = u + iv. Since we assume that a and b are rounded, there exist
+ε and δ ∈ R with |ε|, |δ| ≤ 2−d and such that
+  a ⊕ b = x ⊕ u + iy ⊕ v = (x + u)(1 + ε) + i(y + v)(1 + δ) =
+                                               ε(x + u) + iδ(y + v) 
+                                = (a + b) 1 +                          = (a + b)(1 + η)
+                                                 (x + u) + i(u + v)
+and
+                                    ε2 (x + u)2 + δ 2 (y + v)2
+                           |η|2 =             2            2
+                                                               ≤ 2−2d .                      
+                                       (x + y) + (y + v)
+Proposition 7. Let x be a real and a a complex number, both rounded. Then we have
+(13)             x ⊗ a = xa(1 + η1 ),                     a ⊗ x = ax(1 + η1 ).
+If a and b are rounded complex numbers, then
+(14)                                   a ⊗ b = ab(1 + η3 ).
+Proof. To prove the first assertion we may assume that a 6= 0. By Proposition 1 we have
+numbers ε and δ of absolute value less than or equal to 2−d such that
+  x ⊗ a = x ⊗ (u + iv) = x ⊗ u + ix ⊗ v = xu(1 + ε) + ixv(1 + δ) =
+                                                            εu + iδv 
+                                                   = xa 1 +             = xa(1 + η1 )
+                                                              (u + iv)
+8                                              ARIAS DE REYNA
+
+and
+                                     ǫ2 u2 + δ 2 v 2
+                                         |η1 |2 =    ≤ 2−2d .
+                                        u2 + v 2
+  Now we consider the case of two complex numbers a = x + iy and b = u + iv. As usual
+we may assume that ab 6= 0. By the definition of a ⊗ b we will have
+                                                  
+                      a ⊗ b = x ⊗ (u + iv)} ⊕ y ⊗ (−v + iu)}
+so that by the above results there exist complex numbers δ, ξ and η of absolute value less
+than 2−d such that
+
+    a ⊗ b = (x(u + iv)(1 + δ)) ⊕ (y(−v + iu)(1 + ξ)) =
+                    = {x(u + iv)(1 + δ) + y(−v + iu)(1 + ξ)}(1 + η) =
+                δx(u + iv) + ξy(−v + iu)                 δx + iξy 
+          ab 1 +                           (1 + η) = ab 1 +            (1 + η) =
+                            ab                                  a
+                                                                   = ab(1 + λ)(1 + η)
+where by the Schwarz inequality
+                                 (|δ|2 + |ξ|2)1/2 |a| √ −d
+                                    |λ| ≤            ≤ 22
+                                         |a|
+                                                        √
+Now define µ such that 1 + µ = (1 + λ)1/2 . Since |λ| ≤ 2 2−d ≤ 2−1/2 , we can take
+                             X∞                 X∞    
+                                   1/2 n              1/2 n−1
+                        µ=              λ =λ              λ
+                             n=1
+                                    n             n=1
+                                                       n
+
+so that
+                                        ∞ 
+                                        X      
+                          √                 1/2
+                  |µ| ≤       22   −d
+                                                    2−(n−1)/2 ≤ 0.917608 2−d < 2−d .
+                                        n=1
+                                               n
+It follows that
+                          (1 + λ)(1 + η) = (1 + µ)2 (1 + η) = (1 + η3 )
+since |µ| and |η| ≤ 2−d .                                                               
+
+2.6. Problem with the definition of the product. So, for rounded real numbers x
+and y we have x ⊗ y = (xy)(1 + η1 ), but for complex numbers we only have a ⊗ b =
+(ab)(1 + η3 ). This problem is due to the definition of the product:
+                                                          
+              (x + iy) ⊗ (u + iv) := (x ⊗ u) ⊖ (y ⊗ v) + i (x ⊗ v) ⊕ (y ⊗ u) .
+  In particular this does not follows the IEEE standard. The result of a multiplication
+must be as if computed exactly and then rounded. In this vein we we would define
+a ⊗ b = ◦(ab). Then by Proposition 5 we would get
+                     a ⊗ b = ab(1 + η1 ),             ( not true, but desirable ).
+  It would be desirable to implement the product of complex numbers satisfying this
+desideratum.
+                            HIGH PRECISION COMPUTATION OF ZETA                             9
+
+2.7. Turing notation. Let A be a complex number and ε > 0. We denote by A + O∗ (ε)
+a representable number a such that |a − A| < ε. In pseudocode we will write
+(15)                                  a = A + Turing(eps)
+to indicate that we have applied an algorithm to compute A with an error less than eps.
+In this paper we frequently deal with the problem of computing A + O∗ (ε) where A is a
+given real or complex number.
+2.8. Well implemented functions. We will say that a function f (x) is well imple-
+mented in a domain Ω if for each representable number x ∈ Ω and with a working precision
+equal to d the code u = f(x) gives us a representable number such that |f (x) − u| ≤ 2−d .
+  In mpmath we have the well implemented functions log, exp, sqrt, sin, cos in the
+ranges where we have to make use of them.
+2.9. Simple Bounds. Sometimes we need a simple bound of a representable number.
+In mpmath we can get it easily with the function mag. For a 6= 0 real the code b=mag(a)
+gives us an integer b such that 2b−1 ≤ |a| < 2b . For a complex a we will have |a| < 2b , it
+is not guaranteed that b is an optimal bound, but it will never be too large by more than
+2.
+
+                           3. The Riemann-Siegel procedure.
+  As explained in [1] the computation of ζ(s) or Z(t) is reduced to the computation of
+the integral R(s) with t := Im s > 01. So we want to compute R(s) + O∗ (ε). That is we
+want to determine a dyadic number that approximates R(s) with an error less than ε.
+  The data are: three dyadic numbers σ = Re s, t = Im s and ε. We assume that t is
+sufficiently large and positive. We also assume that 0 < ε < 1. (TO DO Complete this).
+  In practice we will always take ε = 2−d where d is the working precision wpinitial at
+the moment we ask for the value of R(s).
+  The program starts copying the value of the working precision in the variable wpinitial
+= mp.prec.                                                                         p
+  With these data    we obtain  the numbers  defined in [1, equation  (5)]: a  =    t/2π,
+N = ⌊a⌋ and p = 1 − 2(a − N) . (Observe that N is numerically well defined since t is
+a dyadic number.) We also compute aσ .
+3.1. End of Computation. By the Riemann-Siegel formula
+                       XN
+                           1                   XK
+                                                    Ck (q)        
+                                     N −1   −σ
+               R (s) =        + (−1)      Ua               + RS K
+                       n=1
+                           ns                   k=0
+                                                     ak
+where N and K are adequately chosen integers and RSK is the error term.
+   Roughly the procedure consist in determining a simple bound A1 such that aσ ≥ A1 >
+0, and then compute the two numbers
+                    N
+                    X                                   K
+                                                        X
+                      1                                   Ck (q)
+(16)        S1 :=        s
+                           + O∗ (ε/6),          S2 :=              + RSK + O∗ (A1 ε/3).
+                    n=1
+                        n                               k=0
+                                                              ak
+Once computed these numbers we obtain a simple bound A2 > |S2 | and then compute
+(17)                            S3 := (−1)N −1 Ua−σ + O∗ (ε/3A2).
+  1For notations not explained here, see [1].
+ 10                                              ARIAS DE REYNA
+
+ Finally we end the computation with the code:
+
+
+
+                                        End of computation
+1 (* we have computed           S1, S2, S3     *)
+
+2 mp.prec = 15
+3 absS1 = abs(S1); absS2 = abs(S2*S3)
+4 d = max( 6, d0 + mag( 6 * (3 * absS1 + 7 * absS2) ) )
+5 mp.prec = d
+6 S1’ = round(S1); S2’ = round(S2); S3’ = round(S3)
+7 R = S1’ + ( S3’ * S2’ )
+8 return R
+
+
+    In the first four lines of this code we compute the precision d at which we make the
+ next computation. Of course the computation of this precision is done only to 15 digits
+ of precision. This explain the second line. Lines 6 and 7 are not real. In the true code
+ we will only write R = S1 + ( S3 * S2 ), but according with the IEEE standard this
+ is equivalent to first a rounding (line 6), the computation and then a final rounding.
+    We have to show that R = R(s) + O∗ (ε). First observe that by (16), (17), the fact
+ that |U| ≤ 1, and the Riemann Siegel formula [1, (4)] we have
+
+                     N
+                     X 1
+      S1 + S3 S2 =              + O∗ (ε/6)+
+                     n=1
+                           ns
+                                              XK
+                      N −1   −σ  ∗               Ck (q)
+                + (−1)      Ua + O (ε/3A2 ) {        k
+                                                         + RSK + O∗ (A1 ε/3) =
+                                              k=0
+                                                   a
+                                      = R(s) + O∗ (ε/6) + O∗ (ε/3) + O∗ (ε/3) = R(s) + O∗ (5ε/6).
+
+    Since d ≥ 6 we have 6 · 2−d < 0.1 so that |ηr | ≤ 1.06 · r · 2−d for 1 ≤ r ≤ 6 by Lemma
+ 2. Therefore
+                                         5ε
+      |S1′ ⊕ (S3′ ⊗ S2′ ) − R(s)| ≤         + |S1′ ⊕ (S3′ ⊗ S2′ ) − (S1 + S2 S3 )| =
+                                         6
+                                    5ε
+                                =      + |S1′ ⊕ (S3′ S2′ )(1 + η3 ) − (S1 + S2 S3 )| =
+                                    6
+                           5ε
+                       =      + |(S1′ + (S3′ S2′ )(1 + η3 ))(1 + η1 ) − (S1 + S2 S3 )| =
+                           6
+             5ε
+         =      + |(S1 (1 + η1 ) + (S3 S2 )(1 + η1 )(1 + η1 )(1 + η3 ))(1 + η1 ) − (S1 + S2 S3 )| =
+             6
+                          5ε
+                       =     + |(S1 (1 + η2 ) + (S3 S2 )(1 + η6 ) − (S1 + S2 S3 )| =
+                           6
+                                          5ε                          5ε
+                                             + |η2 S1 + η6 S2 S3 | ≤     + 2−d (3|S1 | + 7|S2 S3 |) < ε
+                                           6                          6
+ since the election of d implies that 2−d (3|S1| + 7|S2 S3 |) < 6ε .
+    Define ε1 := ε/6 and ε2 := A1 ε/3.
+                         HIGH PRECISION COMPUTATION OF ZETA                                     11
+
+3.2. Number of terms in the Riemann-Siegel Correction. The main remaining
+problem is to compute the Riemann-Siegel sum
+                                       K
+                                       X Ck (p)
+(18)                                                + RSK + O∗ (ε2 ).
+                                       k=0
+                                              ak
+In principle K could be any natural number. The problem is that we do not know how
+to compute the rest RSK ; we only have bounds. So we must choose K in such a way
+that the absolute value of RSK is small.
+  We have better bounds for the terms of the sum in (18) than for the rest, so that as in
+many similar situations, it is advantageous to choose 0 < L < K and to put
+                   K
+                   X                               L−1
+                                                   X                 K
+                                                                     X
+                     Ck (p)                            Ck (p)          Ck (p)
+                                      + RSK =                   +                  + RSK
+                   k=0
+                            ak                     k=0
+                                                          ak         k=L
+                                                                            ak
+and find a bound of the new rest
+                                             K
+                                             X Ck (p)
+                                                          + RSK .
+                                             k=L
+                                                    ak
+In this way we will get almost the same result as by applying the usual rule of thumb:
+the error is of the order of magnitude of the first term omitted.
+  This is the content of the following Theorem.
+Theorem 8. Let L ≥ 1 be an integer such that
+                                                   Γ(L/2)
+(19)                                          3c          < ε2
+                                                    (ba)L
+where b = b(σ) and c = c(σ) are defined in [1, Theorem 4.1, (4.2)]. Assume also that
+                               8       4t
+(20)                3L + 4 < a2 =            and 3L + 2 + σ ≥ 0.
+                              25      25π
+Then with an adequate choice of K we will have
+                   K
+                   X                                           L−1
+                                                               X
+                     Ck (p)                         ∗              Ck (p)
+                                      + RSK + O (ε2 ) =                     + O∗ (ε2 /2)
+                         ak                                            ak
+                   k=0                                         k=0
+
+in the sense that every solution to the problem in the right hand side will be a solution of
+the problem in the left hand side.
+Proof. Assume we have L satisfying the conditions (19) and (20). Taking K = 3L + 4 we
+have
+                  K
+                 X Ck (p)             L−1
+                                      X             K
+                                          Ck (p) X Ck (p)
+                       k
+                           +  RS K  =        k
+                                                +         k
+                                                             + RSK
+                 k=0
+                      a               k=0
+                                           a       k=L
+                                                         a
+and by Theorems 4.1 and 4.2 of [1] we will have ( since 3L + 4 + σ ≥ 2, Theorem 4.2 of
+[1] applies )
+                      K
+                      X                                  K
+                                                         X
+                        Ck (p)                             Γ(k/2)                Γ((K + 1)/2)
+               T :=                     + RSK ≤ c                       + c1
+                      k=L
+                                 ak                      k=L
+                                                               (ba)k               (b1 a)K+1
+where b, c, b1 and c1 are the coefficients appearing in Theorems 4.1 and 4.2 of [1] ( recall
+that they depend on σ ).
+12                                     ARIAS DE REYNA
+                                             p
+  For x ≥ 1 we have Γ((x + 1)/2) ≤ Γ(x/2) x/2. Observe also that b ≥ 2. Therefore
+the quotient of two consecutive terms of the first sum is
+                         p         p         p
+         Γ((k + 1)/2)      k/2       K/2        (3L + 4)/2    1  4 2 1/2 1
+                      ≤         ≤         =                <       a      ≤ .
+           baΓ(k/2)        ba       ba              ba       ba 25         5
+Then we get
+                      Γ(L/2)       1   1           1   c1 (b/b1 )K+1 
+                 T ≤c           1 + + 2 + · · · + K−L +                .
+                       (ba)L        5 5           5      c 5K−L+1
+                                      √         √
+  Since c1 /c ≤√0.5(0.9)√⌈−σ⌉ /(2−σ /π 2) ≤ π/ 2 ≈ 2.22144 for σ < 0 and c1 /c =
+(23σ/2 /7)/(9σ /π 2) ≤ π 2/7 ≈ 0.634698 for σ > 0 we will have (for L ≥ 1)
+           c1 (b/b1 )K+1        (2.26 ∗ 1.1)K+1        (2.26 ∗ 1.1)3L+5
+                         ≤ 2.23                 = 2.23                  < 0.04165.
+            c 5K−L+1                5K−L+1                  52L+5
+It follows that
+                      K−1
+                      X Ck (p)               Γ(L/2)
+                            k
+                                 + RSK ≤ c          (5/4 + 0.05) < ε2 /2.                     
+                      k=L
+                           a                  (ba)L
+
+3.3. What precision may we get? Proposition 8 determines what precision we may
+get with the Riemann-Siegel expansion. We will speak about the computation of R(σ+it)
+but the considerations extends to the zeta function. We shall consider σ fixed and t ≫ 1.
+                                σ
+  We will choose A1 := 12 2mag(a ) ≤ aσ < 2A1 . Then ε2 := A1 ε/3 satisfies
+                                       εaσ           εaσ
+(21)                                       < ε2 ≤          .
+                                         6             3
+                                                         x
+For r not too small, the minimum value  p of Γ(x)/r          is approximately taken at the point
+                                                  −r
+x = r, and is approximately equal to 2π/r e . Then we will get a value of L satisfying
+(19) if
+                                    p              2 2       ε2
+                                       2π/b2 a2 e−b a <
+                                                             3c
+Here b and c are functions of σ ( determined in [1, (26)] ). Since we assume a big, there
+will be a value of L satisfying the above condition if
+                                           b2  εaσ
+                                      exp − t <
+                                             2π         18c
+                                                                √
+   For example in the case of σ = 1/2, b = 2, c = 3/π 2, we can assume aσ > 18c and
+the above condition is implied by e−2t/π < ε.
+   Thus we can compute ζ( 12 + it) with error less than ε by the Riemann-Siegel formula
+                                                                     2
+if e−2t/π < ε. In other words we can get d binary digits if π log      2
+                                                                         t > d.
+   Since the Riemann-Siegel method is only useful for t big ( in other case there are better
+                                                                                        2
+methods ) in practice it is difficult to imagine a situation where the condition π log    2
+                                                                                            t>d
+will be a real problem.
+   There is other problem that is more important. If we want to compute ζ(s) with
+d ∼ t digits, then the number L is big. This implies that a large number of terms of the
+Riemann-Siegel corrections must be computed, and these terms are difficult to compute.
+In condition (20) we see that the error in the Riemann-Siegel formula is small even when
+L ∼ t. The problem will be that we have to compute so many terms of the expansion
+that the advantage over Mac-Laurin formula will not be clear in these cases.
+                                HIGH PRECISION COMPUTATION OF ZETA                                  13
+
+    In fact in Proposition 16 we shall need to substitute the first condition in (20) by
+                                              2a2     t
+  (22)                                       3L < =     .
+                                               25   25π
+  By the above considerations it is clear that this is a very modest restriction.
+                     P
+  3.4. How to get N               ∗
+                        n=1 an + O (ε). We may not assume that the law x⊕y is commutative
+  or associative. ( In fact the usual operations defined on computers are commutative but
+  not associative ( see Knuth [6] ) ). But for convenience we will use the notation
+             n
+             M
+                   xj = (x1 ⊕ x2 ⊕ · · · ⊕ xn ) = (· · · ((x1 ⊕ x2 ) ⊕ x3 ) ⊕ · · · ⊕ xn−1 ) ⊕ xn
+             j=1
+
+  to denote the computed sum when the additions takes place in the order in which they
+  are written.
+    The following Proposition can be found in [9], and can be proved easily by induction.
+  Proposition 9. Let xk be rounded real or complex numbers, then
+  (23)          x1 ⊕ x2 ⊕ · · · ⊕ xn = x1 (1 + ηn ) + x2 (1 + ηn−1 ) + · · · + xn (1 + η1 ).
+    Note that the error obtained is dependent on the order of summation. The upper
+  bound for the error is smallest if the terms are added in order of increasing absolute
+  magnitude since then the largest factor (1 + ηn ) is associated with the smallest xi .
+    Assume that we want to compute
+                                                  N
+                                                  X
+  (24)                                     S :=         an + O∗ (ε).
+                                                  n=1
+
+  We will assume that for each δ > 0 and n ≤ N we know how to get an + O∗ (δ), and that
+  we know a bound A such that |an | ≤ A for each n ≤ N.
+    Then we will use the following procedure
+
+                                                              PN            ∗
+                       Program to compute                         n=1 an + O (ε)
+1 if N * A < eps:
+2     return 0
+
+3 delta = eps/(2*N)
+4 v={}
+5 for n in range(1,N+1):
+6     v[n]=a[n]+Turing(delta)
+
+7 mp.prec = 15
+8 d= max( mag(10*(N+1)), mag(2.2*A*(N+3)**2 / eps) ) + 1
+9 mp.prec = d
+
+10 sum = 0
+11 for n in range(1, N+1):
+12     sum = sum + v[n]
+13 return sum
+14                                         ARIAS DE REYNA
+
+Proof of the correctness of the algorithm. It is clear that if NA < ε, then 0 is a repre-
+                           P
+sentable number and 0 − N     n=1 an < ε. This explains line 1–2. If we pass this line then
+NA ≥ ε, therefore in what follows A > δ.
+  In lines 3–6 we get representable numbers vn such that |vn − an | < ε/2N, and by
+assumption we know how to find these numbers. Then we can put vn = an + αn with
+|αn | ≤ δ
+  In line 7–9 we fix the working precision to a number d such that
+                                             2.2 A(N + 3)2
+                           10(N + 1) < 2d ,                  < 2d .
+                                                    ε
+(The +1 in line 8 guarantees that we get these inequalities even when we take account of
+the factor (1 + η4 ) ≤ 2 that appears when we perform the computation 2.2*A*(N+3)**2
+/ eps.)
+  In line 10–13 observe that sum is always rounded, so by Proposition 9 we will get at
+the end of the for loop
+       sum = v1′ (1 + ηN ) + v2′ (1 + ηN −1 ) + · · · + vn′ (1 + η1 )
+            = v1 (1 + ηN +1 ) + v2 (1 + ηN ) + · · · + vN (1 + η2 )
+            = (a1 + α1 )(1 + ηN +1 ) + (a2 + α2 )(1 + ηN ) + · · · + (aN + αN )(1 + η2 )
+so that, by Lemma 2,
+                           X            N
+                                        X                         N
+                                                                  X +1
+                   sum −         an ≤         |an ηN −n+2 | + δ          |1 + ηn | ≤
+                           n=1          n=1                       n=2
+                                                    N(3 + N) −d
+                                 ≤ (A + δ) ∗ 1.06 ·         2 + Nδ <
+                                                        2
+                                   2.2A(N + 3)2 2−d ε
+                                 <                   + < ε.                          
+                                           2            2
+   To finish we mention again that when computing a sum we should try to sum the terms
+in increasing order of their absolute values.
+3.5. Computing the Riemann-Siegel sum. We will compute the sum
+                                              L−1
+                                              X   Ck (p)
+                                 rssum :=            k
+                                                         + O∗ (ε2 /2).
+                                              k=0
+                                                   a
+In Theorem 8 we have seen that the terms of this sum are mainly decreasing. So we will
+compute the sum in the form
+                                           L
+                                           X CL−k (p)
+(25)                             rssum =                   + O∗ (ε2 /2).
+                                           k=1
+                                                    aL−k
+By Theorem [1, Theorem 2, (29)] and Theorem 8 we know that the terms of this sum are
+bounded by cΓ(k/2)/(ba)k for k ≥ 1 so that they are bounded by
+                                             √
+(26)                            rsbound := c π/ba.
+So, applying the procedure of Section 3.4 we will have to solve the problem
+                                      Ck (p)                       ε2
+(27)                   term[k] :=        k
+                                             + O∗ (ε3 ) where ε3 =    .
+                                       a                           4L
+                          HIGH PRECISION COMPUTATION OF ZETA                            15
+
+and perform the summation with precision
+                          n                   4.4c√π            o
+                                                               2
+(28)        wprssum = max mag(10(L + 1)), mag          (L + 3)      + 1.
+                                                 ε2 ba
+
+3.6. Computing term[k]. By [1, equation (39)]
+
+                          Ck (p)      1     X  π j (k)
+                                           ⌊3k/2⌋
+
+(29)                             =                  dj F (3k−2j) (p)
+                           ak      (π 2 a)k j=0 2i
+
+   In the proof of Proposition 6 in [1] we obtained bounds for the terms of the sum in
+(29) that were increasing. So, we will sum in the indicated order. By computing the
+maximum of these bounds we obtained in [1, Proposition 6] a bound Tk /ak for all the
+terms of this sum.
+   With this bound we can apply the procedure given in Section 3.4. The sum has
+1 + ⌊3k/2⌋ ≤ 1 + 3k/2 terms. So we must compute each term with an error less than
+ε3 /(3k + 2). We prefer to compute a little more precise so that our epsilon does not
+depend on k. Since k ≤ L − 1 we have 3k + 2 ≤ 3L. So, we must solve the problem
+               (k)
+              tj                              π j d  (k)
+                                                                                 ε3
+                      ∗               (k)             j
+(30)             k
+                   + O  (ε 4 ) where tj   :=          2k
+                                                         F (3k−2j) (p),   ε4 =      .
+               a                              2i π                               3L
+  By the general result of Section 3.4 must compute the sum in (29) with a working
+precision equal to the least natural number d such that
+                                                       Tk            1
+                     2d > 10(3k/2 + 1),        2d > 2.2 k (3k/2 + 4)2 .
+                                                       a             ε3
+We have
+                        3k        3k          3L − 3       3(L + 2)
+                           +2<         +4≤           +4<            .
+                         2         2             2             2
+So the first condition on d is satisfied if we take d > mag(40(L + 2)).
+  For the second condition we have
+          Tk            1      9 (L + 2)2 A Γ(k + 12 )1/2 (L + 2)2 A Γ(k + 21 )1/2
+       2.2 k (3k/2 + 4)2 < 2.2                   √ k < 68                 √
+          a             ε3     4     ε3     (B1 a π)          ε3     (B1 a π)k
+So that we can take the precision as wpterm[k]
+                           n                    (L + 2)2 A Γ(k + 1 )1/2 o
+(31)     wpterm[k] = max mag(40(L + 2)), mag 68                  √2         .
+                                                     ε3     (B1 a π)k
+The reason for the choice of the two constant 40 and 68 will appear in Section 3.9. We
+shall compute wpterm[k] at the same time that we compute wptcoef[k] and these choices
+simplify the simultaneous computation.
+                                            p
+3.7. Computing a(1 + η1 ). Recall that a = t/2π. Given the value d of mp.prec
+we want to compute an approximate value a(1 + η1 ). This is achieved by the following
+procedure:
+    16                                          ARIAS DE REYNA
+
+                                     Computing a(1 + η1).
+1 def trunc_a(t):
+2          wp = mp.prec
+3          mp.prec=wp+2
+4          aa = sqrt(t/(2*pi))
+5          mp.prec=wp
+6          return(aa)
+
+         The value of the variable aa would be
+                         s                                    r
+                             t(1 + η1 )                         1 + η2
+                                        (1 + η1 )(1 + η1 ) = a         (1 + η1 ).
+                            2π(1 + η1 )                         1 + η1
+    ( Recall that each instance of η1 may represent a different number. ) Let d be the initial
+    value of BynaryPrec and d′ = d + 2 the actual value. Then we will have
+                                        X∞      
+                     p                       1/2 (n−1)                     ′
+                    | 1 + η1 − 1| = η1             η1     ≤ 0.585787 × 2−d
+                                        n=1
+                                              n
+                                        X∞        
+                         1                   −1/2 (n−1)                      ′
+                     √        − 1 = η1               η1     ≤ 0.828428 × 2−d
+                       1 + η1           n=1
+                                               n
+
+    so that aa = a(1 + ε) with
+                         0.586               0.829            1
+            |ε| < (1 +         × 2−d )2 (1 +       × 2−d )(1 + 2−d ) − 1 ≤ 0.984 × 2−d < 2−d
+                           4                   4              4
+    ( the factor 0.984 appears when we expand the products and substitute all the powers of
+    2−d by 2−d ).
+                                           (k)
+    3.8. Computing the quotients tj /ak +O∗ (ε4 ). We have to compute the powers of a−1 .
+                      (k)                                                         (k)
+    Then we multiply tj × (a−1 )k . In [1, Proposition 6] we have given a bound |tj | ≤ Tk .
+    We shall assume that we have computed
+                                                        (k)
+    (32)                               tcoef[k,j] = tj + O∗ (δk ).
+    Our problem is to determine to which precision we have to compute the powers a−k , how
+    to choose the numbers δk and which working precision to use in the computation of the
+              (k)
+    products tj × (a−1 )k .
+                                                              (k)
+    Proposition 10. In order to compute tv[k,j] = tj + O∗ (ε4 ) for 0 ≤ k < L, 0 ≤ j ≤
+    ⌊3k/2⌋ we determine for each k a working precision wptv[k] as the least natural number
+    d such that
+                             d                      d     LA(σ) Γ(k + 1/2)1/2
+    (33)                    2 > 10(2k + 3),        2 > 68             √       .
+                                                           ε4    (B1 a π)k
+                                          (k)
+    Also we compute tcoef[k,j] = tj +O∗ (ε4 ak /4) and then follows the following procedure:
+                                 HIGH PRECISION COMPUTATION OF ZETA                           17
+                                                                 (k)
+                  Computing the quotients                       tj /ak + O∗(ε4).
+1 # Computing the powers av[k] = a**(-k)
+2 mp.prec = wptv[0]+2
+3 a = trunc_a(t) # get an approximate value of a. See Section 3.6
+4 av = {}
+5 av[0] = 1
+6 av[1] = av[0]/a
+
+7 mp.prec = wptv[0]
+8 for k in range(2,L):
+9           av[k] = av[k-1] * av[1]
+
+10 # Computing the quotients
+11 tv = {}
+12 for k in range(0,L):
+13          mp.prec = wptv[k]
+14          for ell in range(0,3*k/2 + 1):
+15              tv[k,ell] = tcoef[k,ell]* av[k]
+                        p
+       Recall that a = a/2π. We want to compute it only once. Hence we assume that we
+     have computed it before with a greater precision than is needed. The variable a represents
+     this approximate value. So, a = a(1 + η1 ), where |η1 | ≤ 2−d−2 .
+                                          1
+       From lines 4–5 we get av[1] = a(1+η  1)
+                                               (1+η1 ) = a−1 (1+2η1 )(1+η1 ). When, in line 6 we
+     change the value of mp.prec to wptv[0], this inequality will become av[1] = a−1 (1 + η1 ).
+                        1+x/4
+     This is true since 1−x/4 < 1 + x for 0 < x < 1/2.
+       Then, in lines 6–8, we get av[k] = a−k (1 + η2k ).
+       In line 11 we change the working precision. We have wptv[0] ≥ wptv[k]. So the
+     new ηk are larger. Hence, in line 13 we get ( observe that the new working precision by
+     truncation introduces two factors (1 + η1 ) )
+                                    (k)     (k)                             (k)
+                     tv[k,j] = (tj + αj )a−k (1 + η2k+3 ) where |αj | ≤ δk .
+     We get the desired result (30) if
+                                      δk               Tk
+                                       k
+                                         (1 + η2k+3 ) + k η2k+3 < ε4 .
+                                      a                a
+     We take (2k + 3) · 2−dk < 0.1 so that Lemma 2 applies. It follows that |η2k+3 | < 1.06 ·
+     (2k + 3) · 2−dk < 1. Then the above condition is satisfied if we take
+                               ε4 ak         Tk                           ε4
+     (34)                 δk =         and    k
+                                                · 1.06 · (2k + 3) · 2−dk < .
+                                 4           a                            2
+     By the definition of Tk in [1, (58)] and (20) we have
+                  Tk+1
+                  ak+1
+                       (2k + 5)   (k + 1/2)1/2 2k + 5   5 L1/2  5
+                   Tk
+                                =                     ≤        ≤ (8/75)1/2 B2−1 < 1.
+                   ak
+                      (2k + 3)        B2 a     2k + 3   3 B2 a  3
+     It follows that the wptv[k] are decreasing with increasing k.
+        The second condition on dk in (34) is equivalent to
+                                          2.12(2k + 3)      Γ(k + 21 )1/2
+                                  2dk >                A(σ)
+                                              ak ε4             B2k
+18                                               ARIAS DE REYNA
+                                            √
+We have 2k + 3 ≤ 2L + 1 < 2L + 2 and B2 = B1 π, hence we can take
+                2.12(2k + 3)      Γ(k + 12 )1/2   4.24(L + 2)A(σ) Γ(k + 12 )1/2
+                             A(σ)               ≤                      √        ≤ 2dk
+                    ak ε4             B2k                ε4       (aB1 π)k
+If we compare this with the definition of wptcoef[k] in (38), we see that we can take dk
+equal to wptcoef[k].
+   Summing up we can take wptv[k] = wptcoef[k]. That is we compute with three or
+four more binary digits, saving to compute a new precision for each k.
+                                                (k)
+3.9. Computing tcoef[k,j] = tj + O∗ (δk ). By (30) we see that we can reduce the
+                                                 (k)
+problem to the computation of the coefficients dj , the derivatives F (m) (p) for 0 ≤ m ≤
+3L − 3 and the powers π −r for 0 ≤ r ≤ 2L − 2. This is the objective of this Section.
+                                                (k)    (k)
+  In [1, (49), (55)] we have given the bounds |dj | ≤ Dj and |F (m) (p)| ≤ Fm .
+   We give the reasons of our choice of epsilons here. ( What is not strictly needed to the proof of the
+correctness of the algorithm will be set in small size. )
+   In view of (30) and the value of δk in (34) a naive application of the rules of the product will require
+the computation of
+                                 ak ε 4                                     ak ε 4     
+                 (k)
+                dj + O∗ −j j−2k                 and F (3k−2j) (p) + O∗                (k)
+                                                                                            .
+                             2 π       F3k−2j                             2−j π j−2k Dj
+The second of these conditions is not satisfactory. We want to compute F (m) (p) only once. So we search
+the minimum of
+                                     ak ε 4            ak ε4 B1k {(3k − 2j)!}1/2
+                       uk,j :=               (k)
+                                                 =
+                                2−j π j−2k D       2−j π j−2k A(σ)2j Γ(k + 1/2)1/2
+                                                    j
+when m = 3k − 2j. To get this minimum we compute
+       uk,j           1       p
+                =              (k + 3/2)(k + 1/2) ≤
+     uk+2,j+3       πa2 B12
+                                                        1 p                          L         1   8 2
+                                                ≤       2   2
+                                                              (L + 1/2)(L − 1/2) ≤   2   2
+                                                                                           ≤   2 2    a <1
+                                                      πB1 a                        πB1 a     πa B1 75
+by (20). ( Observe that m = 3k − 2j = 3(k + 2) − 2(j + 3) ).
+  Therefore, the minimum is obtained when m = 3k − 2j and k is minimal. Hence for k = ⌊m/3⌋ +
+(m mod 3) ≥ m/3 and j = m mod 3. It follows that
+
+                ε4 (π 2 AB1 )m/3                 {m!}1/2
+(35) uk,j ≥                                                                 ≥
+                      A(σ)       π m mod 3 Γ(⌊m/3⌋ + (m mod 3) + 1/2)1/2
+                                                       ε4 (π 2 AB1 )m/3     m!      1/2
+                                                    ≥                                     ,   m = 3k − 2j.
+                                                           π 2 A(σ)       Γ(m/3 + 2)
+
+
+     We define
+                                        n      (π 2 B1 a)m/3  m!   1/2 o
+(36)                      εe5 (m) := min 4Fm ,                          ε4 .
+                                                316 A(σ) Γ(m/3 + 2)
+( We want to compute F (m) (p) + O∗ (εe5 (m)), since |F (m) (p)| ≤ Fm it makes no sense that
+εe5 (m) > 4Fm . )
+                                                (k)
+   Since we want to compute 2−j π j−2k dj F (3k−2j) (p) with an error less than δk ( see (32) and (34) )
+roughly we need to compute with dk,j binary digits, where
+                                                    (k)                     ε 4 ak
+                                       2−j π j−2k Dj F3k−2j 2−dk,j = δk =          .
+                                                                               4
+                                   HIGH PRECISION COMPUTATION OF ZETA                                      19
+
+     Since                                              s
+                                             2dk,j          3k − 2j − 1
+                                                    =                   <1
+                                            2dk,j+1           3k − 2j
+     we have dk,j ≤ dk,⌊3k/2⌋ . Some examples indicate that the needed precision d = dkj , for a fixed k,
+     increases smoothly with j, and decreases with k, so that it appears reasonable to substitute dk,j for the
+     maximum dk .
+        In this way we get
+                                4 −j j−2k (k)          4A(σ) Γ(k + 1/2)1/2
+     (37)          2dk,j =          2 π  D j  F3k−2j ≤             √       ,      0 ≤ j ≤ 3k/2.
+                             ε 4 ak                     ε4    (B1 a π)k
+
+       In fact, we will take as working precision
+                                  n     (L + 2)A(σ) Γ(k + 1/2)1/2            o
+     (38)     wptcoef[k] := max mag 68                     √ k , mag(40(L + 2)) .
+                                                 ε4   (B1 a π)
+       Now assume that we have solved the two problems:
+     (39)             Fp[m] = F (m) (p) + O∗ (εe5 (m)),            0 ≤ m ≤ 3L − 3,
+                               (k)
+     (40)            d[k,j] = dj + O∗ (γk,j ),              0 ≤ k ≤ L − 1,     0 ≤ j ≤ 3k/2,
+     where εe5 (m) is defined on (36) and γk,j will be given in (42).
+       When we compute these coefficients, the powers of π needed are computed to precision
+     wppi > wptcoef[k]. They are stored in the variables pipower[k]. So that we have
+     pipower[k] = π k (1 + η2k ) with the η’s corresponding to the precision wppi.
+       Then the following procedure gives us the tcoef[k,j].
+
+                 Computing the coefficients tcoef[k,ell].
+1 # computing the needed wp
+2 # we compute simultaneously wptcoef[k] and wpterm[k]
+3            wptcoef={}
+4            mp.prec = 15
+5            c1 = mag(40*(L+2))
+6            c2 = mag(68*(L+2)*A)
+7            c4 = mag(B1*a*math.sqrt(pi))-1
+8            for k in range(0,L):
+ 9               c3 = c2 - k*c4+mag(fac(k+1/2.))/2.
+10               wptcoef[k] = max(c1,c3-mag(eps4)+1)+1
+11               wpterm[k] = max(c1,mag(L+2)+c3-mag(eps3)+1)+1
+
+
+12 # computing the tcoef[k,ell]
+13 tcoef = {}
+14 for k in range(0,L):
+15           for ell in range(0,3*k/2+1):
+16               tcoef[k,ell]=0
+
+17 for k in range(0,L):
+18     mp.prec = wptcoef[k]
+19           for ell in range(0,3*k/2+1):
+20               tcoef[k,ell]=d[k,ell]*Fp[3*k-2*ell]/pipower[2*k-ell]
+21               tcoef[k,ell]=tcoef[k,ell]/((2*j)**ell)
+20                                             ARIAS DE REYNA
+
+Proof of the correctness of the algorithm. It is clear that after lines 17–21 ( observe that
+the operation in line 21 is free and for nothing ) we get
+                                         (k)
+                               (dℓ + αk,ℓ )(F (3k−2ℓ) (p) + βk,ℓ )(1 + η3 )
+                tcoef[k,ell] =                                              (1 + η1 )
+                                   (2i)ℓ π 2k−ℓ (1 + η4k−2ℓ )(1 + η1 )
+where |αk,ℓ | ≤ γk,ℓ and |βk,ℓ | ≤ εe5 (m), with m = 3k − 2ℓ.
+  We may apply Lemmas 3 and 4 so that
+                                                 (k)
+           tcoef[k,ell] = (2i)−ℓ π ℓ−2k (dℓ + αk,ℓ )(F (3k−2ℓ) (p) + βk,ℓ )(1 + η4k−2ℓ+6 ).
+                                                                              (k)
+Hence, the absolute value of the difference tcoef[k,ell] − tℓ                       is bounded by
+                           (k)
+     |η4k−2ℓ+6 |2−ℓ π ℓ−2k (Dℓ + γkℓ )(Fm + εe5 (m))+
+                                                                        (k)
+                                                       + 2−ℓ π ℓ−2k (Dℓ εe5 (m) + γkℓ Fm + γkℓ εe5 (m)).
+   By lines 10 and 5 we know that wptcoef[k] ≥ c1 so that all our working precisions
+dk satisfy 40(L + 2)2−dk < 1. Since 4k − 2ℓ + 6 ≤ 4(L + 2), Lemma 2 applies and
+|η4k−2ℓ+6 | ≤ 4.24 (L + 2)2−dk , so that 2|η4k−2ℓ+6 | ≤ 2 × 0.106 < 1. So the error is bounded
+by
+                                       (k)                        (k)
+      4.24(L + 2)2−dk · 2−ℓ π ℓ−2k Dℓ Fm + 2 · 2−ℓ π ℓ−2k (Dℓ ε5 εe5 (m) + γkℓ Fm + γk,ℓεe5 (m)).
+By (37) we have
+                                               (k)                                    Γ(k + 1/2)1/2
+           4.24 (L + 2)2−dk · 2−ℓ π ℓ−2k Dℓ Fm ≤ 4.24 (L + 2)2−dk A(σ)                     √        .
+                                                                                        (B1 π)k
+                            k
+This will be < δ4k = ε416a if we take
+                                      (L + 2)A(σ) Γ(k + 1/2)1/2
+(41)                             68                     √       ≤ 2dk .
+                                           ε4      (B1 a π)k
+This inequality is true for the choice dk = wptcoef[k] in lines 4–9.
+  Now the choice of εe5 (m) is made in such a way that
+                           (k)               δk   ε4 ak                          1      ak ε4
+            2 · 2−ℓ π ℓ−2k Dℓ εe5 (m) <         =          ⇐⇒      εe5 (m) <                        .
+                                             4     16                           32 2−ℓ π ℓ−2k Dj(k)
+Since 32π 2 = 315.827 < 316 we have by (35)
+               1      ak ε4         uk,ℓ   ε4 (π 2 AB1 )m/3     m!      1/2
+                                  =      ≥                                    > εe5 (m).
+              32 2−ℓ π ℓ−2k Dj(k)   32        32π 2A(σ)       Γ(m/3 + 2)
+     Choosing
+                                                  √  2
+                            1         δk           2π πa k/2 22ℓ ε4
+(42)                  γk,ℓ = ·                  =                     
+                            4 8 · 2−ℓ π ℓ−2k Fm   128  8    Γ 3k−2ℓ+1
+                                                                 2
+we will have
+                                                      δk   ε4 ak
+                                  2 · 2−ℓ π ℓ−2k γkℓ Fm <=       .
+                                                      4     16
+     Then, by the definition of εe5 (m) in (36), we have
+                                                                                    δ4
+                         2 · 2−ℓ π ℓ−2k γkℓ ε5 (m) ≤ 8 · 2−ℓ π ℓ−2k γkℓ Fm =           .                   
+                                                                                    4
+                           HIGH PRECISION COMPUTATION OF ZETA                            21
+
+3.10. Technical Lemmas. In the sequel we will need some concrete inequalities. We
+will collect them here.
+Lemma 11. For all x > 0 we have the following inequality
+                           Γ(x + 1)Γ(x/3 + 2)          2π
+(43)                 1>                   4  x/3
+                                                  >   √       ≈ 0.318741
+                           (x + 1)2 (x+1)
+                                      3e4
+                                                    3   3e4/3
+
+
+Lemma 12. For x ≥ 3
+                   p
+               37/6 πΓ(10/3)  3Γ(x/3 + 7/3) 1/2 Γ(x/2 + 1)  x + 1 1/3
+(44) 1.05599 ≈              ≥                                             > 1.
+                    210/3       2Γ(x/3 + 2)      Γ(x/2 + 3/2)    3
+Lemma 13. The function
+                                      5x               Γ(x + 1) 1/2
+(45)                           x−1
+                           (2π) 2 Γ(x/2 + 1/2) Γ(x/3 + 2)
+is increasing for x > 0.
+Proof. We leave the proofs to the reader.                                                
+
+3.11. Computing F (m) (p). Reduction to a polynomial. Our problem now is to
+compute Fp[m] := F (m) (p) + O∗ (εe5 (m)) for 0 ≤ m ≤ 3L − 3.
+  If
+                                      (π 2 B1 a)m/3   m!     1/2
+(46)              Fm < ε5 (m) :=                                   ε4
+                                       316 A(σ) Γ(m/3 + 2)
+then Fm ≤ εe5 (m), and we can take Fp[m] = 0. By Lemma 13 we have that ε5 (m)/Fm is
+increasing for π 2 B1 a > 53 , so for t > 100 that we are assuming. Therefore the condition
+(46) is frequently satisfied for M ≤ m ≤ 3L−3, for some M. So we will solve our problem
+putting
+(47)                         Fp[m] = 0,             M ≤ m ≤ 3L − 3,
+and solving the problem
+(48)                 Fp[m] = F (m) (p) + O∗ (ε5 (m)),              0 ≤ m < M.
+In fact for m < M, we have 4Fm > Fm ≥ ε5 (m), so that
+                            εe5 (m) = max{4Fm , ε5 (m)} = ε5 (m).
+  We will compute the derivatives by means of Taylor series. Our first objective is to
+reduce the Taylor series to a polynomial. We recall that the Taylor series for F is given
+by (see [1, formulas (47) and (56)])
+                                     ∞
+                                     X
+                                               2j                    πj
+                           F (z) =         c2j z ,      |c2j | ≤             .
+                                     j=0
+                                                                   2j+1 j!
+                                             P
+  We shall use a Taylor polynomial P (z) = J−1 j=0 c2j z
+                                                         2j
+                                                            to approximate F (z).
+  First we define J as the first natural number J ≥ 12 such that
+                                                                   √
+          (2π)J        ε4           (2π)J      ε4      1  π 2 B1 a 3e2 (M −1)/3
+(49)             ≤            ,           ≤                                       .
+            J!      632 A(σ)          J!    632 A(σ) M          M2
+22                                      ARIAS DE REYNA
+
+Proposition 14. Let J be the natural number defined in (49) then
+                                              ε5 (m)
+(50)                 F (m) (p) − P (m) (p) ≤           ,     (0 ≤ m < M)
+                                                 2
+                                         P
+where P (z) is the polynomial P (z) = J−1  j=0 c2j z
+                                                     2j
+
+                                  1
+Proof. The rest of the series for m! F (m) (p) is bounded as follows
+     1 X                                                  X
+            (2j)(2j − 1) · · · (2j − m + 1)c2j p2j−m ≤         22j |c2j | ≤
+     m! j≥J                                                j≥J
+
+                                1 X (2π) j
+                                               1 (2π) J        2π          (2π)2       
+                            ≤              =              1+           +            +··· <
+                                2 j≥J j!       2 J!            J + 1 (J + 1)(J + 2)
+
+( assuming J + 1 ≥ 13 > 4π )
+                                               ∞
+                                     1 (2π)J X 1   (2π)J
+                                   <             =       .
+                                     2 J! j=0 2j     J!
+
+Hence we must choose P ( that is J ) in such a way that
+                                                 (2π)J    ε5 (m)
+(51)                      |F (m) (p) − P (m) (p)| < m! ≤         .
+                                                   J!        2
+   Since we want the polynomial P ( and so J ) to be independent of m we want that the
+above inequality to be true for all 0 ≤ m < M. By definition (46) we need to choose J
+in such a way that
+                  (2π)J   (π 2 B1 a)m/3 ε4        1
+(52)                    ≤                  p               ,     0 ≤ m < M.
+                    J!       632A(σ)         m! Γ(m/3 + 2)
+   Observe that the logarithm of the right hand side in (52) as a function of m is loga-
+rithmically concave, so that the inequality above will be true for all 0 ≤ m < M if and
+only if it is true for the extremes m = 0 and m = M − 1. By the inequality 43 we have
+     ε5 (m)   (π 2 B1 a)m/3 ε4       1
+            =                  p              >
+      2 m!       632A(σ)        m! Γ(m/3 + 2)
+                                (π 2 B1 a)m/3 ε4   1
+                            >                             =
+                                   632A(σ) (m + 1) √ 2 m/3
+                                                   (m+1)
+                                                           3e2
+
+                                                           ε4      1    π 2 B a√3e2 m/3
+                                                                              1
+                                                      =                                   .
+                                                        632A(σ) (m + 1) (m + 1)2
+Hence, the last two conditions on J given in (49) imply (51) for 0 ≤ m < M.                   
+3.12. Computing the derivatives of a polynomial. In this Section we consider the
+general problem of computing the derivatives of a polynomial that we will apply in Section
+3.13 to our particular case. P
+  We assume that P (x) = J−1              k
+                                  k=0 ck x is a given polynomial. We want to compute the
+derivatives P (m) (p)+O∗ (εm ) for 0 ≤ m < M at a real point p with |p| ≤ 1. We assume that
+the coefficients ck are difficult to compute, so we want to compute c[k] = ck + O∗ (δk )
+only once. Also we want to operate in a fixed working precision when computing the
+                                   HIGH PRECISION COMPUTATION OF ZETA                                               23
+
+    polynomials. Our problem is to determine what must be the values of the δk and what
+    will be the adequate working precision.
+    Proposition 15. In order to compute the derivatives Pp[m] := P (m) (p) + O∗ (εm ) for
+    0 ≤ m < M we choose δk ≥ 0 such that
+                                      J−1
+                                      X               1 εm
+    (53)                                    2k δk <        ,       0 ≤ m < M.
+                                      k=m
+                                                      3 m!
+    Then compute the representable numbers c[k] = ck + O∗ (δk ).2
+      Choose the working precision d as the least natural number such that
+                                                m!Hm
+    (54)              2d > 22J,      2d > 6.36J         ,   0≤m<M
+                                                  εm
+    where
+                                              J−1
+                                              X
+    (55)                              Hm :=       2k |ck |.
+                                                          k=m
+
+    Then we get Pp[m] for 0 ≤ m < M by the following procedure.
+
+                                           Computing Pp[m].
+1 mp.prec = d
+
+2 for m in range(0,M):
+3          sumP = 0
+4          for k in range(J-m-1,-1,-1):
+5              sumP = (sumP * p)+ c[k]
+6          Pp[m] = sumP
+7          # preparation of the new coefficients
+8          for k in range(0,J-m-1):
+9              c[k] = (k+1)* c[k+1]
+
+    Proof. Let c[k] = ck + αk with |αk | ≤ δk , and consider the polynomial
+                                                          J−1
+                                                          X
+                                               Q(x) =           c[k]xk .
+                                                          k=0
+
+    Then we have
+                                    J−1
+                                    X
+      |P (m) (p) − Q(m) (p)| =            k(k − 1) · · · (k − m + 1)αk pk−m ≤
+                                    k=m
+                                                                             J−1
+                                                                             X
+                                                                         ≤         k(k − 1) · · · (k − m + 1)δk .
+                                                                             k=m
+
+    It follows that
+                                                          X        J−1
+                                  1 (m)                             1 εm
+    (56)                             |P (p) − Q(m) (p)| ≤   2k δk <
+                                  m!                                3 m!
+                                                                  k=m
+
+      2δ
+           k = 0 may be used only in case ck is representable. In this case c[k] = ck .
+24                                             ARIAS DE REYNA
+
+by the choice of the δk
+   The coefficients c[k] change in each run of the for loop in m ( see lines 8–9 ). In the
+first run ( m = 0 ) we compute with a rounded version of these numbers c[k](1 + η1 ). In
+the consecutive runs we change the numbers to the ( rounded )
+               m=1          c[k] = (k + 1)c[k+1](1 + η2 )
+               m=2           c[k] = (k + 1)(k + 2)c[k+2](1 + η3 )
+                          ...
+                   m        c[k] = (k + 1)(k + 2) · · · (k + m)c[k+m](1 + ηm+1 )
+where we have put the numbers c[k] in the m–th run in terms of the initial values of
+the c[k].
+   In the m–th run of the first for loop, the consecutive values taken by the variable sumP
+( see line 5 ) are:
+           k =J −m−1               sumP = c[J-m-1]
+           k =J −m−2               sumP = c[J-m-1]p(1 + η2 ) + c[J − m − 2](1 + η1 )
+           k =J −m−3               sumP = c[J-m-1]p2 (1 + η4 ) + c[J-m-2]p(1 + η3 )+
+                                                                             + c[J-m-3](1 + η1 )
+                    k=0            sumP = c[J-m-1]pJ−m−1 (1 + η2J−2m−2 )+
+                                                                     J−m−2
+                                                                      X
+                                                                 +           c[k]pk (1 + η2k+1 ).
+                                                                      k=0
+
+Hence, in line 6 we get ( changing the first factor (1 + η2J−2m−2 ) to (1 + η2J−2m−1 ) )
+                                                J−m−1
+                                                 X
+                                  Pp[m] =               c[k]pk (1 + η2k+1 ).
+                                                 k=0
+
+Then in terms of the initial c[k]
+                        J−m−1
+                         X
+              Pp[m] =             (k + 1)(k + 2) · · · (k + m)c[k+m]pk (1 + η2m+2k+2 ).
+                          k=0
+
+( We put here 2m instead of m to simplify the reasoning below. )
+  It follows that
+                               Pp[m] = Q(m) (p) + Rm
+where
+                          J−m−1
+                           X
+                |Rm | ≤            (k + 1)(k + 2) · · · (k + m)|c[k+m]| · |η2m+2k+2 |.
+                            k=0
+Hence
+                          J−m−1
+                           X
+     1 (m)
+        |Q (p) − Pp[m]| ≤       2k+m |c[k+m]| · |η2m+2k+2 | ≤
+     m!                    k=0
+                            J−m−1
+                             X                                                  J−1
+                                                                                X
+                                        k+m
+                        ≤           2         (|ck+m| + δk+m ) |η2m+2k+2 | =          2k (|ck | + δk )|η2k+2 |.
+                             k=0                                                k=m
+                            HIGH PRECISION COMPUTATION OF ZETA                               25
+
+Our choice of the working precision d satisfies 2J 2−d < 0.1 so that Lemma 2 applies and
+
+       1 (m)
+                                        J−1
+                                        X                                       1 εm 
+                                     −d      k                         −d
+          |Q (p) − Pp[m]| ≤ 2.12 J 2        2 (|ck | + δk ) = 2.12 J 2      Hm +
+       m!                               k=m
+                                                                                 3 m!
+
+with Hm defined in (55). Our choice of d in (54) guarantees that
+                              1 (m)               2 εm
+(57)                            |Q (p) − Pp[m]| <      .
+                             m!                   3 m!
+Finally (56) and (57) prove our Theorem.                                                     
+
+3.13. Computing Fp[m]. After (50) our problem is to compute P (m) (p) + O∗ (ε5 (m)/2),
+where P is the Taylor polynomial considered in Proposition 14 and J is defined in (49).
+We may apply Proposition 15 to solve our problem.
+Proposition 16. Assume that condition (22) is satisfied. To get P (m) (p) + O∗ (ε5 (m)/2)
+we first compute
+                                                                1 (2π)J
+(58)           c2k + O∗ (2−2k ε6 ),       (0 ≤ k ≤ J)              where ε6 :=
+                                                                        .
+                                                               3J J!
+We fix the working precision wpfp as the least natural number d such that
+                                               m!
+(59)         2d > 44 J,        2d > 6812 J          ,              0 ≤ m ≤ min(3L − 3, 21)
+                                             ε5 (m)
+and then follow the procedure explained in Section 3.12.
+                                P
+Proof. Our polynomial P (x) = J−1 k=0 c2k x
+                                           2k
+                                              has the odd numbered coefficients equal to
+0, so that we can take c[2k+1] = 0 and therefore δ2k+1 = 0. Also we choose δ2k = 2−2k ε6
+as indicated in (58). With these choices the sums in (53) are
+                     2J−2
+                     X                  X                                   1 (2π)J
+                            2k δk <               22k 2−2k ε6 ≤ Jε6 ≤               .
+                     k=m
+                                                                            3 J!
+                                      m/2≤k≤J−1
+                                                                        J
+Since we have chosen J ( see (51) ) in such a way that (2π)
+                                                         J!
+                                                            ≤ ε25 (m)
+                                                                  m!
+                                                                      , the condition (53) of
+Proposition 15 is satisfied.
+   Now we must determine in our case the working precision of Proposition 15 and defined
+in (54).
+   In our case the numbers Hm are given by
+                                             J−1                        ∞
+                                             X
+                                                              2k     1 X (2π)k
+                          H2m−1 = H2m =             |c2k |2        ≤
+                                             k=m
+                                                                     2 k=m k!
+
+( after the bound of |c2k | given in [1, equation (56)] ).
+   In the proof of Proposition 14 we have seen that H2m ≤ (2π)m /m! when m ≥ 12. One
+may verify that this also holds for m ≥ 11.
+   Therefore, for even k ≥ 22 we have Hk ≤ (2π)k/2 /Γ(k/2 + 1). For k = 2m − 1 odd we
+have Hk = H2m ≤ (2π)m /Γ(m + 1) < (2π)m−1/2 /Γ(m + 1/2) for m ≥ 11, so that
+                                          (2π)m/2
+                               Hm ≤                ,               (m ≥ 21).
+                                        Γ(m/2 + 1)
+26                                         ARIAS DE REYNA
+
+     By (54) we may take as working precision the least natural number d such that
+                                                     m!Hm
+(60)                2d > 44 J,       2d > 12.72 J            ,             0 ≤ m < M.
+                                                    ε5 (m)/2
+     For m ≥ 21 the last condition follows from
+                d           m!     (2π)m/2
+              2 > 25.44 J                   := K(m),                       21 ≤ m ≤ 3L − 3.
+                          ε5 (m) Γ(m/2 + 1)
+     We have K(m + 1) < K(m). In fact applying (44)
+                 p
+     K(m + 1)       2π(m + 1)  Γ(m/3 + 7/3) 1/2 Γ(m/2 + 1)
+              =                                                 ≤
+      K(m)        (π 2 B1 a)1/3   Γ(m/3 + 2)     Γ(m/2 + 3/2)
+                 p
+                   2π(m + 1)
+                                 √ 
+                                   2  3 1/3          √m + 1 1/3        √M 1/3
+         ≤ 1.056                ·√            < 3.12               ≤ 3.12 2        .
+                 (π 2 B1 a)1/3     3 m+1               π 2 B1 a           π B1 a
+Since M ≤ 3L − 3 and we assume that 3L < 2a2 /25 ( see (22) ) and by definition B1 ≥ 1
+we get
+                      K(m + 1)            √2 1/3
+                                 < 3.12            ≤ 0.95478 < 1.
+                         K(m)              5π 2
+  Therefore, the conditions on d given in (60) are equivalent for M ≥ 21 to
+                                         m! Hm                                                21! H21
+           2d > 44 J,     2d > 25.44 J          ,   0 ≤ m ≤ 20,            2d > 12.72 J
+                                         ε5 (m)                                              ε5 (21)/2
+and in case M ≤ 20 it will be
+                                                        m!Hm
+                        2d > 44 J,       2d > 25.44 J          ,           0 ≤ m ≤ M.
+                                                        ε5 (m)
+   It is also convenient to observe that Hm ≤ 267.746, so that we can put our conditions
+in the following form:
+                                           m!
+(61)           2d > 44 J,    2d > 6812 J        ,  0 ≤ m ≤ min(M, 21).                
+                                         ε5 (m)
+3.14. Computing the coefficients c[2n] = c2n + O∗ (δ  P2k ). The c2k are the coefficients
+of the Taylor expansion of the entire function F (z) = ∞          2n
+                                                         n=0 c2n z . In [1, (48)] we get
+the formula
+               i  π 2n X (−1)k 2n−2k (−1)n−k E2n−2k
+                          n
+(62) c2n = − √                     2                  +
+                2 2      k=0
+                             (2k)!        (2n −  2k)!
+                                                                           n
+                                                                           X
+                                                                   3πi/8                  E2j     in−j π n+j
+                                                            +e                   (−1)j
+                                                                           j=0
+                                                                                         (2j)! (n − j)!2n−j+1
+which gives c2n in terms of the Euler numbers.
+   The number c2n is a polynomial of degree 2n in π and coefficients in Q(e3πi/8 ), so this
+expression can not be simplified.
+   Since F is an entire function, for all R > 0, we have c2n R2n → 0 when n → ∞, but each
+of the two summands in (62) is of the order π2 22n . Hence the two sums in (62) cancel out
+very much, so that computing these coefficients to a given precision is a time consuming
+task. For this reason these data once computed will be stored in the cache.
+                                   HIGH PRECISION COMPUTATION OF ZETA                              27
+
+       It is easy to see that
+                                       n                                 n
+                            n+1    i X        k                   e3πi/8 X n−k
+     (63)      c2n = (−1)         √       (−1) V (k)W (2n − 2k) +          i V (k)W (n − k)
+                                    2 k=0                           2 k=0
+     where we have put
+                                            π 2n              1  π n
+     (64)                         Vn = (−1)n E2n ,    Wn =             .
+                                           (2n)!              n! 2
+     Hence we define the two scalar products
+                                                  Xn
+     (65)                                   n+1
+                             P1 (n) : = (−1) i       (−1)k Vk W2n−2k
+                                                             k=0
+                                                 n
+                                                 X
+     (66)                           P2 (n) : =         in−k Vk Wn−k .
+                                                 k=0
+
+     Then c2n = µP1 (n) + νP2 (n), where µ = 2−1/2 and ν = e3πi/8 /2.
+       The Euler numbers satisfy
+                                         π 2n   4X
+                                                     ∞
+                                                           (−1)k
+                                  n E2n
+     (67)                   (−1)                =
+                                   (2n)! 2        π k=0 (2k + 1)2n+1
+     so that
+                                        4 2n            1  π n
+     (68)                                 2 ,
+                                      |Vn | ≤  |Wn | ≤           .
+                                        π               n! 2
+     From (65), (66) and (68) it follows that
+                       4                                       4
+     (69)   |P1 (n)| < cosh(π/4)22n < 1.69 · 22n , |P2 (n)| < eπ/8 22n < 1.89 · 22n .
+                       π                                       π
+     Proposition 17. Assume that we have solved the two problems:
+     (70)        P1[n] = P1 (n) + O∗ (2−2n ε6 /6),             P2[n] = P2 (n) + O∗ (2−2n ε6 /6).
+     Then we get c[2n] = c2n + O∗ (δ2n ) by the following procedure:
+
+
+                                         Computing c[2n].
+1 mp.prec=15
+2 wpc0 = 5 - mag(eps6)
+3 wpc = max(6,4*J+wpc0)
+4 mp.prec = wpc
+5 mu = sqrt(2)/2
+6 nu = exp(3*pi*j/8)/2
+
+
+
+7 c={}
+
+
+8 for n in range(0,J):
+9     mp.prec = 15
+10          wpc = max(6,4*n+wpc0)
+11          mp.prec = wpc
+12          c[2n] = mu*P1[n] + nu*P2[n]
+28                                        ARIAS DE REYNA
+
+Proof. In lines 5–6 we compute the constants µ and ν with a precision d′ . We have
+d′ ≥ d + 4 for each value d of the working precision used in line 12.
+   Let d′ be the value of the variable wpc in lines 4–6. Then we have
+                                                         e3πi/8(1+η1 )
+                        mu = 2−1/2 (1 + η1 ),     nu =                 (1 + η1 ),
+                                                              2
+( recall that division by 2 or multiplication by j is for free and nothing, and our hypothesis
+that the exp and sqrt are well implemented ).
+   Since d′ ≥ 2 we have e3πi/8(1+η1 ) = e3πi/8 e3πiη1 /8 and
+                                   X∞           k 1
+                   3πiη1 /8             3π               3π
+                 |e         − 1| ≤         |η1 |       ≤    |η1 |e3π/32 ≤ 1.582 |η1|
+                                   k=1
+                                         8          k!    8
+
+so that nu = 12 e3πi/8 (1 + 2η1 )(1 + η1 ). When we change the working precision to one
+of the values d we will have nu = 21 e3πi/8 (1 + η1 ), in fact it is easy to see that if ξ =
+(1 + 2η1 )(1 + η1 ) − 1 with |η| < 2−d−4 then |ξ| ≤ 2−d . Since we have to truncate these
+two values, we in fact operate ( in line 12 ) with rounded numbers such that
+                                                        e3πi/8
+             mu = 2−1/2 (1 + η2 ) = µ(1 + η2 ),      nu =      (1 + η2 ) = ν(1 + η2 ).
+                                                          2
+     mu is real but nu is complex so that from line 12 we get
+                     c[2n] = µ(P1 (n) + α)(1 + η5 ) + ν(P2 (n) + β)(1 + η5 )
+where |α|, and |β| ≤ 61 2−2n ε6 .
+  Hence c[2n] = c2n + Rn where
+                                                         1             1
+         |Rn | ≤ 2−1/2 |P1 (n)η5 | + 2−1/2 |α(1 + η5 )| + |P2 (n)η5 | + |β(1 + η5 )|.
+                                                         2             2
+                          −d
+Since d ≥ 6 we have 5 · 2 < 0.1 and Lemma 2 applies, we also apply (69) so that
+                                                1               1
+     |Rn | ≤ 2−1/2 · 1.69 · 22n · 5.3 · 2−d + √ 2−2n ε6 · 1.09 + 1.89 · 22n · 5.3 · 2−d +
+                                               6 2              2
+                                              1
+                                          + 2−2n ε6 · 1.09 < 11.3421 · 22n−d + 0.2193 · 2−2n ε6 .
+                                             12
+                                          4n
+By the choice of d we have 2d > 16 2ε6 so that
+                              11.3421 −2n
+                    |Rn | <          · 2 ε6 + 0.2193 · 2−2n ε6 < 2−2n ε6 = δ2n
+                                16
+as was required in (58).                                                                            
+3.15. A Convolution. We have to solve the problems (70). Recall that P1 (n) and P2 (n)
+are given as convolutions (65) and (66). So in this Section we treat the general problem
+and then we shall apply it to these two cases.
+  We have real
+            P numbers Vk and Wk 0 ≤ k ≤ n, with |Vk | ≤ Ak and |Wk | ≤ Bk . We want
+to compute nk=0 Vk Wn−k + O∗ (ε).
+  Our problem is to determine a working precision wp and numbers µk and νk so that
+computing
+(71)                     v[k] = Vk + O∗ (µk ),       w[k] = Wk + O∗ (νk )
+and operating to the working precision wp we get the desired result.
+                                     HIGH PRECISION COMPUTATION OF ZETA                                           29
+
+      Since we want to compute the convolutions for different values of n, and desire to
+    compute the Vk and Wk only once, we require that µk and νk does not depend on n.
+                                                          P
+    Proposition 18. In order to compute the convolution nk=0 Vk Wn−k + O∗ (ε) we take the
+    working precision wp as the least natural number d such that
+    (72)                        2d > 10(n + 4),             2d > (2.385Mn + 2.5 Nn )/ε
+    where
+                                      n
+                                      X                                        n
+                                                                               X
+    (73)                       Mn =             (n − k + 4)Ak Bn−k ,   Nn =          Ak Bn−k
+                                          k=0                                  k=0
+                          −d                        −d
+    and put µk = 2 Ak and νk = 2 Bk , then our problem can be solved by the following
+    procedure:
+
+                                                          Pn                 ∗
+                           Computing P =                      k=0 Vk Wn−k + O (ε).
+1 mp.prec = wp
+
+
+2 P = 0
+3 for k in range(0,n+1):
+4          term= v[k]*w[n-k]
+5          P += term
+
+
+
+    Proof. The values of the variable term are rounded numbers. Taking in consideration the
+    truncation and the error in the product
+           term = v[k](1 + η1 )w[n-k](1 + η1 )(1 + η1 ) = (Vk + αk )(Wn−k + βn−k )(1 + η3 )
+    where |αk | ≤ µk and |βk | ≤ νk .
+      The final value of the variable P will be by Proposition 9 is
+                                    n
+                                    X
+    (74)                       P=         (Vk + αk )(Wn−k + βn−k )(1 + η3 )(1 + ηn−k+1 )
+                                    k=0
+
+    It follows that
+            n
+            X
+      P−           Vk Wn−k ≤
+             k=0
+                   n
+                   X                                                   n
+                                                                       X
+                         (|Vk | + µk )(|Wn−k | + νn−k )|ηn−k+4| +            (|Vk |νn−k + |Wn−k |µk + µk νn−k )
+                   k=0                                                 k=0
+
+    By the first condition imposed to the working precision d we may apply in all cases
+    Lemma 2. The first sum contain the terms
+             X n                                n
+                                                X
+                 |Vk Wn−k ||ηn−k+4| ≤ 1.06 2 −d
+                                                  (n − k + 4)Ak Bn−k = 1.06 2−d Mn
+                k=0                                          k=0
+
+    where Mn is defined in (73).
+30                                                      ARIAS DE REYNA
+
+     With our choice of µk and νk we get
+          n
+          X                                                          nX
+                                                                      n
+                                              −d                −d
+     P−         Vk Wn−k ≤ 1.06 Mn 2                + 1.06 2               (n − k + 4)Ak 2−d Bn−k +
+          k=0                                                      k=0
+                      n
+                      X                                          n
+                                                                 X                           o
+                                                   −d                               −d    −d
+                  +         (n − k + 4)Bk 2 An−k +                     (n − k + 4)2 Ak 2 Bn−k +
+                      k=0                                        k=0
+                                                 n
+                                                 X                        n
+                                                                          X                   n
+                                                                                              X
+                                                           −d                        −d
+                                             +          Ak 2 Bn−k +             Bn−k 2 Ak +         2−d Ak 2−d Bn−k .
+                                                 k=0                      k=0                 k=0
+
+This can be written as
+          n
+          X
+     P−         Vj Wn−j ≤ 1.06(1 + 2−d )2 Mn 2−d + (2 + 2−d )2−d Nn ≤
+          j=0
+
+                                                                                   ≤ (2.385Mn + 2.5Nn )2−d < ε
+by our choice of the working precision d.                                                                               
+
+3.16. Computing P1 (n) + O∗ (2−2n ε6 /6) and P2 (n) + O∗ (2−2n ε6 /6). Note that in both
+cases we always have to multiply real numbers or a real number and a purely imaginary.
+So we can use the most simple bounds and the results of the analysis of Section 3.15 are
+applicable.
+  For P1 (n) with the notations in Proposition 18 we have
+                  Xn
+                                  4        1       π 2n−2j
+(75)        Mn =      (n − j + 4) 22j                        <
+                  j=0
+                                  π   (2n  − 2j)!   2
+                                                        
+                        2n 16                1
+(76)                <2         cosh(π/4) + sinh(π/4) < 7.2 · 22n ,
+                            π                2
+                  Xn
+                       4 2j     1      π 2n−2j        4
+(77)        Nn =        2                         < 22n cosh(π/4) < 1.7 · 22n .
+                  j=0
+                       π (2n − 2j)! 2                   π
+
+So following Proposition 18 we must operate with working precision wpp1 defined as the
+least natural number d such that
+(78)        2d > 10(n + 4) and 2d ≥ 128.6 · 24n /ε6 > 6(2.385Mn + 2.5Nn )/(ε6 2−2n )
+and compute with the values obtained for
+                                                                                       π 2k 
+                                        ∗   −d 4 2k                             −d 1 ∗
+(79)       v[k] = V (k) + O (2                    2 ),     w[2k] = W (2k) + O 2                  ,
+                                              π                                   (2k)! 2
+for 0 ≤ k ≤ n.
+   For P2 (n) we apply also Proposition 18. In this case
+                 Xn
+                                4 2j   1     π n−j  16 1 
+(80)       Mn =      (n − j + 4) 2                   <     +   eπ/8 22n < 8.3 · 22n ,
+                 j=0
+                                π (n − j)! 2             π   2
+                      n
+                      X 4                 1     π n−j  4
+(81)        Nn =                 22j                    < eπ/8 22n < 1.9 · 22n .
+                      j=0
+                             π         (n − j)! 2        π
+                             HIGH PRECISION COMPUTATION OF ZETA                            31
+
+Hence we must take the working precision wpp2 as the least natural number d such that
+(82)                         2d > 10(n + 4) and 2d ≥ 147.3 · 24n /ε6
+and compute the convolution with
+                                  4                              1  π k 
+(83)       v[k] = V (k) + O∗ (2−d 22k ), w[k] = W (k) + O∗ 2−d               ,
+                                  π                               k! 2
+for 0 ≤ k ≤ n.
+   We need to compute c2n for 0 ≤ n < J. To compute c2n we need P1 (n) and P2 (n). Now
+to compute P1 (n) and P2 (n) we need the numbers V (k), W (k) and W (2k) for 0 ≤ k ≤ n.
+Since we want to compute V (k) and W (k) only one time, we shall compute them to the
+biggest accuracy needed. That is we put the working precision wpvw as the least natural
+number d such that
+(84)            2d > 10(J + 3) and 2d ≥ 24J+4 /ε6 > 147.3 · 24J−4 /ε6
+and with this working precision wpvw = d compute
+                                 4                                     1  π k 
+(85)       v[k] = V (k) + O∗ (2−d 22k ),          w[k] = W (k) + O∗ 2−d            ,
+                                 π                                      k! 2
+for 0 ≤ k < J.
+                      (n)
+3.17. Computing dk + O∗ (γn,k ). Recall the definition of these numbers
+          (0)          (0)
+(86)     d0 = 1,     dk = 0 for k 6= 0
+          (n)
+(87)     dk = 0 for           k < 0 and for       k > 3n/2
+                    (n)     (n−1)            (n−1)                         (n−1)
+(88)     2(3n − 2k)dk = 21 dk     + (1 − 2σ)dk−1 − 2(3n − 2k)(3n − 2k + 1)dk−2
+                     3n/2−1
+          (n)
+                      X                     (n) (3n − 2k)!
+(89)     d3n/2 = −            (−1)3n/2−k dk                  ,   3n ≡ 0   (mod 2).
+                      k=0
+                                               (3n/2 − k)!
+  The first values of these coefficients are:
+                 (1)    1     (1)
+(90)            d0 = , d1 = −(σ − 12 ),
+                       12
+                 (2)    1       (2)      1                   (2) 1           1
+                d0 =       , d1 = − (σ − 21 ),              d2 = (σ − 12 )2 − ,
+                       288              12                       2           4
+                                             (2)          2              1
+(91)                                        d3 = (σ − 21 ) + (σ − 12 ) − .
+                                                                        12
+                                      (n)
+In general it can be shown that dk is a polynomial in σ of degree max(k, n).
+                                                                                     (n)
+Proposition 19. Assume that |σ| ≤ a2 . In order to compute d[n,k] = dk + O∗ (γn,k )
+for 0 ≤ k ≤ 3n/2 we define for each value of n the working precision wpd[n] as the least
+natural number d ≥ 6 such that
+                                             A 213  8 n/2
+(92)          2d > 40L2 ,     2d > (1 + |σ|)                 Γ(n − 12 )1/2 .
+                                              ε4 πa2 B12
+and apply the following procedure:
+     32                                    ARIAS DE REYNA
+                                                          (n)
+                                      Computing dk .
+1 mp.prec = wpd[1]
+2 psigma = 1-(2*sigma)
+
+3 d = {}
+
+4 d[0,-2]=0; d[0,-1]=0; d[0,0]=1; d[0,1]=0
+
+5 for n in range(1,L):
+6         mp.prec = wpd[n]
+7         for k in range(0,3*n/2+1):
+8             m = 3*n-2*k
+ 9            if(m!=0):
+10                m1 = mpf(’1’)/m
+11                c1= m1/4
+12                c2=(psigma*m1)/2
+13                c3=-(m+1)
+14                d[n,k]=c3*d[n-1,k-2]+c1*d[n-1,k]+c2*d[n-1,k-1]
+15            else:
+16                d[n,k]=0
+17                for r in range(0,k):
+18                    add=d[n,r]*(mpf(’1.0’)*fac(2*k-2*r)/fac(k-r))
+19                    d[n,k] -= ((-1)**(k-r))*add
+
+20        d[n,-2]=0; d[n,-1]=0; d[n,3*n/2+1]=0
+
+                                                                (n)
+     Proof. Our problem ( see (40) ) is to compute d[n,k] = dk + O∗ (γn,k ) for 0 ≤ n ≤ L − 1,
+     0 ≤ k ≤ 3n/2. where γn,k is given in (42). Assuming that we have computed for some
+     even n all the coefficients d[n,k] for 0 ≤ k < 3n/2 with this accuracy, we will apply
+     then formula (89) to compute d[n,3n/2]. It is easy to see that we would not get in this
+     way the desired accuracy γn,3n/2 . We are forced then to compute these coefficients to a
+     slightly better accuracy.
+                         1
+        Define fx = (x+1)(x+2) . We substitute our problem by
+                                                    √
+                                   (n)    ∗
+                                                     2π (πa2 /8)n/2 22k ǫ4 
+     (93)              d[n,k] = dk + O f3n/2−k                               .
+                                                    128 Γ((3n − 2k + 1)/2)
+     Since fx ≤ 1 for x ≥ 0 this will be more than needed.
+       First we show that our precision wpd[n] is decreasing with n. This is equivalent to
+     show that gn := (8/πa2 B12 )n/2 Γ(n − 12 )1/2 is decreasing with n. But by (22) and the facts
+     that n < L, B1 ≥ 1 and L ≥ 2
+                                   p              75L 1/2 pπ/8
+                     gn               π/8                                √
+                         = aB1 p              >             p          > 18π > 1.
+                    gn+1           n − 1/2           2        L − 3/2
+       We proceed by induction on n. We assume that we have computed d[n-1,k] for
+     −2 ≤ k ≤ ⌊3(n − 1)/2⌋ + 1 satisfying (93) and we want to compute d[n,k] for −2 ≤
+                                                                                      (0)
+     k ≤ ⌊3n/2⌋ + 1. This is true in the first run ( for n = 1 ) since the values of dk for
+     −2 ≤ k ≤ 1 are given exactly on line 4.
+       So we consider the loop starting in line 5. Since wpd[n] ≤ wpd[n-1] we will have a
+     truncation error in each value computed previously.
+                               HIGH PRECISION COMPUTATION OF ZETA                                       33
+
+   The values d[n, k] for k = −2, k = −1 and k = ⌊3n/2⌋ + 1 are computed exactly on
+line 20. So we only need to consider the cases 0 ≤ k ≤ 3n/2.
+   First consider the case where 0 ≤ k < 3n/2. In this case m := 3n − 2k > 0. In line
+10–12 we get the values
+            1                  1                  1 − 2σ
+     m1 = (1 + η1 ), c1 =        (1 + η1 ), c2 =         (1 + η3 ), c3 = −(m + 1).
+           m                  4m                    2m
+                                                                   (n−1)
+By the induction hypothesis we have d[n-1,k] = dk     + αk where |αk | ≤ f3n/2−k γn−1,k
+( where γn,k = 0 for k = −2, k = −1 and k = ⌊3n/2⌋ + 1 ). Then in line 14 we compute
+                               (n−1)                            1 (n−1)
+  d[n,k] = −(m + 1)(dk−2 + αk−2 )(1 + η5 ) +                     (d     + αk )(1 + η5 )+
+                                                               4m k
+                                                                      1 − 2σ (n−1)
+                                                                    +         (dk−1 + αk−1 )(1 + η6 )
+                                                                        2m
+                                                 (n)
+so that by (88) we have d[n,k] = dk + Rk , where
+                       (n−1)                                        1 (n−1)
+  Rk = −(m + 1)(dk−2 + αk−2)η5 − (m + 1)αk−2 +                        (d    + αk )η5 +
+                                                                   4m k
+                                                        1      1 − 2σ (n−1)             1 − 2σ
+                                                     +    αk +       (dk−1 + αk−1 )η6 +        αk−1
+                                                       4m        2m                       2m
+                                                                                                (n)
+   We put Rk = Rk′ + Rk′′ where Rk′ consists of the terms which contains a factor dk and
+  ′′
+Rk consists of the other terms. First we consider Rk′ . We will apply in this case the bound
+  (n)     (n)                                              (n)
+|dk | ≤ Dk given in [1, equation (49)]. ( Observe that Dk > 0 when 0 ≤ k ≤ 3n/2 and
+can be taken equal to 0 when this condition is not satisfied. ) Then
+                                         (n−1)           1 (n−1)         |1 − 2σ| (n−1)
+(94)            |Rk′ | ≤ (m + 1)Dk−2 |η5 | +               Dk    |η5 | +         Dk−1 |η6 |
+                                                        4m                  2m
+                                   (n)
+Substituting the value of Dk             and taking common factors we get
+                                      √              p
+                2k  Γ(n − 21 ) 1/2 n m + 1           (m − 1)(m − 2)         |1 − 2σ|      o
+  |Rk′ | ≤ A                                 |η5 | +       √          |η5 | +    √     |η6 | .
+               B1n−1    m!              4                 4 m                   4 m
+( This is true even when m = 1 or m = 2, these corresponds to the cases in which
+  (n−1)
+Dk      = 0. )
+   By our choice wpd[n] ≥ 6 and Lemma 2 applies, so that
+
+    ′      2k−d  Γ(n − 12 ) 1/2
+  |Rk | ≤ A n−1                   ·
+           B1        m!
+                                   n                    p
+                                         √               (m − 1)(m − 2)       |1 − 2σ| o
+                                  · 1.325 m + 1 + 1.325      √          + 1.59 √         .
+                                                               m                  m
+  We want
+                                                        √
+                                           fm/2          2π (πa2 /8)n/2 22k ǫ4
+(95)                              |Rk′ | ≤      ·
+                                                 2      128 Γ((m + 1)/2)
+This is satisfied if we choose the working precision d such that
+                                 256AB1 2−k (8/πa2 B12 )n/2
+                        2d ≥             √                  Γ(n − 12 )1/2 h(m)
+                                           2πε4
+34                                        ARIAS DE REYNA
+
+where
+                                                 p
+               Γ((m + 1)/2) n      √                (m − 1)(m − 2)        |1 − 2σ| o
+       h(m) :=       √        1.325 m + 1 + 1.325       √          + 1.59 √         .
+                 fm/2 m!                                  m                   m
+                                                               √
+It is easy to see that h(m) ≤ 17.5203 + 11.925|σ|. Since B1 ≤ 2 1 − log 2 we get
+                             256B1
+                              √    (17.5203 + 11.925|σ|) ≤ 211 (1 + |σ|).
+                                2π
+Hence have (95) if we take
+                                                 A  8 n/2
+(96)                        2d ≥ 211 (1 + |σ|)              Γ(n − 12 )1/2 .
+                                                 ε4 πa2 B12
+     Now we must bound Rk′′
+                                              1                 1 − 2σ
+             |Rk′′ | = −(m + 1)αk−2(1 + η5 ) +   αk (1 + η5 ) +        αk−1 (1 + η6 ) .
+                                             4m                   2m
+By the induction hypothesis we have ( since d ≥ 6, |1 + η6 | ≤ 1.1, observe also that
+m = 3n − 2k )
+                           √
+ |Rk′′ |                     2π (πa2 /8)(n−1)/2 22k−4 ǫ4
+         ≤ (m + 1)f(m+1)/2                               +
+  1.1                      128      Γ((m + 2)/2)
+                                       √
+                              f(m−3)/2 2π (πa2 /8)(n−1)/2 22k ǫ4
+                           +                                       +
+                                4m 128          Γ((m − 2)/2)
+                                                                 √
+                                                        1 + 2|σ| 2π (πa2 /8)(n−1)/2 22k−2 ǫ4
+                                           + f(m−1)/2
+                                                          2m 128              Γ(m/2)
+so that
+                        √
+               fm/2    2π (πa2 /8)n/2 22k ǫ4
+     |Rk′′ | ≤      ·                        ·
+               2     128 Γ((m + 1)/2)
+                 1.1      n (m + 1)Γ((m + 1)/2) f            Γ((m + 1)/2) f(m−3)/2
+                                                 (m+1)/2
+            ·    2    1/2      3
+                                                         +                          +
+              (πa /8)         2 Γ((m + 2)/2)      fm/2      2mΓ((m − 2)/2) fm/2
+                                                           (1 + 2|σ|)Γ((m + 1)/2) f(m−1)/2 o
+                                                         +
+                                                                 4mΓ(m/2)           fm/2
+By (22) we have
+                                                                              2a2
+                        m + 1 = 3n − 2k + 1 ≤ 3n + 1 ≤ 3L − 2 ≤ 3L <              .
+                                                                              25
+Hence
+                        √
+               fm/2   2π (πa2 /8)n/2 22k ǫ4 n  16 1/2
+     |Rk′′ | ≤      ·                        1.1        ·
+                2    128 Γ((m + 1)/2)            25π
+                 √m + 1Γ((m + 1)/2) f                 Γ((m + 1)/2)    f(m−3)/2
+                                         (m+1)/2
+              ·                                  +   √                          +
+                   23 Γ((m + 2)/2)        fm/2     2m m + 1Γ((m − 2)/2) fm/2
+                          Γ((m + 1)/2) f(m−1)/2          1.1 2|σ|Γ((m + 1)/2) f(m−1)/2 o
+                     +     √                         +
+                        4m m + 1Γ(m/2) fm/2            (π/8)1/2 4amΓ(m/2)        fm/2
+                               HIGH PRECISION COMPUTATION OF ZETA                                         35
+
+   We assume that |σ| ≤ a2 we can substitute |σ|   by 1/2. The the expression between {. . . }
+                                                 a                                     √
+is then a function of m. This function has a finite limit when m → +∞ ( = 11/25 2π
+for the curious ) and it not difficult to see that for m ≥ 0 de maximum of the expression
+between {. . . } is attained for m = 1 and it is equal to 0.618967. So we have
+                                             √
+                                ′′   fm/2      2π (πa2 /8)n/2 22k ǫ4
+(97)                         |Rk | <       ·
+                                       2     128 Γ((m + 1)/2)
+Both (95) and (97) implies that
+                                        (n)
+(98)                d[n,k] = dk + O∗ (f3n/2−k γn,k ),                  0 ≤ k < 3n/2 :
+  Finally in the case n even and 3n = 2k, that is when m = 0 we just had computed
+d[n,k] satisfying (98) and with these round numbers we operate in lines 16–19 to compute
+the last d[n,k]. Following the rules (23) we get
+                         k−1
+                         X                            (2k − 2r)! (1 + η1 )
+          d[n,k] =             (−1)k−r (d(n)
+                                         r + βr )                          (1 + η1 )(1 + ηk−r )
+                         r=0
+                                                       (k − r)! (1 + η1 )
+where |βr | ≤ f3n/2−r γn,r . By Lemma 3 we have
+                                     k−1
+                                     X                          (2k − 2r)!
+                   d[n,k] =                (−1)k−r (d(n)
+                                                     r + βr )              (1 + ηk−r+4).
+                                     r=0
+                                                                 (k − r)!
+Hence
+                   (n)
+(99) d[n,k] − dk =
+                  k−1
+                  X                                                k−1
+                                                                   X
+                                        (2k − 2r)!                                  (2k − 2r)!
+              =         (−1)   k−r
+                                     βr            (1 + ηk−r+4 ) +     (−1)k−r d(n)
+                                                                                r              ηk−r+4 .
+                  r=0
+                                         (k − r)!                  r=0
+                                                                                     (k − r)!
+Call T1 and T2 the above two sums. Then
+                     k−1 √
+                     X     2π f3n/2−r (πa2 /8)n/2 22r ǫ4 (2k − 2r)!
+             |T1 | ≤                                                (1 + |ηk−r+4|)
+                     r=0
+                         128 Γ((3n − 2r + 1)/2) (k − r)!
+Observe that in this case 3n = 2k so that by the formula of duplication of Legendre
+  Γ((3n − 2r + 1)/2)(k − r)! = Γ((3n − 2r + 1)/2)Γ(k − r + 1) =
+                                                 √                    √
+                                = (k − r)21−2k+2r πΓ(2k − 2r) = 22r−2k π(2k − 2r)!
+Hence                                   √
+                                  k−1
+                                  X     2
+                        |T1 | ≤           f3n/2−r (πa2 /8)n/2 22k ε4 (1 + |ηk−r+4|)
+                                  r=0
+                                      128
+Since k −r +4 ≤ k +4 = 3n 2
+                             +4 ≤ 3L+5
+                                     2
+                                         ≤ 2L+2 < 4L2 and we assume that 4L2 2−d < 0.1,
+we have |ηk−r+4| ≤ 1.06 · (k − r + 4) · 2−d . Therefore the above sum is
+              k−1 √
+              X     2
+(100) |T1 | ≤         f3n/2−r (πa2 /8)n/2 22k ε4 (1 + 1.06(k − r + 4)2−d ) =
+              r=0
+                  128
+                               √
+                                 2π (πa2 /8)n/2 22k ε4 n 1     1                         o
+                            =              √               −       + 1.06(1 + 2 log k)2−d .
+                               128            π          2 k+2
+36                                                ARIAS DE REYNA
+
+To justify the above observe that
+                  k−1
+                  X                  k−1
+                                     X                            Xk
+                                                   1                        1         1    1
+                         f3n/2−r =                              =                    = −       .
+                   r=0               r=0
+                                         (k − r + 1)(k − r + 2)   j=1
+                                                                      (j + 1)(j + 2)  2  k + 2
+
+and
+     k−1
+     X                             k
+                                   X                    Xk                   Xk
+                                            j+4                   2                 1
+           f3n/2−r (k − r + 4) =                      =                    +             <
+     r=0                           j=1
+                                       (j + 1)(j + 2)   j=1
+                                                            (j + 1)(j + 2)   j=1
+                                                                                 (j + 1)
+                                                                                   < 1 + log(k + 1) < 1 + 2 log k.
+
+
+     To the second sum we apply Schwarz inequality
+                k−1
+                X
+           2                           (2k − 2r)!       2
+     |T2 | =           (−1)k−r dr(n)              ηk−r+4 ≤
+                 r=0
+                                        (k − r)!
+                                           X             X      (2k − 2r)!|ηk−r+4|2 
+                                            k−1             k−1
+                                                  2k−2r
+                           ≤       2                      (2k − 2r)!(d(n)
+                                                                      r )
+                                                                          2
+
+                               r=0                          r=0
+                                                                  22k−2r (k − r)!(k − r)!
+                                                                
+Inside the second factor we find the binomial coefficient 2k−2r
+                                                           k−r
+                                                                  ≤ 22k−2r , so that
+                                                            X
+                                                             k−1                               
+                             2                       −d 2
+                         |T2 | ≤ k{1.06(k + 4)2 }                   22k−2r (2k − 2r)!(d(n)
+                                                                                       r   ) 2
+                                                                                                .
+                                                              r=0
+                         (n)    (n)
+Now we apply the bound |dr | ≤ Dr ( [1, (49)] ), and also observe that 3n = 2k hence
+k ≥ 3 and k + 4 ≤ 3k. In this way we get
+                                                          
+(101) |T2 |2 ≤ k{1.06(k + 4)2−d }2 k22k A2 B1−2n Γ(n + 12 ) <
+                                                                            < 11 A2 (8/B12 )n Γ(n + 21 )k 4 2−2d .
+                                                                           (n)
+By equation (100) and (101) we will have |d[n,k] − dk | ≤ f0 γn,k = 21 γn, k if
+ √                                                        o
+    2π (πa2 /8)n/2 22k ε4 n    1                       −d
+              √             −     + 1.06(1 + 2 log k)2     +
+  128           π             k+2
+                                                   √
+                                                 + 11A(8/B12 )n/2 Γ(n + 12 )1/2 k 2 2−d < 0
+or equivalently
+                            2d                           p    k 2 Γ(n + 21 )1/2
+                               > 1.06(1 + 2 log k) + 128A 11/2 √
+                           k+2                                ( π aB1 )n ε4
+Here 3n = 2k and n ≥ 2 so that (k + 2)(1 + 2 log k) ≤ 4n2 and (k + 2)k 2 ≤ 6n3 . Hence
+we can write the above condition as
+                                         p       n3 Γ(n + 21 )1/2
+                       2d > 4.24n2 + 768A 11/2 √
+                                                  ( π aB1 )n ε4
+We separate this in two conditions
+                                                            p    n3 Γ(n + 21 )1/2
+(102)                        2d > 8.48n2 ,        2d > 1536A 11/2 √               .
+                                                                 ( π aB1 )n ε4
+                           HIGH PRECISION COMPUTATION OF ZETA                                37
+
+ The second condition in (102) is in some way comparable to (96). In fact the inequality
+                       p       n3 Γ(n + 21 )1/2    A 211  8 n/2
+                1536A 11/2      √         n
+                                                ≤4            2 2
+                                                                  Γ(n − 21 )1/2
+                               ( π aB1 ) ε4         ε4 πa B1
+ is equivalent to                     p
+                                 1536 11/2B1             8n/2
+                                                 ≤    p
+                                     4 · 211        n3 n − 1/2
+ since B1 ≤ 1 this is true for all integers n ≥ 2.
+    It follows that (102) and (96) follows from
+                                                  A 213  8 n/2
+ (103)           2d > 8.48n2 ,     2d > (1 + |σ|)                 Γ(n − 21 )1/2 .
+                                                   ε4 πa2 B12
+ The first follows from our condition 2d > 40L2 and the second is one of our conditions
+ on 2d .                                                                               
+                                                  PN
+ 3.18. The sum of zeta. We need to compute n=1 n−s + O∗ (ε1 ). We could use the
+ analysis of the sum done in Section 3.4 but instead an alternative solution that also
+ will show the possibilities of the package mpmath of Python. We will use the function
+ mp. zetasum(s, N) that computes to the working precision d = wp + 10 the numbers
+ n−s and return the exact sum of these numbers rounded to the precision initial working
+ precision.
+                                                                  P
+ Proposition 20. Assume that t > 8π. In order to get the sum N      n=1 n
+                                                                         −s
+                                                                            + O∗ (ε1 ) we
+ define the working precision wpsum as the least natural number d such that
+                                         16|s|(N + N 1−σ ) log N
+ (104)                            2d >
+                                                   ε1
+ and then follow the procedure:
+
+                            Computing the zetasum.
+1 mp.prec = wpsum
+
+
+2 S1 = mp._zetasum(s,N)
+
+
+ Proof. First the program compute numbers a[n] = exp(-s*log(n)), so that
+             a[n] = e−s log n(1+η3 ) (1 + η1 ) = n−s e−η3 s log n (1 + η1 ) = n−s (1 + ξ).
+ Then
+                                |ξ| ≤ |e−η3 s log n − 1| + |η1 e−η3 s log n |.
+ Let δ := ε1 /2(N + N 1−σ ) < 1/12, since ε1 < 1/6. Since we assume that the working
+ precision d = wpsum + 10 > 5, Lemma 2 applies and
+                                                                       δ       1
+                             |sη3 | log n ≤ 3.18 · 2−d |s| log N ≤ <
+                                                                       2       12
+ by the election of wpsum.
+   Then
+                                                 X ∞
+              −η3 s log n                             (1/12)k−1                           δ
+            |e            − 1| ≤ |η3 | |s| log N                  < 3.4 · 2−d |s| log N <
+                                                  k=1
+                                                          k!                              2
+ 38                                                   ARIAS DE REYNA
+
+ and, since we assume t > 8π so that N ≥ 2 we have
+                                                                           e1/12      e1/12 δ    δ
+               |η1 e−η3 s log n | ≤ 2−d e1/12 ≤ (2−d |s| log N)                    <            < .
+                                                                         |s| log N   8π log 2 8  2
+ It follows that a[n] = n−s (1 + ξ) with |ξ| < δ.
+    Now we add these a[n] and round to wpsum the resulting number, so that
+                                                   N
+                                                   X                        N
+                                                                            X
+                               S1 = (1 + η1 )            a[n] = (1 + η1 )         n−s (1 + ξ)
+                                                   n=1                      n=1
+                       wpsum
+ where |η1 | < 2               and with a different ξ on each summand, so that
+             N
+             X                           N
+                                         X                        N
+                                                                  X
+                                               −σ
+      S1 −         −s
+                   n      ≤2    −wpsum
+                                               n    (1 + δ) + δ         n−σ ≤
+             n=1                         n=1                      n=1
+                                                                                      ε1                ε1
+                                ≤ (N + N 1−σ ){2−wpsum (1 + δ) + δ} ≤                         (1 + δ) +    < ε1
+                                                                                  16|s| log N           2
+ since δ < 1/12, |s| > 1 and N ≥ 2.                                                                               
+ 3.19. Computing S3 = (−1)N −1 Ua−σ + O∗ (ε8 ). Let ε8 = ε/3A2 where A2 > |S2 | (see
+ (17)).
+ Proposition 21. Let t > 8π and |σ| ≤ a/2. In order to compute S3 = (−1)N −1 Ua−σ +
+ O∗ (ε8 ) we define the working precision wps3 as the least natural number d such that
+                                              2 t       t
+ (105)                          2d > 26 1 +      σ
+                                                     log .
+                                             ε8 a 2      2π
+ and follows the procedure:
+
+                                                   Computing S3.
+1 mp.prec = wps3
+
+
+2 tpi = t/(2*pi)
+3 arg = (t/2)*log(tpi)-(t/2)-pi/8
+4 U = exp(-j*arg)
+5 a = trunc_a(t)
+6 asigma = pow(a, -sigma)
+7 S3 = ((-1)**(N-1)) * asigma * U
+
+
+ Proof. We will have tpi = 2πt (1 + η4 ). The analysis of the line 3 gives us
+            t    t                        t           π            t      t    t π
+    arg = log        (1 + η4 ) (1 + η6 ) − (1 + η3 ) − (1 + η2 ) = log       − − +ξ
+            2    2π                        2           8            2     2π 2 8
+ where
+                         t        t      t                     t      π
+                    ξ = η6 log       + (1 + η6 ) log(1 + η4 ) − η3 − η2
+                         2       2π 2                          2      8
+ For |x| ≤ 1/2 we have | log(1 + x)| ≤ 2|x|, since we have d ≥ 6 Lemma 2 applies and
+              n     t      t        t        t        o                  t     t   1
+        |ξ| ≤ 6.36 log        + 9.33 + 3.18 + 0.83 2−d < 19.71 · 2−d log         <
+                    2    2π         2        2                           2    2π   2
+ for t > 8π > 2πe.
+                             HIGH PRECISION COMPUTATION OF ZETA                           39
+
+  Then, ( since |ξ| ≤ 1/2, we have |e−iξ − 1| < 1.3|ξ| )
+                  U = Ue−iξ (1 + η1 ) = U + U(e−iξ − 1) + Ue−iξ η1 = U + δ
+where
+                                                               t     t
+                             |δ| ≤ 1.3|ξ| + |η1 | < 25.71 · 2−d log
+                                                               2    2π
+  In lines 5–6 we get
+          a = a(1 + η1 ),     asigma = {a(1 + η1 )}−σ(1+η1 ) (1 + η1 ) = a−σ ∗ (1 + κ).
+where
+          log(1 + κ) = −σ log(1 + η1 ) − ση1 log a − ση1 log(1 + η1 ) + log(1 + η1 ).
+Since |η1 | ≤ 1/2 we get
+                      | log(1 + κ)| ≤ {2|σ| + |σ| log a + 2|σ|2−d + 2}2−d
+                                                    1 t
+In Proposition 19 we have assumed that |σ| ≤ a2 = √2πt 2
+                                                         also we assume that t > 8π >
+                  1 t    1 t      t
+2πe, so that a ≤ 4π 2 ≤ 4π 2 log 2π It follows that
+                            2     1      1   4    t     t             t    t
+    | log(1 + κ)| ≤ { √        + √    +√    + }2−d log    < 0.44 · 2−d log .
+                            2πt 2 2πt    2πt t    2    2π             2   2π
+This is less than 1/2 so that
+                                                                       t     t
+                   |κ| = |elog(1+κ) − 1| < 1.3 · | log(1 + κ)| < 2−d     log .
+                                                                       2    2π
+  Hence
+               S3 = (−1)N −1 (U + δ)a−σ (1 + κ)(1 + η1 ) = (−1)N −1 Ua−σ + R
+where
+                  (−1)N −1 R = a−σ U(κ + η1 + η1 κ) + δa−σ (1 + κ)(1 + η1 ).
+Let T = 2t log 2πt , then
+        |R| ≤ {a−σ T + a−σ + a−σ T 2−d + 4 · 25.71 · a−σ T }2−d ≤ 106a−σ T 2−d < ε8
+as we wanted.                                                                             
+
+3.20. Computation of Z(t). We apply the formula Z(t) = Re{eiϑ(t) R( 21 + it)} valid for
+t real. We also assume that t > 16π.
+Proposition 22. To compute Z(t) for t > 16π real we determine two precisions wptheta
+as the least natural number d such that
+                                              n  t 3/2      t o
+(106)                 d = wpinitial + 1 + mag 3          log
+                                                 2π          2π
+and wpz as the least natural number d such that
+                                                n t         t o
+(107)                   d = wpinitial + 1 + mag 12 log
+                                                   2π      2π
+and follow the procedure:
+     40                                      ARIAS DE REYNA
+
+                                       Computing Z(t).
+1 def RiemannSiegelZ(t):
+2         wpinitial = mp.prec
+3         mp.prec = 15
+4         --- compute wpz and wptheta ---
+5         mp.prec = wptheta
+6         theta = siegeltheta(t)
+7         mp.prec = wpz
+8         s=mpc(real=mpf(’0.5’), imag = t)
+9         rzeta = Rzeta(s)
+10        z = exp(j*theta) * rzeta
+11        mp.prec = wpinitial
+12        return(2 * z.real)
+
+     Proof. We assume that in line 6 we compute theta = ϑ(1 + η1′ ). We put η1′ to indicate
+     that this is relative to the precision wptheta. Observe that we will have
+                                               ′
+                                           |eiϑη1 − 1| ≤ 1.3|ϑ|η ′
+       In line 8 we get rzeta = R +α = R( 21 + it) + α with |α| ≤ 2−d where d is the value of
+     wpz.
+       So the value we return is the real part of
+                                       ′
+                                 eiϑ(1+η1 ) (R +α)(1 + η2 ) = eiϑ R +R
+     where
+                                   ′                           ′                 ′
+                       R = αeiϑ(1+η1 ) (1 + η2 ) + η2 R eiϑ(1+η1 ) + eiϑ (eiϑη1 − 1) R
+                                                                                       p
+     It can be shown that for σ > 0 and t > 16π we have | R(σ + it)| < 2 t/2π, also
+     |ϑ(t)| < T := 2t log 2πt Hence,
+                                                   r
+                    −d            −d           −d′     t                 1
+         |R| ≤ 3 · 2 + 2.12 T 2 + 1.3 T 2 2               < 6 T 2−d + 2−wpinitial < 2−wpinitial . 
+                                                      2π                 2
+     3.21. Computing ζ(s). We shall apply the formula
+                                                                   1
+     (108)              ζ(σ + it) = R(σ + it) + e−2iϑ(t−i(σ− 2 )) R(1 − σ + it).
+                                                               1
+        With the usual notations χ(σ + it) = e−2iϑ(t−i(σ− 2 )) . We need some simple bounds of
+     | R(s)| and |χ(s)|. We shall use.
+     Proposition 23. For σ > 0, t > 1/2 and |s| ≥ 2πe
+                                                                       1
+     (109)                             |χ(σ + it)| ≤ (σ 2 + t2 ) 4 .
+     Proposition 24. For σ < 0 and t > 12 we have
+                                          1             2    2 − σ2 + 41
+     (110)               |χ(σ + it)| ≤         {(1 − σ)   + t }          .
+                                       (2π)1−σ
+     Proposition 25. We have
+                                                r
+                                              t
+     (111)                   | R(σ + it)| ≤ 2         σ > 0,               t > 16π.
+                                             2π
+     Proposition 26. For σ < 0 and t > 16π we have
+                                 4t                      σ   1
+     (112)     | R(σ + it)| ≤      1−σ
+                                       {(1 − σ)2 + t2 }− 2 + 4              σ < 0,    t > 16π.
+                              (2π)
+                               HIGH PRECISION COMPUTATION OF ZETA                                        41
+
+     Proposition 27. We have for complex t
+     (113)                  |ϑ(t)| ≤ 2|t| log |t|,    |t| > 4,     | Re t| ≥ 1.
+     whose proofs may be found in [2].
+     Proposition 28. To compute ζ(s) + O∗ (ε) we shall determine by the above Propositions
+     bounds
+                | R(σ + it)| ≤ M1 , | R(1 − σ + it)| ≤ M2 , |χ(σ + it)| ≤ X,
+     and
+                                         |ϑ(t + i( 21 − σ))| ≤ T
+     and with them three working precisions wptheta, wpR and wpbasic.
+             wpbasic = max{6, 3 + mag(T ), 2 + mag(2.12M1 + 21.2R2 X + 1.3M2 XT )−
+                                                                   − mag(ε) + 1},
+             wptheta = max{4, 3 + mag(2.7M2 X) − mag(ε) + 1},
+                  wpR = 3 + mag(1.1 + 2X) − mag(ε) + 1.
+     and with them follow the procedure:
+
+
+                                       Computing ζ(s).
+1 def zeta(s):
+2          sigma = s.real
+3          t = s.imag
+4          wpinitial = mp.prec
+5          mp.prec = 53
+6          --- compute wptheta, wpR, wpbasic ---
+7          mp.prec = wptheta
+8          theta = siegeltheta(t-j*(sigma-mpf(’0.5’)))
+9          mp.prec = wpR
+10         rzeta = Rzeta(s)
+11         rzeta2 = conj( Rzeta(1-sigma+j* t) )
+12         mp.prec = wpbasic
+13         zv = rzeta+exp(-2*j*theta)*rzeta2
+14         return(zv)
+
+     Proof. Let ηk , d refers to the precision wpbasic, ηk′ and d′ to wptheta and ηk′′ and d′′ to
+     wpR. Then we will have theta = ϑ(t − i(σ − 21 )) + α with |α| < 2−d , rzeta = R(s) + β
+                                                                           ′
+
+                                                               ′′
+     and rzeta2 = R(1 − σ + it) + γ with |β| and |γ| < 2−d .
+       Then with R1 := R(s), R1 := R(1 − σ + it), ϑ := ϑ(t − i(σ − 21 )) we will have ( observe
+     that both rzeta2 and e−2i(ϑ+α) are complex numbers )
+                      zv = (R1 + β)(1 + η2 ) + e−2i(ϑ+α)(1+η1 ) (R2 + γ)(1 + η5 )
+     so that zv = ζ(s) + E with
+
+       E = R1 η2 + β(1 + η2 ) + e−2iϑ e−2iϑη1 −2iα(1+η1 ) {(R2 + γ)η5 + γ}+
+                                                                   + e−2iϑ (e−2iϑη1 −2iα(1+η1 ) − 1)R2
+42                                           ARIAS DE REYNA
+
+Since we choose wpbasic ≥ 6 we can apply Lemma 2 so that
+                                     ′′                                                   ′′
+     |E| ≤ 2.12M1 2−d + 1.1 · 2−d + X|e−2iϑη1 −2iα(1+η1 ) |(2M2 5.3 · 2−d + 2−d )+
+                                                                       + X|e−2iϑη1 −2iα(1+η1 ) − 1|M2
+                                                                        ′
+Let |ϑ| ≤ T . We choose d and d′ so that 2T 2−d + 2.04 · 2−d ≤ 1/2, so that
+                                                                                      ′
+                     X|e−2iϑη1 −2iα(1+η1 ) − 1|M2 ≤ 1.3M2 X(T 2−d + 2.04 · 2−d ).
+Also we have |e−2iϑη1 −2iα(1+η1 ) | ≤ 2. Hence
+                                                                                ′′                      ′
+          |E| ≤ (2.12M1 + 21.2R2 X + 1.3M2 XT )2−d + (1.1 + 2X)2−d + 2.7M2 X2−d
+And by our choice of precisions we get |E| < ε.                                                                  
+
+  In practice the computation of R(σ + it) and R(1 − σ + it) is done simultaneously.
+The sum of zeta can be simplified to almost half using that n−σ−it · n−1+σ−it = n−1 .
+Also the numbers F (m) (p) are exactly the same in the two cases. The time spent on the
+computation of F (m) (p) is an important part of the total time of computation of R(s).
+
+3.22. Computing Z(w) for complex w. To compute Z(σ + it) we may apply
+                            1                1                            1
+(114)            Z(t − i(σ − )) = eiϑ(t−i(σ− 2 )) R(σ + it) + e−iϑ(t−i(σ− 2 )) R(1 − σ + it)
+                            2
+that easily follows from (108). So to compute Z(w) we put t = Re w, σ = 12 − Im w and
+s = σ + it.
+  Then the procedure is similar to that for computing ζ(s). So we shall compute theta =
+ϑ(t−i(σ− 12 ))+α with |α| < 2−d , rzeta = R(s)+β and rzeta2 = R(1 − σ + it)+γ with
+                                 ′
+
+
+|β| and |γ| < 2−d . As before we put R1 := R(s), R1 := R(1 − σ + it), ϑ := ϑ(t−i(σ− 12 )).
+                  ′′
+
+
+At the end we will have
+       zv = ei(ϑ+α)(1+η1 ) (R1 + β)(1 + η6 ) + e−iϑ(1+α)(1+η1 ) (R2 + γ)(1 + η6 ) := Z(t) + E.
+( 7 is 1 from the exponential, 1 of truncating (R1 + β), 3 from the product, 1 from the
+last sum. ) It follows that
+
+     E = eiϑ eiϑη1 +iα(η1 +1) (R1 + β)η6 + eiϑ eiϑη1 +iα(η1 +1) β+
+                     + eiϑ (eiϑη1 +iα(η1 +1) − 1)R1 + e−iϑ eiϑη1 +iα(η1 +1) (R2 + γ)η6 +
+                                                + e−iϑ eiϑη1 +iα(η1 +1) γ + e−iϑ (eiϑη1 +iα(η1 +1) − 1)R2
+                                                                                                   ′′
+We assume that d ≥ 6 and Lemma (2) applies. Also we assume |β| ≤ 2−d ≤ M1 ,
+                                                             ′
+|γ| ≤ M2 , and we choose d and d′ so that 2T 2−d + 2.04 · 2−d ≤ 1/2. That is such that
+|ϑη1 + α(η1 + 1)| ≤ 0.5. With these assumptions we will have
+                                                                 ′′
+     |E| ≤ 2 X 1/2 2(M1 + M2 ) · 6.36 · 2−d + 2X 1/2 2 · 2−d +
+                                                             ′
+                               + X 1/2 2(T 2−d + 1.02 · 2−d )(M1 + M2 ) ≤
+                                                                                               ′            ′′
+                     ≤ X 1/2 (M1 + M2 )(26 + 2T )2−d + 2.04X 1/2 (M1 + M2 )2−d + 4X 1/2 2−d
+                            HIGH PRECISION COMPUTATION OF ZETA                                     43
+
+and this will be less than ε if we take the three precisions as
+             wpbasic = max{6, 3 + mag(T ),
+(115)                              mag(X 1/2 (M1 + M2 )(26 + 2T )) − mag(ε) + 3},
+(116)        wptheta = max{4, mag(2.04 X 1/2 (M1 + M2 )) − mag(ε) + 3},
+(117)             wpR = mag(4X 1/2 ) − mag(ε) + 3
+  In practice we use only one program to compute the two functions ζ(s) and Z(s),
+changing only the precisions and the end of the computation.
+                                           References
+  [1] J. Arias de Reyna, High precision computation of Riemann’s zeta function by the Riemann-Siegel
+      formula, I, Math. Comp. 80 (2011), no. 274, 995–1009.
+  [2] J. Arias de Reyna, Simple bounds for the auxiliary function of Riemann, preprint (92).
+  [3] J. Arias de Reyna and J. van de Lune, A proof of a trigonometric inequality. A glimpse inside
+      the mathematical kitchen, J. Math. Inequal. 5 (2011) 341–353.
+  [4] R. P. Brent & P. Zimmermann, Modern Computer Arithmetic, 2009 electronic version available
+      in: http://www.loria.fr/~zimmerma/mca/mca-0.4.pdf
+  [5] F. Johansson and others, mpmath: a Python library for arbitrary-precision floating-point arith-
+      metic (version 0.18), December 2013. http://mpmath.org/.
+  [6] D. E. Knuth, The art of computer programming. Vol. 2. Seminumerical algorithms, Third edition,
+      Addison-Wesley Publishing Co., Reading, Mass., 1998.
+  [7] F. W. J. Olver, A new approach to error arithmetic, Siam J. Numer. Anal. 15 (1978), 368–393.
+  [8] W. A. Stein et al., Sage Mathematics Software (Version 9.4). The Sage Development Team,
+      (2021), http://www.sagemath.org
+  [9] J. H. Wilkinson, Rounding errors in algebraic processes, Reprint of the 1963 original [Prentice-
+      Hall, Englewood Cliffs, NJ], Dover Publications, Inc., New York, 1994.
+ [10] A. Ziv, Converting approximate error bounds into exact ones, Math. Comp. 64 (1995), 265–277.
+
+  Facultad de Matemáticas & IMUS, Universidad de Sevilla, c. Tarfia, sn, 41012-Sevilla,
+Spain
+  Email address: arias@us.es
+

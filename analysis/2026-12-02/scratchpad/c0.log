@@ -1,0 +1,215 @@
+PrimeNumberTheoremAnd/ZetaBounds.lean:782:11: warning: Unused tactic linter: `any_goals` can be replaced with `all_goals`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PrimeNumberTheoremAnd/ZetaBounds.lean:830:30: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?m.88 ^ ?m.89 = 0
+in the target expression
+  (↑x ^ ↑(s.re + 1)).1 = 0
+
+a b : ℝ
+apos : 0 < a
+a_lt_b : a < b
+s : ℂ
+σpos : 0 < s.re
+x : ℝ
+hx : x ∈ Icc a b
+h : (↑x ^ ↑(s.re + 1)).1 = 0
+⊢ False
+PrimeNumberTheoremAnd/ZetaBounds.lean:834:9: error: typeclass instance problem is stuck
+  MeasurableAdd₂ ?m.53
+
+Note: Lean will not try to resolve this typeclass instance problem because the first, second, and third type arguments to `MeasurableAdd₂` are metavariables. These arguments must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+PrimeNumberTheoremAnd/ZetaBounds.lean:843:31: error: typeclass instance problem is stuck
+  MeasurablePow ?m.78 ?m.68
+
+Note: Lean will not try to resolve this typeclass instance problem because the first, second, third, fourth, and fifth type arguments to `MeasurablePow` are metavariables. These arguments must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+PrimeNumberTheoremAnd/ZetaBounds.lean:1072:6: warning: `Asymptotics.IsBigO_def` has been deprecated: Use `Asymptotics.isBigO_iff_isBigOWith` instead
+
+Hint: Replace the deprecated name:
+  A̵s̵y̵m̵p̵t̵o̵t̵i̵c̵s̵.̵I̵s̵B̵i̵g̵O̵_̵d̵e̵f̵i̲s̲B̲i̲g̲O̲_̲i̲f̲f̲_̲i̲s̲B̲i̲g̲O̲W̲i̲t̲h̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:1076:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:1095:22: error: typeclass instance problem is stuck
+  T1Space ?m.16
+
+Note: Lean will not try to resolve this typeclass instance problem because the first and second type arguments to `T1Space` are metavariables. These arguments must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+PrimeNumberTheoremAnd/ZetaBounds.lean:1169:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:1191:36: error: `simp` made no progress
+PrimeNumberTheoremAnd/ZetaBounds.lean:1272:2: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+PrimeNumberTheoremAnd/ZetaBounds.lean:1318:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:1332:32: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:1338:56: warning: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  p̵r̵e̵i̵m̵a̵g̵e̵_̵s̵e̵t̵O̵f̵_̵e̵q̵p̲r̲e̲i̲m̲a̲g̲e̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:1348:56: warning: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  p̵r̵e̵i̵m̵a̵g̵e̵_̵s̵e̵t̵O̵f̵_̵e̵q̵p̲r̲e̲i̲m̲a̲g̲e̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:1352:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:1368:54: warning: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  p̵r̵e̵i̵m̵a̵g̵e̵_̵s̵e̵t̵O̵f̵_̵e̵q̵p̲r̲e̲i̲m̲a̲g̲e̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:1400:22: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:1412:15: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:1412:59: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:1428:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:1614:26: error: failed to prove positivity/nonnegativity/nonzeroness
+PrimeNumberTheoremAnd/ZetaBounds.lean:1616:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (?m.564 ^ ?y)⁻¹
+in the target expression
+  ↑⌊|t|⌋₊ ^ (-σ) / { cauchy := (↑|t| ^ ↑σ).1.cauchy⁻¹ } = (|t| / ↑⌊|t|⌋₊) ^ σ
+
+case e'_3
+σ t : ℝ
+t_ge : 3 < |t|
+hσ : σ ∈ Ioc (1 / 2) 2
+neOne : ↑σ + ↑t * I ≠ 1
+Npos : 0 < ⌊|t|⌋₊
+N_le_t : ↑⌊|t|⌋₊ ≤ |t|
+bnd : (|t| / ↑⌊|t|⌋₊) ^ σ ≤ 4
+bnd' : (|t| / ↑⌊|t|⌋₊) ^ σ ≤ 2 * |t|
+⊢ ↑⌊|t|⌋₊ ^ (-σ) / { cauchy := (↑|t| ^ ↑σ).1.cauchy⁻¹ } = (|t| / ↑⌊|t|⌋₊) ^ σ
+PrimeNumberTheoremAnd/ZetaBounds.lean:1616:28: error: linarith failed to find a contradiction
+σ t : ℝ
+t_ge : 3 < |t|
+hσ : σ ∈ Ioc (1 / 2) 2
+neOne : ↑σ + ↑t * I ≠ 1
+Npos : 0 < ⌊|t|⌋₊
+N_le_t : ↑⌊|t|⌋₊ ≤ |t|
+bnd : (|t| / ↑⌊|t|⌋₊) ^ σ ≤ 4
+bnd' : (|t| / ↑⌊|t|⌋₊) ^ σ ≤ 2 * |t|
+a✝ : ?m.564 < 0
+⊢ False
+failed
+PrimeNumberTheoremAnd/ZetaBounds.lean:1792:2: error: Tactic `apply` failed: could not unify the type of `mul_le_mul ?m.315 ?m.316 (inv_nonneg.mpr (norm_nonneg ?m.326))
+  ?m.327`
+  ?m.309 * ‖?m.326‖⁻¹ ≤ ?m.310 * ?m.312
+with the goal
+  ↑N ^ (1 - σ) / ‖1 - (↑σ + ↑t * I)‖ * 1 / ‖1 - (↑σ + ↑t * I)‖ ≤ Real.exp A * 2 * (1 / 3)
+
+A σ t : ℝ
+t_gt : 3 < |t|
+hσ : σ ∈ Icc (1 - A / Real.log |t|) 2
+N : ℕ := ⌊|t|⌋₊
+s : ℂ := ↑σ + ↑t * I
+Npos : 0 < N
+N_le_t : ↑N ≤ |t|
+neOne : s ≠ 1
+σ_gt : 1 / 2 < σ
+h : ↑⌊|t|⌋₊ ^ (1 - σ) / ‖1 - (↑σ + ↑t * I)‖ ≤ |t| ^ (1 - σ) * 2
+⊢ ↑N ^ (1 - σ) / ‖1 - (↑σ + ↑t * I)‖ * 1 / ‖1 - (↑σ + ↑t * I)‖ ≤ Real.exp A * 2 * (1 / 3)
+PrimeNumberTheoremAnd/ZetaBounds.lean:1853:4: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+PrimeNumberTheoremAnd/ZetaBounds.lean:1829:0: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+PrimeNumberTheoremAnd/ZetaBounds.lean:2013:52: error: mod_cast has type
+  0 < N
+but is expected to have type
+  1 ≤ ?m.646
+PrimeNumberTheoremAnd/ZetaBounds.lean:2039:6: error: (kernel) unknown constant 'DerivUpperBnd_aux5'
+PrimeNumberTheoremAnd/ZetaBounds.lean:2188:19: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:2190:45: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:2193:28: warning: `Set.setOf_subset_setOf` has been deprecated: Use `Set.ofPred_subset_ofPred` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵s̵u̵b̵s̵e̵t̵_̵s̵e̵t̵O̵f̵o̲f̲P̲r̲e̲d̲_̲s̲u̲b̲s̲e̲t̲_̲o̲f̲P̲r̲e̲d̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:2197:28: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:2274:44: warning: `push Not` made no progress on the goal
+PrimeNumberTheoremAnd/ZetaBounds.lean:2281:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:2287:20: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:2486:6: warning: Unused tactic linter: `any_goals` can be replaced with `all_goals`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PrimeNumberTheoremAnd/ZetaBounds.lean:2505:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:2532:4: warning: `push Not` made no progress on the goal
+PrimeNumberTheoremAnd/ZetaBounds.lean:2588:6: warning: `push Not` made no progress on the goal
+PrimeNumberTheoremAnd/ZetaBounds.lean:2630:4: warning: `push Not` made no progress on the goal
+PrimeNumberTheoremAnd/ZetaBounds.lean:2642:8: warning: `push Not` made no progress on the goal
+PrimeNumberTheoremAnd/ZetaBounds.lean:3184:17: error: Application type mismatch: The argument
+  A (a and) (s.right.left and)
+has type
+  I (a and) ∈ Metric.ball 1 (a and)
+but is expected to have type
+  dist (?m.822 and) ?m.816 < a and
+in the application
+  LT.lt.le (A (a and) (s.right.left and))
+PrimeNumberTheoremAnd/ZetaBounds.lean:3480:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:3492:41: warning: `ENNReal.addLECancellable_iff_ne` has been deprecated: Use `ENNReal.addLECancellable_iff_ne_top` instead
+
+Hint: Replace the deprecated name:
+  ENNReal.addLECancellable_iff_ne_̲t̲o̲p̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:3522:8: error: No goals to be solved
+PrimeNumberTheoremAnd/ZetaBounds.lean:3536:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+PrimeNumberTheoremAnd/ZetaBounds.lean:3547:41: warning: `ENNReal.addLECancellable_iff_ne` has been deprecated: Use `ENNReal.addLECancellable_iff_ne_top` instead
+
+Hint: Replace the deprecated name:
+  ENNReal.addLECancellable_iff_ne_̲t̲o̲p̲
+lake env lean -DmaxHeartbeats=4000000 PrimeNumberTheoremAnd/ZetaBounds.lean  289.48s user 11.40s system 204% cpu 2:26.87 total

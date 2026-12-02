@@ -1,0 +1,32 @@
+{
+ "B": 64,
+ "R": 22,
+ "policy": "top",
+ "bases": [
+  2,
+  3
+ ],
+ "intervals": 35,
+ "broke": true,
+ "reason": "negative primes -1 in (27, 32]",
+ "rows": {
+  "2": {
+   "P": 1,
+   "ratio": 0.5201773369022408,
+   "resid_over_sqrt": -0.46121065746077905
+  },
+  "3": {
+   "P": 2,
+   "ratio": 0.8748396620309915,
+   "resid_over_sqrt": -0.1011633646193224
+  },
+  "4": {
+   "P": 3,
+   "ratio": 0.9185553234316705,
+   "resid_over_sqrt": -0.06649954103803202
+  }
+ },
+ "last_row": 4,
+ "ratio_last": 0.9186,
+ "resid_over_sqrt_last": -0.07
+}

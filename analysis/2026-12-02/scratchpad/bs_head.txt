@@ -1,0 +1,9 @@
+import Stage3.BandTop
+open Complex BandTrunc SignData StirlingSeries
+namespace BandTop
+
+/-- The phase at the bottom of band `M`, against any `x`: one `E` for all `x`. -/
+theorem phase_bandLo (M : ℕ) (hM : 1 ≤ M) :
+    ∃ E : ℝ, |E| ≤ 1 / bandLo M ∧ ∀ x : ℝ,
+      Real.cos (Stage3.phaseTheta (bandLo M) - x)
+        = Real.cos (bandLo M * Real.log M - Real.pi * (M : ℝ) ^ 2 - Real.pi / 8 + E - x) := by

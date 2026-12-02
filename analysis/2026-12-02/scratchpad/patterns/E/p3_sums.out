@@ -1,0 +1,328 @@
+======================================================================
+ZERO (2, 1)
+cell (2,1) = 0  [zero]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 2 | 1 | 1 | 1 | 1 | 1
+   1 | 1 | 1 | 1 | 1 | -1 | 0
+   positive terms 1, negative terms 1, sum|terms| 2, |cell|/sum|terms| 0.00000
+   largest |term| at k=0 (row 2): 1 = 0.500 of sum|terms|; max |partial| 1; partial-sum sign changes 0
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 0
+cell (3,1) = 1  [neighbour of (2, 1)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 3 | 2 | 2 | 1 | 2 | 2
+   1 | 2 | 1 | 1 | 1 | -1 | 1
+   positive terms 2, negative terms 1, sum|terms| 3, |cell|/sum|terms| 0.33333
+   largest |term| at k=0 (row 3): 2 = 0.667 of sum|terms|; max |partial| 2; partial-sum sign changes 0
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 1
+cell (3,2) = 1  [neighbour of (2, 1)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 3 | 2 | 2 | 1 | 2 | 2
+   1 | 2 | 1 | 1 | 2 | -2 | 0
+   2 | 1 | 1 | 1 | 1 | 1 | 1
+   positive terms 3, negative terms 2, sum|terms| 5, |cell|/sum|terms| 0.20000
+   largest |term| at k=0 (row 3): 2 = 0.400 of sum|terms|; max |partial| 2; partial-sum sign changes 0
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 1
+======================================================================
+ZERO (4, 1)
+cell (4,1) = 0  [zero]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 4 | 2 | 2 | 1 | 2 | 2
+   1 | 3 | 2 | 2 | 1 | -2 | 0
+   positive terms 2, negative terms 2, sum|terms| 4, |cell|/sum|terms| 0.00000
+   largest |term| at k=0 (row 4): 2 = 0.500 of sum|terms|; max |partial| 2; partial-sum sign changes 0
+   gcd of N(r-k), k=0..d: 2; factor of |cell|: 0
+cell (3,1) = 1  [neighbour of (4, 1)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 3 | 2 | 2 | 1 | 2 | 2
+   1 | 2 | 1 | 1 | 1 | -1 | 1
+   positive terms 2, negative terms 1, sum|terms| 3, |cell|/sum|terms| 0.33333
+   largest |term| at k=0 (row 3): 2 = 0.667 of sum|terms|; max |partial| 2; partial-sum sign changes 0
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 1
+cell (3,2) = 1  [neighbour of (4, 1)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 3 | 2 | 2 | 1 | 2 | 2
+   1 | 2 | 1 | 1 | 2 | -2 | 0
+   2 | 1 | 1 | 1 | 1 | 1 | 1
+   positive terms 3, negative terms 2, sum|terms| 5, |cell|/sum|terms| 0.20000
+   largest |term| at k=0 (row 3): 2 = 0.400 of sum|terms|; max |partial| 2; partial-sum sign changes 0
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 1
+cell (4,2) = -1  [neighbour of (4, 1)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 4 | 2 | 2 | 1 | 2 | 2
+   1 | 3 | 2 | 2 | 2 | -4 | -2
+   2 | 2 | 1 | 1 | 1 | 1 | -1
+   positive terms 3, negative terms 4, sum|terms| 7, |cell|/sum|terms| 0.14286
+   largest |term| at k=1 (row 3): -4 = 0.571 of sum|terms|; max |partial| 2; partial-sum sign changes 1
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: -1
+cell (5,1) = 3  [neighbour of (4, 1)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 5 | 5 | 5 | 1 | 5 | 5
+   1 | 4 | 2 | 2 | 1 | -2 | 3
+   positive terms 5, negative terms 2, sum|terms| 7, |cell|/sum|terms| 0.42857
+   largest |term| at k=0 (row 5): 5 = 0.714 of sum|terms|; max |partial| 5; partial-sum sign changes 0
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 3
+cell (5,2) = 3  [neighbour of (4, 1)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 5 | 5 | 5 | 1 | 5 | 5
+   1 | 4 | 2 | 2 | 2 | -4 | 1
+   2 | 3 | 2 | 2 | 1 | 2 | 3
+   positive terms 7, negative terms 4, sum|terms| 11, |cell|/sum|terms| 0.27273
+   largest |term| at k=0 (row 5): 5 = 0.455 of sum|terms|; max |partial| 5; partial-sum sign changes 0
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 3
+======================================================================
+ZERO (8, 3)
+cell (8,3) = 0  [zero]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 8 | 23 | 23 | 1 | 23 | 23
+   1 | 7 | 13 | 13 | 3 | -39 | -16
+   2 | 6 | 7 | 7 | 3 | 21 | 5
+   3 | 5 | 5 | 5 | 1 | -5 | 0
+   positive terms 44, negative terms 44, sum|terms| 88, |cell|/sum|terms| 0.00000
+   largest |term| at k=1 (row 7): -39 = 0.443 of sum|terms|; max |partial| 23; partial-sum sign changes 2
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 0
+cell (7,2) = 4  [neighbour of (8, 3)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 7 | 13 | 13 | 1 | 13 | 13
+   1 | 6 | 7 | 7 | 2 | -14 | -1
+   2 | 5 | 5 | 5 | 1 | 5 | 4
+   positive terms 18, negative terms 14, sum|terms| 32, |cell|/sum|terms| 0.12500
+   largest |term| at k=1 (row 6): -14 = 0.438 of sum|terms|; max |partial| 13; partial-sum sign changes 2
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 2^2
+cell (7,3) = 5  [neighbour of (8, 3)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 7 | 13 | 13 | 1 | 13 | 13
+   1 | 6 | 7 | 7 | 3 | -21 | -8
+   2 | 5 | 5 | 5 | 3 | 15 | 7
+   3 | 4 | 2 | 2 | 1 | -2 | 5
+   positive terms 28, negative terms 23, sum|terms| 51, |cell|/sum|terms| 0.09804
+   largest |term| at k=1 (row 6): -21 = 0.412 of sum|terms|; max |partial| 13; partial-sum sign changes 2
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 5
+cell (7,4) = 9  [neighbour of (8, 3)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 7 | 13 | 13 | 1 | 13 | 13
+   1 | 6 | 7 | 7 | 4 | -28 | -15
+   2 | 5 | 5 | 5 | 6 | 30 | 15
+   3 | 4 | 2 | 2 | 4 | -8 | 7
+   4 | 3 | 2 | 2 | 1 | 2 | 9
+   positive terms 45, negative terms 36, sum|terms| 81, |cell|/sum|terms| 0.11111
+   largest |term| at k=2 (row 5): 30 = 0.370 of sum|terms|; max |partial| 15; partial-sum sign changes 2
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 3^2
+cell (8,2) = 4  [neighbour of (8, 3)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 8 | 23 | 23 | 1 | 23 | 23
+   1 | 7 | 13 | 13 | 2 | -26 | -3
+   2 | 6 | 7 | 7 | 1 | 7 | 4
+   positive terms 30, negative terms 26, sum|terms| 56, |cell|/sum|terms| 0.07143
+   largest |term| at k=1 (row 7): -26 = 0.464 of sum|terms|; max |partial| 23; partial-sum sign changes 2
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 2^2
+cell (8,4) = -5  [neighbour of (8, 3)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 8 | 23 | 23 | 1 | 23 | 23
+   1 | 7 | 13 | 13 | 4 | -52 | -29
+   2 | 6 | 7 | 7 | 6 | 42 | 13
+   3 | 5 | 5 | 5 | 4 | -20 | -7
+   4 | 4 | 2 | 2 | 1 | 2 | -5
+   positive terms 67, negative terms 72, sum|terms| 139, |cell|/sum|terms| 0.03597
+   largest |term| at k=1 (row 7): -52 = 0.374 of sum|terms|; max |partial| 29; partial-sum sign changes 3
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: -5
+cell (9,2) = 10  [neighbour of (8, 3)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 9 | 43 | 43 | 1 | 43 | 43
+   1 | 8 | 23 | 23 | 2 | -46 | -3
+   2 | 7 | 13 | 13 | 1 | 13 | 10
+   positive terms 56, negative terms 46, sum|terms| 102, |cell|/sum|terms| 0.09804
+   largest |term| at k=1 (row 8): -46 = 0.451 of sum|terms|; max |partial| 43; partial-sum sign changes 2
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 2*5
+cell (9,3) = 6  [neighbour of (8, 3)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 9 | 43 | 43 | 1 | 43 | 43
+   1 | 8 | 23 | 23 | 3 | -69 | -26
+   2 | 7 | 13 | 13 | 3 | 39 | 13
+   3 | 6 | 7 | 7 | 1 | -7 | 6
+   positive terms 82, negative terms 76, sum|terms| 158, |cell|/sum|terms| 0.03797
+   largest |term| at k=1 (row 8): -69 = 0.437 of sum|terms|; max |partial| 43; partial-sum sign changes 2
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 2*3
+cell (9,4) = 6  [neighbour of (8, 3)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 9 | 43 | 43 | 1 | 43 | 43
+   1 | 8 | 23 | 23 | 4 | -92 | -49
+   2 | 7 | 13 | 13 | 6 | 78 | 29
+   3 | 6 | 7 | 7 | 4 | -28 | 1
+   4 | 5 | 5 | 5 | 1 | 5 | 6
+   positive terms 126, negative terms 120, sum|terms| 246, |cell|/sum|terms| 0.02439
+   largest |term| at k=1 (row 8): -92 = 0.374 of sum|terms|; max |partial| 49; partial-sum sign changes 2
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 2*3
+======================================================================
+ZERO (20, 6)
+cell (20,6) = 0  [zero]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 20 | 38635 | 5*7727 | 1 | 38635 | 38635
+   1 | 19 | 20390 | 2*5*2039 | 6 | -122340 | -83705
+   2 | 18 | 10749 | 3*3583 | 15 | 161235 | 77530
+   3 | 17 | 5709 | 3*11*173 | 20 | -114180 | -36650
+   4 | 16 | 3030 | 2*3*5*101 | 15 | 45450 | 8800
+   5 | 15 | 1612 | 2^2*13*31 | 6 | -9672 | -872
+   6 | 14 | 872 | 2^3*109 | 1 | 872 | 0
+   positive terms 246192, negative terms 246192, sum|terms| 492384, |cell|/sum|terms| 0.00000
+   largest |term| at k=2 (row 18): 161235 = 0.327 of sum|terms|; max |partial| 83705; partial-sum sign changes 5
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 0
+cell (19,5) = 623  [neighbour of (20, 6)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 19 | 20390 | 2*5*2039 | 1 | 20390 | 20390
+   1 | 18 | 10749 | 3*3583 | 5 | -53745 | -33355
+   2 | 17 | 5709 | 3*11*173 | 10 | 57090 | 23735
+   3 | 16 | 3030 | 2*3*5*101 | 10 | -30300 | -6565
+   4 | 15 | 1612 | 2^2*13*31 | 5 | 8060 | 1495
+   5 | 14 | 872 | 2^3*109 | 1 | -872 | 623
+   positive terms 85540, negative terms 84917, sum|terms| 170457, |cell|/sum|terms| 0.00365
+   largest |term| at k=2 (row 17): 57090 = 0.335 of sum|terms|; max |partial| 33355; partial-sum sign changes 4
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 7*89
+cell (19,6) = 343  [neighbour of (20, 6)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 19 | 20390 | 2*5*2039 | 1 | 20390 | 20390
+   1 | 18 | 10749 | 3*3583 | 6 | -64494 | -44104
+   2 | 17 | 5709 | 3*11*173 | 15 | 85635 | 41531
+   3 | 16 | 3030 | 2*3*5*101 | 20 | -60600 | -19069
+   4 | 15 | 1612 | 2^2*13*31 | 15 | 24180 | 5111
+   5 | 14 | 872 | 2^3*109 | 6 | -5232 | -121
+   6 | 13 | 464 | 2^4*29 | 1 | 464 | 343
+   positive terms 130669, negative terms 130326, sum|terms| 260995, |cell|/sum|terms| 0.00131
+   largest |term| at k=2 (row 17): 85635 = 0.328 of sum|terms|; max |partial| 44104; partial-sum sign changes 6
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 7^3
+cell (19,7) = 87  [neighbour of (20, 6)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 19 | 20390 | 2*5*2039 | 1 | 20390 | 20390
+   1 | 18 | 10749 | 3*3583 | 7 | -75243 | -54853
+   2 | 17 | 5709 | 3*11*173 | 21 | 119889 | 65036
+   3 | 16 | 3030 | 2*3*5*101 | 35 | -106050 | -41014
+   4 | 15 | 1612 | 2^2*13*31 | 35 | 56420 | 15406
+   5 | 14 | 872 | 2^3*109 | 21 | -18312 | -2906
+   6 | 13 | 464 | 2^4*29 | 7 | 3248 | 342
+   7 | 12 | 255 | 3*5*17 | 1 | -255 | 87
+   positive terms 199947, negative terms 199860, sum|terms| 399807, |cell|/sum|terms| 0.00022
+   largest |term| at k=2 (row 17): 119889 = 0.300 of sum|terms|; max |partial| 65036; partial-sum sign changes 6
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 3*29
+cell (20,5) = 623  [neighbour of (20, 6)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 20 | 38635 | 5*7727 | 1 | 38635 | 38635
+   1 | 19 | 20390 | 2*5*2039 | 5 | -101950 | -63315
+   2 | 18 | 10749 | 3*3583 | 10 | 107490 | 44175
+   3 | 17 | 5709 | 3*11*173 | 10 | -57090 | -12915
+   4 | 16 | 3030 | 2*3*5*101 | 5 | 15150 | 2235
+   5 | 15 | 1612 | 2^2*13*31 | 1 | -1612 | 623
+   positive terms 161275, negative terms 160652, sum|terms| 321927, |cell|/sum|terms| 0.00194
+   largest |term| at k=2 (row 18): 107490 = 0.334 of sum|terms|; max |partial| 63315; partial-sum sign changes 4
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 7*89
+cell (20,7) = -343  [neighbour of (20, 6)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 20 | 38635 | 5*7727 | 1 | 38635 | 38635
+   1 | 19 | 20390 | 2*5*2039 | 7 | -142730 | -104095
+   2 | 18 | 10749 | 3*3583 | 21 | 225729 | 121634
+   3 | 17 | 5709 | 3*11*173 | 35 | -199815 | -78181
+   4 | 16 | 3030 | 2*3*5*101 | 35 | 106050 | 27869
+   5 | 15 | 1612 | 2^2*13*31 | 21 | -33852 | -5983
+   6 | 14 | 872 | 2^3*109 | 7 | 6104 | 121
+   7 | 13 | 464 | 2^4*29 | 1 | -464 | -343
+   positive terms 376518, negative terms 376861, sum|terms| 753379, |cell|/sum|terms| 0.00046
+   largest |term| at k=2 (row 18): 225729 = 0.300 of sum|terms|; max |partial| 121634; partial-sum sign changes 7
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: -7^3
+cell (21,5) = 2336  [neighbour of (20, 6)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 21 | 73586 | 2*36793 | 1 | 73586 | 73586
+   1 | 20 | 38635 | 5*7727 | 5 | -193175 | -119589
+   2 | 19 | 20390 | 2*5*2039 | 10 | 203900 | 84311
+   3 | 18 | 10749 | 3*3583 | 10 | -107490 | -23179
+   4 | 17 | 5709 | 3*11*173 | 5 | 28545 | 5366
+   5 | 16 | 3030 | 2*3*5*101 | 1 | -3030 | 2336
+   positive terms 306031, negative terms 303695, sum|terms| 609726, |cell|/sum|terms| 0.00383
+   largest |term| at k=2 (row 19): 203900 = 0.334 of sum|terms|; max |partial| 119589; partial-sum sign changes 4
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 2^5*73
+cell (21,6) = 1713  [neighbour of (20, 6)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 21 | 73586 | 2*36793 | 1 | 73586 | 73586
+   1 | 20 | 38635 | 5*7727 | 6 | -231810 | -158224
+   2 | 19 | 20390 | 2*5*2039 | 15 | 305850 | 147626
+   3 | 18 | 10749 | 3*3583 | 20 | -214980 | -67354
+   4 | 17 | 5709 | 3*11*173 | 15 | 85635 | 18281
+   5 | 16 | 3030 | 2*3*5*101 | 6 | -18180 | 101
+   6 | 15 | 1612 | 2^2*13*31 | 1 | 1612 | 1713
+   positive terms 466683, negative terms 464970, sum|terms| 931653, |cell|/sum|terms| 0.00184
+   largest |term| at k=2 (row 19): 305850 = 0.328 of sum|terms|; max |partial| 158224; partial-sum sign changes 4
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 3*571
+cell (21,7) = 1713  [neighbour of (20, 6)]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 21 | 73586 | 2*36793 | 1 | 73586 | 73586
+   1 | 20 | 38635 | 5*7727 | 7 | -270445 | -196859
+   2 | 19 | 20390 | 2*5*2039 | 21 | 428190 | 231331
+   3 | 18 | 10749 | 3*3583 | 35 | -376215 | -144884
+   4 | 17 | 5709 | 3*11*173 | 35 | 199815 | 54931
+   5 | 16 | 3030 | 2*3*5*101 | 21 | -63630 | -8699
+   6 | 15 | 1612 | 2^2*13*31 | 7 | 11284 | 2585
+   7 | 14 | 872 | 2^3*109 | 1 | -872 | 1713
+   positive terms 712875, negative terms 711162, sum|terms| 1424037, |cell|/sum|terms| 0.00120
+   largest |term| at k=2 (row 19): 428190 = 0.301 of sum|terms|; max |partial| 231331; partial-sum sign changes 6
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 3*571
+======================================================================
+NEAR MISSES
+cell (15,4) = 25  [near miss]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 15 | 1612 | 2^2*13*31 | 1 | 1612 | 1612
+   1 | 14 | 872 | 2^3*109 | 4 | -3488 | -1876
+   2 | 13 | 464 | 2^4*29 | 6 | 2784 | 908
+   3 | 12 | 255 | 3*5*17 | 4 | -1020 | -112
+   4 | 11 | 137 | 137 | 1 | 137 | 25
+   positive terms 4533, negative terms 4508, sum|terms| 9041, |cell|/sum|terms| 0.00277
+   largest |term| at k=1 (row 14): -3488 = 0.386 of sum|terms|; max |partial| 1876; partial-sum sign changes 4
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 5^2
+cell (17,5) = 24  [near miss]
+   k | row r-k | N(r-k) | factor N | C(d,k) | signed term | partial sum
+   0 | 17 | 5709 | 3*11*173 | 1 | 5709 | 5709
+   1 | 16 | 3030 | 2*3*5*101 | 5 | -15150 | -9441
+   2 | 15 | 1612 | 2^2*13*31 | 10 | 16120 | 6679
+   3 | 14 | 872 | 2^3*109 | 10 | -8720 | -2041
+   4 | 13 | 464 | 2^4*29 | 5 | 2320 | 279
+   5 | 12 | 255 | 3*5*17 | 1 | -255 | 24
+   positive terms 24149, negative terms 24125, sum|terms| 48274, |cell|/sum|terms| 0.00050
+   largest |term| at k=2 (row 15): 16120 = 0.334 of sum|terms|; max |partial| 9441; partial-sum sign changes 4
+   gcd of N(r-k), k=0..d: 1; factor of |cell|: 2^3*3
+======================================================================
+BASELINE over ordinary cells (excluding the four zeros)
+ d=1: cells r=2..60 n=57: |cell|/sum|terms| min 0.16667 median 0.31982 max 0.4286; largest term at middle k in 57/57; mean max-term share 0.657; mean partial-sum sign changes 0.00
+ d=2: cells r=3..60 n=58: |cell|/sum|terms| min 0.05263 median 0.10287 max 0.2727; largest term at middle k in 56/58; mean max-term share 0.453; mean partial-sum sign changes 1.90
+ d=3: cells r=4..60 n=56: |cell|/sum|terms| min 0.00699 median 0.03342 max 0.2222; largest term at middle k in 56/56; mean max-term share 0.443; mean partial-sum sign changes 1.96
+ d=4: cells r=5..60 n=56: |cell|/sum|terms| min 0.00277 median 0.01082 max 0.2000; largest term at middle k in 2/56; mean max-term share 0.389; mean partial-sum sign changes 3.77
+ d=5: cells r=6..60 n=55: |cell|/sum|terms| min 0.00024 median 0.00353 max 0.1795; largest term at middle k in 54/55; mean max-term share 0.333; mean partial-sum sign changes 3.95
+ d=6: cells r=7..60 n=53: |cell|/sum|terms| min 0.00031 median 0.00116 max 0.1498; largest term at middle k in 0/53; mean max-term share 0.328; mean partial-sum sign changes 5.57
+ d=7: cells r=8..60 n=53: |cell|/sum|terms| min 0.00013 median 0.00038 max 0.1115; largest term at middle k in 1/53; mean max-term share 0.302; mean partial-sum sign changes 5.83
+ d=8: cells r=9..60 n=52: |cell|/sum|terms| min 0.00005 median 0.00013 max 0.0781; largest term at middle k in 0/52; mean max-term share 0.276; mean partial-sum sign changes 7.35
+ smallest |cell|/sum|terms| per depth among nonzero cells r<=92:
+   d=1: 0.166667 at r=6 (cell 2)
+   d=2: 0.052632 at r=6 (cell -1)
+   d=3: 0.006993 at r=10 (cell 2)
+   d=4: 0.002765 at r=15 (cell 25)
+   d=5: 0.000244 at r=13 (cell 1)
+   d=6: 0.000315 at r=22 (cell 556)
+   d=7: 0.000134 at r=24 (cell 1311)
+   d=8: 0.000049 at r=28 (cell 9709)
+   d=9: 0.000019 at r=30 (cell 21245)
+   d=10: 0.000004 at r=33 (cell -46994)
+ gcd of the N's read, d=1..8, r<=60: count of cells with gcd>1
+   d=1: 29/59
+   d=2: 14/58
+   d=3: 8/57
+   d=4: 4/56
+   d=5: 3/55
+   d=6: 2/54
+   d=7: 1/53
+   d=8: 0/52
+ parity of N(m), m=1..30: [1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+ index k of the largest |term|, ordinary cells r=d+1..60 (excluding zeros): {k: count}
+   d=1: {0: 57}
+   d=2: {0: 2, 1: 56}
+   d=3: {1: 56}
+   d=4: {1: 54, 2: 2}
+   d=5: {1: 1, 2: 54}
+   d=6: {2: 53}
+   d=7: {2: 52, 3: 1}
+   d=8: {3: 52}
+ partial-sum sign changes at d=6, ordinary cells r=7..60: {2: 1, 3: 1, 4: 6, 5: 4, 6: 41}

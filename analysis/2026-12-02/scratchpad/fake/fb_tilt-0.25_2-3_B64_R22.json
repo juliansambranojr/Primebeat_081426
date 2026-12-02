@@ -1,0 +1,29 @@
+{
+ "B": 64,
+ "R": 22,
+ "policy": "tilt",
+ "bases": [
+  2,
+  3
+ ],
+ "intervals": 35,
+ "broke": true,
+ "reason": "negative primes -2 in (8, 9]",
+ "rows": {
+  "2": {
+   "P": 1,
+   "ratio": 0.5201773369022408,
+   "resid_over_sqrt": -0.46121065746077905
+  },
+  "3": {
+   "P": 1,
+   "ratio": 0.43741983101549575,
+   "resid_over_sqrt": -0.45471675521259614
+  }
+ },
+ "last_row": 3,
+ "ratio_last": 0.4374,
+ "resid_over_sqrt_last": -0.45,
+ "alpha": -0.25,
+ "r0": 10
+}
