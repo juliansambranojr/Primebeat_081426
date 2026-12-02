@@ -1,0 +1,65 @@
+# check_prose_source.py  2026-12-02T07:22:52Z
+# unit: 0696-band-aligned
+# sources searched: 1216
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:91998
+  Show that |zTrunc M t| stays away from zero at each of those points.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92278
+  ok, take the steps and fix the error
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92672
+  Take a step that uses a property of the integers n.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93575
+  Move the scratch work into the tree
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92096
+  theorem sq_add_sq (M : ℕ) (t : ℝ) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92097
+  (∑ n ∈ Icc 1 M, (n : ℝ) ^ (-(1 / 2 : ℝ)) * Real.cos (Stage3.phaseTheta t - t * Real.log n)) ^ 2
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92098
+  + (∑ n ∈ Icc 1 M, (n : ℝ) ^ (-(1 / 2 : ℝ)) * Real.sin (Stage3.phaseTheta t - t * Real.log n)) ^ 2
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92099
+  = ∑ m ∈ Icc 1 M, ∑ n ∈ Icc 1 M,
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92100
+  (m : ℝ) ^ (-(1 / 2 : ℝ)) * (n : ℝ) ^ (-(1 / 2 : ℝ)) * Real.cos (t * (Real.log m - Real.log n)) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92812
+  theorem abs_integral_pairs_le (M : ℕ) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92813
+  |∫ t in bandLo M..bandHi M, ∑ m ∈ Icc 1 M, ∑ n ∈ (Icc 1 M).erase m,
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92792
+  (m : ℝ) ^ (-(1 / 2 : ℝ)) * (n : ℝ) ^ (-(1 / 2 : ℝ)) * Real.cos (t * (Real.log m - Real.log n))|
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92815
+  ≤ ∑ m ∈ Icc 1 M, ∑ n ∈ (Icc 1 M).erase m,
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92916
+  (m : ℝ) ^ (-(1 / 2 : ℝ)) * (n : ℝ) ^ (-(1 / 2 : ℝ)) * (2 * (max m n : ℕ) / |(m : ℝ) - n|) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93590
+  theorem zTrunc_pos_of_pairs (M : ℕ) {t : ℝ}
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92136
+  (hI : ∑ n ∈ Icc 1 M, (n : ℝ) ^ (-(1 / 2 : ℝ)) * Real.sin (Stage3.phaseTheta t - t * Real.log n) = 0)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93592
+  (hgoal : (roundTerm M t) ^ 2 / 4 - ∑ m ∈ Icc 1 M, (m : ℝ)⁻¹
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93593
+  < ∑ m ∈ Icc 1 M, ∑ n ∈ (Icc 1 M).erase m,
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93594
+  (m : ℝ) ^ (-(1 / 2 : ℝ)) * (n : ℝ) ^ (-(1 / 2 : ℝ)) * Real.cos (t * (Real.log m - Real.log n))) :
+
+# 20 found, 0 missing

@@ -22,6 +22,17 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-01 · The second move out of the scratchpad: blocks T11 to T13 and the rules counted
+
+    DONE        Three modules through the loop: `Stage3/BandAligned.lean` (block T11), `Stage3/BandPoints.lean` (block
+                T12), `Stage3/BandEnds.lean` (block T13); one run unit for `aligned.py`, `ends.py` and `ends_nomask.py`;
+                the open goals recorded in the blocks and units; one commit.
+    ASSUMED     Julian, 2026-12-01: "Move the scratch work into the tree". The goal of the sine-sum rule enters as the
+                hypothesis `hgoal` of a proved theorem. The two goals with no natural hypothesis (the function off
+                the line, the size at the band's ends) are recorded as OPEN in the blocks and are not theorems.
+    DEPENDS     Nothing from Julian.
+    OUT         The bare truncation in bands 9 to 12. The Census25 port's uncommitted files.
+
 ### 2026-12-01 · Everything out of the scratchpad: blocks T8 to T10, the session's runs, and the work that was removed
 
     DONE        Three modules through the loop: `Stage3/BandPolar.lean` (block T8), `Stage3/BandPoint18.lean` (block T9,

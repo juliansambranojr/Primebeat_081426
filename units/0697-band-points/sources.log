@@ -1,0 +1,53 @@
+# check_prose_source.py  2026-12-02T07:23:10Z
+# unit: 0697-band-points
+# sources searched: 1216
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93575
+  Move the scratch work into the tree
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93092
+  theorem abs_sum_points_pairs_le (M J : ℕ) (t₀ δ : ℝ)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93093
+  (hs : ∀ m ∈ Icc 1 M, ∀ n ∈ (Icc 1 M).erase m, Real.sin (δ * (Real.log m - Real.log n) / 2) ≠ 0) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93094
+  |∑ j ∈ range J, ∑ m ∈ Icc 1 M, ∑ n ∈ (Icc 1 M).erase m,
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92100
+  (m : ℝ) ^ (-(1 / 2 : ℝ)) * (n : ℝ) ^ (-(1 / 2 : ℝ))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93096
+  * Real.cos ((t₀ + j * δ) * (Real.log m - Real.log n))|
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92815
+  ≤ ∑ m ∈ Icc 1 M, ∑ n ∈ (Icc 1 M).erase m,
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92100
+  (m : ℝ) ^ (-(1 / 2 : ℝ)) * (n : ℝ) ^ (-(1 / 2 : ℝ))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93099
+  * (1 / |Real.sin (δ * (Real.log m - Real.log n) / 2)|) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93117
+  theorem weight_reflected_lt (M : ℕ) {n : ℕ} (hn1 : 1 ≤ n) (hnM : n ≤ M) {t σ : ℝ}
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93118
+  (ht : bandLo M < t) (hσ : 1 / 2 < σ) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93119
+  (n : ℝ) ^ (σ - 1) * (t / (2 * Real.pi)) ^ (1 / 2 - σ) < (n : ℝ) ^ (-σ) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93157
+  theorem extremum_between_zeros (M : ℕ) {a b : ℝ} (hab : a < b)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93158
+  (hc : ContinuousOn (zTrunc M) (Set.Icc a b)) (ha : zTrunc M a = 0) (hb : zTrunc M b = 0) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93159
+  ∃ c ∈ Set.Ioo a b, deriv (zTrunc M) c = 0 :=
+
+# 16 found, 0 missing

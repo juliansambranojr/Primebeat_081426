@@ -1,0 +1,27 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-12-02T07:20:50Z
+1 {"zeros_zeta": 3, "full_run_needs": 4, "ruleA_points": 3, "ruleA_sign_changes": 2, "ruleA_min_abs_zTrunc": 1.45924, "ruleB_extrema": 3}
+2 {"zeros_zeta": 9, "full_run_needs": 10, "ruleA_points": 9, "ruleA_sign_changes": 8, "ruleA_min_abs_zTrunc": 0.51018, "ruleB_extrema": 9}
+3 {"zeros_zeta": 17, "full_run_needs": 18, "ruleA_points": 14, "ruleA_sign_changes": 13, "ruleA_min_abs_zTrunc": 0.01076, "ruleB_extrema": 18}
+4 {"zeros_zeta": 27, "full_run_needs": 28, "ruleA_points": 22, "ruleA_sign_changes": 19, "ruleA_min_abs_zTrunc": 0.12365, "ruleB_extrema": 27}
+5 {"zeros_zeta": 38, "full_run_needs": 39, "ruleA_points": 27, "ruleA_sign_changes": 26, "ruleA_min_abs_zTrunc": 0.02529, "ruleB_extrema": 37}
+6 {"zeros_zeta": 49, "full_run_needs": 50, "ruleA_points": 36, "ruleA_sign_changes": 35, "ruleA_min_abs_zTrunc": 0.10485, "ruleB_extrema": 49}
+7 {"zeros_zeta": 60, "full_run_needs": 61, "ruleA_points": 50, "ruleA_sign_changes": 47, "ruleA_min_abs_zTrunc": 0.01795, "ruleB_extrema": 60}
+8 {"zeros_zeta": 73, "full_run_needs": 74, "ruleA_points": 53, "ruleA_sign_changes": 52, "ruleA_min_abs_zTrunc": 0.18495, "ruleB_extrema": 73}
+1 {"zeros_zeta": 3, "points": 5, "sign_changes": 3, "full_run": true, "zTrunc_at_bandLo": -0.92641, "zTrunc_at_bandHi": 0.15859, "min_abs_at_extremum": 1.46087, "closed_form_round_lo": 0.92388}
+2 {"zeros_zeta": 9, "points": 11, "sign_changes": 9, "full_run": true, "zTrunc_at_bandLo": 0.15904, "zTrunc_at_bandHi": -0.23285, "min_abs_at_extremum": 0.71148, "closed_form_round_lo": -0.65328}
+3 {"zeros_zeta": 17, "points": 20, "sign_changes": 17, "full_run": true, "zTrunc_at_bandLo": -0.23301, "zTrunc_at_bandHi": 2.20985, "min_abs_at_extremum": 0.51931, "closed_form_round_lo": 0.5334}
+4 {"zeros_zeta": 27, "points": 29, "sign_changes": 27, "full_run": true, "zTrunc_at_bandLo": 2.20993, "zTrunc_at_bandHi": -0.83667, "min_abs_at_extremum": 0.32106, "closed_form_round_lo": -0.46194}
+5 {"zeros_zeta": 38, "points": 39, "sign_changes": 38, "full_run": true, "zTrunc_at_bandLo": -0.83671, "zTrunc_at_bandHi": -3.87407, "min_abs_at_extremum": 0.25665, "closed_form_round_lo": 0.41317}
+6 {"zeros_zeta": 49, "points": 51, "sign_changes": 49, "full_run": true, "zTrunc_at_bandLo": -3.87404, "zTrunc_at_bandHi": 4.08954, "min_abs_at_extremum": 0.22055, "closed_form_round_lo": -0.37717}
+7 {"zeros_zeta": 60, "points": 62, "sign_changes": 60, "full_run": true, "zTrunc_at_bandLo": 4.08952, "zTrunc_at_bandHi": 0.62768, "min_abs_at_extremum": 0.18698, "closed_form_round_lo": 0.34919}
+8 {"zeros_zeta": 73, "points": 74, "sign_changes": 71, "full_run": false, "zTrunc_at_bandLo": 0.62769, "zTrunc_at_bandHi": -0.87845, "min_abs_at_extremum": 0.19602, "closed_form_round_lo": -0.32664}
+1 {"zeros_zeta": 3, "points": 5, "sign_changes": 3, "full_run": true, "zTrunc_at_bandLo": -0.92641, "zTrunc_at_bandHi": 0.15859, "min_abs_at_extremum": 1.46087, "closed_form_round_lo": 0.92388}
+2 {"zeros_zeta": 9, "points": 11, "sign_changes": 9, "full_run": true, "zTrunc_at_bandLo": 0.15904, "zTrunc_at_bandHi": -0.23285, "min_abs_at_extremum": 0.71148, "closed_form_round_lo": -0.65328}
+3 {"zeros_zeta": 17, "points": 20, "sign_changes": 17, "full_run": true, "zTrunc_at_bandLo": -0.23301, "zTrunc_at_bandHi": 2.20985, "min_abs_at_extremum": 0.51931, "closed_form_round_lo": 0.5334}
+4 {"zeros_zeta": 27, "points": 29, "sign_changes": 27, "full_run": true, "zTrunc_at_bandLo": 2.20993, "zTrunc_at_bandHi": -0.83667, "min_abs_at_extremum": 0.32106, "closed_form_round_lo": -0.46194}
+5 {"zeros_zeta": 38, "points": 39, "sign_changes": 38, "full_run": true, "zTrunc_at_bandLo": -0.83671, "zTrunc_at_bandHi": -3.87407, "min_abs_at_extremum": 0.25665, "closed_form_round_lo": 0.41317}
+6 {"zeros_zeta": 49, "points": 51, "sign_changes": 49, "full_run": true, "zTrunc_at_bandLo": -3.87404, "zTrunc_at_bandHi": 4.08954, "min_abs_at_extremum": 0.22055, "closed_form_round_lo": -0.37717}
+7 {"zeros_zeta": 60, "points": 62, "sign_changes": 60, "full_run": true, "zTrunc_at_bandLo": 4.08952, "zTrunc_at_bandHi": 0.62768, "min_abs_at_extremum": 0.18698, "closed_form_round_lo": 0.34919}
+8 {"zeros_zeta": 73, "points": 75, "sign_changes": 73, "full_run": true, "zTrunc_at_bandLo": 0.62769, "zTrunc_at_bandHi": -0.87845, "min_abs_at_extremum": 0.19602, "closed_form_round_lo": -0.32664}
+# exit 0 after 40.023s, ended 2026-12-02T07:21:30Z

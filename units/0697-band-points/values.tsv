@@ -1,0 +1,23 @@
+key	value	source
+module_lines	142	wc -l lean_stage3/Stage3/BandPoints.lean
+theorems_proved	5	grep -c ^theorem lean_stage3/Stage3/BandPoints.lean
+defs	0	grep -c ^def lean_stage3/Stage3/BandPoints.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/BandPoints.lean
+pins	3	abs_sum_points_pairs_le, weight_reflected_lt, extremum_between_zeros
+errors_first	0	first lake build Stage3.BandPoints in the tree, lines error: Stage3/BandPoints.lean
+roots	0	no error on the first build in the tree
+builds	1	the first compile in the tree; run/build.log replayed it
+scratch_passes	1	one run of the scratchpad file ScratchBandThree.lean
+scratch_fails	1	the run ended at the open goal of the function off the line
+open_goals	1	the truncation with its reflection has no zero right of the line in its band; stopped after one step
+design	table_to_proof.md#t12	T12 Sums over points, the reflected weights, and the extrema between zeros
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: how each open goal enters the tree
+extra_theorems	0	the theorems are the block Theorems lines
+traps_added	0	no first-build error in the tree
+jobs_module	8904	run/build.log, lake build Stage3.BandPoints
+jobs_package	9062	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	30	lean_stage3/LOOP.md version line
+loop_edits	0	LOOP.md is unchanged by this unit

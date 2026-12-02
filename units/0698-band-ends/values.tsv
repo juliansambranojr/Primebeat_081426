@@ -1,0 +1,23 @@
+key	value	source
+module_lines	117	wc -l lean_stage3/Stage3/BandEnds.lean
+theorems_proved	8	grep -c ^theorem lean_stage3/Stage3/BandEnds.lean
+defs	0	grep -c ^def lean_stage3/Stage3/BandEnds.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/BandEnds.lean
+pins	3	roundTerm_bandLo, roundTerm_bandHi, zTrunc_bandLo_eq
+errors_first	0	first lake build Stage3.BandEnds in the tree, lines error: Stage3/BandEnds.lean
+roots	0	no error on the first build in the tree
+builds	1	the first compile in the tree; run/build.log replayed it
+scratch_passes	2	two runs of the scratchpad file ScratchBandEnds.lean
+scratch_fails	2	one with two power rewrites that hit the wrong term; both ended at the open goal at the bottom end
+open_goals	1	0 < |zTrunc M (bandLo M)|, and the same at the top
+design	table_to_proof.md#t13	T13 The truncation at the two ends of its band
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: how each open goal enters the tree
+extra_theorems	0	the theorems are the block Theorems lines
+traps_added	0	no first-build error in the tree
+jobs_module	8904	run/build.log, lake build Stage3.BandEnds
+jobs_package	9062	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	30	lean_stage3/LOOP.md version line
+loop_edits	0	LOOP.md is unchanged by this unit

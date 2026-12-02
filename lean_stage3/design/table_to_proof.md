@@ -185,6 +185,51 @@ truncation of `Z`. None defines the truncation in Lean.
                exponent and was ended with `done` right after `unfold`, with no step taken; the extrema were taken as
                the rule though a band can hold one more zero than extrema.
 
+### T11 The truncation where its sine sum is zero, for every M — PROVED as far as it goes (unit 0696: `BandAligned.sq_add_sq`, `double_sum_split`, `one_le_harmonic`, `log_le_harmonic`, `roundTerm_sq_le`, `log_sub_log_ge`, `abs_log_sub_log_ge`, `abs_integral_cos_le`, `abs_integral_pair_le`, `abs_integral_pairs_le`, `zTrunc_pos_of_pairs`; the goal `hgoal` is OPEN)
+
+    Objects.   `BandTrunc.zTrunc`, `mainSum`, `roundTerm`, `bandLo`, `bandHi`, `Stage3.phaseTheta`. The pair sum: the sum
+               over `m ≠ n ≤ M` of `(mn)^(−1/2)·cos(t·(log m − log n))`.
+    Sizes.     The identities lose nothing and hold for any phases. `abs_integral_pairs_le` uses the integers: `m ≠ n`
+               gives `|log m − log n| ≥ |m − n|/max m n`, so each pair's integral over the band is bounded.
+               The rule fails the count from band 3 on (unit 0699).
+    Regime.    A1: the sine sum is zero at `t`.  A2: bandLo M < t.  A3: 1 ≤ M.
+    Defs.      (none)
+    Theorems.  the eleven named above, statements as in the module header.
+    Composes.  `log_add_one_le_harmonic`, `harmonic_eq_sum_Icc`, `intervalIntegral.integral_comp_mul_right`,
+               `integral_cos`, `intervalIntegral.integral_finsetSum`, `Real.log_le_sub_one_of_pos`.
+    Module.    `lean_stage3/Stage3/BandAligned.lean`, namespace `BandAligned`, imports `Stage3.BandTrunc`; slug `t11`;
+               pinned `sq_add_sq`, `abs_integral_pairs_le`, `zTrunc_pos_of_pairs`.
+    Open.      `hgoal`, the hypothesis of `zTrunc_pos_of_pairs`: `(roundTerm M t)²/4 − Σ 1/m < the pair sum`.
+               Mistake kept: I listed four steps as the fix for the open goal before trying them; three rewrote it.
+
+### T12 Sums over points, the reflected weights, and the extrema between zeros — PROVED as far as it goes (unit 0697: `BandPoints.two_sin_mul_sum_cos`, `abs_sum_cos_le`, `abs_sum_points_pairs_le`, `weight_reflected_lt`, `extremum_between_zeros`)
+
+    Objects.   The pair sum of T11; `Complex.Gammaℝ`; `BandTrunc.zTrunc`.
+    Sizes.     `abs_sum_points_pairs_le` does not grow with the number of points `J`. `weight_reflected_lt` uses
+               `n² ≤ M² < t/2π`. No bound by sizes follows either.
+    Regime.    P1: equally spaced heights `t₀ + j·δ`.  P2: 1 ≤ n ≤ M, bandLo M < t, 1/2 < σ.
+    Defs.      (none)
+    Theorems.  the five named above, statements as in the module header.
+    Composes.  `Real.sin_sub_sin`, `Real.rpow_lt_rpow_of_neg`, `exists_deriv_eq_zero`.
+    Module.    `lean_stage3/Stage3/BandPoints.lean`, namespace `BandPoints`, imports `Stage3.BandExtrema`; slug `t12`;
+               pinned `abs_sum_points_pairs_le`, `weight_reflected_lt`, `extremum_between_zeros`.
+    Open.      For `Re s > 1/2` and `Im s` in band `M`: `Σ_{n ≤ M} n^(−s) + Gammaℝ (1 − s) / Gammaℝ s · Σ_{n ≤ M} n^(s−1) ≠ 0`.
+               Stopped after one step, `weight_reflected_lt`; it is not a theorem of the module.
+
+### T13 The truncation at the two ends of its band — PROVED as far as it goes (unit 0698: `BandEnds.roundP_bandLo`, `roundP_bandHi`, `c0_zero`, `c0_one`, `roundTerm_bandLo`, `roundTerm_bandHi`, `zTrunc_bandLo_eq`, `zTrunc_bandHi_eq`)
+
+    Objects.   `BandTrunc.zTrunc`, `roundTerm`, `roundP`, `c0`, `bandLo`, `bandHi`.
+    Sizes.     Identities. The integer `M` is used once: `√(M²) = M`, so the rounding is 0 and 1 at the ends.
+               Measured (unit 0699): the extrema plus the two ends give a full run in bands 1 to 8.
+    Regime.    (none beyond 1 ≤ M at the bottom)
+    Defs.      (none)
+    Theorems.  the eight named above, statements as in the module header.
+    Composes.  `Real.sqrt_sq`, `Real.cos_two_pi`.
+    Module.    `lean_stage3/Stage3/BandEnds.lean`, namespace `BandEnds`, imports `Stage3.BandExtrema`; slug `t13`;
+               pinned `roundTerm_bandLo`, `roundTerm_bandHi`, `zTrunc_bandLo_eq`.
+    Open.      `0 < |zTrunc M (bandLo M)|` and the same at the top: the main sum at the one height `2π·M²` against
+               the fixed number `(−1)^(M+1)·M^(−1/2)·cos(π/8)`.
+
 ## The answer
 
 The table reduces the Riemann hypothesis, with every step proved in Lean, to one

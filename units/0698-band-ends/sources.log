@@ -1,0 +1,32 @@
+# check_prose_source.py  2026-12-02T07:23:27Z
+# unit: 0698-band-ends
+# sources searched: 1216
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93304
+  The extrema plus the two ends of the band is a rule that no step has counted or checked for sign.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93575
+  Move the scratch work into the tree
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93405
+  theorem roundTerm_bandLo (M : ℕ) (hM : 1 ≤ M) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93406
+  roundTerm M (bandLo M) = (-1 : ℝ) ^ (M + 1) * (M : ℝ) ^ (-(1 / 2 : ℝ)) * Real.cos (Real.pi / 8) := b...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93416
+  theorem roundTerm_bandHi (M : ℕ) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93418
+  = (-1 : ℝ) ^ (M + 1) * ((M : ℝ) + 1) ^ (-(1 / 2 : ℝ)) * Real.cos (Real.pi / 8) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93707
+  theorem zTrunc_bandLo_eq (M : ℕ) (hM : 1 ≤ M) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93709
+  = mainSum M (bandLo M) + (-1 : ℝ) ^ (M + 1) * (M : ℝ) ^ (-(1 / 2 : ℝ)) * Real.cos (Real.pi / 8) := b...
+
+# 9 found, 0 missing

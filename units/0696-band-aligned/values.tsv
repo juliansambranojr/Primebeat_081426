@@ -1,0 +1,23 @@
+key	value	source
+module_lines	257	wc -l lean_stage3/Stage3/BandAligned.lean
+theorems_proved	11	grep -c ^theorem lean_stage3/Stage3/BandAligned.lean
+defs	0	grep -c ^def lean_stage3/Stage3/BandAligned.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/BandAligned.lean
+pins	3	sq_add_sq, abs_integral_pairs_le, zTrunc_pos_of_pairs
+errors_first	0	first lake build Stage3.BandAligned in the tree, lines error: Stage3/BandAligned.lean
+roots	0	no error on the first build in the tree
+builds	1	the first compile in the tree; run/build.log replayed it
+scratch_passes	7	seven runs of the scratchpad file ScratchBandAligned.lean
+scratch_fails	7	every run ended at an error or at the open goal; three had a proof error beside it
+open_goals	1	hgoal, the hypothesis of zTrunc_pos_of_pairs, proved for no M
+design	table_to_proof.md#t11	T11 The truncation where its sine sum is zero
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: how each open goal enters the tree
+extra_theorems	0	the theorems are the block Theorems lines
+traps_added	0	no first-build error in the tree
+jobs_module	8903	run/build.log, lake build Stage3.BandAligned
+jobs_package	9062	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	30	lean_stage3/LOOP.md version line
+loop_edits	0	LOOP.md is unchanged by this unit

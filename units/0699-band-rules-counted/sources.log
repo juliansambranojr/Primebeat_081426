@@ -1,0 +1,29 @@
+# check_prose_source.py  2026-12-02T07:23:45Z
+# unit: 0699-band-rules-counted
+# sources searched: 1216
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:92668
+  The count of a rule's points against the band's zeros.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93304
+  The extrema plus the two ends of the band is a rule that no step has counted or checked for sign.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93575
+  Move the scratch work into the tree
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93309
+  # The rule "the extrema of zTrunc M plus the two ends of band M", bands 1 to MMAX (at most 8).
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93310
+  # zTrunc M is the truncation with its first rounding term; no bare truncation is read.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93311
+  # Per band: the points, the sign changes of zTrunc from each point to the next, the zeros of zeta, a...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93312
+  # least size of zTrunc over the points, at the ends and at the extrema.
+
+# 8 found, 0 missing
