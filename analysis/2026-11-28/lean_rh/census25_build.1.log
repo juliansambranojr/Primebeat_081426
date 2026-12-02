@@ -1,0 +1,160 @@
+✖ [18288/18300] Running ZerosStencil
+error: no such file or directory (error code: 2)
+  file: /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/census25/ZerosStencil.lean
+✔ [18292/18300] Built Construction (251ms)
+✖ [18294/18312] Building Zeros (190ms)
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/census25/Zeros.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Zeros.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/Zeros.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Zeros.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/Zeros.setup.json --json
+info: census25/Zeros.lean:251:0: 'Zeros.pair_shares_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+error: census25/Zeros.lean:250:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'Zeros.pair_shares_diagonal' depends on axioms: [propext, Quot.sound]
++ info: 'Zeros.pair_shares_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+✖ [18296/18312] Running Nonvanishing
+error: census25/Nonvanishing.lean: bad import 'ZerosStencil'
+✖ [18298/18312] Running RelativeGate
+error: census25/RelativeGate.lean: bad import 'Nonvanishing'
+✖ [18300/18312] Running MainTerm
+error: census25/MainTerm.lean: bad import 'Nonvanishing'
+✖ [18302/18312] Running Expansion
+error: census25/Expansion.lean: bad import 'MainTerm'
+✖ [18304/18312] Running RelativeLi
+error: census25/RelativeLi.lean: bad import 'RelativeGate'
+error: census25/RelativeLi.lean: bad import 'Expansion'
+✖ [18306/18312] Running Interpolant
+error: census25/Interpolant.lean: bad import 'RelativeLi'
+✖ [18308/18852] Building DepthSix (22s)
+trace: .> LEAN_PATH=/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Cli/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/batteries/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/Qq/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/aesop/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/importGraph/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/plausible/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/mathlib/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/packages/TauCeti/.lake/build/lib/lean:/Users/juliansambrano/GitHub/riemann-hypothesis-src/.lake/build/lib/lean:/Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean /Users/juliansambrano/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/census25/DepthSix.lean -o /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/DepthSix.olean -i /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/lib/lean/DepthSix.ilean -c /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/DepthSix.c --setup /Users/juliansambrano/GitHub/Primebeat_081426/analysis/2026-11-28/lean_rh/.lake/build/ir/DepthSix.setup.json --json
+info: census25/DepthSix.lean:141:0: 'DepthSix.depth6_only_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+error: census25/DepthSix.lean:140:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'DepthSix.depth6_only_zero' depends on axioms: [propext]
++ info: 'DepthSix.depth6_only_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+✖ [18312/18852] Running ToInfinity
+error: census25/ToInfinity.lean: bad import 'Nonvanishing'
+error: census25/ToInfinity.lean: bad import 'RelativeGate'
+error: census25/ToInfinity.lean: bad import 'Interpolant'
+⚠ [18314/18852] Built PiSieve (848ms)
+warning: census25/PiSieve.lean:32:22: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: census25/PiSieve.lean:35:22: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: census25/PiSieve.lean:37:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: census25/PiSieve.lean:42:25: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: census25/PiSieve.lean:108:22: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: census25/PiSieve.lean:111:22: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: census25/PiSieve.lean:113:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: census25/PiSieve.lean:118:25: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: census25/PiSieve.lean:141:17: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+✔ [18318/18852] Built PiChunks (617ms)
+✔ [18320/18852] Built PiBlock65536 (4.9s)
+✔ [18321/18852] Built PiBlock15last (4.9s)
+✔ [18322/18852] Built PiBlock0 (5.9s)
+✔ [18323/18852] Built PiBlock4096 (6.5s)
+✔ [18324/18852] Built PiBlock12288 (7.0s)
+✔ [18325/18852] Built PiBlock16384 (7.2s)
+✔ [18326/18852] Built PiBlock20480 (7.4s)
+✔ [18327/18852] Built PiBlock8192 (2.8s)
+✔ [18328/18852] Built PiBlock28672 (7.0s)
+✔ [18329/18852] Built PiBlock32768 (8.1s)
+✔ [18330/18852] Built PiBlock36864 (8.3s)
+✔ [18331/18852] Built PiBlock45056 (8.3s)
+✔ [18332/18852] Built PiBlock40960 (8.4s)
+✔ [18333/18852] Built PiBlock49152 (8.6s)
+✔ [18334/18852] Built PiBlock53248 (8.7s)
+✔ [18335/18852] Built PiBlock57344 (8.8s)
+✔ [18336/18852] Built PiBlock61440 (8.0s)
+✔ [18337/18852] Built PiBlock24576 (3.9s)
+✔ [18338/18852] Built PiB17_126977 (6.2s)
+✔ [18339/18852] Built PiB17_110593 (5.7s)
+✔ [18340/18852] Built PiB17_94209 (5.6s)
+✔ [18341/18852] Built PiB17_106497 (5.7s)
+✔ [18342/18852] Built PiB17_118785 (6.1s)
+✔ [18343/18852] Built PiB17_90113 (5.6s)
+✔ [18344/18852] Built PiB17_114689 (5.0s)
+✔ [18345/18852] Built PiB17_65537 (5.2s)
+✔ [18346/18852] Built PiB17_73729 (5.5s)
+✔ [18347/18852] Built PiB17_69633 (5.3s)
+✔ [18348/18852] Built PiB17_98305 (5.9s)
+✔ [18349/18852] Built PiB17_81921 (5.4s)
+✔ [18350/18852] Built PiB17_86017 (5.7s)
+✔ [18351/18852] Built PiB17_122881 (6.3s)
+✔ [18352/18852] Built PiB17_102401 (5.7s)
+✔ [18353/18852] Built PiB18_241665 (7.0s)
+✔ [18354/18852] Built PiB17_77825 (5.1s)
+✔ [18355/18852] Built PiB18_237569 (7.8s)
+✔ [18356/18852] Built PiB18_233473 (7.5s)
+✔ [18357/18852] Built PiB18_253953 (7.0s)
+✔ [18358/18852] Built PiB18_200705 (7.8s)
+✔ [18359/18852] Built PiB18_208897 (8.2s)
+✔ [18360/18852] Built PiB18_258049 (8.3s)
+✔ [18361/18852] Built PiB18_196609 (7.0s)
+✔ [18362/18852] Built PiB18_204801 (8.1s)
+✔ [18363/18852] Built PiB18_217089 (8.3s)
+✔ [18364/18852] Built PiB18_245761 (8.6s)
+✔ [18365/18852] Built PiB18_225281 (8.3s)
+✔ [18366/18852] Built PiB18_249857 (8.7s)
+✔ [18367/18852] Built PiB18_229377 (8.1s)
+✔ [18368/18852] Built PiB18_188417 (7.4s)
+✔ [18369/18852] Built PiB18_172033 (6.7s)
+✔ [18370/18852] Built PiB18_221185 (7.6s)
+✔ [18371/18852] Built PiB18_184321 (7.4s)
+✔ [18372/18852] Built PiB18_192513 (7.3s)
+✔ [18373/18852] Built PiB18_180225 (7.2s)
+✔ [18374/18852] Built PiB18_155649 (6.5s)
+✔ [18375/18852] Built PiB18_167937 (6.8s)
+✔ [18376/18852] Built PiB18_139265 (6.6s)
+✔ [18377/18852] Built PiB18_143361 (6.7s)
+✔ [18378/18852] Built PiB18_159745 (6.8s)
+✔ [18379/18852] Built PiB18_147457 (6.7s)
+✔ [18380/18852] Built PiB18_163841 (6.8s)
+✔ [18381/18852] Built PiB18_151553 (6.7s)
+✔ [18382/18852] Built PiB18_212993 (7.7s)
+✔ [18383/18852] Built PiB18_176129 (7.5s)
+✔ [18384/18852] Built PiB18_135169 (6.2s)
+✔ [18385/18852] Built PiB19_516097 (11s)
+✔ [18386/18852] Built PiB18_131073 (6.5s)
+✔ [18387/18852] Built PiB19_512001 (10s)
+✔ [18388/18852] Built PiB19_491521 (11s)
+✔ [18389/18852] Built PiB19_520193 (12s)
+✔ [18390/18852] Built PiB19_479233 (16s)
+✔ [18391/18852] Built PiB19_458753 (19s)
+✔ [18392/18852] Built PiB19_507905 (20s)
+✔ [18393/18852] Built PiB19_495617 (20s)
+✔ [18394/18852] Built PiB19_483329 (20s)
+✔ [18395/18852] Built PiB19_462849 (20s)
+✔ [18396/18852] Built PiB19_503809 (20s)
+✔ [18397/18852] Built PiB19_471041 (20s)
+✔ [18398/18852] Built PiB19_487425 (21s)
+✔ [18399/18852] Built PiB19_475137 (21s)
+✔ [18400/18852] Built PiB19_499713 (21s)
+✔ [18401/18852] Built PiB19_450561 (22s)
+✔ [18402/18852] Built PiB19_466945 (22s)
+✔ [18403/18852] Built PiB19_425985 (22s)
+✔ [18404/18852] Built PiB19_438273 (20s)
+✔ [18405/18852] Built PiB19_430081 (19s)
+✔ [18406/18852] Built PiB19_442369 (15s)

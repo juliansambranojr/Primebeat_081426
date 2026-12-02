@@ -1,0 +1,8 @@
+[
+ {
+  "file": "census25/AllDepths.lean",
+  "line": 68,
+  "old": "'AllDepths.zeroCells_eq' depends on axioms: [propext]",
+  "new": "'AllDepths.zeroCells_eq' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ }
+][]

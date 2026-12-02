@@ -1,0 +1,11 @@
+# check_prose_source.py  2026-11-28T18:01:21Z
+# unit: 0626-fast-parity-rows-81-93
+# sources searched: 1185
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:15907
+  Source: session transcript, 2026-11-28
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:15761
+  "rows_match_list": sum(rows[m]["par"] == pi[m] % 2 for m in listed),
+
+# 2 found, 0 missing

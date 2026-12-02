@@ -24,3 +24,18 @@ option was added.
 | LeftSmooth | 475, 476 | `(fun t => by positivity)` → `(fun t => (by positivity : <denominator> ≠ 0))` | after the ascription the `positivity` goal is a beta-redex `(fun t => …) t ≠ 0`, which `positivity` refuses |
 | TablePiR | 111 | `(Filter.EventuallyEq.refl _ _).inter Ioi_ae_eq_Ici.symm` → `(Filter.EventuallyEqSet.refl _ _).inter Ioi_ae_eq_Ici.symm` in `piK_integral` | on this Mathlib a set equality a.e. is `EventuallyEqSet`, and `EventuallyEq.inter` is a deprecated alias of `EventuallyEqSet.inter`; field notation on `EventuallyEq.refl` no longer finds it. Needed for B11 (`TableRegion` imports `Stage3.TableLogZeta`) |
 | FiniteOffLinePi | 305–307 | `exact ((h3.const_mul_left _).add (Asymptotics.IsLittleO.sum hoff)).add (Asymptotics.IsLittleO.sum hS)` → `refine Asymptotics.IsLittleO.congr_left (((h3.const_mul_left (C * Real.log 2 + Arem + 8 + 12 * (Mlow * 39000))).add (Asymptotics.IsLittleO.sum hoff)).add (Asymptotics.IsLittleO.sum hS)) (fun r => ?_)` then `simp only [Finset.sum_apply]`, in `rowBound_isLittleO` | on this Mathlib `IsLittleO.sum` states the sum of functions applied at a point, `(∑ i ∈ s, f i) x`, and the goal has the sum inside the function; the constant no longer unifies, so it is named (2026-12-01; `lake build Stage3.FiniteOffLinePi` 18550 jobs, exit 0) |
+
+## Census25 into lean_rh (2026-11-30, queue item A1)
+
+Port of `lean/Census25`'s closure from `lean/` (Lean v4.28.0) to this kernel. The closure has 1862 modules, all copied
+unchanged into `census25/` (lib `Census` in `lakefile.toml`), then built one at a time in import order by
+`census25_build_seq.sh`. Each row is a module whose proof or `#guard_msgs` pin had to change. No statement changed. No
+`sorry`, `axiom`, `native_decide`, or checking-weakening option was added. A pin row only widens the printed axiom
+list to the three standard axioms; the patched pins are listed in `census25_guard_patches.json`.
+
+| module | line(s) | change | reason |
+|---|---|---|---|
+| Zeros | 250 | `#guard_msgs` axiom list `[propext, Quot.sound]` → `[propext, Classical.choice, Quot.sound]` | on this Mathlib the proof reaches `Classical.choice`; still the three standard axioms |
+| DepthSix | 140 | `#guard_msgs` axiom list `[propext]` → `[propext, Classical.choice, Quot.sound]` | the Zeros reason |
+| MainTerm | `deriv_bdiffR` | `have := ((hg (x - 1)).hasDerivAt).comp x ((hasDerivAt_id x).sub_const 1); simpa using this` → `exact ((hg (x - 1)).hasDerivAt).comp_sub_const x 1` | the `comp` term no longer unifies with the shifted function; `HasDerivAt.comp_sub_const` states it directly |
+| Expansion | 135–136 | `convert h2 using 1` then `exact mul_comm _ _` → `convert h2 using 1 <;> first \| rfl \| ring` in `hasDerivAt_F` | `convert` now leaves two goals (the function, closed by `rfl`, and the product order); `mul_comm _ _` was stuck on a `CommMagma ?m` instance |

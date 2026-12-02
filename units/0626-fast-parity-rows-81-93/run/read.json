@@ -1,0 +1,44 @@
+{
+ "src": {
+  "commit": "3b060cfccd74337fb735c5a9cd7ab253373048af",
+  "same.fast.c": true,
+  "same.dsum2.h": true,
+  "same.test_dsum2.c": true,
+  "test_dsum2.tests": 203031,
+  "test_dsum2.bad": 0
+ },
+ "check": {
+  "rows": [
+   72,
+   76
+  ],
+  "row72.S_equals_cloud": true,
+  "row72.parity_equals_list": true,
+  "row76.parity_equals_list": true
+ },
+ "rows": {
+  "pi_list_rows": 93,
+  "rows": 13,
+  "first": 81,
+  "last": 93,
+  "rows_with_list": 12,
+  "rows_match_list": 12,
+  "log_list_column_equals_recomputed": true,
+  "S_mod4_column_consistent": true,
+  "params_as_driver": true,
+  "row93.parity": 1,
+  "row93.S_mod4": 3,
+  "row93.S_mod_2^64": "13864364954426550547",
+  "row93.lc": 27,
+  "row93.lL": 39
+ },
+ "meta": {
+  "time": {
+   "seconds_total": 35691.6,
+   "hours_total": 9.91,
+   "seconds_row92": 6829.9,
+   "seconds_row93": 9663.8,
+   "log2_seconds_slope_per_row": 0.419
+  }
+ }
+}
