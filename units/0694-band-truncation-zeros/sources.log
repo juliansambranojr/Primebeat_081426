@@ -1,0 +1,29 @@
+# check_prose_source.py  2026-12-02T04:33:51Z
+# unit: 0694-band-truncation-zeros
+# sources searched: 1216
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:87567
+  Prove WobbleSqrt, the one open line of lean_stage3/design/table_to_proof.md, with no use of the Riem...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:87569
+  write the wobble as the error of the truncation at its own band.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:91260
+  Take evrything out the scratch it should be in the tree cause all the mistakes should be accounted f...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:87779
+  # The wobble as the error of the truncation at its own band.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:87780
+  # Band M: heights 2 pi M^2 <= t < 2 pi (M+1)^2. The truncation there is the main sum of M terms,
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:87781
+  #   Z_M(t) = 2 sum_{n<=M} n^(-1/2) cos(theta(t) - t log n),      Z(t) = Z_M(t) + R_M(t).
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:87782
+  # For each band: the zeros of zeta (mpmath.zetazero), the real zeros of Z_M inside the band, their m...
+
+# 8 found, 0 missing

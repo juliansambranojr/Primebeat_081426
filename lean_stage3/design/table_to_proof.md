@@ -133,6 +133,58 @@ truncation of `Z`. None defines the truncation in Lean.
     Open.      `StmtBandMarginAt M` for any `M`; and the band-relative count, the sign changes of a band against the
                zeros on the line with height above `bandLo M`, which adds the bands up to `StmtBandMargin`.
 
+### T8 The polar form of the Gamma factor, and the line function through Hardy's function — PROVED (unit 0689: `BandPolar.gammaR_half_pos`, `gammaR_line_eq`, `gammaR_polar`, `lineRe_eq`)
+
+    Objects.   `Complex.Gammaℝ`, `Stage3.phaseTheta`, `BandMargin.lineRe`, `completedRiemannZeta`.
+               The connection: `BandTrunc.bandF M t = ‖Gammaℝ (1/2 + t i)‖ · zTrunc M t`, so `lineRe_eq` turns the margin
+               of `StmtBandMarginAt` into `|Z(t) − zTrunc M t| < |zTrunc M t|`.
+    Sizes.     Identities for every real `t`; no bound, no lost factor.
+    Regime.    (none)
+    Defs.      (none)
+    Theorems.  gammaR_half_pos — (none) — ∃ c : ℝ, 0 < c ∧ Gammaℝ (1 / 2) = (c : ℂ)
+               gammaR_line_eq — (none) — Gammaℝ (1 / 2 + t * I) = Gammaℝ (1 / 2) * exp (I * ∫ u in (0 : ℝ)..t, logDeriv Gammaℝ (1 / 2 + u * I))
+               gammaR_polar — (none) — Gammaℝ (1 / 2 + t * I) = (‖Gammaℝ (1 / 2 + t * I)‖ : ℂ) * exp (I * (Stage3.phaseTheta t : ℂ))
+               lineRe_eq — (none) — BandMargin.lineRe t = ‖Gammaℝ (1 / 2 + t * I)‖ * (exp (I * (Stage3.phaseTheta t : ℂ)) * riemannZeta (1 / 2 + t * I)).re
+    Composes.  `LevinsonSize.gamma_part_eq`, `LevinsonTurn.hasDerivAt_line_comp`, `LevinsonTurn.continuous_line`,
+               `LevinsonLine.line_facts`, `Stage3.differentiableAt_gammaR`, `Stage3.logDeriv_gammaR_comp_continuous`,
+               `Stage3.completed_eq_gammaR_mul_zeta'`, `Stage3.phaseTheta_zero`.
+    Module.    `lean_stage3/Stage3/BandPolar.lean`, namespace `BandPolar`, imports `Stage3.LevinsonSize`, `Stage3.BandTrunc`;
+               slug `t8`; pinned `gammaR_polar`, `lineRe_eq`.
+    Open.      none
+
+### T9 A test of the objects at one point: band 1 at height 18 — PROVED (unit 0690: `BandPoint18.cos_theta_18`, `roundTerm_one_18_pos`, `one_le_abs_zTrunc_one_18`)
+
+    Objects.   `BandTrunc.zTrunc`, `roundTerm`, `Stage3.phaseTheta`, `SignData.p18_zeta`, `SignData.sign_18`.
+    Sizes.     `Re ζ ≥ 2` and `‖ζ‖ ≤ 11/4` from the ball; the cosine is at least `8/11`; the rounding term is positive.
+               One point of one band, its phase from a certified ball. A test; no part of the statement for every `M`.
+    Regime.    (none)
+    Defs.      (none)
+    Theorems.  cos_theta_18 — (none) — (7 / 10 : ℝ) ≤ Real.cos (Stage3.phaseTheta 18)
+               roundTerm_one_18_pos — (none) — 0 < BandTrunc.roundTerm 1 18
+               one_le_abs_zTrunc_one_18 — (none) — 1 ≤ |BandTrunc.zTrunc 1 18|
+    Composes.  `BandPolar.gammaR_polar`, `SignData.p18_zeta`, `SignData.sign_18`, `HardyZ.xi_line_real`.
+    Module.    `lean_stage3/Stage3/BandPoint18.lean`, namespace `BandPoint18`, imports `Stage3.BandPolar`,
+               `Stage3.SignDataPt18`; slug `t9`; pinned `one_le_abs_zTrunc_one_18`.
+    Open.      none; the module is a test.
+
+### T10 The truncation at its extrema, for every M — PROVED as far as it goes (unit 0691: `BandExtrema.hasDerivAt_phaseTheta`, `hasDerivAt_mainSum`, `hasDerivAt_roundTerm`, `extremum_eq`, `extremum_identity`, `abs_zTrunc_ge_at_extremum`, `abs_Tc_le`, `abs_Ts_le`, `zTrunc_pos_of_tails`; the goal `hgoal` is OPEN)
+
+    Objects.   `BandTrunc.zTrunc`, `mainSum`, `roundTerm`, `Stage3.phaseTheta`, `Stage3.phasePoint`. `φ_n = phaseTheta t − t·log n`,
+               `ω_n = phasePoint t / 2 − log π / 2 − log n`, `θ' = ω_1`, `Tc`, `Ts` the cosine and sine sums over `n` from 2 to `M`.
+    Sizes.     `extremum_identity` loses nothing. LOST FACTOR in `abs_Tc_le`: `|Tc| ≤ Σ_{2 ≤ n ≤ M} n^(−1/2)`, which is
+               `0.7071 + 0.5774 = 1.2845` at `M = 3` and grows like `2√M`, against the `2·|Tc| < 2` that
+               `zTrunc_pos_of_tails` needs. The route through sizes fails from `M = 3`; the signs of the terms are needed.
+    Regime.    E1: 1 ≤ M.  E2: bandLo M < t.  E3: cos(2π·roundP M t) ≠ 0.  E4: deriv (zTrunc M) t = 0.
+    Defs.      (none)
+    Theorems.  the nine named above, statements as in the module header.
+    Composes.  `Stage3.continuous_phasePoint`, `Stage3.intervalIntegrable_phasePoint`, `Finset.sum_Ioc_add_eq_sum_Icc`.
+    Module.    `lean_stage3/Stage3/BandExtrema.lean`, namespace `BandExtrema`, imports `Stage3.BandTrunc`; slug `t10`;
+               pinned `extremum_eq`, `extremum_identity`, `abs_zTrunc_ge_at_extremum`, `zTrunc_pos_of_tails`.
+    Open.      `hgoal`, the hypothesis of `zTrunc_pos_of_tails`: `|θ'|·(|roundTerm M t| + 2·|Tc|) < 2·√(θ'² − (r'/2 − Ts)²)`.
+               Mistakes on the way, kept: a first statement with the bound `(bandHi M)^(−3/4)` had no source for its
+               exponent and was ended with `done` right after `unfold`, with no step taken; the extrema were taken as
+               the rule though a band can hold one more zero than extrema.
+
 ## The answer
 
 The table reduces the Riemann hypothesis, with every step proved in Lean, to one

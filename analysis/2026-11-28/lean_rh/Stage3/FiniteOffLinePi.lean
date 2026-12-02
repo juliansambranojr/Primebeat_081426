@@ -302,8 +302,10 @@ theorem rowBound_isLittleO (F S : Finset NontrivialZeros) {β : ℝ} (hβ : 1 / 
       =o[atTop] fun r : ℕ => ((2:ℝ) ^ β) ^ r :=
     fun ρ _ => (h3.const_mul_left _).add (hinv.const_mul_left _)
   unfold rowBound
-  exact ((h3.const_mul_left _).add (Asymptotics.IsLittleO.sum hoff)).add
-    (Asymptotics.IsLittleO.sum hS)
+  refine Asymptotics.IsLittleO.congr_left
+    (((h3.const_mul_left (C * Real.log 2 + Arem + 8 + 12 * (Mlow * 39000))).add
+      (Asymptotics.IsLittleO.sum hoff)).add (Asymptotics.IsLittleO.sum hS)) (fun r => ?_)
+  simp only [Finset.sum_apply]
 
 /-- **The top line's sum at one row.** Let `S ⊆ F` have real part `β`, let `F`
 hold every zero off the line and lie below `2^r`, with `r ≥ 8`. If the count of

@@ -22,6 +22,21 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-01 · Everything out of the scratchpad: blocks T8 to T10, the session's runs, and the work that was removed
+
+    DONE        Three modules through the loop: `Stage3/BandPolar.lean` (block T8), `Stage3/BandPoint18.lean` (block T9,
+                a test at one point), `Stage3/BandExtrema.lean` (block T10, the open goal as the hypothesis `hgoal`).
+                Units for the runs that sat in the scratchpad: the CM Taylor coefficients, the psi form of the split,
+                the band truncations. One accounting unit for the work that was built and removed or that repeated
+                the design files. The kernel port fix committed with its PORT_TABLE row. `notes/TARGET_2026-12-01.md`.
+    ASSUMED     Julian, 2026-12-01: "Take evrything out the scratch it should be in the tree cause all the mistakes
+                should be accounted for". Read as: every scratch file of this session's step-4 work goes into the
+                tree, the failed and circular pieces included, each under its own name. The goal that did not close
+                enters as a hypothesis of a proved theorem, with no sorry.
+    DEPENDS     Nothing from Julian.
+    OUT         The bare truncation in bands 9 to 12, which the draft prereg lists as blind. The Census25 port's
+                uncommitted files, which belong to the queue item A1.
+
 ### 2026-12-01 · Block T7, module BandTrunc: the named F and the margin of one band
 
     DONE        `lean_stage3/Stage3/BandTrunc.lean`, block T7 of `lean_stage3/design/table_to_proof.md`: the

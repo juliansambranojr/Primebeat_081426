@@ -147,6 +147,9 @@ import Stage3.TableLandauClose
 import Stage3.TableSplit
 import Stage3.BandMargin
 import Stage3.BandTrunc
+import Stage3.BandPolar
+import Stage3.BandPoint18
+import Stage3.BandExtrema
 import Stage3.AliasClass
 import Stage3.LadderFading
 import Stage3.LadderMean

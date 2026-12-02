@@ -1,0 +1,20 @@
+# check_prose_source.py  2026-12-02T04:29:56Z
+# unit: 0690-band-point18
+# sources searched: 1216
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:89208
+  Prove StmtBandMarginAt M for one band M, for bandF, with no use of the
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90356
+  A proof for one band, one point or one numeral M is a test of the
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:91260
+  Take evrything out the scratch it should be in the tree cause all the mistakes should be accounted f...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90171
+  theorem one_le_abs_zTrunc_one_18 : 1 ≤ |BandTrunc.zTrunc 1 18| := by
+
+# 5 found, 0 missing

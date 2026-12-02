@@ -1,0 +1,22 @@
+key	value	source
+module_lines	143	wc -l lean_stage3/Stage3/BandPoint18.lean
+theorems_proved	3	grep -c ^theorem lean_stage3/Stage3/BandPoint18.lean
+defs	0	grep -c ^def lean_stage3/Stage3/BandPoint18.lean
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/BandPoint18.lean
+pins	1	one_le_abs_zTrunc_one_18
+errors_first	0	first lake build Stage3.BandPoint18 in the tree, lines error: Stage3/BandPoint18.lean
+roots	0	no error on the first build in the tree
+builds	1	the first compile in the tree; run/build.log replayed it
+scratch_passes	2	two runs of the scratchpad file on these three theorems
+scratch_fails	1	the bound 27/10 on the norm was too small; 11/4 holds
+assumed_pins	1	PINS.md: every scratch file goes into the tree
+extra_theorems	0	the 3 theorems are the block Theorems lines
+design	table_to_proof.md#t9	T9 A test of the objects at one point
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+traps_added	0	no first-build error in the tree
+jobs_module	8909	run/build.log, lake build Stage3.BandPoint18
+jobs_package	9059	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	30	lean_stage3/LOOP.md version line
+loop_edits	0	LOOP.md is unchanged by this unit

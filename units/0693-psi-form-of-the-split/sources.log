@@ -1,0 +1,26 @@
+# check_prose_source.py  2026-12-02T04:33:34Z
+# unit: 0693-psi-form-of-the-split
+# sources searched: 1216
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:84655
+  Not yet. Prove the one piece left
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:91260
+  Take evrything out the scratch it should be in the tree cause all the mistakes should be accounted f...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:84657
+  # The one piece in psi form, on the real primes, x = 2^r.  psi(y) = sum of Lambda(q) over prime powe...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:84658
+  # Exact (Chebyshev with the hyperbola cut at M = floor(sqrt x), Q = floor(x / M)):
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:84659
+  #   log(x!) = sum_{m<=M} psi(x/m) + sum_{q<=Q} Lambda(q) floor(x/q) - M psi(Q)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:84661
+  #   W      = sum_{2<=m<=M} r(x/m) - x * int_Q^x r(u)/u^2 du        the sum over the points x/m minus...
+
+# 7 found, 0 missing

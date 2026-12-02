@@ -1,0 +1,116 @@
+# check_prose_source.py  2026-12-02T04:30:14Z
+# unit: 0691-band-extrema
+# sources searched: 1216
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:83712
+  Source: session transcript, 2026-12-01, session 7d67eb5d
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90606
+  A lower bound on |zTrunc M t| at the points of a run in band M.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:91114
+  You keep choosing the lesser goals that passes.
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:91260
+  Take evrything out the scratch it should be in the tree cause all the mistakes should be accounted f...
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90922
+  theorem extremum_eq (M : ℕ) {t : ℝ} (ht : 0 < t)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90923
+  (hc : Real.cos (2 * Real.pi * roundP M t) ≠ 0) (hd : deriv (zTrunc M) t = 0) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88843
+  2 * ∑ n ∈ Icc 1 M, (n : ℝ) ^ (-(1 / 2 : ℝ))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90925
+  * (Real.sin (Stage3.phaseTheta t - t * Real.log n)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90469
+  * (Stage3.phasePoint t / 2 - Real.log Real.pi / 2 - Real.log n))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90946
+  theorem extremum_identity (M : ℕ) (hM : 1 ≤ M) {t : ℝ} (ht : 0 < t)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90923
+  (hc : Real.cos (2 * Real.pi * roundP M t) ≠ 0) (hd : deriv (zTrunc M) t = 0) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90948
+  (Stage3.phasePoint t / 2 - Real.log Real.pi / 2) ^ 2
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90949
+  * ((zTrunc M t - roundTerm M t) / 2
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90950
+  - ∑ n ∈ Ioc 1 M, (n : ℝ) ^ (-(1 / 2 : ℝ)) * Real.cos (Stage3.phaseTheta t - t * Real.log n)) ^ 2
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90950
+  - ∑ n ∈ Ioc 1 M, (n : ℝ) ^ (-(1 / 2 : ℝ))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90925
+  * (Real.sin (Stage3.phaseTheta t - t * Real.log n)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90954
+  * (Stage3.phasePoint t / 2 - Real.log Real.pi / 2 - Real.log n))) ^ 2
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90955
+  = (Stage3.phasePoint t / 2 - Real.log Real.pi / 2) ^ 2 := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90985
+  theorem abs_zTrunc_ge_at_extremum (M : ℕ) (hM : 1 ≤ M) {t : ℝ} (h1 : bandLo M < t)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90923
+  (hc : Real.cos (2 * Real.pi * roundP M t) ≠ 0) (hd : deriv (zTrunc M) t = 0) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90987
+  2 * Real.sqrt ((Stage3.phasePoint t / 2 - Real.log Real.pi / 2) ^ 2
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90950
+  - ∑ n ∈ Ioc 1 M, (n : ℝ) ^ (-(1 / 2 : ℝ))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90925
+  * (Real.sin (Stage3.phaseTheta t - t * Real.log n)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90991
+  * (Stage3.phasePoint t / 2 - Real.log Real.pi / 2 - Real.log n))) ^ 2)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90992
+  ≤ |Stage3.phasePoint t / 2 - Real.log Real.pi / 2|
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90993
+  * (|zTrunc M t| + |roundTerm M t|
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90994
+  + 2 * |∑ n ∈ Ioc 1 M, (n : ℝ) ^ (-(1 / 2 : ℝ))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90995
+  * Real.cos (Stage3.phaseTheta t - t * Real.log n)|) := by
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:91349
+  theorem zTrunc_pos_of_tails (M : ℕ) (hM : 1 ≤ M) {t : ℝ} (h1 : bandLo M < t)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90923
+  (hc : Real.cos (2 * Real.pi * roundP M t) ≠ 0) (hd : deriv (zTrunc M) t = 0)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:91351
+  (hgoal : |Stage3.phasePoint t / 2 - Real.log Real.pi / 2|
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90994
+  + 2 * |∑ n ∈ Ioc 1 M, (n : ℝ) ^ (-(1 / 2 : ℝ))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90995
+  * Real.cos (Stage3.phaseTheta t - t * Real.log n)|)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:91355
+  < 2 * Real.sqrt ((Stage3.phasePoint t / 2 - Real.log Real.pi / 2) ^ 2
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90950
+  - ∑ n ∈ Ioc 1 M, (n : ℝ) ^ (-(1 / 2 : ℝ))
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:90925
+  * (Real.sin (Stage3.phaseTheta t - t * Real.log n)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:91359
+  * (Stage3.phasePoint t / 2 - Real.log Real.pi / 2 - Real.log n))) ^ 2)) :
+
+# 37 found, 0 missing

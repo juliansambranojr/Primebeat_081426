@@ -1,0 +1,28 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-12-02T04:31:03Z
+1 {"a": 2, "log_num": 0.693, "log_den": 1.609, "div_inert": 0.0, "pred_inert": 0.0, "log_fact": 0.693, "rest_over_a": 0.3466, "div_over_alog": 0.0, "v3": 0, "v7": 0, "v11": 0}
+2 {"a": 6, "log_num": 3.871, "log_den": 1.609, "div_inert": 1.099, "pred_inert": 2.197, "log_fact": 6.579, "rest_over_a": 0.4621, "div_over_alog": 0.1022, "v3": 1, "v7": 0, "v11": 0}
+3 {"a": 10, "log_num": 11.48, "log_den": 4.174, "div_inert": 5.242, "pred_inert": 5.242, "log_fact": 15.104, "rest_over_a": 0.6238, "div_over_alog": 0.2276, "v3": 3, "v7": 1, "v11": 0}
+5 {"a": 18, "log_num": 24.665, "log_den": 3.219, "div_inert": 12.881, "pred_inert": 12.881, "log_fact": 36.395, "rest_over_a": 0.6546, "div_over_alog": 0.2476, "v3": 6, "v7": 2, "v11": 1}
+10 {"a": 38, "log_num": 76.392, "log_den": 6.932, "div_inert": 43.664, "pred_inert": 43.664, "log_fact": 102.968, "rest_over_a": 0.8613, "div_over_alog": 0.3159, "v3": 13, "v7": 5, "v11": 3}
+20 {"a": 78, "log_num": 203.326, "log_den": 9.766, "div_inert": 117.16, "pred_inert": 117.16, "log_fact": 264.922, "rest_over_a": 1.1047, "div_over_alog": 0.3448, "v3": 28, "v7": 11, "v11": 7}
+40 {"a": 158, "log_num": 507.328, "log_den": 9.766, "div_inert": 294.589, "pred_inert": 288.6, "log_fact": 645.341, "rest_over_a": 1.3464, "div_over_alog": 0.3683, "v3": 58, "v7": 23, "v11": 14}
+60 {"a": 238, "log_num": 865.495, "log_den": 21.926, "div_inert": 480.608, "pred_inert": 484.952, "log_fact": 1068.056, "rest_over_a": 1.6172, "div_over_alog": 0.369, "v3": 87, "v7": 33, "v11": 20}
+80 {"a": 318, "log_num": 1226.583, "log_den": 9.766, "div_inert": 689.329, "pred_inert": 684.985, "log_fact": 1518.133, "rest_over_a": 1.6895, "div_over_alog": 0.3762, "v3": 118, "v7": 46, "v11": 29}
+100 {"a": 398, "log_num": 1632.296, "log_den": 21.984, "div_inert": 908.774, "pred_inert": 902.786, "log_fact": 1988.52, "rest_over_a": 1.8179, "div_over_alog": 0.3814, "v3": 148, "v7": 58, "v11": 36}
+120 {"a": 478, "log_num": 2046.436, "log_den": 26.501, "div_inert": 1128.291, "pred_inert": 1132.635, "log_fact": 2475.078, "rest_over_a": 1.9208, "div_over_alog": 0.3826, "v3": 177, "v7": 68, "v11": 42}
+1 {"a": 5, "den": 1, "log_size": 0.693, "div_inert": 0.0, "pred_inert": 1.099, "half_log_fact": 2.394, "size_minus_div": 0.693, "size_minus_div_over_a": 0.1386, "size_minus_div_over_sqrt_a": 0.31, "v3": 0, "v7": 0, "v11": 0, "v19": 0}
+2 {"a": 9, "den": 1, "log_size": 3.584, "div_inert": 2.197, "pred_inert": 5.242, "half_log_fact": 6.401, "size_minus_div": 1.386, "size_minus_div_over_a": 0.154, "size_minus_div_over_sqrt_a": 0.462, "v3": 2, "v7": 0, "v11": 0, "v19": 0}
+3 {"a": 13, "den": 1, "log_size": 6.314, "div_inert": 1.099, "pred_inert": 8.738, "half_log_fact": 11.276, "size_minus_div": 5.215, "size_minus_div_over_a": 0.4011, "size_minus_div_over_sqrt_a": 1.446, "v3": 1, "v7": 0, "v11": 0, "v19": 0}
+5 {"a": 21, "den": 1, "log_size": 15.454, "div_inert": 8.377, "pred_inert": 18.87, "half_log_fact": 22.69, "size_minus_div": 7.077, "size_minus_div_over_a": 0.337, "size_minus_div_over_sqrt_a": 1.544, "v3": 3, "v7": 1, "v11": 0, "v19": 0}
+10 {"a": 41, "den": 1, "log_size": 41.484, "div_inert": 4.394, "pred_inert": 44.762, "half_log_fact": 57.017, "size_minus_div": 37.09, "size_minus_div_over_a": 0.9046, "size_minus_div_over_sqrt_a": 5.792, "v3": 4, "v7": 0, "v11": 0, "v19": 0}
+20 {"a": 81, "den": 1, "log_size": 106.013, "div_inert": 17.527, "pred_inert": 123.727, "half_log_fact": 139.034, "size_minus_div": 88.485, "size_minus_div_over_a": 1.0924, "size_minus_div_over_sqrt_a": 9.832, "v3": 12, "v7": 1, "v11": 1, "v19": 0}
+30 {"a": 121, "den": 1, "log_size": 184.013, "div_inert": 24.068, "pred_inert": 201.383, "half_log_fact": 231.304, "size_minus_div": 159.945, "size_minus_div_over_a": 1.3219, "size_minus_div_over_sqrt_a": 14.54, "v3": 14, "v7": 2, "v11": 2, "v19": 0}
+40 {"a": 161, "den": 1, "log_size": 266.582, "div_inert": 33.092, "pred_inert": 294.78, "half_log_fact": 330.283, "size_minus_div": 233.49, "size_minus_div_over_a": 1.4503, "size_minus_div_over_sqrt_a": 18.402, "v3": 18, "v7": 4, "v11": 1, "v19": 0}
+60 {"a": 241, "den": 1, "log_size": 447.296, "div_inert": 45.362, "pred_inert": 491.527, "half_log_fact": 542.249, "size_minus_div": 401.935, "size_minus_div_over_a": 1.6678, "size_minus_div_over_sqrt_a": 25.891, "v3": 28, "v7": 4, "v11": 1, "v19": 0}
+80 {"a": 321, "den": 1, "log_size": 641.525, "div_inert": 74.157, "pred_inert": 693.155, "half_log_fact": 767.719, "size_minus_div": 567.368, "size_minus_div_over_a": 1.7675, "size_minus_div_over_sqrt_a": 31.667, "v3": 41, "v7": 6, "v11": 3, "v19": 0}
+100 {"a": 401, "den": 1, "log_size": 846.589, "div_inert": 85.837, "pred_inert": 908.774, "half_log_fact": 1003.247, "size_minus_div": 760.752, "size_minus_div_over_a": 1.8971, "size_minus_div_over_sqrt_a": 37.99, "v3": 48, "v7": 8, "v11": 3, "v19": 1}
+120 {"a": 481, "den": 1, "log_size": 1059.39, "div_inert": 95.132, "pred_inert": 1139.905, "half_log_fact": 1246.8, "size_minus_div": 964.258, "size_minus_div_over_a": 2.0047, "size_minus_div_over_sqrt_a": 43.966, "v3": 58, "v7": 9, "v11": 3, "v19": 1}
+150 {"a": 601, "den": 1, "log_size": 1387.497, "div_inert": 124.852, "pred_inert": 1484.513, "half_log_fact": 1624.337, "size_minus_div": 1262.645, "size_minus_div_over_a": 2.1009, "size_minus_div_over_sqrt_a": 51.504, "v3": 75, "v7": 12, "v11": 4, "v19": 1}
+{"non_integer": 0, "zero": 0}
+# exit 0 after 0.400s, ended 2026-12-02T04:31:03Z

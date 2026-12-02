@@ -1,0 +1,43 @@
+# lab_run -- /bin/sh -e run.sh in run/
+# started 2026-12-02T04:31:04Z
+1 {"lo": 6.28, "hi": 25.13, "zeros_zeta": 3, "zeros_trunc": 2, "extrema": 4, "margin_min": 2.072, "margin_below_1": 0}
+2 {"lo": 25.13, "hi": 56.55, "zeros_zeta": 9, "zeros_trunc": 8, "extrema": 9, "margin_min": 1.726, "margin_below_1": 0}
+3 {"lo": 56.55, "hi": 100.53, "zeros_zeta": 17, "zeros_trunc": 17, "extrema": 18, "margin_min": 0.464, "margin_below_1": 2, "disp_max": 0.3677, "disp_mean": 0.1586, "sum_disp_over_gamma": 0.03579}
+4 {"lo": 100.53, "hi": 157.08, "zeros_zeta": 27, "zeros_trunc": 27, "extrema": 27, "margin_min": 0.214, "margin_below_1": 1, "disp_max": 0.2579, "disp_mean": 0.1142, "sum_disp_over_gamma": 0.02482}
+5 {"lo": 157.08, "hi": 226.19, "zeros_zeta": 38, "zeros_trunc": 36, "extrema": 37, "margin_min": 0.089, "margin_below_1": 4}
+6 {"lo": 226.19, "hi": 307.88, "zeros_zeta": 49, "zeros_trunc": 49, "extrema": 49, "margin_min": 1.912, "margin_below_1": 0, "disp_max": 0.1822, "disp_mean": 0.0757, "sum_disp_over_gamma": 0.01398}
+7 {"lo": 307.88, "hi": 402.12, "zeros_zeta": 60, "zeros_trunc": 60, "extrema": 60, "margin_min": 0.868, "margin_below_1": 2, "disp_max": 0.1503, "disp_mean": 0.0678, "sum_disp_over_gamma": 0.01153}
+8 {"lo": 402.12, "hi": 508.94, "zeros_zeta": 73, "zeros_trunc": 71, "extrema": 73, "margin_min": 0.152, "margin_below_1": 1}
+12 {"zeta_over_sqrt": -0.0187, "trunc_over_sqrt": 0.0424, "diff_over_sqrt": 0.0611}
+16 {"zeta_over_sqrt": 0.0118, "trunc_over_sqrt": -0.013, "diff_over_sqrt": -0.0248}
+20 {"zeta_over_sqrt": 0.0089, "trunc_over_sqrt": 0.0004, "diff_over_sqrt": -0.0085}
+24 {"zeta_over_sqrt": 0.0083, "trunc_over_sqrt": -0.0061, "diff_over_sqrt": -0.0144}
+28 {"zeta_over_sqrt": -0.0043, "trunc_over_sqrt": -0.0115, "diff_over_sqrt": -0.0072}
+32 {"zeta_over_sqrt": 0.0062, "trunc_over_sqrt": 0.0093, "diff_over_sqrt": 0.0031}
+36 {"zeta_over_sqrt": 0.0044, "trunc_over_sqrt": -0.0168, "diff_over_sqrt": -0.0212}
+40 {"zeta_over_sqrt": -0.0017, "trunc_over_sqrt": -0.0028, "diff_over_sqrt": -0.0011}
+1 {"lo": 6.28, "hi": 25.13, "zeros_zeta": 3, "zeros_trunc": 3, "extrema": 3, "margin_min": 158.785, "margin_below_1": 0, "disp_max": 0.0075, "disp_mean": 0.0041, "sum_disp_over_gamma": 0.00059}
+2 {"lo": 25.13, "hi": 56.55, "zeros_zeta": 9, "zeros_trunc": 9, "extrema": 9, "margin_min": 247.343, "margin_below_1": 0, "disp_max": 0.0028, "disp_mean": 0.0013, "sum_disp_over_gamma": 0.0003}
+3 {"lo": 56.55, "hi": 100.53, "zeros_zeta": 17, "zeros_trunc": 17, "extrema": 18, "margin_min": 556.239, "margin_below_1": 0, "disp_max": 0.0011, "disp_mean": 0.0005, "sum_disp_over_gamma": 0.00011}
+4 {"lo": 100.53, "hi": 157.08, "zeros_zeta": 27, "zeros_trunc": 27, "extrema": 27, "margin_min": 248.017, "margin_below_1": 0, "disp_max": 0.001, "disp_mean": 0.0003, "sum_disp_over_gamma": 7e-05}
+5 {"lo": 157.08, "hi": 226.19, "zeros_zeta": 38, "zeros_trunc": 38, "extrema": 37, "margin_min": 343.259, "margin_below_1": 0, "disp_max": 0.0014, "disp_mean": 0.0003, "sum_disp_over_gamma": 6e-05}
+6 {"lo": 226.19, "hi": 307.88, "zeros_zeta": 49, "zeros_trunc": 49, "extrema": 49, "margin_min": 508.614, "margin_below_1": 0, "disp_max": 0.0005, "disp_mean": 0.0002, "sum_disp_over_gamma": 3e-05}
+7 {"lo": 307.88, "hi": 402.12, "zeros_zeta": 60, "zeros_trunc": 60, "extrema": 60, "margin_min": 416.328, "margin_below_1": 0, "disp_max": 0.0004, "disp_mean": 0.0001, "sum_disp_over_gamma": 2e-05}
+8 {"lo": 402.12, "hi": 508.94, "zeros_zeta": 73, "zeros_trunc": 73, "extrema": 73, "margin_min": 573.359, "margin_below_1": 0, "disp_max": 0.0005, "disp_mean": 0.0001, "sum_disp_over_gamma": 2e-05}
+12 {"zeta_over_sqrt": -0.0187, "trunc_over_sqrt": -0.0181, "diff_over_sqrt": 0.0005}
+16 {"zeta_over_sqrt": 0.0118, "trunc_over_sqrt": 0.0124, "diff_over_sqrt": 0.0006}
+20 {"zeta_over_sqrt": 0.0089, "trunc_over_sqrt": 0.0092, "diff_over_sqrt": 0.0003}
+24 {"zeta_over_sqrt": 0.0083, "trunc_over_sqrt": 0.0076, "diff_over_sqrt": -0.0007}
+28 {"zeta_over_sqrt": -0.0043, "trunc_over_sqrt": -0.0041, "diff_over_sqrt": 0.0002}
+32 {"zeta_over_sqrt": 0.0062, "trunc_over_sqrt": 0.0061, "diff_over_sqrt": -0.0001}
+36 {"zeta_over_sqrt": 0.0044, "trunc_over_sqrt": 0.0042, "diff_over_sqrt": -0.0003}
+40 {"zeta_over_sqrt": -0.0017, "trunc_over_sqrt": -0.0022, "diff_over_sqrt": -0.0005}
+1 {"extrema": 3, "min_abs_at_extremum": 1.46087, "at_t": 23.108, "bound": 0.08909, "ratio": 16.4}
+2 {"extrema": 9, "min_abs_at_extremum": 0.71148, "at_t": 48.87, "bound": 0.04849, "ratio": 14.67}
+3 {"extrema": 18, "min_abs_at_extremum": 0.51931, "at_t": 95.28, "bound": 0.0315, "ratio": 16.49}
+4 {"extrema": 27, "min_abs_at_extremum": 0.32106, "at_t": 111.436, "bound": 0.02254, "ratio": 14.25}
+5 {"extrema": 37, "min_abs_at_extremum": 0.25665, "at_t": 185.22, "bound": 0.01715, "ratio": 14.97}
+6 {"extrema": 49, "min_abs_at_extremum": 0.22055, "at_t": 295.285, "bound": 0.01361, "ratio": 16.21}
+7 {"extrema": 60, "min_abs_at_extremum": 0.18698, "at_t": 376.078, "bound": 0.01114, "ratio": 16.79}
+8 {"extrema": 72, "min_abs_at_extremum": 0.19602, "at_t": 415.246, "bound": 0.00933, "ratio": 21.0}
+# exit 0 after 30.940s, ended 2026-12-02T04:31:35Z
