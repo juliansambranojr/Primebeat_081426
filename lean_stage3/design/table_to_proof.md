@@ -230,7 +230,7 @@ truncation of `Z`. None defines the truncation in Lean.
     Open.      `0 < |zTrunc M (bandLo M)|` and the same at the top: the main sum at the one height `2π·M²` against
                the fixed number `(−1)^(M+1)·M^(−1/2)·cos(π/8)`.
 
-### T14 The top term at the bottom of its band, and its cancellation against the rounding term — PROVED as far as it goes (unit 0700: `BandTop.exp_phaseTheta`, `cos_phaseTheta_sub`, `im_stirMain3`, `log_one_sub_bounds`, `abs_sig3_le`, `top_term_cos`, `top_plus_round`, `zTrunc_bandLo_split`)
+### T14 The top term at the bottom of its band, and its cancellation against the rounding term — PROVED as far as it goes (unit 0700: `BandTop.exp_phaseTheta`, `cos_phaseTheta_sub`, `im_stirMain3`, `log_one_sub_bounds`, `abs_sig3_le`, `top_term_cos`, `top_plus_round`, `zTrunc_bandLo_split`, `bracket_pos`)
 
     Objects.   `Stage3.phaseTheta`, `Stirling.logG`, `StirlingSeries.stirMain`, `sig3`, `SignData.zz`, `BandTrunc.zTrunc`,
                `roundTerm`, `bandLo`. The connection: `BandPolar.gammaR_polar` ties `phaseTheta` to `logG` up to turns.
@@ -239,17 +239,20 @@ truncation of `Z`. None defines the truncation in Lean.
                By hand at `M = 1`: `t = 2π = 6.283`, so `|E| ≤ 0.1592`.
     Regime.    1 ≤ M.
     Defs.      (none)
-    Theorems.  the eight named above, statements as in the module header.
+    Theorems.  the nine named above, statements as in the module header. `bracket_pos` came second, in its own
+               commit: `1 ≤ M`, `|E| ≤ 1/bandLo M` give `0 < 2·cos(π/8 − E) − cos(π/8)`.
     Composes.  `StirlingSeries.im_logG_ball`, `StirlingSeries.log_zz_eq`, `StirlingSeries.stirSum3_im`,
                `StirlingSeries.stirSum3_eq`, `StirlingSeries.norm_zz_ge`, `Stirling.exp_logG`,
                `Stage3.gammaR_eq_exp_mul`, `SignData.lineS_div_two`, `BandPolar.gammaR_polar`,
                `BandEnds.roundTerm_bandLo`, `Complex.norm_log_one_add_sub_self_le`, `Real.cos_add_nat_mul_pi`.
     Module.    `lean_stage3/Stage3/BandTop.lean`, namespace `BandTop`, imports `Stage3.BandEnds`, `Stage3.BandPolar`,
                `Stage3.StirlingSeriesPhase`; slug `t14`; pinned `cos_phaseTheta_sub`, `top_term_cos`,
-               `top_plus_round`, `zTrunc_bandLo_split`.
+               `top_plus_round`, `zTrunc_bandLo_split`, `bracket_pos`.
     Open.      `0 < |zTrunc (k+1) (bandLo (k+1))|`: the main sum over `n ≤ k` at the height `2π·(k+1)²`.
                Mistake kept: earlier replies took the size of the phase to be out of the tree's reach after opening
                only `re_digamma_sub_log_le` and `theta_sub_le_sharp'`; the Stirling series was in `StirlingSeriesPhase`.
+               Mistake kept: unit 0700 first said the number left has "known sign and size". Only the size was
+               proved then. Julian named it; `bracket_pos` proves the sign.
 
 ## The answer
 

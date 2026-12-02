@@ -12,6 +12,10 @@ On moving it into the tree:
 
 > Ok can we commit scratchbandtop and is everything committed?
 
+On the sign of the number left:
+
+> Its size is proved, through the bound on E. Its sign is by hand only
+
 From `lean_stage3/Stage3/BandTop.lean`, the pinned statements:
 
 ```
@@ -45,3 +49,7 @@ theorem zTrunc_bandLo_split (k : ℕ) :
             * (2 * Real.cos (Real.pi / 8 - E) - Real.cos (Real.pi / 8)) := by
 ```
 
+```
+theorem bracket_pos (M : ℕ) (hM : 1 ≤ M) (E : ℝ) (hE : |E| ≤ 1 / bandLo M) :
+    0 < 2 * Real.cos (Real.pi / 8 - E) - Real.cos (Real.pi / 8) := by
+```

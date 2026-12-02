@@ -14,6 +14,7 @@ Block T14 of `lean_stage3/design/table_to_proof.md`, design slug
   top_plus_round        1 ≤ M ⊢ the term n = M of the main sum plus the rounding term, at bandLo M,
                           = (−1)^M·M^(−1/2)·(2·cos(π/8 − E) − cos(π/8))
   zTrunc_bandLo_split   ⊢ zTrunc (k+1) at bandLo (k+1) = the main sum over n ≤ k + that number
+  bracket_pos           1 ≤ M, |E| ≤ 1/bandLo M ⊢ 0 < 2·cos(π/8 − E) − cos(π/8)
 
 The sizes. The error `E` is `(t/2)·Re log(1 − iy) − Im log(1 − iy)/4 + sig3 t + ε` with `y = 1/(2t)`, `t = 2π·M²`, and
 `ε` the remainder of `StirlingSeries.im_logG_ball`. Its four parts are at most `1/8`, `3/16`, `1/4` and `2/5` over `t`,
@@ -27,7 +28,7 @@ OPEN: `0 < |zTrunc (k+1) (bandLo (k+1))|`. After `zTrunc_bandLo_split` the goal 
 
 What the next slice needs: the main sum over `n ≤ M − 1` at `2π·M²`, with its signs.
 
-Pinned: cos_phaseTheta_sub, top_term_cos, top_plus_round, zTrunc_bandLo_split.
+Pinned: cos_phaseTheta_sub, top_term_cos, top_plus_round, zTrunc_bandLo_split, bracket_pos.
 
 Axioms: every pinned statement pins to [propext, Classical.choice, Quot.sound].
 -/
@@ -270,6 +271,26 @@ theorem zTrunc_bandLo_split (k : ℕ) :
   unfold zTrunc mainSum
   rw [Finset.sum_Icc_succ_top (by omega : 1 ≤ k + 1), mul_add, add_assoc, h]
 
+/-- The number left at the bottom of band `M` has a sign: for `M ≥ 1` and `|E| ≤ 1/bandLo M`,
+`2·cos(π/8 − E) − cos(π/8)` is positive. `M ≥ 1` gives `bandLo M ≥ 2π`, so `|π/8 − E| < π/3`
+and the cosine is above `1/2`. -/
+theorem bracket_pos (M : ℕ) (hM : 1 ≤ M) (E : ℝ) (hE : |E| ≤ 1 / bandLo M) :
+    0 < 2 * Real.cos (Real.pi / 8 - E) - Real.cos (Real.pi / 8) := by
+  have hpi := Real.pi_gt_three
+  have hM' : (1 : ℝ) ≤ (M : ℝ) := by exact_mod_cast hM
+  have hsq : (1 : ℝ) ≤ (M : ℝ) ^ 2 := one_le_pow₀ hM'
+  have hlo : 2 * Real.pi ≤ bandLo M := by
+    unfold bandLo; nlinarith [mul_le_mul_of_nonneg_left hsq (by positivity : (0 : ℝ) ≤ 2 * Real.pi)]
+  have hE' : |E| ≤ 1 / (2 * Real.pi) := hE.trans (one_div_le_one_div_of_le (by positivity) hlo)
+  have h6 : 1 / (2 * Real.pi) < 1 / 6 := by
+    rw [one_div_lt_one_div (by positivity) (by norm_num)]; linarith
+  have habs : |Real.pi / 8 - E| < Real.pi / 3 := by
+    rw [abs_lt]; obtain ⟨h1, h2⟩ := abs_le.mp hE'; constructor <;> linarith
+  have hcos : 1 / 2 < Real.cos (Real.pi / 8 - E) := by
+    rw [← Real.cos_abs, ← Real.cos_pi_div_three]
+    exact Real.cos_lt_cos_of_nonneg_of_le_pi (abs_nonneg _) (by linarith) habs
+  linarith [Real.cos_le_one (Real.pi / 8)]
+
 /-- info: 'BandTop.cos_phaseTheta_sub' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
 #print axioms cos_phaseTheta_sub
@@ -285,6 +306,10 @@ theorem zTrunc_bandLo_split (k : ℕ) :
 /-- info: 'BandTop.zTrunc_bandLo_split' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
 #print axioms zTrunc_bandLo_split
+
+/-- info: 'BandTop.bracket_pos' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms bracket_pos
 
 end
 

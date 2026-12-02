@@ -1,19 +1,19 @@
 key	value	source
-module_lines	291	wc -l lean_stage3/Stage3/BandTop.lean
-theorems_proved	8	grep -c ^theorem lean_stage3/Stage3/BandTop.lean
+module_lines	316	wc -l lean_stage3/Stage3/BandTop.lean
+theorems_proved	9	grep -c ^theorem lean_stage3/Stage3/BandTop.lean
 defs	0	grep -c ^def lean_stage3/Stage3/BandTop.lean
 axioms	3	#print axioms: propext, Classical.choice, Quot.sound
 sorries	0	grep -c sorry lean_stage3/Stage3/BandTop.lean
-pins	4	cos_phaseTheta_sub, top_term_cos, top_plus_round, zTrunc_bandLo_split
+pins	5	cos_phaseTheta_sub, top_term_cos, top_plus_round, zTrunc_bandLo_split, bracket_pos
 errors_first	0	first lake build Stage3.BandTop in the tree, lines error: Stage3/BandTop.lean
 roots	0	no error on the first build in the tree
-builds	1	the first compile in the tree; run/build.log replayed it
-scratch_passes	3	three runs of the scratchpad file ScratchBandTop.lean
-scratch_fails	1	the third run ended at the open goal at the bottom end; the first two were clean
+builds	2	the first compile in the tree, then one more with bracket_pos; run/build.log replayed the second
+scratch_passes	4	three runs of ScratchBandTop.lean and the second run of ScratchBracket.lean
+scratch_fails	2	ScratchBandTop's third run ended at the open goal; ScratchBracket's first run failed at the size of bandLo
 open_goals	1	0 < |zTrunc (k+1) (bandLo (k+1))|, recorded as OPEN in the block
 hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
 assumed_pins	1	PINS.md: the open goal is recorded and is not a theorem
-extra_theorems	0	the 8 theorems are the block Theorems lines
+extra_theorems	0	the 9 theorems are the block Theorems lines
 traps_added	0	no first-build error in the tree
 jobs_module	8912	run/build.log, lake build Stage3.BandTop
 jobs_package	9063	lake build (full Stage3), Build completed successfully

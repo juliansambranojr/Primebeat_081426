@@ -1,4 +1,4 @@
-# check_prose_source.py  2026-12-02T07:41:35Z
+# check_prose_source.py  2026-12-02T07:49:37Z
 # unit: 0700-band-top
 # sources searched: 1216
 
@@ -13,6 +13,9 @@ FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:93993
 
 FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:94649
   Ok can we commit scratchbandtop and is everything committed?
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95055
+  Its size is proved, through the bound on E. Its sign is by hand only
 
 FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:94309
   theorem cos_phaseTheta_sub (t x : ℝ) :
@@ -62,4 +65,10 @@ FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:94546
 FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:94534
   * (2 * Real.cos (Real.pi / 8 - E) - Real.cos (Real.pi / 8)) := by
 
-# 20 found, 0 missing
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95122
+  theorem bracket_pos (M : ℕ) (hM : 1 ≤ M) (E : ℝ) (hE : |E| ≤ 1 / bandLo M) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:95123
+  0 < 2 * Real.cos (Real.pi / 8 - E) - Real.cos (Real.pi / 8) := by
+
+# 23 found, 0 missing
