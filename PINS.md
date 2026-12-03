@@ -22,6 +22,17 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-03 · Block T20, module RowTower: one step for all the old terms, and the tower of steps
+
+    DONE        `lean_stage3/Stage3/RowTower.lean`, block T20 of `lean_stage3/design/table_to_proof.md`:
+                `pattern_and_slack` moved from scratch into the tree; the steps nest down the rows; the slack over row n
+                splits into middle terms that repeat with the step of row n' and the slack over row n'; the tower step
+                joins them; no sorry, axioms pinned; the unit; a commit.
+    ASSUMED     Julian, 2026-12-03: "Yes", to writing in Lean the two lemmas proposed for what comes after
+                pattern_and_slack. The scratch theorem comes into the tree with them, since they use its definitions.
+    DEPENDS     Nothing from Julian.
+    OUT         A bound on the top slack; a size of the step; the Chinese remainder split of a term.
+
 ### 2026-12-03 · Block T19, module RowsHalfPlane: a zero-free half-plane gives the rows from below
 
     DONE        `lean_stage3/Stage3/RowsHalfPlane.lean`, block T19 of `lean_stage3/design/table_to_proof.md`: a zero-free

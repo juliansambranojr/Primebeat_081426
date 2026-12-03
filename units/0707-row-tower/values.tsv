@@ -1,0 +1,22 @@
+key	value	source
+module_lines	227	wc -l lean_stage3/Stage3/RowTower.lean
+theorems_proved	14	grep -c ^theorem lean_stage3/Stage3/RowTower.lean
+defs	3	grep -c ^def: oddCore, newTerms, midTerms; the abbrev step is not counted
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/RowTower.lean
+pins	5	pattern_and_slack, step_dvd_rows, slack_split, mid_repeat, tower_step
+errors_first	0	first lake build Stage3.RowTower in the tree, no error line
+roots	0	no error on the first build in the tree
+builds	1	the first compile in the tree; run/build.log replayed it
+scratch_passes	2	ScratchTower.lean compiled with tower_step left as sorry, then with no sorry, printing the axioms of the pins
+scratch_fails	1	ScratchTower.lean first compile: the abbrev step needed noncomputable, since orderOf is noncomputable
+open_goals	1	StmtRowsLower θ for θ in (1/2, 7/8], recorded as Open in the block
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: the scratch theorem comes into the tree with the two lemmas
+extra_theorems	0	the 14 theorems are the block Theorems lines and the helpers named in its header
+traps_added	0	no first-build error in the tree
+jobs_module	8840	run/build.log, lake build Stage3.RowTower
+jobs_package	9069	lake build (full Stage3), Build completed successfully
+loop_version	30	LOOP.md header
+loop_edits	0	no edit to LOOP.md
+design	table_to_proof.md#t20	T20 One step for all the old terms, and the tower of steps

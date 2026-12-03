@@ -1,0 +1,38 @@
+# check_prose_source.py  2026-12-03T23:35:42Z
+# unit: 0707-row-tower
+# sources searched: 1230
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4563
+  Source: session transcript, 2026-12-03
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:12506
+  Ok then what come after pattern and slack what gets inherited after that?
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:12551
+  theorem step_dvd_rows {n n' : ℕ} (h : n ≤ n') :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:12552
+  step (smallPrimes (2 ^ n)) ∣ step (smallPrimes (2 ^ n')) :=
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:12562
+  theorem slack_split {P Q : Finset ℕ} (hPQ : P ⊆ Q) (N : ℕ) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:12563
+  newTerms P N = midTerms P Q N + newTerms Q N := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:12595
+  theorem tower_step {n n' : ℕ} (hn : 1 ≤ n) (h : n ≤ n') (k : ℕ)
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:12596
+  (hD : step (smallPrimes (2 ^ n)) ∣ n' + k * step (smallPrimes (2 ^ n')) - n) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:12597
+  netRounding (2 ^ (n' + k * step (smallPrimes (2 ^ n'))))
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:12599
+  + midTerms (smallPrimes (2 ^ n)) (smallPrimes (2 ^ n')) (2 ^ n')
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:12600
+  + newTerms (smallPrimes (2 ^ n')) (2 ^ (n' + k * step (smallPrimes (2 ^ n')))) := by
+
+# 11 found, 0 missing

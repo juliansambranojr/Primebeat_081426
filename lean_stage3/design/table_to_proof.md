@@ -410,6 +410,38 @@ Written 2026-12-03 on Julian's "So did we prove the lemma in lean ?", then "Yes"
                2026-12-03 failed in the rellich-kondrachov dependency, so it was not checked here.
     Open.      `StmtRowsLower θ` for θ in (1/2, 7/8]. Liu's half-plane at 0.874957 (arXiv 2610.12234) was not opened.
 
+### T20 One step for all the old terms, and the tower of steps — PROVED (unit 0707: `RowPattern.pattern_and_slack`, `step_dvd_rows`, `slack_split`, `mid_repeat`, `tower_step`, with `term_repeat`, `pattern_step`, `step_dvd`, `step_exists`, `shift_of_dvd`)
+
+Written 2026-12-03 on Julian's "Ok then what come after pattern and slack what gets inherited after that?", then "Yes".
+`pattern_and_slack` was proved earlier the same day in a scratch file (`analysis/2026-12-03/scratchpad/ScratchAlpoge.lean`).
+
+    Objects.   `SieveExact.netRounding`, `SieveExact.smallPrimes`, `Int.fract`, `orderOf (2 : ZMod q)`.
+               `oddCore P = ∏ (P.erase 2)`; `step P = orderOf (2 : ZMod (oddCore P))`.
+               `newTerms P N`: the terms of `netRounding N` whose set holds a prime outside `P`.
+               `midTerms P Q N`: the terms whose set lies in `Q` and holds a prime outside `P`.
+    Sizes.     Identities; no bound is taken and no factor is lost. Measured earlier the same day (exploratory,
+               `analysis/2026-12-03/scratchpad/share/`): the step of row 6 is 12, of row 8 is 60, of row 10 is 27720;
+               each divides the next. The pattern's share of the sum falls from −7.5e-4 at row 18 to −8.2e-15 at row 54.
+    Regime.    N1: `1 ≤ n`.  N2: `n ≤ n'`.  N3: `step (row n) ∣ n' + k·step (row n') − n`.  P1: `P ⊆ Q`.
+               Q1: `∀ p ∈ Q, p.Prime`.  M1: `1 ≤ m`.  M2: `Q ⊆ smallPrimes (2 ^ m)`.
+    Theorems.  pattern_step — N1 — netRounding (2^(n + k·D)) = netRounding (2^n) + newTerms P (2^(n + k·D)),
+                 P = smallPrimes (2^n), D = step P
+               pattern_and_slack — N1 — ∃ D, 1 ≤ D ∧ ∀ k, the same
+               step_dvd — Q1, P1 — step P ∣ step Q
+               step_dvd_rows — N2 — step (smallPrimes (2^n)) ∣ step (smallPrimes (2^n'))
+               slack_split — P1 — newTerms P N = midTerms P Q N + newTerms Q N
+               mid_repeat — Q1, M1, M2 — midTerms P Q (2^(m + k·step Q)) = midTerms P Q (2^m)
+               tower_step — N1, N2, N3 — netRounding (2^(n' + k·D')) = netRounding (2^n)
+                 + midTerms (row n) (row n') (2^n') + newTerms (row n') (2^(n' + k·D')), D' = step (row n')
+    Composes.  `RoundPeriod.rounding_shift`, `RoundPeriod.rounding_even`, `RoundPeriod.rounding_period`;
+               `Nat.ModEq.of_dvd`; `orderOf_dvd_of_pow_eq_one`; `ZMod.natCast_eq_natCast_iff`;
+               `Finset.prod_dvd_prod_of_subset`; `Finset.sum_filter_add_sum_filter_not`; `Finset.filter_filter`.
+    Module.    `lean_stage3/Stage3/RowTower.lean`, namespace `RowPattern`, imports `Stage3.RoundPeriod`; slug `t20`;
+               pinned `pattern_and_slack`, `step_dvd_rows`, `slack_split`, `mid_repeat`, `tower_step`.
+    Open.      The top slack, `newTerms` over the newest row, carries almost all of `netRounding` at rows 18 to 54;
+               less the smooth part it is the wobble less a constant (`share/diff.log`), so a bound on it is the goal again.
+               The goal stays `TableLower.StmtRowsLower θ` for θ in (1/2, 7/8].
+
 ## The answer
 
 The table reduces the Riemann hypothesis, with every step proved in Lean, to one
