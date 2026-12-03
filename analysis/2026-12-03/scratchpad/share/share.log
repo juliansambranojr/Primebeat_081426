@@ -1,0 +1,10 @@
+check n=4: brute=0.333333 formula=0.333333
+check n=6: brute=-0.371429 formula=-0.371429
+check n=8: brute=0.102897 formula=0.102897
+check n=10: brute=-5.479397 formula=-5.479397
+pattern = netRounding(2^6) = -0.371429
+row 6: netRounding=-3.714286e-01  newTerms=-4.440892e-16  pattern/total=1.000e+00
+row 18: netRounding=4.938949e+02  newTerms=4.942663e+02  pattern/total=-7.520e-04
+row 30: netRounding=3.564527e+06  newTerms=3.564528e+06  pattern/total=-1.042e-07
+row 42: netRounding=1.297326e+10  newTerms=1.297326e+10  pattern/total=-2.863e-11
+row 54: netRounding=4.554964e+13  newTerms=4.554964e+13  pattern/total=-8.154e-15

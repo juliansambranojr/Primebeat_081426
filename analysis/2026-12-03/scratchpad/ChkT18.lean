@@ -1,0 +1,11 @@
+import Mathlib
+#check @ZMod.unitOfCoprime
+#check @orderOf_units
+#check @orderOf_pos
+#check @ZMod.natCast_eq_natCast_iff'
+#check @pow_orderOf_eq_one
+#check @Nat.totient_pos
+#check @Nat.ModEq.pow_totient
+#check @Nat.Coprime.prod_right
+#check @Nat.coprime_primes
+#check @Nat.mul_mod
