@@ -1,0 +1,41 @@
+# check_prose_source.py  2026-12-03T20:30:45Z
+# unit: 0704-round-period
+# sources searched: 1228
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4563
+  Source: session transcript, 2026-12-03
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:5893
+  Is there another inheritance after that?
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:5935
+  theorem rounding_period (q n : ℕ) (hq : 0 < q) (h : Nat.Coprime 2 q) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:5937
+  Int.fract (((2 ^ (n + orderOf (2 : ZMod q)) : ℕ) : ℚ) / (q : ℚ))
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:5929
+  = Int.fract (((2 ^ n : ℕ) : ℚ) / (q : ℚ)) := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:5958
+  theorem rounding_even (q n : ℕ) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:5959
+  Int.fract (((2 ^ (n + 1) : ℕ) : ℚ) / ((2 * q : ℕ) : ℚ))
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:5929
+  = Int.fract (((2 ^ n : ℕ) : ℚ) / (q : ℚ)) := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:5976
+  theorem sieve_term_period {N : ℕ} {T : Finset ℕ} (hT : T ⊆ smallPrimes N) (h2 : 2 ∉ T) (n : ℕ) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:5977
+  1 ≤ orderOf (2 : ZMod (∏ p ∈ T, p)) ∧
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:5978
+  Int.fract (((2 ^ (n + orderOf (2 : ZMod (∏ p ∈ T, p))) : ℕ) : ℚ) / ((∏ p ∈ T, p : ℕ) : ℚ))
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:5979
+  = Int.fract (((2 ^ n : ℕ) : ℚ) / ((∏ p ∈ T, p : ℕ) : ℚ)) := by
+
+# 12 found, 0 missing

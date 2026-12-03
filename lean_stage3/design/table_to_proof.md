@@ -352,6 +352,37 @@ then "Yes ass the lean lemma".
     Open.      The sum: `netRounding (2^(4m))` is the squared terms of row `2m` plus the terms whose sets hold a prime
                in `(2^m, 2^(2m)]`. A bound on either part, or on the wobble, is `WobbleSqrt` (T5).
 
+### T18 Each rounding of the sieve, repeating down the rows — PROVED (unit 0704: `RoundPeriod.rounding_period`, `rounding_even`, `sieve_term_period`, with `rounding_shift`, `rounding_totient`, `coprime_prod`)
+
+Written 2026-12-03 on Julian's "Is there another inheritance after that?", then "Write it please".
+
+    Objects.   `SieveExact.smallPrimes`, `Int.fract`, `orderOf (2 : ZMod q)`, `Nat.totient`. The one-row step is in the
+               tree already: `Saddle.fold_rounding` reads fract(2N/d) from fract(N/d); T17 is that step `n` times.
+    Sizes.     Identities; no bound is taken and no factor is lost. For `q` prime to 2 the term over `q` takes at most
+               `L` values down the rows, `L` the order of 2 mod `q`, `L ≤ φ(q)`. The sum mixes the periods of every
+               `∏T`, and new primes join the sieve as the rows grow.
+    Regime.    Q1: `0 < q`.  C1: `Nat.Coprime 2 q`.  P1: `2 ^ L % q = 1 % q`.  S1: `T ⊆ smallPrimes N`.  S2: `2 ∉ T`.
+    Theorems.  rounding_shift — Q1, P1 — fract ((2 ^ (n + L) : ℕ) / q) = fract ((2 ^ n : ℕ) / q)
+               rounding_period — Q1, C1 — 1 ≤ orderOf (2 : ZMod q) ∧
+                 fract ((2 ^ (n + orderOf (2 : ZMod q)) : ℕ) / q) = fract ((2 ^ n : ℕ) / q)
+               rounding_totient — Q1, C1 — 1 ≤ φ q ∧ fract ((2 ^ (n + φ q) : ℕ) / q) = fract ((2 ^ n : ℕ) / q)
+               rounding_even — (none) — fract ((2 ^ (n + 1) : ℕ) / (2 * q : ℕ)) = fract ((2 ^ n : ℕ) / q)
+               coprime_prod — S1, S2 — Nat.Coprime 2 (∏ p ∈ T, p)
+               sieve_term_period — S1, S2 — 1 ≤ orderOf (2 : ZMod (∏ T)) ∧
+                 fract ((2 ^ (n + orderOf (2 : ZMod (∏ T))) : ℕ) / ∏ T) = fract ((2 ^ n : ℕ) / ∏ T)
+    Composes.  `RoundSquare.fract_nat_div`; `Nat.mul_mod : ∀ (a b n : ℕ), a * b % n = a % n * (b % n) % n`;
+               `ZMod.unitOfCoprime : {n : ℕ} → (x : ℕ) → x.Coprime n → (ZMod n)ˣ`;
+               `orderOf_units : orderOf ↑y = orderOf y`; `orderOf_pos [LeftCancelMonoid G] [Finite G] (x : G) : 0 < orderOf x`;
+               `ZMod.natCast_eq_natCast_iff' : ∀ (a b c : ℕ), ↑a = ↑b ↔ a % c = b % c`;
+               `pow_orderOf_eq_one (x : G) : x ^ orderOf x = 1`; `Nat.totient_pos : 0 < n.totient ↔ 0 < n`;
+               `Nat.ModEq.pow_totient : x.Coprime n → x ^ n.totient ≡ 1 [MOD n]`;
+               `Nat.Coprime.prod_right : (∀ i ∈ t, x.Coprime (s i)) → x.Coprime (∏ i ∈ t, s i)`;
+               `Nat.coprime_primes : Nat.Prime p → Nat.Prime q → (p.Coprime q ↔ p ≠ q)`.
+    Module.    `lean_stage3/Stage3/RoundPeriod.lean`, namespace `RoundPeriod`, imports `Stage3.RoundSquare`; slug `t18`;
+               pinned `rounding_period`, `rounding_even`, `sieve_term_period`.
+    Open.      The sum: the periods of the sets `T` differ, and the sets change as the rows grow. A bound on the wobble
+               is `WobbleSqrt` (T5).
+
 ## The answer
 
 The table reduces the Riemann hypothesis, with every step proved in Lean, to one

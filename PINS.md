@@ -22,6 +22,17 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-03 · Block T18, module RoundPeriod: each rounding of the sieve repeats down the rows
+
+    DONE        `lean_stage3/Stage3/RoundPeriod.lean`, block T18 of `lean_stage3/design/table_to_proof.md`: for q prime
+                to 2, the rounding fract(2^n/q) repeats after L rows, L ≥ 1 the order of 2 mod q, and after φ(q) rows;
+                for an even divisor, fract(2^(n+1)/(2q)) = fract(2^n/q); for a set T of the sieve's primes without 2,
+                the term over ∏T repeats with the order of 2 mod ∏T; no sorry, axioms pinned; the unit; a commit.
+    ASSUMED     Julian, 2026-12-03: "Write it please", on the period named as the inheritance after the squaring.
+                The statement is per term of `netRounding`; the sum is left unsplit.
+    DEPENDS     Nothing from Julian.
+    OUT         A bound on the wobble (T5); a size of the order of 2 mod ∏T; the six items of the band-margin target.
+
 ### 2026-12-03 · Block T17, module RoundSquare: the sieve's roundings squared down a doubling
 
     DONE        `lean_stage3/Stage3/RoundSquare.lean`, block T17 of `lean_stage3/design/table_to_proof.md`: a rounding

@@ -1,0 +1,23 @@
+key	value	source
+module_lines	100	wc -l lean_stage3/Stage3/RoundPeriod.lean
+theorems_proved	6	grep -c ^theorem lean_stage3/Stage3/RoundPeriod.lean
+defs	0	no def in the module
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/RoundPeriod.lean
+pins	3	rounding_period, rounding_even, sieve_term_period
+errors_first	0	first lake build Stage3.RoundPeriod in the tree, no error line
+roots	0	no error on the first build in the tree
+builds	1	the first compile in the tree; run/build.log replayed it
+scratch_passes	2	ScratchT18.lean compiled and printed the axioms of the pins; ChkT18.lean printed the signatures of the names composed
+scratch_fails	0	no scratch run failed
+open_goals	1	the sum over the sets, recorded as OPEN in the block
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: the statement is per term of netRounding
+extra_theorems	0	the 6 theorems are the block Theorems lines
+traps_added	0	no first-build error in the tree
+jobs_module	8839	run/build.log, lake build Stage3.RoundPeriod
+jobs_package	9067	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	30	LOOP.md header
+loop_edits	0	no edit to LOOP.md
+design	table_to_proof.md#t18	T18 Each rounding of the sieve, repeating down the rows

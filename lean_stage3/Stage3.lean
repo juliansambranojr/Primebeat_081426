@@ -291,6 +291,7 @@ import Stage3.PsiToPiSharp
 import Stage3.RouteTight
 import Stage3.ZeroInherit
 import Stage3.RoundSquare
+import Stage3.RoundPeriod
 
 namespace Stage3
 
