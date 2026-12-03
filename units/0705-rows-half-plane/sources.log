@@ -1,0 +1,23 @@
+# check_prose_source.py  2026-12-03T22:28:42Z
+# unit: 0705-rows-half-plane
+# sources searched: 1230
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4563
+  Source: session transcript, 2026-12-03
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:10784
+  So did we prove the lemma in lean ?
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:8940
+  theorem rowsLower_of_zeroFree {B θ' : ℝ} (hB : StmtZeroFreeRight B) (hBlo : 1 / 2 ≤ B) (hBhi : B < 1...
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:8941
+  (h : B < θ') : TableLower.StmtRowsLower θ' := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:8947
+  theorem rowsLower_of_sevenEighths
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:8948
+  (hOAI : ∀ {s : ℂ}, (7 / 8 : ℝ) < s.re → riemannZeta s ≠ 0) {θ' : ℝ} (h : 7 / 8 < θ') :
+
+# 6 found, 0 missing

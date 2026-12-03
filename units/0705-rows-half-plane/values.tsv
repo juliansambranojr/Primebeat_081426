@@ -1,0 +1,23 @@
+key	value	source
+module_lines	115	wc -l lean_stage3/Stage3/RowsHalfPlane.lean
+theorems_proved	4	grep -c ^theorem lean_stage3/Stage3/RowsHalfPlane.lean
+defs	0	no def in the module
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/RowsHalfPlane.lean
+pins	2	rowsLower_of_zeroFree, rowsLower_of_sevenEighths
+errors_first	0	first lake build Stage3.RowsHalfPlane in the tree, no error line
+roots	0	no error on the first build in the tree
+builds	2	the first compile in the tree passed; the second followed the header move the pre-commit asked for; run/build.log replayed it
+scratch_passes	1	ScratchRowsHalfPlane.lean compiled and printed the axioms of rowsLower_of_sevenEighths
+scratch_fails	1	ScratchRowsHalfPlane.lean first compile: Unknown constant Real.isLittleO_log_rpow_atTop; the name has no Real. prefix
+open_goals	1	StmtRowsLower θ for θ in (1/2, 7/8], recorded as Open in the block
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: OpenAI's 7/8 statement enters as a hypothesis
+extra_theorems	0	the 4 theorems are the block Theorems lines
+traps_added	0	no first-build error in the tree
+jobs_module	8782	run/build.log, lake build Stage3.RowsHalfPlane
+jobs_package	9068	lake build (full Stage3), Build completed successfully
+loop_version	30	LOOP.md header
+loop_edits	0	no edit to LOOP.md
+design	table_to_proof.md#t19	T19 A zero-free half-plane gives the rows from below
+liu_bound	0.874957	Liu, arXiv 2610.12234, abstract as read in the session; the Lean files were not opened

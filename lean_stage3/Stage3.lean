@@ -292,6 +292,7 @@ import Stage3.RouteTight
 import Stage3.ZeroInherit
 import Stage3.RoundSquare
 import Stage3.RoundPeriod
+import Stage3.RowsHalfPlane
 
 namespace Stage3
 

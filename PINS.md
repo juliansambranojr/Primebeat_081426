@@ -22,6 +22,17 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-03 · Block T19, module RowsHalfPlane: a zero-free half-plane gives the rows from below
+
+    DONE        `lean_stage3/Stage3/RowsHalfPlane.lean`, block T19 of `lean_stage3/design/table_to_proof.md`: a zero-free
+                half-plane right of B in [1/2, 1) gives `TableLower.StmtRowsLower θ'` for every θ' > B; with OpenAI's
+                7/8 statement as a hypothesis, the rows from below for every θ' > 7/8; no sorry, axioms pinned; the
+                unit; a commit.
+    ASSUMED     Julian, 2026-12-03: "Yes", to pinning the scratch lemma as T19. OpenAI's 7/8 statement enters as a
+                hypothesis; its proof stays outside the tree.
+    DEPENDS     Nothing from Julian.
+    OUT         A proof of the 7/8 half-plane in this tree; Liu's 0.874957; θ in (1/2, 7/8].
+
 ### 2026-12-03 · Block T18, module RoundPeriod: each rounding of the sieve repeats down the rows
 
     DONE        `lean_stage3/Stage3/RoundPeriod.lean`, block T18 of `lean_stage3/design/table_to_proof.md`: for q prime

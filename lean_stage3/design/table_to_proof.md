@@ -383,6 +383,33 @@ Written 2026-12-03 on Julian's "Is there another inheritance after that?", then 
     Open.      The sum: the periods of the sets `T` differ, and the sets change as the rows grow. A bound on the wobble
                is `WobbleSqrt` (T5).
 
+### T19 A zero-free half-plane gives the rows from below — PROVED (unit 0705: `RowsHalfPlane.rowsLower_of_zeroFree`, `rowsLower_of_sevenEighths`, with `pi_bound_no_log`, `rowsLower_of_piTheta`)
+
+Written 2026-12-03 on Julian's "So did we prove the lemma in lean ?", then "Yes" to pinning it.
+
+    Objects.   `TableLower.StmtRowsLower θ`, the hypothesis of `TableLandauClose.rh_of_table` for each θ in (1/2, 1)
+               (`table_side.md` B7.3, line 1189). `Abscissa.StmtZeroFreeRight B`. `CellResidual.resid`, `cellResid`.
+    Sizes.     The π bound at B carries `log² x`; it is spent as `x^(θ'−B)` for any θ' > B, so the result holds for
+               θ' > B and not at B. No factor grows with the row.
+    Regime.    Z1: `StmtZeroFreeRight B`.  Z2: `1/2 ≤ B`.  Z3: `B < 1`.  Z4: `B < θ'`.
+               O1: `∀ s, 7/8 < s.re → riemannZeta s ≠ 0`.  O2: `7/8 < θ'`.
+    Theorems.  pi_bound_no_log — θ < θ', StmtSchoenfeldWeakTheta θ C 2 x₀ π Li —
+                 ∃ K X, 0 ≤ K ∧ 1 ≤ X ∧ ∀ x ≥ X, |π x − Li x| ≤ K x^θ'
+               rowsLower_of_piTheta — 0 ≤ θ, θ < θ', the same π bound — StmtRowsLower θ'
+               rowsLower_of_zeroFree — Z1, Z2, Z3, Z4 — StmtRowsLower θ'
+               rowsLower_of_sevenEighths — O1, O2 — StmtRowsLower θ'
+    Composes.  `ThetaPi.schoenfeldWeakTheta_of_zeroFree : StmtZeroFreeRight θ → 1/2 ≤ θ → θ < 1 →
+                 ∃ C > 0, ∃ x₀, StmtSchoenfeldWeakTheta θ C 2 x₀ π Li`;
+               `TableLower.cellResid_zero : cellResid a r 0 = resid a r − resid a (r − 1)`;
+               `isLittleO_log_rpow_atTop`; `pow_unbounded_of_one_lt`; `Real.rpow_le_rpow_of_exponent_le`;
+               `Real.mul_rpow`; `Real.rpow_mul`; `Real.rpow_add`.
+    Module.    `lean_stage3/Stage3/RowsHalfPlane.lean`, namespace `RowsHalfPlane`, imports `Stage3.ThetaPi`,
+               `Stage3.TableLower`; slug `t19`; pinned `rowsLower_of_zeroFree`, `rowsLower_of_sevenEighths`.
+    Outside.   O1 is the statement of OpenAI's `OAI.riemannZeta_ne_zero_of_seven_eighths_lt_re`
+               (openai-math commit 3344da599). Its proof is not in this tree. A rebuild on this machine on
+               2026-12-03 failed in the rellich-kondrachov dependency, so it was not checked here.
+    Open.      `StmtRowsLower θ` for θ in (1/2, 7/8]. Liu's half-plane at 0.874957 (arXiv 2610.12234) was not opened.
+
 ## The answer
 
 The table reduces the Riemann hypothesis, with every step proved in Lean, to one
