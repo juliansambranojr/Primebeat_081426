@@ -1,0 +1,50 @@
+# check_prose_source.py  2026-12-03T20:08:44Z
+# unit: 0702-zero-inherit
+# sources searched: 1228
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4563
+  Source: session transcript, 2026-12-03
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3003
+  Well if the table four zeros is at the upstream of the integers it must contribute a bound of some s...
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3517
+  theorem resid_double {m : ℕ} (hm : 1 ≤ m) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3518
+  HalfSieve.resid (2 ^ (2 * m)) = HalfSieve.resid (2 ^ m) - HalfSieve.wobble (2 ^ (2 * m)) := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3527
+  theorem resid_doublings {m : ℕ} (hm : 1 ≤ m) (j : ℕ) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3528
+  HalfSieve.resid (2 ^ (2 ^ j * m))
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3529
+  = HalfSieve.resid (2 ^ m) - ∑ i ∈ Icc 1 j, HalfSieve.wobble (2 ^ (2 ^ i * m)) := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3541
+  theorem zero_inherits {r d : ℕ} (hr : d + 2 ≤ r)
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3542
+  (hz : Construction.tableFrom TableRoute.rowN (r : ℤ) d = 0) (j : ℕ) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3543
+  ∑ k ∈ range (d + 2), (-1 : ℝ) ^ k * ((d + 1).choose k : ℝ)
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3544
+  * HalfSieve.resid (2 ^ (2 ^ j * (r - k)))
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3545
+  = -(∑ k ∈ range (d + 2), (-1 : ℝ) ^ k * ((d + 1).choose k : ℝ)
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3546
+  * Stage3.Li ((2 ^ (r - k) : ℕ) : ℝ))
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3547
+  - ∑ i ∈ Icc 1 j, ∑ k ∈ range (d + 2), (-1 : ℝ) ^ k * ((d + 1).choose k : ℝ)
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3548
+  * HalfSieve.wobble (2 ^ (2 ^ i * (r - k))) := by
+
+# 15 found, 0 missing

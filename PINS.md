@@ -22,6 +22,18 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-03 · Block T16, module ZeroInherit: a zero of the table carried down the doublings
+
+    DONE        `lean_stage3/Stage3/ZeroInherit.lean`, block T16 of `lean_stage3/design/table_to_proof.md`: a zero cell
+                (r, d) of the π table fixes, at every doubling depth j, the residual cell on the rows 2^j·(r − k) as
+                minus the smooth cell at row r less the wobble cells of depths 1 to j; no sorry, axioms pinned; the
+                unit with the size run of the four zeros; a commit.
+    ASSUMED     Julian, 2026-12-03: "Ok add it to lean", then "Run it". The rows below a zero are read as the rows
+                2r, 4r, … that `HalfSieve.resid_step` links to row r; the Pascal recurrence brings in new rows.
+    DEPENDS     Nothing from Julian.
+    OUT         A bound on the wobble cells (`WobbleSqrt`, T5); the zero (2,1), whose window reads row 0; the six items
+                of the band-margin target.
+
 ### 2026-12-01 · Block T15, module BandLow: the main sum at the bottom of its band, and the join of the ends
 
     DONE        `lean_stage3/Stage3/BandLow.lean`, block T15 of `lean_stage3/design/table_to_proof.md`: at the bottom of

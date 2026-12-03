@@ -1,0 +1,12 @@
+zero (4,1): count cell 0, smooth cell L = 0.9798649596
+  j=1 rows 4..8 step 2: resid cell A = -1.163445146, wobble cell B_j = 0.1835801859, A + L + sum B = 0.0, |L|/|A| = 0.842, sqrt(2^top) = 16.0, max|R| in window = 8.35329
+  j=2 rows 8..16 step 4: resid cell A = -22.65480369, wobble cell B_j = 21.49135855, A + L + sum B = 0.0, |L|/|A| = 0.0433, sqrt(2^top) = 256.0, max|R| in window = 43.827
+  j=3 rows 16..32 step 8: resid cell A = -3201.585833, wobble cell B_j = 3178.931029, A + L + sum B = 0.0, |L|/|A| = 0.000306, sqrt(2^top) = 65536.0, max|R| in window = 3862.84
+  j=4 rows 32..64 step 16: resid cell A = -79177337.1, wobble cell B_j = 79174135.52, A + L + sum B = 0.0, |L|/|A| = 1.24e-8, sqrt(2^top) = 4.29497e+9, max|R| in window = 8.05009e+7
+zero (8,3): count cell 0, smooth cell L = 2.050229793
+  j=1 rows 8..16 step 2: resid cell A = -10.16919306, wobble cell B_j = 8.118963269, A + L + sum B = -8.55e-50, |L|/|A| = 0.202, sqrt(2^top) = 256.0, max|R| in window = 43.827
+  j=2 rows 16..32 step 4: resid cell A = -1818.381438, wobble cell B_j = 1808.212245, A + L + sum B = 0.0, |L|/|A| = 0.00113, sqrt(2^top) = 65536.0, max|R| in window = 3862.84
+  j=3 rows 32..64 step 8: resid cell A = -57365641.8, wobble cell B_j = 57363823.41, A + L + sum B = 0.0, |L|/|A| = 3.57e-8, sqrt(2^top) = 4.29497e+9, max|R| in window = 8.05009e+7
+zero (20,6): count cell 0, smooth cell L = 453.4319184
+  j=1 rows 26..40 step 2: resid cell A = -90274.6955, wobble cell B_j = 89821.26358, A + L + sum B = -3.5e-46, |L|/|A| = 0.00502, sqrt(2^top) = 1.04858e+6, max|R| in window = 41646.8
+  j=2 rows 52..80 step 4: resid cell A = 1.547060239e+10, wobble cell B_j = -1.547069267e+10, A + L + sum B = 2.3e-41, |L|/|A| = 2.93e-8, sqrt(2^top) = 1.09951e+12, max|R| in window = 1.56605e+10

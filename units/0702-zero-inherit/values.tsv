@@ -1,0 +1,30 @@
+key	value	source
+module_lines	129	wc -l lean_stage3/Stage3/ZeroInherit.lean
+theorems_proved	6	grep -c ^theorem lean_stage3/Stage3/ZeroInherit.lean
+defs	1	piRow
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/ZeroInherit.lean
+pins	3	resid_double, resid_doublings, zero_inherits
+errors_first	0	first lake build Stage3.ZeroInherit in the tree, lines error: Stage3/ZeroInherit.lean
+roots	0	no error on the first build in the tree
+builds	1	the first compile in the tree; run/build.log replayed it
+scratch_passes	2	the scratchpad file ZeroInherit.lean compiled with no message, then ZeroInheritCheck.lean printed the axioms
+scratch_fails	0	no scratch run failed
+open_goals	1	the wobble cells, recorded as OPEN in the block
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: the rows below a zero read as the rows 2r, 4r, ... that resid_step links to row r
+extra_theorems	0	the 6 theorems are the block Theorems lines
+traps_added	0	no first-build error in the tree
+jobs_module	8838	run/build.log, lake build Stage3.ZeroInherit
+jobs_package	9065	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	30	lean_stage3/LOOP.md version line
+design	table_to_proof.md#t16	T16 A zero of the table, carried down the doublings
+loop_edits	0	LOOP.md is unchanged by this unit
+inherit.L_20_6	453.4319184	run/inherit.log, zero (20,6), smooth cell L
+inherit.A_20_6_j1	-90274.6955	run/inherit.log, zero (20,6), j=1, rows 26..40, resid cell A
+inherit.B_20_6_j1	89821.26358	run/inherit.log, zero (20,6), j=1, wobble cell B_j
+inherit.ratio_20_6_j1	0.00502	run/inherit.log, zero (20,6), j=1, |L|/|A|
+inherit.A_20_6_j2	1.547060239e+10	run/inherit.log, zero (20,6), j=2, rows 52..80, resid cell A
+inherit.ratio_20_6_j2	2.93e-8	run/inherit.log, zero (20,6), j=2, |L|/|A|
+inherit.ratio_4_1_j4	1.24e-8	run/inherit.log, zero (4,1), j=4, rows 32..64, |L|/|A|

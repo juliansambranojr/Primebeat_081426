@@ -290,6 +290,42 @@ truncation of `Z`. None defines the truncation in Lean.
                bottom of bands 1 to 8 reads −0.92641, 0.15904, −0.23301, 2.20993, −0.83671, −3.87404, 4.08952,
                0.62769. A run, eight bands, no bound.
 
+### T16 A zero of the table, carried down the doublings — PROVED (unit 0702: `ZeroInherit.resid_double`, `resid_doublings`, `zero_inherits`, with `tableFrom_diff`, `rowN_eq`, `piRow_nat`)
+
+Written 2026-12-03 on Julian's "if the table four zeros is at the upstream of the integers it must contribute a bound of
+some sort or at least a property of inheritance to the lower rows", then "Ok add it to lean".
+
+    Objects.   `Construction.tableFrom`, `TableRoute.rowN`, `HalfSieve.resid`, `HalfSieve.wobble`, `Stage3.Li`.
+               `R(m) = resid (2^m)`, `W(m) = wobble (2^m)`, `c_k = (−1)^k·C(d+1, k)`, `L(r,d) = Σ_{k ≤ d+1} c_k·Li(2^(r−k))`.
+               The rows below a zero are the rows `2r, 4r, …`: `HalfSieve.resid_step` is the tree's one exact link from
+               row `m` to a later row, `2m`, where `√(2^(2m)) = 2^m`. The Pascal recurrence brings in a new row each step.
+    Sizes.     Identities; no bound is taken and no factor is lost. Measured, exploratory (unit 0702, `run/inherit.log`):
+               the carried term `L` stays fixed while the residual cell grows with the rows; at (20,6), `L = 453.43`,
+               the residual cell on rows 26..40 is −90274.70 and on rows 52..80 is 1.5471·10¹⁰; at each depth the
+               residual cell is almost all the new wobble cell. By hand at (4,1): `P = 6, 4, 2` at rows 4, 3, 2, and
+               `6 − 2·4 + 2 = 0`.
+    Regime.    Z1: `d + 2 ≤ r` (every row `r − k` is at least 1).  Z2: `tableFrom rowN r d = 0`.  D1: `1 ≤ m`.
+    Defs.      piRow (m : ℤ) : ℤ := (Nat.primeCounting ⌊(2 : ℝ) ^ (m : ℝ)⌋₊ : ℤ)
+    Theorems.  tableFrom_diff — (none) — tableFrom (fun m => P m - P (m - 1)) r d = tableFrom P r (d + 1)
+               rowN_eq — (none) — TableRoute.rowN m = piRow m - piRow (m - 1)
+               piRow_nat — (none) — piRow (n : ℤ) = (Nat.primeCounting (2 ^ n) : ℤ)
+               resid_double — D1 — resid (2 ^ (2 * m)) = resid (2 ^ m) - wobble (2 ^ (2 * m))
+               resid_doublings — D1 — resid (2 ^ (2 ^ j * m)) = resid (2 ^ m) - ∑ i ∈ Icc 1 j, wobble (2 ^ (2 ^ i * m))
+               zero_inherits — Z1, Z2 — ∀ j, ∑ k ∈ range (d + 2), c_k * resid (2 ^ (2 ^ j * (r - k)))
+                 = -(∑ k ∈ range (d + 2), c_k * Li ((2 ^ (r - k) : ℕ) : ℝ))
+                   - ∑ i ∈ Icc 1 j, ∑ k ∈ range (d + 2), c_k * wobble (2 ^ (2 ^ i * (r - k)))
+    Composes.  `HalfSieve.resid_step {N : ℕ} (hN : 2 ≤ N) : resid N = resid (Nat.sqrt N) - wobble N`;
+               `Zeros.tableFrom_eq_stencil (N : ℤ → ℤ) (r : ℤ) (d : ℕ) : Construction.tableFrom N r d = stencil d (fun k => N (r - k))`;
+               `Zeros.stencil (N : ℕ) (g : ℕ → ℤ) : ℤ := ∑ k ∈ Finset.range (N + 1), (-1 : ℤ) ^ k * (N.choose k) * g k`;
+               `Nat.sqrt_eq' (n : ℕ) : sqrt (n ^ 2) = n`; `Finset.sum_Icc_succ_top {a b : ℕ} (hab : a ≤ b + 1) (f : ℕ → M)`,
+               the additive form of `prod_Icc_succ_top`; `Nat.floor_natCast (n : ℕ) : ⌊(n : R)⌋₊ = n`;
+               `Real.rpow_natCast (x : ℝ) (n : ℕ) : x ^ (n : ℝ) = x ^ n`.
+    Module.    `lean_stage3/Stage3/ZeroInherit.lean`, namespace `ZeroInherit`, imports `Stage3.HalfSieve`, `Stage3.TableRoute`,
+               `Stage3.TablePort.ZerosStencil`; slug `t16`; pinned `resid_double`, `resid_doublings`, `zero_inherits`.
+    Open.      The wobble cells, `Σ_k c_k·W(2^i·(r − k))`: the identity bounds the residual cells below a zero only through
+               them, which is `WobbleSqrt` (T5). The zero (2,1): its window reads row 0, where `2^0 = 1` and
+               `resid_step` needs `N ≥ 2`.
+
 ## The answer
 
 The table reduces the Riemann hypothesis, with every step proved in Lean, to one
