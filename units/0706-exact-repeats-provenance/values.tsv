@@ -1,0 +1,4 @@
+key	value	source
+repeat_value_20_6	623	lean_stage3/Stage3/TablePort/Zeros.lean, measured_repeat_20_6, used by zero_at_20_6_of_repeat
+search_lo	0400	units searched for a repeat tied to a zero, low end
+search_hi	0599	units searched for a repeat tied to a zero, high end

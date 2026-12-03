@@ -1,0 +1,29 @@
+# check_prose_source.py  2026-12-03T23:23:43Z
+# unit: 0706-exact-repeats-provenance
+# sources searched: 1230
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4563
+  Source: session transcript, 2026-12-03
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:11602
+  An argument through the table that rules out an offline zero needs more than amplification: the cell...
+
+FOUND  session/239bcfc4-3f58-4a42-9d69-883380858005.jsonl:3755
+  theorem zero_iff_repeat (hf : IsTable f) (r : ℤ) (d : ℕ) :
+
+FOUND  session/239bcfc4-3f58-4a42-9d69-883380858005.jsonl:3756
+  f r (d + 1) = 0 ↔ f r d = f (r - 1) d := by
+
+FOUND  session/4d0caf67-f72a-4554-a9cc-a363251155d9.jsonl:126863
+  theorem repeat_iff_wings (N : ℤ → ℤ) (r : ℤ) (d : ℕ) :
+
+FOUND  session/4d0caf67-f72a-4554-a9cc-a363251155d9.jsonl:126864
+  Construction.tableFrom N r d = Construction.tableFrom N (r - 1) d
+
+FOUND  session/4d0caf67-f72a-4554-a9cc-a363251155d9.jsonl:126865
+  ↔ wingPlus (d + 1) (fun k => N (r - k)) = wingMinus (d + 1) (fun k => N (r - k)) := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:3551
+  rw [hrow, tableFrom_diff, Zeros.tableFrom_eq_stencil, Zeros.stencil] at hz
+
+# 8 found, 0 missing
