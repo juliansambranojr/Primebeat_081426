@@ -1,0 +1,38 @@
+# check_prose_source.py  2026-12-03T20:23:22Z
+# unit: 0703-round-square
+# sources searched: 1228
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4563
+  Source: session transcript, 2026-12-03
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4694
+  Ok, so if the four zeros create this inheritance then what is the next inheritance?
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4885
+  Yes ass the lean lemma
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4939
+  theorem rounding_double (q k : ℕ) (hq : 0 < q) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4940
+  Int.fract (((2 ^ (2 * k) : ℕ) : ℚ) / (q : ℚ))
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4941
+  = Int.fract ((q : ℚ) * (Int.fract (((2 ^ k : ℕ) : ℚ) / (q : ℚ))) ^ 2) := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4962
+  theorem sieve_term_double {m : ℕ} {T : Finset ℕ} (hT : T ⊆ smallPrimes (2 ^ (2 * m))) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4963
+  T ⊆ smallPrimes (2 ^ (2 * (2 * m))) ∧
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4964
+  Int.fract (((2 ^ (2 * (2 * m)) : ℕ) : ℚ) / ((∏ p ∈ T, p : ℕ) : ℚ))
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4965
+  = Int.fract (((∏ p ∈ T, p : ℕ) : ℚ)
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4966
+  * (Int.fract (((2 ^ (2 * m) : ℕ) : ℚ) / ((∏ p ∈ T, p : ℕ) : ℚ))) ^ 2) := by
+
+# 11 found, 0 missing

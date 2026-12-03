@@ -1,0 +1,23 @@
+key	value	source
+module_lines	88	wc -l lean_stage3/Stage3/RoundSquare.lean
+theorems_proved	5	grep -c ^theorem lean_stage3/Stage3/RoundSquare.lean
+defs	0	no def in the module
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/RoundSquare.lean
+pins	2	rounding_double, sieve_term_double
+errors_first	0	first lake build Stage3.RoundSquare in the tree, no error line
+roots	0	no error on the first build in the tree
+builds	1	the first compile in the tree; run/build.log replayed it
+scratch_passes	1	the scratchpad file ScratchT17.lean compiled and printed the axioms of both pins
+scratch_fails	0	no scratch run failed
+open_goals	1	the sum over the new sets, recorded as OPEN in the block
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: "ass" read as "add"; the statement is per term of netRounding
+extra_theorems	0	the 5 theorems are the block Theorems lines
+traps_added	0	no first-build error in the tree
+jobs_module	8838	run/build.log, lake build Stage3.RoundSquare
+jobs_package	9066	lake build (full Stage3), Build completed successfully
+steps_skipped	0	every step of LOOP.md ran
+loop_version	30	LOOP.md header
+loop_edits	0	no edit to LOOP.md
+design	table_to_proof.md#t17	T17 The sieve's roundings, squared down a doubling

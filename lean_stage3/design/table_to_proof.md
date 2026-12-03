@@ -326,6 +326,32 @@ some sort or at least a property of inheritance to the lower rows", then "Ok add
                them, which is `WobbleSqrt` (T5). The zero (2,1): its window reads row 0, where `2^0 = 1` and
                `resid_step` needs `N ≥ 2`.
 
+### T17 The sieve's roundings, squared down a doubling — PROVED (unit 0703: `RoundSquare.rounding_double`, `sieve_term_double`, with `fract_nat_div`, `pow_two_mod_sq`, `smallPrimes_double`)
+
+Written 2026-12-03 on Julian's "Ok, so if the four zeros create this inheritance then what is the next inheritance?",
+then "Yes ass the lean lemma".
+
+    Objects.   `SieveExact.smallPrimes`, `SieveExact.netRounding`, `Int.fract`. A term of `netRounding N` is
+               `(−1)^|T|·fract(N/∏T)` for `T ⊆ smallPrimes N`. At `N = 2^n` the rounding is `(2^n mod q)/q`, `q = ∏T`.
+    Sizes.     Identities; no bound is taken and no factor is lost. The step that reads the wobble at row `4m` from
+               row `2m` is the map `x ↦ fract(q·x²)` on each term; the terms with a prime in `(2^m, 2^(2m)]` are new
+               at row `4m` and have no term above them. Unit 0588: splitting the wobble into parts loses a factor.
+    Regime.    Q1: `0 < q`.  S1: `T ⊆ smallPrimes (2 ^ (2 * m))`.
+    Theorems.  fract_nat_div — Q1 — fract ((a : ℚ) / q) = ((a % q : ℕ) : ℚ) / q
+               pow_two_mod_sq — (none) — 2 ^ (2 * k) % q = (2 ^ k % q) ^ 2 % q
+               rounding_double — Q1 — fract ((2 ^ (2 * k) : ℕ) / q) = fract (q * (fract ((2 ^ k : ℕ) / q)) ^ 2)
+               smallPrimes_double — (none) — smallPrimes (2 ^ (2 * m)) ⊆ smallPrimes (2 ^ (2 * (2 * m)))
+               sieve_term_double — S1 — T ⊆ smallPrimes (2 ^ (2 * (2 * m))) ∧
+                 fract ((2 ^ (2 * (2 * m)) : ℕ) / ∏ T) = fract (∏ T * (fract ((2 ^ (2 * m) : ℕ) / ∏ T)) ^ 2)
+    Composes.  `Nat.div_add_mod (m k : ℕ) : k * (m / k) + m % k = m`; `Int.fract_natCast_add (n : ℕ) (a : R)`;
+               `Int.fract_eq_self : fract a = a ↔ 0 ≤ a ∧ a < 1`; `Nat.mod_lt`; `Nat.pow_mod (a b n : ℕ) :
+               a ^ b % n = (a % n) ^ b % n`; `Nat.sqrt_le_sqrt (h : m ≤ n) : sqrt m ≤ sqrt n`;
+               `Finset.prod_pos`; `Nat.Prime.pos`.
+    Module.    `lean_stage3/Stage3/RoundSquare.lean`, namespace `RoundSquare`, imports `Stage3.HalfSieve`; slug `t17`;
+               pinned `rounding_double`, `sieve_term_double`.
+    Open.      The sum: `netRounding (2^(4m))` is the squared terms of row `2m` plus the terms whose sets hold a prime
+               in `(2^m, 2^(2m)]`. A bound on either part, or on the wobble, is `WobbleSqrt` (T5).
+
 ## The answer
 
 The table reduces the Riemann hypothesis, with every step proved in Lean, to one

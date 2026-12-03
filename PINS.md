@@ -22,6 +22,18 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-03 · Block T17, module RoundSquare: the sieve's roundings squared down a doubling
+
+    DONE        `lean_stage3/Stage3/RoundSquare.lean`, block T17 of `lean_stage3/design/table_to_proof.md`: a rounding
+                fract(2^(2k)/q) is fract(q·fract(2^k/q)²); every set T of the sieve's primes at row 2m is among its
+                primes at row 4m, and its rounding there is its rounding at row 2m squared and scaled by ∏T, mod one;
+                no sorry, axioms pinned; the unit; a commit.
+    ASSUMED     Julian, 2026-12-03: "Yes ass the lean lemma", read as "add the Lean lemma", on the squaring step named
+                as the next inheritance. The statement is per term of `netRounding`; the sum is left unsplit.
+    DEPENDS     Nothing from Julian.
+    OUT         A bound on the wobble (T5); the terms of `netRounding` at row 4m whose sets hold primes above 2^m,
+                which have no term at row 2m; the six items of the band-margin target.
+
 ### 2026-12-03 · Block T16, module ZeroInherit: a zero of the table carried down the doublings
 
     DONE        `lean_stage3/Stage3/ZeroInherit.lean`, block T16 of `lean_stage3/design/table_to_proof.md`: a zero cell
