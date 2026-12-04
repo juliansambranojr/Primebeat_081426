@@ -1,0 +1,21 @@
+{
+ "files": 7,
+ "lines": 2618,
+ "theorems": 78,
+ "defs": 18,
+ "sorries": 0,
+ "build_errors": 0,
+ "axiom_prints": 43,
+ "nonstandard_axiom_prints": 0,
+ "errB_t14": 33.079,
+ "scaled_t14": 40.51,
+ "errB_t1e3": 11.115,
+ "scaled_t1e3": 39.48,
+ "errB_t1e6": 1.975,
+ "scaled_t1e6": 39.45,
+ "errB_t1e10": 0.197,
+ "scaled_t1e10": 39.45,
+ "errB_t1e16": 0.006,
+ "scaled_t1e16": 39.45,
+ "gabcke_const": 0.127
+}

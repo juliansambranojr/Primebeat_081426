@@ -22,6 +22,16 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-04 · The Riemann–Siegel bound StmtRSBound E, proved in the scratchpad: commit and log
+
+    DONE        The seven scratch files RSMellin, RSOsc, RSPieces, RSLeft, RSSum, RSTotal, RSFinal in
+                `analysis/2026-12-03/scratchpad/` committed as they stand; one unit for the bound; the T24 block of
+                `lean_stage3/design/table_to_proof.md` records what is proved and the size of `E`.
+    ASSUMED     Julian, 2026-12-04: "Commit and log". Commit means the scratch files stay in the scratchpad (no move
+                into the tree was asked); the olean folder and olean_test.lean are build artefacts and stay out.
+    DEPENDS     Nothing from Julian.
+    OUT         StmtBandRun; a sharper E; moving the files into lean_stage3/Stage3/.
+
 ### 2026-12-03 · Blocks T23–T26, modules ChainHalfZeros, BandAssembly, PrimeFloor, BandConverse: the band route
 
     DONE        Four modules moved from `analysis/2026-12-03/scratchpad/` into `lean_stage3/Stage3/`, blocks T23–T26 of

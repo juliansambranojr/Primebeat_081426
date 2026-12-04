@@ -548,6 +548,26 @@ nobody has. Thats why im fucking asking", then "Fucking write the lean"; the flo
                `Stage3.BandMargin`; slug `t24`; pinned the six theorems above.
     Open.      `StmtRSBound E` for an explicit `E` (Gabcke's remainder is not in Lean); `StmtBandRun E M` at every
                band.
+    Source.    Confirmed 2026-12-03, opened this session. Bober–Hiary, arXiv 1607.00709, (6)–(8): for t > 2π,
+               a = √(t/2π), N = ⌊a⌋, z = a − N, M(t) = Σ_{n ≤ N} n^(−1/2+it),
+               `Z(t) = 2 Re e^(−iθ(t)) M(t) + C_m(t) + R_m(t)`, `C_0(t) = (−1)^(N+1) a^(−1/2) F(z)`,
+               `F(u) = cos(2π(u² − u − 1/16))/cos(2πu)`. Hiary, arXiv 1507.01261, (11): `|R_0(t)| < 0.127 t^(−3/4)`
+               for t ≥ 200, citing Gabcke 1979, page 9; β = max |F| = cos(π/8), Gabcke page 65. Gabcke's thesis was
+               not opened: the Göttingen repository refused the download (HTTP 403).
+               Read against the tree: on `[bandLo M, bandHi M)`, N = M and z = `roundP M t`, so `2 Re e^(−iθ)M(t)`
+               is `mainSum M t` and `C_0` is `roundTerm M t`: `zTrunc M t` is the Riemann–Siegel formula with one
+               correction term, and `Z(t) − zTrunc M t = R_0(t)`. θ enters only through cos and e^(iθ), so the
+               branch of `Stage3.phaseTheta` does not matter. With `BandPolar.lineRe_eq`, `StmtRSBound E` holds with
+               `E t = ‖Γℝ(1/2 + t i)‖ · 0.127 t^(−3/4)` at every t ≥ 200 below a band top; the top `t = bandHi M`
+               (N = M + 1 there) follows by continuity of both sides in t. Below t = 200 the source gives no constant.
+    Proved.    2026-12-04, unit 0714, in the scratchpad (`analysis/2026-12-03/scratchpad/RSFinal.lean`,
+               `RSFinal.rsBound : BandAssembly.StmtRSBound E`), without RH, axioms `propext`, `Classical.choice`,
+               `Quot.sound`. Route: PNT+'s long sum at a half-integer `A` (`proposition_dadaro`), its Poisson summation
+               on `(M + 1/2, A]` (`lemma_abadusepoisson`), the Mellin identity for the mirror term, and first- and
+               second-derivative bounds per frequency. `E t = ‖Γℝ(1/2 + t i)‖ · (errB t M + |roundTerm M t|)`: the
+               rounding term enters `E` as its size. `errB` is about 40·(t/2π)^(−1/4) at every
+               height (Gabcke: 0.127·t^(−3/4)). So `StmtBandRun E M` with this `E` can hold only at large heights;
+               the constant comes mostly from the three frequencies next to the cut (the term 12·x/√c).
 
 ### T25 The prime part of the floor — PROVED (unit 0712: `PrimeFloor.term_norm_le`, `sum_rpow_le`, `norm_PX_ge`)
 
