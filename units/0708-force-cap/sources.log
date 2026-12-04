@@ -1,0 +1,26 @@
+# check_prose_source.py  2026-12-04T00:03:04Z
+# unit: 0708-force-cap
+# sources searched: 1230
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4563
+  Source: session transcript, 2026-12-03
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:19693
+  Bro gave you checked the restoring force?
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:20050
+  theorem cap_iff_right {b θ : ℝ} (hb : 1 < b) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:20051
+  StmtForceCap b θ ↔ ∀ ρ : NontrivialZeros, (ρ : ℂ).re ≤ θ := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:20082
+  theorem cap_of_rowsLower {b θ : ℝ} (hb : 1 < b) (hθ : 1 / 2 ≤ θ) (hθ1 : θ < 1)
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:20083
+  (hR : TableLower.StmtRowsLower θ) : StmtForceCap b θ := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:20092
+  theorem cap_half_iff_rh {b : ℝ} (hb : 1 < b) : StmtForceCap b (1 / 2) ↔ RiemannHypothesis := by
+
+# 7 found, 0 missing

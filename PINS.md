@@ -22,6 +22,17 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-03 · Block T21, module ForceCap: the restoring force, capped
+
+    DONE        `lean_stage3/Stage3/ForceCap.lean`, block T21 of `lean_stage3/design/table_to_proof.md`: the cap
+                StmtForceCap b θ on the restoring force at every nontrivial zero; the cap is a zero-free half-plane;
+                the goal at θ gives the cap at θ, the cap gives the goal above θ; the cap at 1/2 is RH; the 7/8
+                statement gives the cap at 7/8; no sorry, axioms pinned; the unit; a commit.
+    ASSUMED     Julian, 2026-12-03: "Check and write", on the cap equivalence named in the reply before it. The force
+                is StencilWeil.restoringForce b ρ, the form on the table's modes, at a base b > 1.
+    DEPENDS     Nothing from Julian.
+    OUT         A cap below 7/8; a Lean form of the closed loop's offset 0.5 reaching the zeros.
+
 ### 2026-12-03 · Block T20, module RowTower: one step for all the old terms, and the tower of steps
 
     DONE        `lean_stage3/Stage3/RowTower.lean`, block T20 of `lean_stage3/design/table_to_proof.md`:

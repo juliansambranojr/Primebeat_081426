@@ -1,0 +1,22 @@
+key	value	source
+module_lines	132	wc -l lean_stage3/Stage3/ForceCap.lean
+theorems_proved	7	grep -c ^theorem lean_stage3/Stage3/ForceCap.lean
+defs	1	grep -c ^def: StmtForceCap
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/ForceCap.lean
+pins	5	cap_iff_right, rowsLower_of_cap, cap_of_rowsLower, cap_half_iff_rh, cap_sevenEighths
+errors_first	0	first lake build Stage3.ForceCap in the tree, no error line
+roots	0	no error on the first build in the tree
+builds	1	the first compile in the tree; run/build.log replayed it
+scratch_passes	1	ScratchForceCap.lean compiled on its first run and printed the axioms of the pins
+scratch_fails	0	no scratch run failed
+open_goals	1	a cap below (3/4)·log b, recorded as Open in the block
+hyps_dropped	0	every hypothesis of the block Theorems lines is in the statements
+assumed_pins	1	PINS.md: the force is StencilWeil.restoringForce at a base b > 1
+extra_theorems	0	the 7 theorems are the block Theorems lines
+traps_added	0	no first-build error in the tree
+jobs_module	8852	run/build.log, lake build Stage3.ForceCap
+jobs_package	9070	lake build (full Stage3), Build completed successfully
+loop_version	30	LOOP.md header
+loop_edits	0	no edit to LOOP.md
+design	table_to_proof.md#t21	T21 The restoring force, capped: the goal of the table route

@@ -442,6 +442,34 @@ Written 2026-12-03 on Julian's "Ok then what come after pattern and slack what g
                less the smooth part it is the wobble less a constant (`share/diff.log`), so a bound on it is the goal again.
                The goal stays `TableLower.StmtRowsLower θ` for θ in (1/2, 7/8].
 
+### T21 The restoring force, capped: the goal of the table route — PROVED (unit 0708: `ForceCap.cap_iff_right`, `rowsLower_of_cap`, `cap_of_rowsLower`, `cap_half_iff_rh`, `cap_sevenEighths`, with `cap_iff_dist`, `zeroFree_of_cap`)
+
+Written 2026-12-03 on Julian's "Bro gave you checked the restoring force?", then "Check and write".
+
+    Objects.   `StencilWeil.restoringForce b ρ = |log‖b^ρ‖ − log‖b^(1−ρ)‖|` (`joints.md` T4), equal to
+               `2·|Re ρ − 1/2|·log b` for `1 < b` (`restoringForce_eq`). `Kadiri.NontrivialZeros`, the zeros in
+               `0 < Re s < 1`. `SpiralLink.mirrorZ`, the mirror `1 − conj ρ` of a zero, a zero with real part `1 − Re ρ`.
+               `StmtForceCap b θ`: every nontrivial zero has force at most `(2θ − 1)·log b`.
+    Sizes.     Equivalences; no factor. The cap at `θ` is a zero-free half-plane right of `θ`. The goal at `θ`
+               gives the cap at `θ`; the cap at `θ` gives the goal at every `θ' > θ`.
+    Regime.    B1: `1 < b`.  H1: `1/2 ≤ θ`.  H2: `θ < 1`.  H3: `θ < θ'`.  O1: `ζ s ≠ 0` for `7/8 < Re s`.
+    Theorems.  cap_iff_dist — B1 — StmtForceCap b θ ↔ ∀ ρ, |Re ρ − 1/2| ≤ θ − 1/2
+               cap_iff_right — B1 — StmtForceCap b θ ↔ ∀ ρ, Re ρ ≤ θ
+               zeroFree_of_cap — B1, H1 — StmtForceCap b θ → StmtZeroFreeRight θ
+               rowsLower_of_cap — B1, H1, H2, H3 — StmtForceCap b θ → TableLower.StmtRowsLower θ'
+               cap_of_rowsLower — B1, H1, H2 — TableLower.StmtRowsLower θ → StmtForceCap b θ
+               cap_half_iff_rh — B1 — StmtForceCap b (1/2) ↔ RiemannHypothesis
+               cap_sevenEighths — B1, O1 — StmtForceCap b (7/8)
+    Composes.  `StencilWeil.restoringForce_eq`; `SpiralLink.mirrorZ_re`; `ClosedLoopJoin.rh_iff_re_half`;
+               `RowsHalfPlane.rowsLower_of_zeroFree` (T19); `TableLower.piLower_of_rowsLower`;
+               `TableLandauClose.stmtLandauPi`; `Kadiri.nontrivialZero_ne_one`; `riemannZeta_ne_zero_of_one_le_re`.
+    Module.    `lean_stage3/Stage3/ForceCap.lean`, namespace `ForceCap`, imports `Stage3.SpiralLink`,
+               `Stage3.RowsHalfPlane`, `Stage3.TableLandauClose`; slug `t21`; pinned `cap_iff_right`,
+               `rowsLower_of_cap`, `cap_of_rowsLower`, `cap_half_iff_rh`, `cap_sevenEighths`.
+    Open.      A cap below `(3/4)·log b` at any base, the goal on (1/2, 7/8]. The reason the closed loop gives for
+               the force (`closedloop.md` J2: the integers force the offset 0.5 at every doubling) is not a Lean
+               argument that reaches the zeros.
+
 ## The answer
 
 The table reduces the Riemann hypothesis, with every step proved in Lean, to one
