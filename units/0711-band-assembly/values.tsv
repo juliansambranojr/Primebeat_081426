@@ -1,0 +1,14 @@
+key	value	source
+module_lines	277	wc -l lean_stage3/Stage3/BandAssembly.lean
+theorems_proved	11	grep -c ^theorem lean_stage3/Stage3/BandAssembly.lean
+defs	2	grep -c ^def: StmtRSBound, StmtBandRun
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/BandAssembly.lean
+pins	6	marginAt_of_run, chain_floor, band_good, all_good, rh_of_bands, chain_bands
+errors_first	0	first lake build Stage3.BandAssembly in the tree, no error line
+builds	2	the first compile in the tree, then a second after the pre-commit refused the missing block header; run/build.log is the second
+jobs_module	8903	run/build.log, lake build Stage3.BandAssembly
+jobs_package	9075	lake build (full Stage3), Build completed successfully
+loop_version	30	LOOP.md header
+loop_edits	0	no edit to LOOP.md
+design	table_to_proof.md#t24	T24 block heading

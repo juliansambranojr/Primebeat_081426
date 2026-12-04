@@ -1,0 +1,16 @@
+key	value	source
+module_lines	370	wc -l lean_stage3/Stage3/BandConverse.lean
+theorems_proved	14	grep -c ^theorem lean_stage3/Stage3/BandConverse.lean
+defs	2	grep -c ^def: zl, Run
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/BandConverse.lean
+pins	4	flip, run_of, bandMargin_of_rh_simple, bandMargin_iff
+errors_first	0	first lake build Stage3.BandConverse in the tree, no error line
+builds	2	the first compile in the tree, then a second after the pre-commit refused the missing block header; run/build.log is the second
+jobs_module	8903	run/build.log, lake build Stage3.BandConverse
+jobs_package	9075	lake build (full Stage3), Build completed successfully
+loop_version	30	LOOP.md header
+loop_edits	0	no edit to LOOP.md
+scratch_passes	1	BandConverse.lean compiled on its second run and printed the axioms of the pins
+scratch_fails	1	first scratch run: four errors, Gammaℝ continuity form, the sign goal, Fin (0+1) subsingleton, a rewrite under set
+design	table_to_proof.md#t26	T26 block heading

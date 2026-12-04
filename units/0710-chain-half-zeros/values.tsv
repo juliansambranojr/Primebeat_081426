@@ -1,0 +1,14 @@
+key	value	source
+module_lines	209	wc -l lean_stage3/Stage3/ChainHalfZeros.lean
+theorems_proved	7	grep -c ^theorem lean_stage3/Stage3/ChainHalfZeros.lean
+defs	1	grep -c ^def: efErr
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/ChainHalfZeros.lean
+pins	6	wobble_eq, psi_half_step, signChanges_set, bandMargin_counts, bandMargin_simple, chain
+errors_first	0	first lake build Stage3.ChainHalfZeros in the tree, no error line
+builds	2	the first compile in the tree, then a second after the pre-commit refused the missing block header; run/build.log is the second
+jobs_module	8902	run/build.log, lake build Stage3.ChainHalfZeros
+jobs_package	9075	lake build (full Stage3), Build completed successfully
+loop_version	30	LOOP.md header
+loop_edits	0	no edit to LOOP.md
+design	table_to_proof.md#t23	T23 block heading

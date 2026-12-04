@@ -296,6 +296,10 @@ import Stage3.RowsHalfPlane
 import Stage3.RowTower
 import Stage3.ForceCap
 import Stage3.RowRecursion
+import Stage3.ChainHalfZeros
+import Stage3.BandAssembly
+import Stage3.PrimeFloor
+import Stage3.BandConverse
 
 namespace Stage3
 

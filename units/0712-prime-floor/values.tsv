@@ -1,0 +1,14 @@
+key	value	source
+module_lines	116	wc -l lean_stage3/Stage3/PrimeFloor.lean
+theorems_proved	3	grep -c ^theorem lean_stage3/Stage3/PrimeFloor.lean
+defs	1	grep -c ^def: PX
+axioms	3	#print axioms: propext, Classical.choice, Quot.sound
+sorries	0	grep -c sorry lean_stage3/Stage3/PrimeFloor.lean
+pins	3	term_norm_le, sum_rpow_le, norm_PX_ge
+errors_first	0	first lake build Stage3.PrimeFloor in the tree, no error line
+builds	2	the first compile in the tree, then a second after the pre-commit refused the missing block header; run/build.log is the second
+jobs_module	8655	run/build.log, lake build Stage3.PrimeFloor
+jobs_package	9075	lake build (full Stage3), Build completed successfully
+loop_version	30	LOOP.md header
+loop_edits	0	no edit to LOOP.md
+design	table_to_proof.md#t25	T25 block heading

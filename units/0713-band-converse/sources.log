@@ -1,0 +1,41 @@
+# check_prose_source.py  2026-12-04T06:54:47Z
+# unit: 0713-band-converse
+# sources searched: 1232
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4563
+  Source: session transcript, 2026-12-03
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31430
+  Move all the files  out of scratch and then write the units
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31001
+  theorem flip (ρ : NontrivialZeros) (hre : (ρ : ℂ).re = 1/2) (h1 : riemannZeta.order (ρ : ℂ) = 1) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31002
+  ∃ ε > 0, ∀ a b : ℝ, (ρ : ℂ).im - ε < a → a < (ρ : ℂ).im → (ρ : ℂ).im < b →
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31003
+  b < (ρ : ℂ).im + ε → L a * L b < 0 := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31141
+  theorem run_of (hRH : ∀ ρ : NontrivialZeros, (ρ : ℂ).re = 1/2)
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31142
+  (hs : ∀ ρ : NontrivialZeros, riemannZeta.order (ρ : ℂ) = 1) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31143
+  ∀ N : ℕ, ∀ T : ℝ, 0 < T → L T ≠ 0 → (zerosUpTo T).card = N → Run T N := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31242
+  theorem bandMargin_of_rh_simple (hRH : RiemannHypothesis)
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31243
+  (hs : ∀ ρ : NontrivialZeros, riemannZeta.order (ρ : ℂ) = 1) : BandMargin.StmtBandMargin := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31266
+  theorem bandMargin_iff : BandMargin.StmtBandMargin ↔
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31267
+  RiemannHypothesis ∧ ∀ ρ : NontrivialZeros, riemannZeta.order (ρ : ℂ) = 1 :=
+
+# 12 found, 0 missing

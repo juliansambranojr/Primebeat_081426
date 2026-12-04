@@ -22,6 +22,20 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-03 · Blocks T23–T26, modules ChainHalfZeros, BandAssembly, PrimeFloor, BandConverse: the band route
+
+    DONE        Four modules moved from `analysis/2026-12-03/scratchpad/` into `lean_stage3/Stage3/`, blocks T23–T26 of
+                `lean_stage3/design/table_to_proof.md`: T23 the band margin gives RH, simple zeros and WobbleSqrt
+                (ChainHalfZeros); T24 the margin band by band, and the Riemann–Siegel bound with a run per band, give
+                the same (BandAssembly); T25 the prime part of the Gonek–Hughes–Keating floor (PrimeFloor); T26 RH with
+                simple zeros gives the band margin, so the band margin is RH with simple zeros (BandConverse); imports
+                in Stage3.lean; no sorry, axioms pinned; one unit per module. No commit until Julian says.
+    ASSUMED     Julian, 2026-12-03: "Move all the files  out of scratch and then write the units". All the files are the
+                four Lean files this session wrote into the scratchpad (the untracked ones and BandConverse.lean); the
+                scratch files committed earlier stay. Move means the scratch copy goes; units are one per module.
+    DEPENDS     Nothing from Julian.
+    OUT         A proof of StmtRSBound (Gabcke's remainder) or of StmtBandRun; the zero-gap part of the floor.
+
 ### 2026-12-03 · Block T22, module RowRecursion: the one-row recursion, the open leaf
 
     DONE        `lean_stage3/Stage3/RowRecursion.lean`, block T22 of `lean_stage3/design/table_to_proof.md`: the

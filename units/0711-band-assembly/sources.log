@@ -1,0 +1,53 @@
+# check_prose_source.py  2026-12-04T06:54:11Z
+# unit: 0711-band-assembly
+# sources searched: 1232
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4563
+  Source: session transcript, 2026-12-03
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29100
+  Give me worn that fucking closes namdmargin simple then and don't jsut say it's hard or nobody has. ...
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29308
+  Fucking write the lean
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29903
+  "that floor closes the chain." This better mean a closed proof with our goal for simple zeros and gi...
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31430
+  Move all the files  out of scratch and then write the units
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29965
+  theorem marginAt_of_run {E : ℝ → ℝ} (hRS : StmtRSBound E) {M : ℕ} (h : StmtBandRun E M) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29975
+  theorem chain_floor {E : ℝ → ℝ} (hRS : StmtRSBound E) (h : ∀ M, StmtBandRun E M) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29010
+  RiemannHypothesis ∧ (∀ ρ : NontrivialZeros, riemannZeta.order (ρ : ℂ) = 1)
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29527
+  theorem band_good {M : ℕ} (h : StmtBandMarginAt M) {ρ : NontrivialZeros}
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29528
+  (hρ : ρ ∈ slab (bandLo M) (bandHi M)) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29529
+  (ρ : ℂ).re = 1 / 2 ∧ riemannZeta.order (ρ : ℂ) = 1 := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29578
+  theorem all_good (h : ∀ M, StmtBandMarginAt M) (ρ : NontrivialZeros) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29529
+  (ρ : ℂ).re = 1 / 2 ∧ riemannZeta.order (ρ : ℂ) = 1 := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29605
+  theorem rh_of_bands (h : ∀ M, StmtBandMarginAt M) : RiemannHypothesis := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29613
+  theorem chain_bands (h : ∀ M, StmtBandMarginAt M) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29010
+  RiemannHypothesis ∧ (∀ ρ : NontrivialZeros, riemannZeta.order (ρ : ℂ) = 1)
+
+# 16 found, 0 missing

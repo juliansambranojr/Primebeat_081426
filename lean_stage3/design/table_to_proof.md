@@ -500,6 +500,96 @@ bounded by what came before", then "Yes" to writing the block.
                `recursion_sevenEighths`.
     Open.      `StmtRowRecursion θ` for θ in (1/2, 7/8]: the depth-1 cell bounded below by the row before.
 
+### T23 The band margin gives RH, simple zeros and WobbleSqrt — PROVED (unit 0710: `ChainHalfZeros.wobble_eq`, `psi_half_step`, `signChanges_set`, `bandMargin_counts`, `bandMargin_simple`, `chain`, with `bandMargin_simple_pos`)
+
+Written 2026-12-03 on Julian's "So fuckign prove the whole chain you laid out the last message now in lean !".
+
+    Objects.   `HalfSieve.wobble N`, the residual's change from `√N` to `N`. `efErr y T`, the error of
+               `ExplicitLeft.explicit_formula_any` at `y`, height `T`. `BandMargin.StmtBandMargin` (T6).
+    Sizes.     No factor. `k` strict sign changes of `lineRe` give `k` distinct zeros on the line up to `T'`; the
+               margin's count `allCount T' ≤ k` then leaves no room for a second zero or a higher order.
+    Regime.    H1: `2 ≤ N`.  H2: `256 ≤ x`, `2 ≤ T`.  M: `StmtBandMargin`.
+    Theorems.  wobble_eq — H1 — wobble N = resid (Nat.sqrt N) − resid N
+               psi_half_step — H2 — the ψ change from √x to x is the zeros' partial sum at x less at √x, within
+                 efErr x T + efErr √x T
+               signChanges_set — (none) — k strict sign changes up to T give k zeros in zerosUpTo T
+               bandMargin_counts — M — past every height, lineCount T' = allCount T'
+               bandMargin_simple — M — every nontrivial zero has order 1
+               chain — M — RiemannHypothesis ∧ every zero simple ∧ HalfSieve.WobbleSqrt
+    Composes.  `HalfSieve.resid_step`; `ExplicitLeft.explicit_formula_any`; `LineCount.strictSignChange_zero_on_line`,
+               `signChanges_le_line_count`; `BandMargin.rh_of_bandMargin`, `wobbleSqrt_of_bandMargin`;
+               `riemannZeta_order_conj`.
+    Module.    `lean_stage3/Stage3/ChainHalfZeros.lean`, namespace `ChainHalfZeros`, imports `Stage3.BandMargin`,
+               `Stage3.ExplicitLeft`; slug `t23`; pinned the six theorems above.
+    Open.      `StmtBandMargin` itself.
+
+### T24 The margin band by band, and the Riemann–Siegel bound with a run per band — PROVED (unit 0711: `BandAssembly.band_good`, `all_good`, `rh_of_bands`, `chain_bands`, `marginAt_of_run`, `chain_floor`, with `mem_slab`, `zerosUpTo_mono`, `allCount_sub`, `band_set`, `exists_band`)
+
+Written 2026-12-03 on Julian's "Give me worn that fucking closes namdmargin simple then and don't jsut say it's hard or
+nobody has. Thats why im fucking asking", then "Fucking write the lean"; the floor statements on his "Go" after
+"that floor closes the chain.".
+
+    Objects.   `BandTrunc.StmtBandMarginAt M` (T7), the margin of band `M` alone, `F = bandF M`. The slab of zeros
+               with height in `(bandLo M, bandHi M]`. `StmtRSBound E`: `|lineRe t − bandF M t| ≤ E t` on every band.
+               `StmtBandRun E M`: a run in band `M` where `bandF M` changes sign, `E < |bandF M|` at each point, and
+               the band's zero count is at most the run's sign changes.
+    Sizes.     No factor. Each band settles its own zeros: the run's sign changes are distinct zeros of the slab, and
+               the slab's count bounds them; the bands cover `(0, ∞)`.
+    Regime.    B: `∀ M, StmtBandMarginAt M`.  R: `StmtRSBound E`.  U: `∀ M, StmtBandRun E M`.
+    Theorems.  band_good — StmtBandMarginAt M — every zero of the slab is on the line and simple
+               all_good — B — every nontrivial zero is on the line and simple (below the axis by the conjugate)
+               rh_of_bands — B — RiemannHypothesis
+               chain_bands — B — RiemannHypothesis ∧ every zero simple ∧ HalfSieve.WobbleSqrt
+               marginAt_of_run — R, StmtBandRun E M — StmtBandMarginAt M
+               chain_floor — R, U — RiemannHypothesis ∧ every zero simple ∧ HalfSieve.WobbleSqrt
+    Composes.  `BandTrunc.signChanges_of_marginAt`, `bandHi_eq_bandLo_succ`; `LineCount.rh_iff_line_count`;
+               `riemannZeta_order_conj`; `BandMargin.wobbleSqrt_of_bandMargin` through RH.
+    Module.    `lean_stage3/Stage3/BandAssembly.lean`, namespace `BandAssembly`, imports `Stage3.BandTrunc`,
+               `Stage3.BandMargin`; slug `t24`; pinned the six theorems above.
+    Open.      `StmtRSBound E` for an explicit `E` (Gabcke's remainder is not in Lean); `StmtBandRun E M` at every
+               band.
+
+### T25 The prime part of the floor — PROVED (unit 0712: `PrimeFloor.term_norm_le`, `sum_rpow_le`, `norm_PX_ge`)
+
+Written 2026-12-03 on Julian's "Ok go", to "Next I write the prime part in Lean, the lower bound for |P_X| from the
+table's primes."
+
+    Objects.   `PX X s = exp(Σ_{1 ≤ n ≤ X} Λ(n)/(n^s log n))`, the partial Euler product of Gonek–Hughes–Keating
+               (Duke 2007, Theorem 1, unconditional: `ζ = P_X·Z_X·(1 + error)`).
+    Sizes.     `Λ(n) ≤ log n`, so each term is at most `n^(−1/2)` on the line; `Σ_{n ≤ X} n^(−1/2) ≤ 2√X`, the step
+               `1/√(X+1) ≤ 2(√(X+1) − √X)`.
+    Regime.    (none).
+    Theorems.  term_norm_le — (none) — ‖Λ(n)/(n^(1/2+it) log n)‖ ≤ n^(−1/2)
+               sum_rpow_le — (none) — Σ_{1 ≤ n ≤ X} n^(−1/2) ≤ 2√X
+               norm_PX_ge — (none) — exp(−2√X) ≤ ‖P_X(1/2 + it)‖
+    Composes.  Mathlib only: `vonMangoldt_le_log`, `Complex.norm_natCast_cpow_of_pos`, `Complex.norm_exp`.
+    Module.    `lean_stage3/Stage3/PrimeFloor.lean`, namespace `PrimeFloor`, imports `Mathlib`; slug `t25`; pinned the
+               three theorems above.
+    Open.      The zero part `Z_X` of the floor, and Theorem 1 of Gonek–Hughes–Keating itself, are not in Lean.
+
+### T26 RH with simple zeros gives the band margin — PROVED (unit 0713: `BandConverse.flip`, `run_of`, `bandMargin_of_rh_simple`, `bandMargin_iff`, with `xi_eq`, `lineRe_eq_zero`, `lineRe_ne_zero`, `run_snoc`)
+
+Written 2026-12-03 on Julian's "Go", to "Next I write that converse in Lean: RH ∧ simple → `StmtBandMargin`. That
+makes the band route exactly your goal in the tree."
+
+    Objects.   `zl t = 1/2 + t i`. `Run T k`: `k + 1` points up to `T`, ending at `T`, `lineRe` nonzero at each and
+               changing sign between neighbours. `F = lineRe` in `StmtBandMargin`, so the margin is `lineRe ≠ 0`.
+    Sizes.     No factor. Near a zero of order one, `ζ(s) = (s − ρ)·g(s)` with `g(ρ) ≠ 0`
+               (`meromorphicOrderAt_eq_int_iff`), so `lineRe t = −(t − γ)·Im H(zl t)` with `H = Γℝ·g`; `Λ` real on
+               the line gives `Re H(ρ) = 0`, so `Im H(ρ) ≠ 0`.
+    Regime.    R: `RiemannHypothesis`.  S: every nontrivial zero has order 1.
+    Theorems.  flip — Re ρ = 1/2, order ρ = 1 — ∃ ε > 0, lineRe a · lineRe b < 0 for a in (γ − ε, γ), b in (γ, γ + ε)
+               run_of — R, S — a run as long as (zerosUpTo T).card ends at every T > 0 with lineRe T ≠ 0
+               bandMargin_of_rh_simple — R, S — BandMargin.StmtBandMargin
+               bandMargin_iff — (none) — StmtBandMargin ↔ RiemannHypothesis ∧ every zero simple
+    Composes.  `HardyZ.xi_line_real`; `LineCount.strictSignChange_zero_on_line`, `mem_zerosUpTo`;
+               `ClosedLoopJoin.rh_iff_re_half`; `riemannZeta_analyticAt_nontrivialZero`;
+               `differentiable_Gammaℝ_inv`; `ChainHalfZeros.bandMargin_simple`.
+    Module.    `lean_stage3/Stage3/BandConverse.lean`, namespace `BandConverse`, imports `Stage3.BandMargin`,
+               `Stage3.ClosedLoopJoin`, `Stage3.ChainHalfZeros`; slug `t26`; pinned the four theorems above.
+    Open.      None in the block. With `F` free the band margin is the goal itself, RH with simple zeros; the band
+               route has content only with `F = bandF`, through T24's `StmtRSBound` and `StmtBandRun`.
+
 ## The answer
 
 The table reduces the Riemann hypothesis, with every step proved in Lean, to one

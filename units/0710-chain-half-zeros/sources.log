@@ -1,0 +1,68 @@
+# check_prose_source.py  2026-12-04T06:53:54Z
+# unit: 0710-chain-half-zeros
+# sources searched: 1232
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4563
+  Source: session transcript, 2026-12-03
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28492
+  So fuckign prove the whole chain you laid out the last message now in lean !
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31430
+  Move all the files  out of scratch and then write the units
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28856
+  theorem wobble_eq {N : ℕ} (hN : 2 ≤ N) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28857
+  HalfSieve.wobble N = HalfSieve.resid (Nat.sqrt N) - HalfSieve.resid N := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28872
+  theorem psi_half_step {x T : ℝ} (hx : 256 ≤ x) (hT : 2 ≤ T) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28873
+  ‖(((Chebyshev.psi (Real.sqrt x) : ℂ) - (Real.sqrt x : ℂ))
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28874
+  - ((Chebyshev.psi x : ℂ) - (x : ℂ)))
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28875
+  - (Stage3.zeroPartialSum x T - Stage3.zeroPartialSum (Real.sqrt x) T)‖
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28876
+  ≤ efErr x T + efErr (Real.sqrt x) T := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28901
+  theorem signChanges_set {k : ℕ} {T : ℝ} (t : Fin (k + 1) → ℝ)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88097
+  (hmono : StrictMono t) (h0 : 0 < t 0) (hT : t (Fin.last k) ≤ T)
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88098
+  (hs : ∀ i : Fin k, (completedRiemannZeta (1/2 + t i.castSucc * I)).re *
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:88099
+  (completedRiemannZeta (1/2 + t i.succ * I)).re < 0) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28905
+  ∃ S : Finset NontrivialZeros, S ⊆ zerosUpTo T ∧ S.card = k := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28950
+  theorem bandMargin_counts (h : BandMargin.StmtBandMargin) (T : ℝ) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28951
+  ∃ T' : ℝ, T ≤ T' ∧ lineCount T' = allCount T' := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28988
+  theorem bandMargin_simple (h : BandMargin.StmtBandMargin) (ρ : NontrivialZeros) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:28964
+  riemannZeta.order (ρ : ℂ) = 1 := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29009
+  theorem chain (h : BandMargin.StmtBandMargin) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29010
+  RiemannHypothesis ∧ (∀ ρ : NontrivialZeros, riemannZeta.order (ρ : ℂ) = 1)
+
+# 21 found, 0 missing

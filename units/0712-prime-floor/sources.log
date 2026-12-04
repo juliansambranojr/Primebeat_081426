@@ -1,0 +1,29 @@
+# check_prose_source.py  2026-12-04T06:54:29Z
+# unit: 0712-prime-floor
+# sources searched: 1232
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4563
+  Source: session transcript, 2026-12-03
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:31430
+  Move all the files  out of scratch and then write the units
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:30189
+  theorem term_norm_le (n : ℕ) (t : ℝ) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:30190
+  ‖(vonMangoldt n : ℂ) / ((n : ℂ) ^ ((1 / 2 : ℂ) + t * I) * (Real.log n : ℂ))‖
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:30191
+  ≤ (n : ℝ) ^ (-(1 / 2 : ℝ)) := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:30213
+  ∑ n ∈ Finset.Icc 1 X, (n : ℝ) ^ (-(1 / 2 : ℝ)) ≤ 2 * Real.sqrt X := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:30237
+  theorem norm_PX_ge (X : ℕ) (t : ℝ) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:30238
+  Real.exp (-(2 * Real.sqrt X)) ≤ ‖PX X ((1 / 2 : ℂ) + t * I)‖ := by
+
+# 8 found, 0 missing
