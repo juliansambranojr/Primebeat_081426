@@ -1,0 +1,35 @@
+# check_prose_source.py  2026-12-04T03:57:02Z
+# unit: 0709-row-recursion
+# sources searched: 1230
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:4563
+  Source: session transcript, 2026-12-03
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:22530
+  So then what are we trying to bound? Cause it makes perfect sense to me that it's bounded by what ca...
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:22577
+  No that's right so if we can prove the one row recursion is that the price we need to close the proo...
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:23423
+  def StmtRowRecursion (θ : ℝ) : Prop :=
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:23424
+  ∃ C : ℝ, ∃ r₀ : ℤ, ∀ a ∈ Set.Icc (1 : ℝ) 2, ∀ r : ℤ, r₀ < r →
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:23425
+  -(((2 : ℝ) ^ θ - 1) * C * (2 : ℝ) ^ (((r - 1 : ℤ) : ℝ) * θ)) ≤ CellResidual.cellResid a r 1
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:23436
+  theorem rowsLower_of_recursion {θ : ℝ} (hθ : 0 < θ) (h : StmtRowRecursion θ) :
+
+FOUND  session/7d67eb5d-2c2b-4b56-ae67-7289608347b2.jsonl:86814
+  TableLower.StmtRowsLower θ := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:23483
+  theorem rh_of_recursion (h : ∀ θ : ℝ, 1 / 2 < θ → θ < 1 → StmtRowRecursion θ) :
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:23547
+  RiemannHypothesis ↔ ∀ θ : ℝ, 1 / 2 < θ → θ < 1 → StmtRowRecursion θ :=
+
+# 10 found, 0 missing

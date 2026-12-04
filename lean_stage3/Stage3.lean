@@ -295,6 +295,7 @@ import Stage3.RoundPeriod
 import Stage3.RowsHalfPlane
 import Stage3.RowTower
 import Stage3.ForceCap
+import Stage3.RowRecursion
 
 namespace Stage3
 

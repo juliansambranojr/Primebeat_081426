@@ -22,6 +22,18 @@ below with their outcome.
 
 ## Current
 
+### 2026-12-03 · Block T22, module RowRecursion: the one-row recursion, the open leaf
+
+    DONE        `lean_stage3/Stage3/RowRecursion.lean`, block T22 of `lean_stage3/design/table_to_proof.md`: the
+                statement StmtRowRecursion θ on the depth-1 cells; the depth-1 cell is the depth-0 cell less the one
+                before; the recursion gives the goal at θ; at every θ in (1/2, 1) it gives RH through
+                TableLandauClose.rh_of_table; a zero-free half-plane gives it right of the half-plane; RH gives it at
+                every θ above 1/2; RH is equivalent to it on (1/2, 1); no sorry, axioms pinned; the unit; a commit.
+    ASSUMED     Julian, 2026-12-03: "Yes", to "Do you want that block written?", on the one-row recursion named in
+                the reply before it: cell(r, 1) ≥ −(2^θ − 1)·C·2^((r−1)θ) for every a in [1, 2] from a row r₀ on.
+    DEPENDS     Nothing from Julian.
+    OUT         A proof of the recursion on (1/2, 7/8]; the measurement of the tower's levels.
+
 ### 2026-12-03 · Block T21, module ForceCap: the restoring force, capped
 
     DONE        `lean_stage3/Stage3/ForceCap.lean`, block T21 of `lean_stage3/design/table_to_proof.md`: the cap

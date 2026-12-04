@@ -470,6 +470,36 @@ Written 2026-12-03 on Julian's "Bro gave you checked the restoring force?", then
                the force (`closedloop.md` J2: the integers force the offset 0.5 at every doubling) is not a Lean
                argument that reaches the zeros.
 
+### T22 The one-row recursion: the open leaf of the table route — PROVED (unit 0709: `RowRecursion.rowsLower_of_recursion`, `rh_of_recursion`, `recursion_of_rh`, `rh_iff_recursion`, `recursion_sevenEighths`, with `cell_one_eq`, `recursion_of_zeroFree`)
+
+Written 2026-12-03 on Julian's "So then what are we trying to bound? Cause it makes perfect sense to me that it's
+bounded by what came before", then "Yes" to writing the block.
+
+    Objects.   `CellResidual.cellResid a r d`, the cell `(r, d)` on the ladder at `a`, the stencil of order `d + 1`
+               on `resid a`. The depth-1 cell is the depth-0 cell less the depth-0 cell of the row before.
+               `StmtRowRecursion θ`: ∃ C r₀, every ladder `1 ≤ a ≤ 2` has
+               `cellResid a r 1 ≥ −(2^θ − 1)·C·2^((r − 1)θ)` for `r₀ < r`.
+    Sizes.     No factor. From the first rung `r₁ = max r₀ 2` the depth-0 cell is at least `−C'·2^(r₁θ)` with
+               `C' = max C 0` raised to cover `CellResidual.base_bound` at `r₁` and `r₁ − 1`; each row multiplies
+               the floor by `2^θ`, since `2^(rθ) + (2^θ − 1)·2^(rθ) = 2^((r+1)θ)`. Right of a zero-free half-plane,
+               `|resid a m| ≤ K·2^θ·2^(mθ)` (T19's `hres`), so the depth-1 cell is at least `−4K·2^θ·2^(rθ)`.
+    Regime.    Q0: `0 < θ`.  Q1: `1/2 < θ`.  Q2: `θ < 1`.  Z1: `StmtZeroFreeRight B`, `1/2 ≤ B < 1`, `B < θ`.
+               O1: `ζ s ≠ 0` for `7/8 < Re s`.
+    Theorems.  cell_one_eq — (none) — cellResid a r 1 = cellResid a r 0 − cellResid a (r − 1) 0
+               rowsLower_of_recursion — Q0 — StmtRowRecursion θ → TableLower.StmtRowsLower θ
+               rh_of_recursion — (none) — (∀ θ, Q1 → Q2 → StmtRowRecursion θ) → RiemannHypothesis
+               recursion_of_zeroFree — Z1 — StmtRowRecursion θ
+               recursion_of_rh — Q1 — RiemannHypothesis → StmtRowRecursion θ
+               rh_iff_recursion — (none) — RiemannHypothesis ↔ ∀ θ, Q1 → Q2 → StmtRowRecursion θ
+               recursion_sevenEighths — O1, 7/8 < θ — StmtRowRecursion θ
+    Composes.  `CellResidual.base_bound`; `stencilR`; `TableLandauClose.rh_of_table`;
+               `RowsHalfPlane.pi_bound_no_log`; `schoenfeldWeakTheta_of_zeroFree`; `ForceCap.cap_half_iff_rh`;
+               `ForceCap.zeroFree_of_cap`.
+    Module.    `lean_stage3/Stage3/RowRecursion.lean`, namespace `RowRecursion`, imports `Stage3.ForceCap`; slug
+               `t22`; pinned `rowsLower_of_recursion`, `rh_of_recursion`, `recursion_of_rh`, `rh_iff_recursion`,
+               `recursion_sevenEighths`.
+    Open.      `StmtRowRecursion θ` for θ in (1/2, 7/8]: the depth-1 cell bounded below by the row before.
+
 ## The answer
 
 The table reduces the Riemann hypothesis, with every step proved in Lean, to one
