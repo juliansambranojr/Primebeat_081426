@@ -1,0 +1,58 @@
+=== RSCLine
+'RSCLine.rect_one_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RSCMordell
+'RSCMordell.gauss_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCMordell.fm_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCMordell.fm_rel_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCMordell.den_ge_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCMordell.G_rel_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCMordell.G_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCMordell.rect_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCMordell.G_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCMordell.G_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCMordell.G_eq_c0' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RSCZeta
+'RSCZeta.differentiableAt_mellin_fN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCZeta.mellinConvergent_fN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCZeta.zeta_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCZeta.lap_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCZeta.hasSum_bose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCZeta.mellin_identity_gt1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCZeta.mellin_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RSCRect
+'RSCRect.rect_stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCRect.rect_eps0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCRect.ray_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RSCCancel
+'RSCCancel.top_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCCancel.top_q0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCCancel.zeta_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RSCSaddle
+'RSCSaddle.bose_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCSaddle.top_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCSaddle.norm_Phi_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCSaddle.norm_exp_sub_one_le_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCSaddle.norm_nd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCSaddle.norm_one_add_exp_e4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCSaddle.norm_one_add_exp_e4'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCSaddle.fF_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCSaddle.norm_second_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCSaddle.norm_expPhi_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RSCMoment
+'RSCMoment.gauss_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCMoment.rel_i_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCMoment.shift_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCMoment.strip_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCMoment.combined_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RSCSecond
+'RSCSecond.C1_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCSecond.top_second_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RSCPhase
+'RSCPhase.theta_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCPhase.inv_Gamma_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCPhase.lead_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCPhase.lead_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== RSCFinal2
+'RSCFinal2.residue_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCFinal2.band_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RSCFinal2.rsBound' depends on axioms: [propext, Classical.choice, Quot.sound]

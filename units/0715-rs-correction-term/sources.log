@@ -1,0 +1,23 @@
+# check_prose_source.py  2026-12-04T19:12:27Z
+# unit: 0715-rs-correction-term
+# sources searched: 1237
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:56672
+  Source: session transcript, 2026-12-04
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:42483
+  Ok piece 2 StmtBandRun E M for every band M is next. State what is being asked of you before you beg...
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:42950
+  Build the correction term proved in lean
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:41444
+  theorem rsBound : BandAssembly.StmtRSBound E := by
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29953
+  def StmtRSBound (E : ℝ → ℝ) : Prop :=
+
+FOUND  session/ad36a3c8-b444-4327-b476-6efc84e5d59a.jsonl:29954
+  ∀ (M : ℕ) (t : ℝ), bandLo M < t → t ≤ bandHi M → |BandMargin.lineRe t - bandF M t| ≤ E t
+
+# 6 found, 0 missing
